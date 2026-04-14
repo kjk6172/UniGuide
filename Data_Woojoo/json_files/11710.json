@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the LISTSERV web interface login required for?",
+    "answer": "The LISTSERV web interface requires login to access its features."
+  },
+  {
+    "question": "Where can I find the LISTSERV home page?",
+    "answer": "The LISTSERV home page is located at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What happens during Penn State IT's system tests?",
+    "answer": "During Penn State IT's system tests, one or more services may not be available between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "How can I contact for comments and questions regarding the LISTSERV service?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements related to the LISTSERV service?",
+    "answer": "The privacy and legal statements for the LISTSERV service can be found on the website."
+  },
+  {
+    "question": "Where can I find information about copyright for the LISTSERV service?",
+    "answer": "Copyright information for the LISTSERV service is available on the website."
+  },
+  {
+    "question": "What is the purpose of the 'PSU Accessibility' link on the LISTSERV website?",
+    "answer": "The 'PSU Accessibility' link provides accessibility information related to the LISTSERV service."
+  },
+  {
+    "question": "What is the purpose of the 'Forgot Password?' link on the LISTSERV registration page?",
+    "answer": "The 'Forgot Password?' link allows users to recover their password if they have forgotten it."
+  }
+]

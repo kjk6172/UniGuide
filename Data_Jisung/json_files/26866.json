@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is the normal probability plot more effective than histograms for visually assessing normality?",
+    "answer": "The normal probability plot is generally more effective because it is easier to assess whether the points are close to the diagonal line, indicating normality, compared to assessing whether histogram bars are close enough to a normal bell curve. Histograms can be useful for identifying a highly asymmetric distribution but tend to be less reliable for specifically identifying normality unless the sample size is relatively large."
+  },
+  {
+    "question": "What is one problem with using histograms for assessing normality?",
+    "answer": "One problem with using histograms is their sensitivity to the choice of breakpoints for the bars. Small changes in the breakpoints can alter the visual impression quite drastically in some cases."
+  },
+  {
+    "question": "Can a histogram be used to identify a highly asymmetric distribution?",
+    "answer": "Yes, histograms can be useful for identifying a highly asymmetric distribution."
+  },
+  {
+    "question": "What is the advantage of using normal probability plots over histograms for assessing normality when the sample size is large?",
+    "answer": "When the sample size is large, histograms can be more reliable for specifically identifying normality compared to normal probability plots."
+  },
+  {
+    "question": "What does a normal probability plot show?",
+    "answer": "A normal probability plot shows whether the data points are close to a diagonal line, indicating normality."
+  },
+  {
+    "question": "Can the appearance of a histogram be altered by adjusting the breakpoints along the axis?",
+    "answer": "Yes, the visual impression of a histogram can be completely changed by adjusting the breakpoints along the axis."
+  },
+  {
+    "question": "What does it mean if the data points in a normal probability plot line up along the diagonal line nicely?",
+    "answer": "If the data points in a normal probability plot line up along the diagonal line nicely, it indicates that the data is normally distributed."
+  },
+  {
+    "question": "What might be the reason for having doubts about the normality of data if the histogram shows a bimodal distribution?",
+    "answer": "If the histogram shows a bimodal distribution, it might indicate that the data is not normally distributed, and thus one might have doubts about its normality."
+  },
+  {
+    "question": "What is the bottom line regarding the use of normal probability plots versus histograms for visually assessing normality?",
+    "answer": "The bottom line is that normal probability plots are generally more effective than histograms for visually assessing normality."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a deterministic relationship in the context of simple linear regression?",
+    "answer": "A deterministic (or functional) relationship is an exact relationship between the predictor and response variables. It is a relationship where there is a known equation that connects the two variables, such as the conversion relationship between temperature in degrees Celsius and Fahrenheit."
+  },
+  {
+    "question": "Can you provide an example of a deterministic relationship other than temperature conversion?",
+    "answer": "Yes, other examples include the relationship between the diameter and circumference of a circle, Hooke's Law relating applied weight and stretch in a spring, Ohm's Law connecting voltage, resistance, and current, and Boyle's Law describing pressure and volume of gas for a constant temperature."
+  },
+  {
+    "question": "What is a statistical relationship in the context of simple linear regression?",
+    "answer": "A statistical relationship is not an exact relationship. It is a relationship where there exists a trend between the predictor and response variables, but there is also some scatter or deviation from the trend."
+  },
+  {
+    "question": "Can you provide an example of a statistical relationship?",
+    "answer": "Yes, examples include the positive relationship between height and weight, the positive relationship between alcohol consumed and blood alcohol content, the negative relationship between vital lung capacity and pack-years of smoking, and the negative relationship between driving speed and gas mileage."
+  },
+  {
+    "question": "What is the difference between a deterministic relationship and a statistical relationship in terms of simple linear regression?",
+    "answer": "Deterministic relationships have an exact equation connecting the predictor and response variables, while statistical relationships exhibit trends but also include some scatter or deviation from the trend."
+  },
+  {
+    "question": "What is the significance of investigating statistical relationships in simple linear regression?",
+    "answer": "Investigating statistical relationships in simple linear regression allows us to understand and model real-world phenomena where exact relationships may not exist but trends can still be observed."
+  },
+  {
+    "question": "What is the example given for a statistical relationship between latitude and skin cancer mortality?",
+    "answer": "The example given was an investigation of the relationship between the latitude (in degrees) at the center of each of the 50 U.S. states and the mortality (in deaths per 10 million) due to skin cancer in each of the 50 U.S. states. The relationship showed a downward trend, but not an exact one, between latitude and skin cancer mortality."
+  },
+  {
+    "question": "What is Hooke's Law in the context of simple linear regression?",
+    "answer": "Hooke's Law relates the applied weight to the amount of stretch in a spring. It states that the stretch in a spring (Y) is directly proportional to the applied weight (X), with a constant of proportionality known as the spring constant."
+  },
+  {
+    "question": "What is Ohm's Law in the context of simple linear regression?",
+    "answer": "Ohm's Law connects voltage, resistance, and current. It states that the current (I) through a conductor between two points is directly proportional to the voltage (V) across the two points and inversely proportional to the resistance (r) between them."
+  },
+  {
+    "question": "What is Boyle's Law in the context of simple linear regression?",
+    "answer": "Boyle's Law describes the relationship between pressure (P) and volume (V) of gas for a constant temperature. It states that the product of the pressure and volume of a gas is a constant, provided the temperature remains constant."
+  }
+]

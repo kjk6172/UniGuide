@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript on the browser when trying to access an email address on a website protected by Cloudflare?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address, which has been hidden for security reasons."
+  },
+  {
+    "question": "What does 'Email Protection' mean on the given website?",
+    "answer": "Email Protection refers to the feature provided by Cloudflare that hides email addresses on a website to protect them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites?",
+    "answer": "Cloudflare provides performance and security for websites, including hiding email addresses to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the given context?",
+    "answer": "Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does 'IP' refer to in the given context?",
+    "answer": "IP (Internet Protocol) is a unique identifier for devices connected to a computer network. In this case, it represents the IP address of the user trying to access the email address on the website."
+  },
+  {
+    "question": "What does 'Click to reveal' mean in the given context?",
+    "answer": "Click to reveal is a phrase used to indicate that clicking on the text will display hidden information. In this case, it refers to the user's IP address."
+  },
+  {
+    "question": "What does 'worldcampus.psu.edu' represent in the given context?",
+    "answer": "worldcampus.psu.edu is the domain name of a website that uses Cloudflare for email protection and performance enhancement."
+  }
+]

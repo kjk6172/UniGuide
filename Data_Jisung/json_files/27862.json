@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Astroinformatics?",
+    "answer": "Astroinformatics applies data science and machine learning to astrophysics and cosmology. Members of the Institute for Gravitation and the Cosmos (IGC) working in this field are also affiliated with the Institute for Computational and Data Sciences."
+  },
+  {
+    "question": "What is Astrostatistics?",
+    "answer": "Astrostatistics is the study of how to use astronomical observations, with their associated uncertainties, to constrain models of astrophysics and cosmology. It accounts for effects such as imperfect instruments and biased observations due to local environments."
+  },
+  {
+    "question": "What are Black Holes?",
+    "answer": "Black holes are regions of spacetime so dense that nothing can escape their gravitational pull, not even light. Researchers at Penn State study black holes theoretically in the context of general relativity and candidate theories for quantum gravity as well as observationally through electromagnetic and gravitational wave surveys."
+  },
+  {
+    "question": "What are Cosmic Rays?",
+    "answer": "Cosmic Rays are elementary particles and nuclei, detected on or near the Earth, that originate in energetic processes in the universe. Physicists work to characterize the cosmic ray spectrum: the abundance of different types of particles and their energies."
+  },
+  {
+    "question": "What are Cosmic Surveys?",
+    "answer": "Cosmological surveys map out the distribution of matter in the universe. Some surveys may target a particular type of object by looking for a very particular spectral signal, while others collect light across a wider range of frequencies."
+  },
+  {
+    "question": "What is Dark Matter?",
+    "answer": "Dark Matter cannot be detected by its electromagnetic emission. It emits no detectable photons and makes up about 84% of the gravitating matter in the universe. The quest to understand what it is drives the work of large communities in cosmology and particle physics."
+  },
+  {
+    "question": "What are Gravitational Waves?",
+    "answer": "Gravitational waves are tiny ripples in space created by accelerating masses such as the orbit of neutron stars and black holes. Researchers at Penn State study gravitational waves theoretically as well as observationally through the LIGO and Virgo observatories."
+  },
+  {
+    "question": "What is Loop Quantum Gravity?",
+    "answer": "Loop Quantum Gravity is a theory of quantum gravity based on a geometric formulation that predicts discrete geometrical phenomena above some minimum length scale (the Planck length)."
+  },
+  {
+    "question": "What are Neutrinos?",
+    "answer": "Neutrinos are light, electrically-neutral elementary particles that make up the least-understood part of the Standard Model of particle physics. Facilities like DUNE study neutrinos produced in the Fermilab collider as well as neutrinos arriving from cosmic events."
+  }
+]

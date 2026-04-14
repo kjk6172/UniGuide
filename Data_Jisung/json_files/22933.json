@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted and can only be decoded with JavaScript."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the delivery of web content."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' mean?",
+    "answer": "It means that your current IP address is 8.46.37.141, which can be seen by clicking on the text."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by optimizing content delivery, caching static assets, and reducing latency."
+  },
+  {
+    "question": "How can I learn more about Cloudflare's services?",
+    "answer": "You can visit the official Cloudflare website to learn more about their services and offerings."
+  }
+]

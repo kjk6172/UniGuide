@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of performing a linear regression analysis of PIQ on Brain and Height in Minitab Help 7?",
+    "answer": "The purpose is to establish a relationship between IQ (PIQ), brain, and height."
+  },
+  {
+    "question": "How can one find confidence and prediction intervals for the response (IQ) using Minitab Help 7?",
+    "answer": "By performing a linear regression analysis of PIQ on Brain and Height, creating residual plots, and conducting regression error normality tests."
+  },
+  {
+    "question": "What are the steps to create residual plots in Minitab Help 7?",
+    "answer": "Create 'Residuals versus fits' (with regular residuals), 'Residuals versus the variables' (with Brain, Height, and Weight), 'Histogram of residuals', and 'Normal probability plot of residuals' (all with regular residuals)."
+  },
+  {
+    "question": "What regression error normality tests are conducted in Minitab Help 7?",
+    "answer": "Anderson-Darling, Ryan-Joiner (similar to Shapiro-Wilk), Kolmogorov-Smirnov (Lilliefors), and Toluca refrigerator parts."
+  },
+  {
+    "question": "How can one test for constant error variance in Minitab Help 7?",
+    "answer": "By performing a Modified Levene (Brown-Forsythe) test."
+  },
+  {
+    "question": "What is the purpose of the Modified Levene (Brown-Forsythe) test in Minitab Help 7?",
+    "answer": "To determine if the errors have nonconstant variance."
+  },
+  {
+    "question": "How can one calculate the probability area to the left of a certain value in Minitab Help 7?",
+    "answer": "By using Probability Distributions > t or Probability Distributions > Chi-Square."
+  },
+  {
+    "question": "What is the purpose of fitting the model with response esq and predictor LotSize in Minitab Help 7?",
+    "answer": "To calculate Breusch-Pagan (Cook-Weisberg score) for testing nonconstant variance."
+  },
+  {
+    "question": "What is the formula to calculate X2* in Minitab Help 7?",
+    "answer": "(SSR* / (54825/25)^2)"
+  }
+]

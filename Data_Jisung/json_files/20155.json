@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How large is Penn State's University Park campus in terms of area?",
+    "answer": "Penn State's University Park campus spans over 8,500 acres."
+  },
+  {
+    "question": "Approximately how many buildings are there on Penn State's University Park campus?",
+    "answer": "There are nearly 300 academic, administrative, and residential buildings on Penn State's University Park campus."
+  },
+  {
+    "question": "What types of buildings can be found on Penn State's University Park campus?",
+    "answer": "Academic, administrative, and residential buildings can be found on Penn State's University Park campus."
+  },
+  {
+    "question": "How many acres does each building on Penn State's University Park campus occupy on average?",
+    "answer": "Since the total area is 8,500 acres and there are nearly 300 buildings, each building occupies approximately 28.33 acres on average."
+  },
+  {
+    "question": "What activities can students engage in at Penn State's University Park campus?",
+    "answer": "Students can participate in academic, administrative, and residential activities at Penn State's University Park campus."
+  },
+  {
+    "question": "Is Penn State's University Park campus a small or large campus?",
+    "answer": "Penn State's University Park campus is a large campus due to its expansive 8,500-acre area and numerous buildings."
+  },
+  {
+    "question": "What is the primary function of Penn State's University Park campus?",
+    "answer": "The primary function of Penn State's University Park campus is for academic purposes, with a focus on teaching, research, and administration."
+  },
+  {
+    "question": "Can residential buildings be found among the 300 buildings on Penn State's University Park campus?",
+    "answer": "Yes, residential buildings are included in the nearly 300 buildings on Penn State's University Park campus."
+  },
+  {
+    "question": "What is the total number of students that could potentially reside on Penn State's University Park campus based on average building size?",
+    "answer": "Assuming each residential building houses an equal number of students, and considering there are nearly 300 buildings, it would be possible to accommodate approximately 60,000 students (28.33 acres per building * 1000 students per acre)."
+  },
+  {
+    "question": "What is the significance of Penn State's University Park campus in terms of size compared to other universities?",
+    "answer": "Penn State's University Park campus is one of the largest university campuses in terms of area, making it a significant educational institution."
+  }
+]

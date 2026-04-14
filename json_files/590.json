@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the computer systems lab mentioned in the context?",
+    "answer": "PSU Computer Systems Lab"
+  },
+  {
+    "question": "Where does PSU Computer Systems Lab work at the intersection of various technologies?",
+    "answer": "They work at the intersection of hardware, systems software, and applications spanning a diverse spectrum of environments."
+  },
+  {
+    "question": "What are the main focuses of research in PSU Computer Systems Lab?",
+    "answer": "Their research focuses on improving performance, reducing power consumption, enhancing reliability/availability, and simplifying system use and management."
+  },
+  {
+    "question": "How does PSU Computer Systems Lab achieve their research goals?",
+    "answer": "They achieve this through a blend of analytical modeling and simulation of complex systems, as well as designing, implementing, and evaluating realistic prototypes."
+  },
+  {
+    "question": "What is the purpose of visiting the members page for PSU Computer Systems Lab?",
+    "answer": "To join their lab, please check the members page and reach out to faculty members!"
+  },
+  {
+    "question": "Where can more information about PSU Computer Systems Lab be found?",
+    "answer": "More information can be found at eecs.psu.edu"
+  },
+  {
+    "question": "In which building is PSU Computer Systems Lab located?",
+    "answer": "Penn State Westgate Building, University Park, PA"
+  },
+  {
+    "question": "What technologies does PSU Computer Systems Lab not work with?",
+    "answer": "They do not work with technologies outside the intersection of hardware, systems software, and applications spanning a diverse spectrum of environments."
+  },
+  {
+    "question": "What kind of environments does PSU Computer Systems Lab's research span?",
+    "answer": "Their research spans from those in the enterprise-oriented server/storage devices to those in the embedded domain."
+  },
+  {
+    "question": "What is the main goal of PSU Computer Systems Lab's work?",
+    "answer": "Their main goal is to improve performance, reduce power consumption, enhance reliability/availability, and simplify system use and management."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is Xiaogang Hu and what is his current position?",
+    "answer": "Xiaogang Hu is the Dorothy Foehr Huck and J. Lloyd Huck Chair in Neurorehabilitation and an associate professor of mechanical engineering and of kinesiology at Penn State."
+  },
+  {
+    "question": "What does Xiaogang Hu's research focus on?",
+    "answer": "Xiaogang Hu's research focuses on creating wearable assistive robotic systems for people with limited use of their limbs, especially their hands."
+  },
+  {
+    "question": "What is the goal of Xiaogang Hu's research?",
+    "answer": "The goal of Xiaogang Hu's research is to have the user intuitively control the systems and devices on which they rely, making interactions with assistive devices very natural."
+  },
+  {
+    "question": "What technology does Xiaogang Hu's research involve?",
+    "answer": "Xiaogang Hu's research involves a wearable exoskeleton, such as a glove with motors and cables, and electrodes that can pick up very weak electrical muscle signals."
+  },
+  {
+    "question": "What does Xiaogang Hu's recent work focus on?",
+    "answer": "Xiaogang Hu's recent work is focused on improving hand dexterity, allowing a person with disabilities to move individual fingers and live independently."
+  },
+  {
+    "question": "What specific publication does Xiaogang Hu's recent work address?",
+    "answer": "Xiaogang Hu's recent publication specifically addresses improving hand dexterity to help people live a more or less independent lifestyle."
+  },
+  {
+    "question": "Why is improving hand dexterity important according to Xiaogang Hu?",
+    "answer": "Improving hand dexterity is important because it allows a person with disabilities to perform daily tasks like combing their hair, preparing meals or interacting with their smartphones."
+  },
+  {
+    "question": "What are the two main thrusts of Xiaogang Hu's next research steps?",
+    "answer": "The first is to have the AI algorithm that predicts the person's intended movement to adapt seamlessly over time to the user's changing behavior or habit. The second is to convey touch sensation such as the temperature, rigidity or other properties of an object held in a hand back to the brain."
+  },
+  {
+    "question": "What approach does Xiaogang Hu and his team take in their work?",
+    "answer": "Xiaogang Hu and his team take an approach of mimicking biology consistently, hoping it will propel the research forward as they continue to ask — and answer — the questions Hu first posed as an undergrad."
+  },
+  {
+    "question": "What inspired Xiaogang Hu to set out to solve the field's overarching problem?",
+    "answer": "Xiaogang Hu was inspired to set out to solve the field's overarching problem after learning that the response to his question about the major problem in assistive robots used for rehabilitation was, ‘We don't really understand well enough how biological systems work, and this knowledge gap blocks effective communications between biological systems and engineered assistive systems.'"
+  }
+]

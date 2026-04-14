@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is GEOG 481 - Topographic Mapping with Lidar"
+  },
+  {
+    "question": "What is Lidar used for in this course?",
+    "answer": "Lidar is used for topographic mapping, flood inundation studies, vegetation analysis, and 3D modeling of urban infrastructure."
+  },
+  {
+    "question": "How does Lidar work?",
+    "answer": "Lidar uses laser pulses to determine the distance between the sensor and a surface or object."
+  },
+  {
+    "question": "What are some applications where lidar-derived data products are used?",
+    "answer": "Some applications include topographic mapping, floodplain mapping, forestry, urban and regional planning, transportation systems design, and emergency response."
+  },
+  {
+    "question": "What is the required text for this course?",
+    "answer": "The required text is 'Airborne Topographic Lidar Manual' by Michael Renslow."
+  },
+  {
+    "question": "What software is required for this course?",
+    "answer": "Required software includes ArcGIS Pro, LP360, 7-Zip, and a Screen Capture Utility."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "Prerequisites include GEOG 480: Exploring Imagery and Elevation Data in GIS Applications (or equivalent professional experience)."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "Major assignments include online quizzes, hands-on laboratory activities, discussion/survey activities, and final project-building activities."
+  },
+  {
+    "question": "How much time should students expect to spend on class work per week?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  }
+]

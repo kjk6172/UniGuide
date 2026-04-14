@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the webpage?",
+    "answer": "Software Help 10"
+  },
+  {
+    "question": "What procedures are covered in this lesson?",
+    "answer": "The Minitab and R commands for the procedures in this lesson."
+  },
+  {
+    "question": "Where can I find the data sets used in this lesson?",
+    "answer": "The data sets are contained in a zip file named STAT501_Lesson10.zip."
+  },
+  {
+    "question": "What files are included in the STAT501_Lesson10.zip?",
+    "answer": "The zip file includes bloodpress.txt, cement.txt, iqsize.txt, martian.txt, peru.txt, Physical.txt."
+  },
+  {
+    "question": "What is the name of the next page after '10.9 - Further Examples'?",
+    "answer": "Minitab Help 10: Model Building"
+  },
+  {
+    "question": "Is there a previous page before 'Software Help 10'?",
+    "answer": "Yes, the previous page is not specified in the provided context."
+  },
+  {
+    "question": "What is the home page of this website?",
+    "answer": "The home page is not specified in the provided context."
+  },
+  {
+    "question": "What is the purpose of the 'Next' button on this webpage?",
+    "answer": "The 'Next' button likely leads to the next topic or lesson, in this case, Minitab Help 10: Model Building."
+  },
+  {
+    "question": "Is there a link to download the data sets directly from the webpage?",
+    "answer": "No, the data sets are only mentioned and not linked for direct download from the provided context."
+  },
+  {
+    "question": "What is the title of the page before '10.9 - Further Examples'?",
+    "answer": "The title of the page before '10.9 - Further Examples' is not specified in the provided context."
+  }
+]

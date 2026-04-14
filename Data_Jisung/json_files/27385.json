@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities that enhance user experience."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some features may not function properly on x.com, and users might encounter errors or limited functionality."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The Help Center on x.com lists the supported browsers for optimal performance."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may potentially interfere with or cause problems on x.com, leading to limited functionality."
+  },
+  {
+    "question": "How can users resolve issues caused by privacy-related extensions on x.com?",
+    "answer": "Users should disable privacy-related extensions and try accessing x.com again to resolve any potential issues."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message is displayed when an error occurs on x.com, encouraging users to try again and resolve the issue."
+  },
+  {
+    "question": "What can users do if they encounter errors while using x.com?",
+    "answer": "Users can try disabling JavaScript or privacy-related extensions, updating their browsers, or contacting x.com's support for assistance."
+  },
+  {
+    "question": "Who owns the rights to x.com?",
+    "answer": "X Corp holds the copyright to x.com as stated in the footer of the website."
+  },
+  {
+    "question": "Where can users find more information about x.com's policies and terms?",
+    "answer": "Users can access the Terms of Service, Privacy Policy, Cookie Policy, Imprint, Ads info, and other relevant information in x.com's Help Center."
+  },
+  {
+    "question": "What should users do if they encounter persistent issues on x.com?",
+    "answer": "Users can reach out to x.com's support for assistance with persistent issues or questions about the platform."
+  }
+]

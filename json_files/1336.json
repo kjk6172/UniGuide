@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the rights that students have with respect to their educational records under FERPA?",
+    "answer": "The Family Educational Rights and Privacy Act (FERPA) affords students certain rights with respect to their educational records. These rights include the right to inspect and review, request amendment of, provide written consent before disclosure, and file a complaint with the U.S. Department of Education."
+  },
+  {
+    "question": "How can a student inspect their educational records under FERPA?",
+    "answer": "A student should submit a written request to the University Registrar that identifies the record(s) they wish to inspect. The University Registrar will make arrangements for access and notify the student of the time and place where the records may be inspected."
+  },
+  {
+    "question": "What is the process for a student to request amendment of their educational records under FERPA?",
+    "answer": "A student who wishes to ask the University to amend a record should write the University official responsible for the record, clearly identify the part of the record they want changed, and specify why it should be changed. If the University decides not to amend the record as requested, the University will notify the student in writing of the decision and advise the student of his or her right to a hearing regarding the request for amendment."
+  },
+  {
+    "question": "What is the exception that permits disclosure without consent under FERPA?",
+    "answer": "The exception which permits disclosure without consent, is the disclosure to University officials with legitimate educational interests."
+  },
+  {
+    "question": "Who are considered 'University officials' under FERPA?",
+    "answer": "University employees with general or specific responsibility for promoting the educational objectives of the University or third parties under contract with the University to provide professional, business and similar administrative services related to the University's educational mission."
+  },
+  {
+    "question": "What are 'legitimate educational interests' under FERPA?",
+    "answer": "Interests that are essential to the general process of higher education prescribed by the body of policy adopted by the governing board."
+  },
+  {
+    "question": "Where can a student file a complaint with the U.S. Department of Education concerning alleged failures by the University to comply with FERPA?",
+    "answer": "The name and address of the Office that administers FERPA is: Family Policy Compliance Office, U.S. Department of Education, 400 Maryland Avenue, SW, Washington, DC 20202-5901."
+  },
+  {
+    "question": "What is directory information under FERPA?",
+    "answer": "Directory information is a subset of the educational record that may be disclosed without consent unless the student has requested that the directory information be withheld."
+  },
+  {
+    "question": "How can a student request that their directory information be withheld under FERPA?",
+    "answer": "Students can submit a written request to the University Registrar to have their directory information withheld. The University will then treat this information as confidential and not disclose it without the student's prior written consent."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Can we use the chi-square goodness-of-fit statistic when probabilities are unspecified?",
+    "answer": "Yes, with a minor modification. The number of degrees of freedom of the approximating chi-square distribution is reduced by the number of parameters estimated."
+  },
+  {
+    "question": "What is the minimum chi-square estimator of p in the case of unspecified probabilities?",
+    "answer": "The minimum chi-square estimator of p is obtained by minimizing the chi-square statistic with respect to p."
+  },
+  {
+    "question": "What happens to the degrees of freedom when we estimate parameters in the chi-square goodness-of-fit test?",
+    "answer": "The number of degrees of freedom of the approximating chi-square distribution is reduced by the number of parameters estimated."
+  },
+  {
+    "question": "What method is commonly used to estimate unspecified parameters in the chi-square goodness-of-fit test?",
+    "answer": "Maximum likelihood estimation is commonly used to estimate unspecified parameters."
+  },
+  {
+    "question": "In the case of a binomial distribution with an unspecified probability of success, how can we calculate the expected number of trials for each outcome?",
+    "answer": "Using the estimated probability of success as the estimate of p, we can use the binomial p.m.f. to calculate the probability that X = 0, 1, ..., 4 and then use these probabilities to calculate the expected number of trials for each outcome."
+  },
+  {
+    "question": "What is the maximum likelihood estimator of the mean in a Poisson distribution?",
+    "answer": "The maximum likelihood estimator of the mean in a Poisson distribution is the sample mean."
+  },
+  {
+    "question": "How do we collapse data in a chi-square goodness-of-fit test when there are very few observations at the ends of the categories?",
+    "answer": "We can collapse the data by combining categories with very few observations at the ends, resulting in fewer but 'not-so-sparse' categories."
+  },
+  {
+    "question": "What is the critical region for a chi-square goodness-of-fit test when we estimate one parameter?",
+    "answer": "The critical region is defined as Reject H0 if Q_d > χ^2_{d-1, α}, where d is the number of categories minus one and α is the significance level."
+  },
+  {
+    "question": "What is the null hypothesis in a chi-square goodness-of-fit test?",
+    "answer": "The null hypothesis in a chi-square goodness-of-fit test is that the data follow the specified probability distribution."
+  },
+  {
+    "question": "What is the alternative hypothesis in a chi-square goodness-of-fit test?",
+    "answer": "The alternative hypothesis in a chi-square goodness-of-fit test is that the data do not follow the specified probability distribution."
+  }
+]

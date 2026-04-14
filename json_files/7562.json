@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is leading the $3M National Institutes of Health grant as principal investigator?",
+    "answer": "Amir Sheikhi"
+  },
+  {
+    "question": "What is the focus of the $3M grant awarded to Penn State researchers?",
+    "answer": "Soft tissue restoration and blood vessel formation"
+  },
+  {
+    "question": "Which institute awarded the four-year, $3 million grant?",
+    "answer": "National Institutes of Health's National Heart, Lung, and Blood Institute"
+  },
+  {
+    "question": "What are the two coordinating revascularization techniques that the researchers plan to develop?",
+    "answer": "A class of protein-based granular hydrogel biomaterials and vascular micropuncture"
+  },
+  {
+    "question": "Who developed the microsurgical tactic known as vascular micropuncture?",
+    "answer": "Dino Ravnic"
+  },
+  {
+    "question": "What are bulk hydrogel scaffolds and what limitations do they often suffer from upon implantation?",
+    "answer": "Bulk hydrogel scaffolds are polymer networks that can hold a large amount of water while maintaining their structure, but they often suffer slow and random vascularization effects upon implantation."
+  },
+  {
+    "question": "What is the goal of engineering protein-based granular hydrogel scaffolds according to Amir Sheikhi?",
+    "answer": "To adjust the empty spaces among the hydrogel particles, regulate how cells interact with each other and assemble, guiding tissue architecture and the formation of new blood vessels."
+  },
+  {
+    "question": "What is the purpose of implementing vascular micropuncture according to Dino Ravnic?",
+    "answer": "To puncture blood vessels with microneedles to accelerate the formation of new blood vessels"
+  },
+  {
+    "question": "Who will collaborate on the grant and in what capacity?",
+    "answer": "Shayn Peirce-Cottler, professor and chair of biomedical engineering at the University of Virginia, will collaborate on the grant."
+  }
+]

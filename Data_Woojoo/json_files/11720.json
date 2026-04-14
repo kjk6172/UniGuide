@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can I log in to the LISTSERV web interface?",
+    "answer": "To log in, you need to enter your Email Address and Password on the login page of LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is there a password recovery option for forgotten passwords?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the login page."
+  },
+  {
+    "question": "Can I subscribe or unsubscribe to LISTSERV through the website?",
+    "answer": "Yes, you can subscribe or unsubscribe from LISTSERV by using the 'Subscribe or Unsubscribe' option on the website."
+  },
+  {
+    "question": "What happens during Penn State IT's system tests?",
+    "answer": "During Penn State IT's system tests between 5:00 a.m. and 7:00 a.m., one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV service?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the website?",
+    "answer": "The copyright information for the website is ©Copyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "Is there an accessibility statement for the website?",
+    "answer": "Yes, there is a PSU Accessibility statement available on the website."
+  },
+  {
+    "question": "What should I do if I encounter any issues while using the LISTSERV service?",
+    "answer": "If you encounter any issues, please direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "How can I register for a new account on the LISTSERV website?",
+    "answer": "Registration can be done by filling out the required fields such as Email Address and Password on the registration page of LISTS.PSU.EDU."
+  }
+]

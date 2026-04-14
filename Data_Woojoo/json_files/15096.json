@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named STS 420: Energy and Modern Society."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the STS department."
+  },
+  {
+    "question": "What is the cross-listed course for this one?",
+    "answer": "The cross-listed course for STS 420 is EMSC 420."
+  },
+  {
+    "question": "What is the degree associated with this course?",
+    "answer": "This course is part of the Bachelor of Arts: Social and Behavioral Sciences."
+  },
+  {
+    "question": "Is there a prerequisite for enrolling in this course?",
+    "answer": "Yes, there is an enforced prerequisite of 3 credits of SOC for enrolling in this course."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "The course covers technology and economics of energy resources, production, and consumption; environmental factors, exhaustion, new technology."
+  },
+  {
+    "question": "Can you provide a brief description of the course?",
+    "answer": "STS 420: Energy and Modern Society is a course that explores the technology and economics of energy resources, production, and consumption, as well as environmental factors, exhaustion, and new technology."
+  },
+  {
+    "question": "What are some potential learning outcomes from this course?",
+    "answer": "Students may learn about various aspects of energy resources, production, and consumption, as well as the impact of these on the environment and society."
+  },
+  {
+    "question": "Why might someone choose to take this course?",
+    "answer": "Someone might choose to take this course to gain a better understanding of the role of energy in modern society, including its technological, economic, and environmental aspects."
+  }
+]

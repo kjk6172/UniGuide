@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MATH 471: Geometry for Teachers."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 4 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the MATH department."
+  },
+  {
+    "question": "What is the intended audience for this course?",
+    "answer": "This course is intended primarily for those seeking teacher certification in secondary mathematics."
+  },
+  {
+    "question": "Is there a problem-solving orientation in this course?",
+    "answer": "Yes, there is a problem-solving orientation in this course."
+  },
+  {
+    "question": "What geometries are covered in this course?",
+    "answer": "This course covers Euclidean and non-Euclidean geometries."
+  },
+  {
+    "question": "What software is used for construction problems and geometrical transformations in this course?",
+    "answer": "The 'Geometer's Sketchpad' software is used for construction problems and geometrical transformations in this course."
+  },
+  {
+    "question": "Who should not schedule this course if they have passed a certain course?",
+    "answer": "Students who have passed MATH 427 may not schedule this course."
+  },
+  {
+    "question": "What is the prerequisite for enrollment in this course?",
+    "answer": "The enforced prerequisite for enrollment in this course is MATH 311W."
+  },
+  {
+    "question": "What degree program does the prerequisite belong to?",
+    "answer": "The prerequisite, MATH 311W, belongs to the Bachelor of Arts: Quantification."
+  }
+]

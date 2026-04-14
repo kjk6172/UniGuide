@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is EDPSY 502: Data Analysis Workshop?",
+    "answer": "EDPSY 502 is a course designed to increase conceptual understanding of basic statistics and proficiency with analytic techniques. The course is held in a computer lab, where students can access a statistical analysis package, and it focuses on research methods and analytic strategies using educational data sets."
+  },
+  {
+    "question": "What are the prerequisites for EDPSY 502?",
+    "answer": "The prerequisites for EDPSY 502 are EDPSY406 and EDPSY475."
+  },
+  {
+    "question": "What is the main purpose of EDPSY 505: Statistical Applications in Educational Research?",
+    "answer": "EDPSY 505 aims to teach statistical techniques for education research, including multiple regression, one-way, two-way, and repeated measures ANOVA. The course also covers the use of computer software for statistical analyses."
+  },
+  {
+    "question": "What are the prerequisites for EDPSY 505?",
+    "answer": "The prerequisite for EDPSY 505 is EDPSY406."
+  },
+  {
+    "question": "What does EDPSY 506: Advanced Techniques for Analyzing Educational Experiments cover?",
+    "answer": "EDPSY 506 covers analytical and experimental control considerations for designs involving nested and/or crossed subjects. The course also discusses analysis of variance, multiple comparisons via computers, and the statistical tests of hypotheses."
+  },
+  {
+    "question": "What are the prerequisites for EDPSY 506?",
+    "answer": "The prerequisite for EDPSY 506 is either EDPSY505 or PSYCH400."
+  },
+  {
+    "question": "What does EDPSY 507: Multivariate Procedures in Educational Research cover?",
+    "answer": "EDPSY 507 covers analytical techniques in the analysis of variable relationships, including matrix algebra, multiple regression analysis, multiple and canonical correlation, multiple discriminant analysis, classification procedures, and factor analysis."
+  },
+  {
+    "question": "What is the focus of EDPSY 507?",
+    "answer": "EDPSY 507 focuses on analytical techniques in the analysis of variable relationships."
+  },
+  {
+    "question": "What are some examples of data sets used in EDPSY 502: Data Analysis Workshop?",
+    "answer": "The data sets used in EDPSY 502 include segments of large scale educational data sets as well as smaller data sets that include relevant variables for education or educational psychology. These data sets are either portions of actual sets, or fictitious sets with variables labeled with relevant constructs."
+  },
+  {
+    "question": "What is the format of EDPSY 502: Data Analysis Workshop?",
+    "answer": "EDPSY 502 is an elective workshop-style class. Each session starts with a teacher-directed review, followed by a model analysis, and guided practice. Students then practice analyzing and interpreting with provided example data sets."
+  }
+]

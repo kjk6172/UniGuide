@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the LISTSERV web interface's 'Register' feature?",
+    "answer": "The 'Register' feature on the LISTSERV web interface allows users to create a new password for accessing the service."
+  },
+  {
+    "question": "How can I change my existing LISTSERV password using the web interface?",
+    "answer": "To change your existing LISTSERV password, you need to use the 'Register' feature and enter a new password when prompted."
+  },
+  {
+    "question": "What information do I need to provide during the password registration process?",
+    "answer": "During the password registration process, you will be asked to enter your email address and desired password twice for confirmation."
+  },
+  {
+    "question": "Where should I enter my new LISTSERV password?",
+    "answer": "You should enter your new LISTSERV password in the 'Password' field during the registration process."
+  },
+  {
+    "question": "What happens if I forget my current LISTSERV password?",
+    "answer": "If you forget your current LISTSERV password, you can use the 'Register' feature to create a new one that will replace your existing password."
+  },
+  {
+    "question": "Where do I go after successfully registering a new LISTSERV password?",
+    "answer": "After successfully registering a new LISTSERV password, you will be redirected back to the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "When are systems tested by Penn State IT?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Who should I contact for comments, questions, or issues regarding the LISTSERV service?",
+    "answer": "You can direct comments, questions, or issues to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service in 2020."
+  }
+]

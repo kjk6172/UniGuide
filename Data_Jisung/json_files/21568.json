@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What happens when you search for an exact word/phrase in GURU?",
+    "answer": "When you surround your search criteria with quotes, GURU returns a list of URLs that contain the exact word or phrase within the page."
+  },
+  {
+    "question": "What is the special character permitted when searching GURU?",
+    "answer": "Double quotes are the only special character permitted when searching GURU."
+  },
+  {
+    "question": "How does non-exact word/phrase search work in GURU?",
+    "answer": "When you do not place quotes around your search criteria, GURU returns a list of URLs that contain either the exact word or substring within the page."
+  },
+  {
+    "question": "What kind of results does a 'Business service' search return in GURU?",
+    "answer": "A 'Business service' search in GURU returns a list of URLs that contain either the phrase 'Business service' or the substring within the page."
+  },
+  {
+    "question": "What information is provided in the Privacy and Legal Statements section on the Penn State GURU website?",
+    "answer": "The Privacy and Legal Statements section provides copyright information, accessibility information, hotlines, contact details, and a disclaimer stating that The Pennsylvania State University owns the rights to the content."
+  },
+  {
+    "question": "Where is the Finance Office located at Penn State?",
+    "answer": "The Finance Office at Penn State is located at 308 Old Main, University Park PA 16802."
+  },
+  {
+    "question": "What are the contact details for the Finance Office at Penn State?",
+    "answer": "The contact details for the Finance Office at Penn State are Phone: (814) 865-1355 and Fax: (814) 863-0701."
+  },
+  {
+    "question": "What is the purpose of the Admin Login link on the Penn State GURU website?",
+    "answer": "The purpose of the Admin Login link on the Penn State GURU website is not specified, but it may be used for administrative access to the site."
+  },
+  {
+    "question": "What does the 'Result 1' example in the GURU search help indicate?",
+    "answer": "The 'Result 1' example indicates that when you search for the word 'ice' within quotes, GURU returns a list of URLs that contain the exact word 'ice' within the page."
+  },
+  {
+    "question": "What does the 'Example 2' in the GURU search help indicate?",
+    "answer": "The 'Example 2' indicates that when you search for the phrase 'moving expense' within quotes, GURU returns a list of URLs that contain the exact phrase 'moving expense' within the page."
+  }
+]

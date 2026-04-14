@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the research lab established at Penn State Harrisburg?",
+    "answer": "The focus of the research lab is using artificial intelligence (AI) and machine learning (ML) to improve health care access and outcomes."
+  },
+  {
+    "question": "Who were awarded funding for the establishment of the research lab?",
+    "answer": "Md Faisal Kabir, assistant professor of computer science, and Sara Imanpour, assistant professor of health administration, were awarded $100,000."
+  },
+  {
+    "question": "What is the aim of the PAIR program that funded the research lab?",
+    "answer": "The aim of the PAIR program is to enhance AI readiness among institutions across the nation, providing training to effectively leverage resources to initiate AI projects and foster collaboration."
+  },
+  {
+    "question": "What will be the first phase of the researchers' planned program focus on?",
+    "answer": "The first phase of the program focuses on foundational training in AI/ML, establishment of a team structure, and early-stage research concept development."
+  },
+  {
+    "question": "How will the project integrate the expertise of Md Faisal Kabir and Sara Imanpour?",
+    "answer": "The project will integrate Kabir's expertise in AI/ML development with Imanpour's skills in measuring health outcomes and access to care."
+  },
+  {
+    "question": "What data will the lab leverage for innovation in health care research?",
+    "answer": "The lab will leverage clinical, biomedical, medical imaging, and health care data for innovation in health care research."
+  },
+  {
+    "question": "What is the long-term vision of the researchers regarding AI in health care?",
+    "answer": "The long-term vision is to use AI not just to automate processes but to make health care more equitable, accessible, and human-centered."
+  },
+  {
+    "question": "What barriers to accessing health care do underserved populations in the US face?",
+    "answer": "Underserved populations in the US face serious barriers to accessing health care, which contributes to poorer health outcomes for all Americans."
+  },
+  {
+    "question": "What is the goal of interdisciplinary collaboration in the new project?",
+    "answer": "The goal of interdisciplinary collaboration is to approach challenges from multiple perspectives and develop innovative, practical solutions that aim to improve health care for all."
+  },
+  {
+    "question": "What previous grants have helped lay a foundation for the new project?",
+    "answer": "Previous grants include research on predicting outcomes associated with hip fractures among older adults, identifying probable neurologic disease using interpretable machine learning technique, and examining the effectiveness of AI algorithms on common insect bite detection across skin types."
+  }
+]

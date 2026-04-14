@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Where can students at the University Park campus get flu shots?",
+    "answer": "Students at the University Park campus can receive flu shots from University Health Services. They can schedule an appointment at the flu clinics or a private appointment through myUHS."
+  },
+  {
+    "question": "Are pre-booked appointments preferred for the flu clinics?",
+    "answer": "Pre-booked appointments are preferred but walk-ins are welcome at the flu clinics."
+  },
+  {
+    "question": "When do Penn State employees and their dependents (age 18+) receive their flu vaccine?",
+    "answer": "Penn State employees and their dependents (age 18+) who are enrolled in the Penn State health insurance plan can receive their flu vaccine at the UHS Pharmacy located on campus near the Eisenhower Parking Deck. The Pharmacy schedules immunizations Monday, Tuesday, Thursday, and Friday from 8–10 a.m. and Wednesday from 9:00-10:00 a.m."
+  },
+  {
+    "question": "What are the Fall 2025 Flu Clinic Dates at University Health Services?",
+    "answer": "Thursday, October 2: 9:00 a.m. – 4:00 p.m. (204 Student Health Center), Wednesday, October 15: 9:00 a.m. – 4:00 p.m. (Alumni Hall, HUB-Robeson Center), Thursday, October 16: 9:00 a.m. – 4:00 p.m. (Alumni Hall, HUB-Robeson Center), Tuesday, October 21: 9:00 a.m. – 4:00 p.m. (204 Student Health Center), Thursday, October 23: 9:00 a.m. – 4:00 p.m. (204 Student Health Center), Monday, October 27: 9:00 a.m. – 1:00 p.m. (204 Student Health Center), Tuesday, October 28: 9:00 a.m. – 4:00 p.m. (204 Student Health Center), Tuesday, November 4: 9:00 a.m. – 4:00 p.m. (204 Student Health Center), Thursday, November 6: 9:00 a.m. – 4:00 p.m. (Alumni Hall, HUB-Robeson Center), Monday, November 10: 9:00 a.m. – 1:00 p.m. (204 Student Health Center), Friday, November 14: 9:00 a.m. – 4:00 p.m. (204 Student Health Center), Friday, December 5: 9:00 a.m. – 4:00 p.m. (Alumni Hall, HUB-Robeson Center), Monday, December 8: 9:00 a.m. – 1:00 p.m. (204 Student Health Center)"
+  },
+  {
+    "question": "What are the pre-visit requirements for flu vaccine clinics?",
+    "answer": "Go to 'Forms' in myUHS and make sure that you have completed the Consent to Treat, Notice of Privacy Practices, and the Student Account Billing and Financial Aid Statement. Go to 'Insurance Cards' and upload your Health Insurance Card. If there is no insurance on file, charges will be billed to your Student Account. Bring your Student ID with you to the visit."
+  },
+  {
+    "question": "What type of flu vaccine does University Health Services administer?",
+    "answer": "University Health Services administers the Fluarix and/or the Flulaval trivalent flu vaccine which are thimerosal-free and latex free."
+  },
+  {
+    "question": "What is influenza (flu)?",
+    "answer": "According to the Centers for Disease Control and Prevention (CDC), the flu is a contagious respiratory illness caused by influenza viruses that infect the nose, throat, and sometimes the lungs. It can cause mild to severe illness, and at times can lead to death."
+  },
+  {
+    "question": "What are some common misconceptions about the flu vaccine?",
+    "answer": "There are many misconceptions surrounding the flu vaccine, such as it can give you the flu, it's better to get sick with flu than to get a flu vaccine, healthy people don't need to be vaccinated, you don't need to get the flu shot every year, and I don't need the vaccine; I never get the flu."
+  },
+  {
+    "question": "What are some symptoms of influenza (flu)?",
+    "answer": "Influenza (flu) can cause mild to severe illness, and at times can lead to death. Flu is different from a cold. Flu usually comes on suddenly. People who have flu often feel some or all of these symptoms: fever* or feeling feverish/chills, cough, sore throat, runny or stuffy nose, muscle or body aches, headaches, fatigue (tiredness), some people may have vomiting and diarrhea, though this is more common in children than adults. *It's important to note that not everyone with flu will have a fever."
+  }
+]

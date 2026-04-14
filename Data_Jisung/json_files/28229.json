@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is ECON 14 Principles of Economics, offering 3 credits."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "This course serves as a general education course in basic economics for non-majors, aiming to take each student as far down the road of 'thinking like an economist' as possible."
+  },
+  {
+    "question": "What are the two main branches of economics covered in this course?",
+    "answer": "The course covers both microeconomics and macroeconomics."
+  },
+  {
+    "question": "What topics does microeconomics cover in this course?",
+    "answer": "Microeconomics topics include supply and demand, elasticity, and market efficiency."
+  },
+  {
+    "question": "What topics does macroeconomics cover in this course?",
+    "answer": "Macroeconomics topics include GDP, income, growth, inflation, unemployment, fiscal policy, and monetary policy."
+  },
+  {
+    "question": "Which evaluation methods are used to assess student performance in this course?",
+    "answer": "Evaluation methods typically include exams, quizzes, and homework assignments."
+  },
+  {
+    "question": "Who is not eligible to schedule this course?",
+    "answer": "Students who have passed ECON 102 or ECON 104, or those registered in the College of Business Administration may not schedule this course."
+  },
+  {
+    "question": "What degree requirements does this course meet for?",
+    "answer": "This course meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "Which GenEd Learning Objectives is this course aligned with?",
+    "answer": "This course aligns with the GenEd Learning Objectives: Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What is the study of economics about according to the course description?",
+    "answer": "Economics is the study of how people satisfy their wants in the face of limited resources."
+  }
+]

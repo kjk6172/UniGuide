@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the data set containing the winning times of men's 200-meter Olympic sprints between 1900 and 1996?",
+    "answer": "Men's 200m data"
+  },
+  {
+    "question": "What is the null hypothesis for testing the relationship between year and winning time in the given context?",
+    "answer": "βⁱ = 0"
+  },
+  {
+    "question": "What is the alternative hypothesis for testing the relationship between year and winning time in the given context?",
+    "answer": "βⁱ ≠ 0"
+  },
+  {
+    "question": "What is the P-value associated with the F-test for testing the relationship between year and winning time in the given context?",
+    "answer": "0.000 (to three decimal places)"
+  },
+  {
+    "question": "Based on the P-value, what can be concluded about the relationship between year and winning time in the given context?",
+    "answer": "There is sufficient evidence at the β = 0.05 level to conclude that there is a linear relationship between year and winning time."
+  },
+  {
+    "question": "What is the equivalence of the analysis of variance F-test and the t-test for simple linear regression?",
+    "answer": "The P-values associated with both tests are the same."
+  },
+  {
+    "question": "When should the F-test be used instead of the t-test in simple linear regression?",
+    "answer": "The F-test is only appropriate for testing that the slope differs from 0 (βⁱ ≠ 0)."
+  },
+  {
+    "question": "Which value in the ANOVA table quantifies how far the estimated regression line is from the 'no trend' line?",
+    "answer": "The MS (Mean Square for Residual Error) value."
+  },
+  {
+    "question": "How does the P-value change when using the t-test to test that the slope is positive or negative instead of the F-test?",
+    "answer": "The P-value reported by Minitab needs to be divided by 2."
+  }
+]

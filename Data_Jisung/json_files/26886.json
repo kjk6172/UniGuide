@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is partial R-squared and why is it important in the context of a general linear F-test?",
+    "answer": "Partial R-squared, also known as the coefficient of partial determination, is a measure that quantifies the proportion of variation in the response that cannot be explained by a specific set of predictors in a reduced model but can be explained by the rest of the predictors in the full model. If a large percentage is obtained, it suggests that the remaining predictors explain a significant amount of variation and should be considered for inclusion in the final model."
+  },
+  {
+    "question": "How do we calculate partial R-squared when we have three predictors: x1, x2, and x3?",
+    "answer": "To calculate the partial R-squared between y, x2, and x3 given x1, we first find the sum of squares due to regression (SSR) for both the full model (including all three predictors) and the reduced model (only including x1). Then, we subtract SSR(x1) from SSR(x1, x2, x3) and divide the result by SSE(x1), which is calculated as SSTO - SSR(x1), where SSTO is the total sum of squares."
+  },
+  {
+    "question": "What does the last line in the equation for partial R-squared demonstrate?",
+    "answer": "The last line of the equation demonstrates that the partial R-squared has a similar form to regular R-squared, where SSE(reduced) - SSE(full) is equivalent to SSR(full) - SSR(reduced)."
+  },
+  {
+    "question": "What does the value of partial R-squared represent in the rabbit heart attacks example?",
+    "answer": "In the rabbit heart attacks example, x2 and x3 explain 38% of the variation in y that cannot be explained by x1."
+  },
+  {
+    "question": "How do we calculate SSE(A) when partitioning predictors into two groups A and B?",
+    "answer": "SSE(A) is calculated as SSTO - SSR(A), where SSTO is the total sum of squares and SSR(A) is the sum of squares due to regression for group A."
+  },
+  {
+    "question": "What does R2B|A represent in terms of the predictors in groups A and B?",
+    "answer": "R2B|A represents the proportion of variation explained by the predictors in group B that cannot be explained by the predictors in group A."
+  },
+  {
+    "question": "What is the purpose of calculating partial R-squared when partitioning predictors into two groups A and B?",
+    "answer": "Calculating partial R-squared helps determine the proportion of variation explained by the predictors in group B that cannot be explained by the predictors in group A, which can aid in model building and interpretation."
+  },
+  {
+    "question": "What is SSR(B|A) in terms of the sum of squares?",
+    "answer": "SSR(B|A) is the sum of squares due to regression for group B, given that group A is already included in the model."
+  },
+  {
+    "question": "What does SSTO represent in the context of calculating partial R-squared?",
+    "answer": "SSTO represents the total sum of squares, which is the sum of the squared differences between each observation and the mean response."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is STAT 401: Experimental Methods"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "The course covers random variables, probability density functions, estimation, statistical tests (including t-tests), correlation, simple linear regression, one-way analysis of variance, and randomized blocks."
+  },
+  {
+    "question": "What is the enforced prerequisite for this course at enrollment?",
+    "answer": "The enforced prerequisite for this course at enrollment is either MATH 111 or MATH 141."
+  },
+  {
+    "question": "Is there a specific math prerequisite for STAT 401?",
+    "answer": "Yes, the enforced prerequisite for STAT 401 is either MATH 111 or MATH 141."
+  },
+  {
+    "question": "What are the possible math prerequisites for STAT 401?",
+    "answer": "The possible math prerequisites for STAT 401 are MATH 111 and MATH 141."
+  },
+  {
+    "question": "How many topics does the course cover in total?",
+    "answer": "STAT 401 covers a total of 8 topics."
+  },
+  {
+    "question": "What is the first topic covered in STAT 401?",
+    "answer": "The first topic covered in STAT 401 is random variables."
+  },
+  {
+    "question": "What is the last topic covered in STAT 401?",
+    "answer": "The last topic covered in STAT 401 is randomized blocks."
+  },
+  {
+    "question": "Is there a specific order in which the topics are covered in STAT 401?",
+    "answer": "While the exact order may vary, the course covers topics such as random variables, probability density functions, estimation, statistical tests (including t-tests), correlation, simple linear regression, one-way analysis of variance, and randomized blocks."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the novel bioprinting technique that improves precision and scalability of tissue fabrication?",
+    "answer": "High-throughput Integrated Tissue Fabrication System for Bioprinting (HITS-Bio)"
+  },
+  {
+    "question": "Which university is the team of researchers from Penn State affiliated with?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "Who is Ibrahim T. Ozbolat's academic position at Penn State?",
+    "answer": "Dorothy Foehr Huck and J. Lloyd Huck Chair in 3D Bioprinting and Regenerative Medicine and professor of engineering science and mechanics, of biomedical engineering and of neurosurgery"
+  },
+  {
+    "question": "What is the significance of the technique developed by the team of researchers?",
+    "answer": "It enables the bioprinting of tissues in a high-throughput manner at a speed much faster than existing techniques with high cell viability"
+  },
+  {
+    "question": "What is the main challenge faced by existing bioprinting methods?",
+    "answer": "Difficulty achieving the same cell density as what's found in the human body and damaging delicate cellular structures during the printing process"
+  },
+  {
+    "question": "How does HITS-Bio address the issues faced by existing bioprinting methods?",
+    "answer": "By using a digitally controlled nozzle array to manipulate several spheroids at the same time, allowing for faster and more precise tissue fabrication"
+  },
+  {
+    "question": "What was the first application demonstrated by the team using the HITS-Bio technique?",
+    "answer": "Fabricating cartilage tissue and on-demand tissue repair in a surgical setting in a rat model"
+  },
+  {
+    "question": "Which institutes are Ozbolat and Hayes affiliated with at Penn State?",
+    "answer": "Huck Institutes of the Life Sciences and Penn State Materials Research Institute"
+  },
+  {
+    "question": "What is the funding source for this research work?",
+    "answer": "National institute of Biomedical Imaging and Bioengineering and the National Institute of Dental and Craniofacial Research"
+  },
+  {
+    "question": "Which publication did the team publish their findings in?",
+    "answer": "Nature Communications"
+  }
+]

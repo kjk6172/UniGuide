@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is required to use Java on a webpage?",
+    "answer": "To use Java on a webpage, you need a browser that supports it. If you see a swirling pattern above, then your browser does support Java."
+  },
+  {
+    "question": "What happens if the browser doesn't support Java?",
+    "answer": "If the browser doesn't support Java, you won't see the swirling pattern. Instead, you are probably using an older browser and should upgrade to a new version of Safari or Internet Explorer."
+  },
+  {
+    "question": "What is suggested if the browser doesn't support Java?",
+    "answer": "If your browser doesn't support Java, it is recommended to install a newer version of your browser for better compatibility."
+  },
+  {
+    "question": "How can you return to the previous page after updating the browser?",
+    "answer": "After installing a newer version of your browser, you can come back and try these diagnostics pages again by clicking on the 'previous page' button or link."
+  },
+  {
+    "question": "What is the purpose of the Java Test on this website?",
+    "answer": "The Java Test on this website checks if your browser supports Java. If it does, a swirling pattern appears. If not, you are advised to upgrade your browser."
+  },
+  {
+    "question": "What browsers are recommended for better compatibility with Java?",
+    "answer": "Safari and Internet Explorer are the browsers suggested for better compatibility with Java."
+  },
+  {
+    "question": "Why is it important to have a browser that supports Java?",
+    "answer": "A browser that supports Java allows you to run Java applets, which can enhance webpage functionality and provide interactive content."
+  },
+  {
+    "question": "What should be done if the Java Test fails?",
+    "answer": "If the Java Test fails, it means your browser doesn't support Java. In this case, you should upgrade to a newer version of Safari or Internet Explorer for better compatibility."
+  },
+  {
+    "question": "What is the role of the swirling pattern in the Java Test?",
+    "answer": "The swirling pattern in the Java Test indicates that your browser supports Java, as it is a part of the test to check browser compatibility with Java."
+  }
+]

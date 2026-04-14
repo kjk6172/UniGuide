@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Federal Family Educational Rights and Privacy Act (FERPA)?",
+    "answer": "The Federal Family Educational Rights and Privacy Act (FERPA) is a federal regulation enacted in 1974 that protects the privacy and confidentiality of student education records."
+  },
+  {
+    "question": "Who may not release a student's education record without prior consent under FERPA?",
+    "answer": "Institutions may not release a student's education record without prior consent of the student, except in limited circumstances."
+  },
+  {
+    "question": "What are the rights of students under FERPA regarding their educational records?",
+    "answer": "Students have the right to inspect and review their educational records, request amendment of inaccurate records, provide written consent before disclosure of personally identifiable information, file a complaint with the U.S. Department of Education, and more."
+  },
+  {
+    "question": "Who are University officials with legitimate educational interests?",
+    "answer": "University officials are University employees with general or specific responsibility for promoting the educational objectives of the University or third parties under contract with the University to provide professional, business, and similar administrative services related to the University's educational mission."
+  },
+  {
+    "question": "What are legitimate educational interests defined as?",
+    "answer": "Legitimate educational interests are interests that are essential to the general process of higher education prescribed by the body of policy adopted by the governing board."
+  },
+  {
+    "question": "Who may obtain a student's education records after they reach 18 or begin attending a postsecondary institution?",
+    "answer": "Parents may not obtain any of their student's education records without the written consent of the student."
+  },
+  {
+    "question": "What is LionPATH Delegated Access used for regarding FERPA rights?",
+    "answer": "Students may provide consent for their parent to view grades and other portions of their education record by setting up LionPATH Delegated Access."
+  },
+  {
+    "question": "Can students unilaterally waive their FERPA rights at Penn State?",
+    "answer": "No, Penn State does not have a means for students to unilaterally waive their FERPA rights. Each release of any portion of the student's education record to a person or entity outside of the University requires individual approval by the student."
+  },
+  {
+    "question": "Where can I find more information about confidentiality from the Office of the University Registrar?",
+    "answer": "You can read Policy AD 11: University Policy on Confidentiality of Student Records."
+  }
+]

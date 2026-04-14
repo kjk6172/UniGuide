@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare services."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spam and potential cyber threats."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript is required to decode the hidden email addresses on Cloudflare-protected websites. Without enabling JavaScript, the email addresses will remain obscured."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It refers to the services provided by Cloudflare that aim to enhance website performance and provide an additional layer of security."
+  },
+  {
+    "question": "Why are email addresses on some websites hidden behind a mask?",
+    "answer": "Email addresses may be hidden on certain websites protected by Cloudflare to prevent them from being accessed by malicious bots, thereby reducing the risk of spam and cyber threats."
+  },
+  {
+    "question": "What is the significance of the 'Ray ID' displayed on the website?",
+    "answer": "The Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, allowing for easier troubleshooting and tracking of issues."
+  },
+  {
+    "question": "What does the 'IP' displayed on the website represent?",
+    "answer": "The IP address displayed represents the user's Internet Protocol address, which is a unique identifier assigned to every device connected to a computer network that uses the Internet Protocol for communication."
+  },
+  {
+    "question": "What does Cloudflare do to enhance website performance?",
+    "answer": "Cloudflare offers various services aimed at improving website performance, such as caching, content delivery network (CDN), and DNS routing, which help reduce load times and improve overall user experience."
+  },
+  {
+    "question": "What is the role of Cloudflare's CDN in enhancing website performance?",
+    "answer": "Cloudflare's content delivery network (CDN) stores copies of a website's static assets, such as images and scripts, on servers around the world. When users access the website, they are served these assets from the server closest to them, reducing load times and improving overall performance."
+  }
+]

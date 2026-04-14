@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the requirement for the Authorization to Disclose Protected Health Information form at Penn State CAPS?",
+    "answer": "A physical signature of your full legal name (first & last) is required. You must print the form, physically sign with a pen, take a picture/scan it, and then upload. Digital signatures are NOT valid."
+  },
+  {
+    "question": "What happens if the instructions for the Authorization to Disclose Protected Health Information form are not followed at Penn State CAPS?",
+    "answer": "Failure to follow these important instructions may cause delays with your request."
+  },
+  {
+    "question": "Can there be a fee for records requests at Penn State CAPS?",
+    "answer": "For records requests, there may be a fee depending on the nature of the request."
+  },
+  {
+    "question": "What is the purpose of the Notice of Privacy Practices at Penn State CAPS?",
+    "answer": "This notice describes how psychological and medical information about you may be used and disclosed and how you can get access to this information. Please review it carefully."
+  },
+  {
+    "question": "What are the uses and disclosures for treatment, payment, and health care operations at Penn State CAPS?",
+    "answer": "We may use or disclose your protected health information (PHI) for treatment, payment, and health care operations purposes with your consent. Your consent provides the right for Penn State CAPS staff to seek supervision and/or professional consultation, within CAPS, to aid us in our work with you."
+  },
+  {
+    "question": "What is PHI at Penn State CAPS?",
+    "answer": "PHI refers to information in your health record that could identify you."
+  },
+  {
+    "question": "What are the definitions of 'Treatment', 'We', and 'Payment' at Penn State CAPS?",
+    "answer": "'Treatment' is when the Center for Counseling and Psychological Services (CAPS) provides, coordinates or manages your mental health care and other services related to your mental health. In addition to therapy and psychiatric services, an example of treatment would be when we consult with another CAPS provider. 'We' includes the professional staff at CAPS, including psychologists, psychiatric providers, social workers, counselors, graduate trainees, and administrative staff assistants. 'Payment' is when we obtain reimbursement for your healthcare. Examples of payment are when we disclose PHI to Pennsylvania State Aetna Student Health Insurance to obtain reimbursement for your health care or to determine eligibility or coverage."
+  },
+  {
+    "question": "What is the difference between 'Use' and 'Disclosure' at Penn State CAPS?",
+    "answer": "'Use' applies only to activities within our center such as sharing, employing, applying, utilizing, examining, and analyzing information that identifies you. 'Disclosure' applies to activities outside of our center, such as releasing, transferring, or providing access to information about you to other parties."
+  },
+  {
+    "question": "What is an authorization at Penn State CAPS?",
+    "answer": "An authorization is written permission above and beyond the general consent that permits only specific disclosures."
+  }
+]

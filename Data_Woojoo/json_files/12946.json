@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course code for individual instruction in violin one-half hour per week?",
+    "answer": "STRNG 500"
+  },
+  {
+    "question": "How many credits does STRNG 501 offer for individual instruction in viola one-half hour per week?",
+    "answer": "1 credit"
+  },
+  {
+    "question": "What is the course code for individual instruction in violoncello one-half hour per week?",
+    "answer": "STRNG 502"
+  },
+  {
+    "question": "How many credits does STRNG 503 offer for individual instruction in double bass one-half hour per week?",
+    "answer": "1 credit"
+  },
+  {
+    "question": "What is the course code for individual instruction in violin one hour per week (2 credits)?",
+    "answer": "STRNG 510"
+  },
+  {
+    "question": "How many credits does STRNG 511 offer for individual instruction in viola one hour per week?",
+    "answer": "2 credits"
+  },
+  {
+    "question": "What is the course code for individual instruction in violoncello one hour per week (2 credits)?",
+    "answer": "STRNG 512"
+  },
+  {
+    "question": "How many credits does STRNG 513 offer for individual instruction in double bass one hour per week?",
+    "answer": "2 credits"
+  },
+  {
+    "question": "What is the course code for individual instruction in violin one hour per week (4 credits/maximum of 4) for graduate violin performance majors?",
+    "answer": "STRNG 530"
+  },
+  {
+    "question": "What is the course code for individual instruction in viola one hour per week for graduate viola performance majors?",
+    "answer": "STRNG 531"
+  }
+]

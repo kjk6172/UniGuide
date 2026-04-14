@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services for websites, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to access an email address hidden behind Cloudflare protection?",
+    "answer": "You must enable JavaScript in your browser to decode the hidden email address."
+  },
+  {
+    "question": "How does Cloudflare work with JavaScript?",
+    "answer": "Cloudflare requires JavaScript to be enabled in order to decode and display hidden email addresses on websites."
+  },
+  {
+    "question": "What is the purpose of the Ray ID provided by Cloudflare?",
+    "answer": "The Ray ID is a unique identifier for each request that goes through Cloudflare's network, which can be used for troubleshooting and debugging."
+  },
+  {
+    "question": "What does IP refer to in the context of this website?",
+    "answer": "IP refers to Internet Protocol address, a unique string of numbers that identifies each computer using the internet."
+  },
+  {
+    "question": "Why is my IP revealed on this website?",
+    "answer": "Your IP is revealed on this website because it is necessary for Cloudflare to identify your request and provide its services."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting uses Cloudflare for both performance optimization and security enhancement."
+  }
+]

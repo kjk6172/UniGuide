@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is PHYS 211 General Physics: Mechanics, offering 4 credits."
+  },
+  {
+    "question": "Which degree requirements does this course meet?",
+    "answer": "This course meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What topics are covered in PHYS 211?",
+    "answer": "Topics include measurement, dimensional analysis, motion in one-dimension, vectors, motion in 2 and 3 dimensions, relative and circular motion, force and dynamics, Newton's Laws, friction, kinetic energy, work, potential energy, energy conservation, systems of particles, center of mass and momentum, elastic and inelastic collisions, rotation (moments of inertia), rolling motion, torque, angular momentum, static equilibrium, gravitational force and Kepler's laws, gravitational potential energy, oscillations, waves (transverse and longitudinal, superposition of waves)."
+  },
+  {
+    "question": "What is the purpose of PHYS 211?",
+    "answer": "The course aims to provide students with a working knowledge of the elementary physics principles mentioned above, as well as their applications, and to enhance their conceptual understanding of physical laws."
+  },
+  {
+    "question": "What is the model of instruction for PHYS 211?",
+    "answer": "The exact model of instruction varies at different campuses due to different resources and class sizes."
+  },
+  {
+    "question": "What activities are expected in PHYS 211?",
+    "answer": "Students attend several class meetings including at least one lab or activity period per week. Use of a combination of computer-based and traditional lab exercises is expected, and collaborative learning exercises will be used in both small class sessions."
+  },
+  {
+    "question": "What methods are stressed in the laboratory/activity period of PHYS 211?",
+    "answer": "The introduction of data acquisition and analysis methods (often making use of modern computer tools) will be stressed in the laboratory/activity period."
+  },
+  {
+    "question": "How is course evaluation conducted for PHYS 211?",
+    "answer": "Course evaluation is based on a combination assessments such as homework, quizzes, lab reports, midterm and final exams, and other evaluative tools."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for PHYS 211?",
+    "answer": "The GenEd Learning Objectives for PHYS 211 include Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  }
+]

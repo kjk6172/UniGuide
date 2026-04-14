@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted and can only be decoded with JavaScript."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including email protection."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "How does Cloudflare work to protect websites?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including email protection, which helps to keep email addresses hidden from malicious bots."
+  },
+  {
+    "question": "What is the function of Cloudflare Ray ID in this context?",
+    "answer": "The Cloudflare Ray ID appears to be a unique identifier for a specific request that passed through Cloudflare's network. It can help with troubleshooting and identifying issues."
+  },
+  {
+    "question": "What is the IP address shown in this context?",
+    "answer": "The IP address shown, 8.46.37.141, appears to be the user's IP address as seen by Cloudflare."
+  }
+]

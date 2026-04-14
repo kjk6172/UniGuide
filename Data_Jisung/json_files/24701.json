@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What should I do if I am experiencing a technical issue with one of the websites?",
+    "answer": "Contact our Website Administrator for assistance using this form."
+  },
+  {
+    "question": "Who should I contact for program or research support?",
+    "answer": "Contact our Technical Assistance team."
+  },
+  {
+    "question": "What information is required to contact the Website Administrator?",
+    "answer": "Name, Email, Website Issue, Website Name, and Website Address are required. An optional 'Describe the Issue' field is also available."
+  },
+  {
+    "question": "Where can I find the form to contact the Website Administrator?",
+    "answer": "Use this form provided in the context."
+  },
+  {
+    "question": "Is it necessary to provide a detailed description of the issue when contacting the Website Administrator?",
+    "answer": "While not required, an optional 'Describe the Issue' field is available for providing additional details."
+  },
+  {
+    "question": "What happens if I don't fill in the 'Website Name' or 'Website Address' fields when contacting the Website Administrator?",
+    "answer": "The Website Name and Address are required fields, so the form will not be submitted without this information."
+  },
+  {
+    "question": "What is the purpose of the 'Name' field when contacting the Website Administrator?",
+    "answer": "The 'Name' field is used to identify who is experiencing the technical issue with the website."
+  },
+  {
+    "question": "Why is an email address required when contacting the Website Administrator?",
+    "answer": "An email address is needed for follow-up communication regarding the reported technical issue."
+  },
+  {
+    "question": "What should I do if I am unsure about the name or address of the website I'm experiencing issues with?",
+    "answer": "Provide as much information as you can about the problematic website in the 'Website Issue' field."
+  }
+]

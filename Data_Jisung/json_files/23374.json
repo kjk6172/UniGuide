@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Microsoft Copilot?",
+    "answer": "Microsoft Copilot is an AI-powered tool designed to help users complete tasks more efficiently within the Microsoft 365 suite."
+  },
+  {
+    "question": "What are some examples of new Surface devices?",
+    "answer": "Some examples of new Surface devices include the Surface Laptop Studio 2, Surface Laptop Go 3, Surface Pro 9, and Surface Laptop 5."
+  },
+  {
+    "question": "What is Microsoft 365?",
+    "answer": "Microsoft 365 is a subscription service that includes access to Office apps like Word, Excel, PowerPoint, and more, along with other productivity tools."
+  },
+  {
+    "question": "What are Windows 11 apps available in the Microsoft Store?",
+    "answer": "Windows 11 apps available in the Microsoft Store include various productivity, entertainment, and communication apps."
+  },
+  {
+    "question": "What is the Microsoft Store Support for?",
+    "answer": "The Microsoft Store Support provides assistance with issues related to downloading, installing, or using apps from the Microsoft Store."
+  },
+  {
+    "question": "What is the Microsoft Cloud?",
+    "answer": "The Microsoft Cloud refers to a suite of cloud services offered by Microsoft, including Azure, Dynamics 365, and Microsoft 365."
+  },
+  {
+    "question": "What is Microsoft Teams for Education?",
+    "answer": "Microsoft Teams for Education is a collaboration tool designed specifically for educational institutions to facilitate remote learning and communication."
+  },
+  {
+    "question": "What is the Microsoft Power Platform?",
+    "answer": "The Microsoft Power Platform is a low-code platform that allows users to build, analyze, and automate business processes using Power Apps, Power BI, and Power Automate."
+  },
+  {
+    "question": "What is Copilot in Windows?",
+    "answer": "Copilot in Windows is an AI-powered tool integrated into the Windows 11 operating system to help users complete tasks more efficiently."
+  },
+  {
+    "question": "What are flexible payment options available at Microsoft Store?",
+    "answer": "Flexible payment options available at Microsoft Store include monthly installment plans, buy now pay later services, and financing through partners like Affirm and Klarna."
+  }
+]

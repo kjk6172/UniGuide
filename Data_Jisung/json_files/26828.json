@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the linear relationship between temperatures in Celsius and Fahrenheit?",
+    "answer": "There is a perfect linear relationship between temperature in degrees Celsius and temperature in degrees Fahrenheit, with Pearson correlation of 1.000 and an R^2 value of 100%."
+  },
+  {
+    "question": "What is the linear relationship between the number of stories a building has and its height?",
+    "answer": "The linear relationship between the number of stories in a building and its height is very strong, but not perfect. The Pearson correlation is 0.951, R^2 value is 90.4%, and the relationship is positive."
+  },
+  {
+    "question": "What is the linear relationship between the age of a driver and the distance the driver can see?",
+    "answer": "The linear relationship between the age of a driver and the distance the driver can see is fairly strong, but not perfect. The Pearson correlation is -0.801, R^2 value is 64.2%, and the relationship is negative."
+  },
+  {
+    "question": "What is the linear relationship between the height of a student and his or her grade point average?",
+    "answer": "There is next to no linear relationship between height and grade point average. The Pearson correlation is -0.053, R^2 value is 0.3%, and the relationship is weak."
+  },
+  {
+    "question": "What does a perfect linear relationship between two variables indicate?",
+    "answer": "A perfect linear relationship between two variables indicates that there is a direct proportionality between them, with no error or deviation from the regression line."
+  },
+  {
+    "question": "How can we interpret the R^2 value in a correlation analysis?",
+    "answer": "The R^2 value represents the proportion of the variation in one variable that can be explained by the linear relationship with another variable. An R^2 value closer to 1 indicates a stronger linear relationship."
+  },
+  {
+    "question": "What does the Pearson correlation coefficient (r) tell us about the relationship between two variables?",
+    "answer": "The Pearson correlation coefficient (r) measures the strength and direction of the linear relationship between two continuous variables. A value closer to 1 indicates a strong positive relationship, while a value closer to -1 indicates a strong negative relationship."
+  },
+  {
+    "question": "What is the difference between R^2 and Pearson correlation coefficient (r) in a correlation analysis?",
+    "answer": "R^2 represents the proportion of the variation in one variable that can be explained by the linear relationship with another variable, while the Pearson correlation coefficient (r) measures the strength and direction of the linear relationship between two continuous variables."
+  },
+  {
+    "question": "What does it mean when the R^2 value is 0 in a correlation analysis?",
+    "answer": "An R^2 value of 0 indicates that there is no linear relationship between the two variables, meaning that they are not related or that other factors may be influencing the data."
+  },
+  {
+    "question": "What are some potential limitations of using correlation analysis?",
+    "answer": "Correlation analysis only measures the strength and direction of a linear relationship between two variables. It does not imply causation, as correlation does not necessarily mean causation. Additionally, it may not capture non-linear relationships or interactions between multiple variables."
+  }
+]

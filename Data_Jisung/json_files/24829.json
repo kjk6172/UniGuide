@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who won the $15,000 in the final phase of the Nittany AI Challenge?",
+    "answer": "iLenz"
+  },
+  {
+    "question": "What does iLenz do?",
+    "answer": "iLenz is an AI-based tool that enables users to perform retinal imaging through mobile phones using a clip-on case."
+  },
+  {
+    "question": "Who are the team members of iLenz?",
+    "answer": "Abhay Chamu Haridas (Design, co-technical lead; MPS Data Analytics, Penn State Great Valley), Akanksha Anand (Presentation, co-design lead; MPS Data Analytics, Penn State Great Valley), Dominic Thomas (Technical lead; MPS Data Analytics, Penn State Great Valley), Namratha Sri Mateti (Team lead; MPS Data Analytics, Penn State Great Valley), Parv Bhatt (Subject matter expert; MPS Data Analytics, Penn State Great Valley), Dr. Youakim Badr (Mentor; professor of data analytics, Penn State Great Valley)"
+  },
+  {
+    "question": "Who won the $5,000 in the final phase of the Nittany AI Challenge?",
+    "answer": "SchizophrenAI"
+  },
+  {
+    "question": "What does SchizophrenAI do?",
+    "answer": "SchizophrenAI provides an anti-saccadic assessment which measures abnormality in eye movement, allowing trained and untrained doctors to better identify schizophrenic patients and connect them with the nearest mental health facilities."
+  },
+  {
+    "question": "Who are the team members of SchizophrenAI?",
+    "answer": "Parker Sell (Project management team lead; College of Engineering, Penn State University Park), Maria Czura (UX/UI designer; College of Information Sciences Technology, Penn State University Park), Thomas Foltz (Computer vision researcher; College of Engineering, Penn State University Park), Carlton Jarmon (Business management; Smeal College of Business, Penn State University Park), John Keeling (Full stack developer; College of Engineering, Penn State University Park), Gia Nguyen (Business analyst; College of Information Sciences Technology, Penn State University Park), Loc Phan (Domain and outreach team lead; Eberly College of Science, Penn State University Park), Frederick Sion (Application design team lead; College of Engineering, Penn State University Park), Samarth Tehri (AI team lead; College of Engineering, Penn State University Park)"
+  },
+  {
+    "question": "Who won the other $5,000 in the final phase of the Nittany AI Challenge?",
+    "answer": "LexNectare"
+  },
+  {
+    "question": "What does LexNectare do?",
+    "answer": "LexNectare aims to improve access to justice by using artificial intelligence and machine learning methods to create tools that guide people with legal problems to appropriate resources and assist with generating documents that can be taken to a lawyer or filed with a court."
+  },
+  {
+    "question": "Who are the team members of LexNectare?",
+    "answer": "Anthony Fernando (Penn State Dickinson Law, Carlisle), Scott Lovejoy (Penn State Dickinson Law, Carlisle), Jeremy A. Garcia (Penn State Dickinson Law, Carlisle), Lyubomir Avdzhiyski (Penn State Dickinson Law, Carlisle), Hon. Thomas Vanaskie (Penn State Dickinson Law, Carlisle)"
+  }
+]

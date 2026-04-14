@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is named HCDD 412: The Engineering of Complex Software Systems, and it offers 3 credits."
+  },
+  {
+    "question": "What is the maximum number of credits for this course?",
+    "answer": "The maximum number of credits for this course is 3."
+  },
+  {
+    "question": "What topics does the course cover in the engineering of complex software systems?",
+    "answer": "The course covers software system specification, design and implementation, integration and test, evolution, iterative and agile development strategies, design, implementation, test and quality assurance, deployment, maintenance, and project estimation and management."
+  },
+  {
+    "question": "What degree program is IST 412 an elective course for?",
+    "answer": "IST 412 is an elective course for the Baccalaureate degree program in Information Sciences and Technology."
+  },
+  {
+    "question": "Who can take this course to fulfill option requirements for the Systems Development Option?",
+    "answer": "Students completing the Systems Development Option may take this course to fulfill option requirements."
+  },
+  {
+    "question": "What is the expected outcome of completing this course?",
+    "answer": "Upon completion of this course, students will have a broad understanding of the fundamental concepts of complex system software engineering and be able to apply these concepts to managing and developing a complex software project over the full software development cycle."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "The enforced prerequisite at enrollment for this course is C or better in IST 311 or HCDD 311."
+  },
+  {
+    "question": "Is there a specific title for the course IST 412?",
+    "answer": "Yes, the course title is The Engineering of Complex Software Systems."
+  },
+  {
+    "question": "What is the purpose of IST 412 in the context of Information Sciences and Technology?",
+    "answer": "IST 412 presents the fundamental concepts of the engineering of complex software systems, giving students insight into the full software development cycle."
+  },
+  {
+    "question": "What is the purpose of IST 311 in the context of HCDD 412?",
+    "answer": "IST 311 or HCDD 311 serves as a prerequisite for enrollment in HCDD 412."
+  }
+]

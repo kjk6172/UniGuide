@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can eligible employees apply for the tuition discount?",
+    "answer": "Eligible employees do not need to submit any forms. This will continue to be an automatic process through the Bursar's office."
+  },
+  {
+    "question": "Who is eligible for the tuition discount of 75% of the Pennsylvania in-state tuition cost?",
+    "answer": "Eligible spouses and dependent children up to the age of 26 are eligible."
+  },
+  {
+    "question": "How can I apply for the tuition discount as a spouse or dependent child?",
+    "answer": "Tuition discount requests will continue to be made through the Workday Request for Dependent Tuition Discount Request online form."
+  },
+  {
+    "question": "What should I do if I believe the tuition discount was applied incorrectly or not applied?",
+    "answer": "Please contact HR Services at 814-865-1473 or place an inquiry within WorkLion."
+  },
+  {
+    "question": "What is the process for eligible employees to use the tuition discount for themselves?",
+    "answer": "This will continue to be an automatic process through the Bursar's office."
+  },
+  {
+    "question": "What is the requirement for the automated process to flow smoothly and assure that my tuition bill in LionPath is accurately calculated?",
+    "answer": "Your dependent(s)' Social Security Number (SSN) be listed and match in both Workday and their student account at accounts.psu.edu."
+  },
+  {
+    "question": "Where can I find more details about the dependent verification program?",
+    "answer": "Refer to our Benefits Eligibility - Dependent Verification information and our acceptable Documents for Dependent Verification."
+  },
+  {
+    "question": "How do I verify my dependent SSN in Workday?",
+    "answer": "Login to Workday via the WorkLion portal. From your Workday home page, select the Benefits application. Within the View section, select '1095 SSN Verification Report.' Verify your dependent SSN."
+  },
+  {
+    "question": "What should I do if I need to correct a dependent SSN in Workday?",
+    "answer": "Login to Workday via the WorkLion portal. From your Workday home page, select the Benefits application. Within the Change section, select 'Dependents.' Click on the 'Edit' Button to the right of you dependent name. Follow the instructions provided."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the finding of the new research regarding Newton's third law of motion?",
+    "answer": "The research suggests that every action may not have an equal and opposite reaction, contrary to what Newton's third law of motion states."
+  },
+  {
+    "question": "Which two enzymes were studied in the research?",
+    "answer": "Kinases and phosphatases."
+  },
+  {
+    "question": "What is the role of kinases in molecular interactions?",
+    "answer": "Kinases add a chemical modification to other molecules."
+  },
+  {
+    "question": "What is the role of phosphatases in molecular interactions?",
+    "answer": "Phosphatases remove the modifications from molecules."
+  },
+  {
+    "question": "What happens when the phosphatase is artificially immobilized in relation to the kinase?",
+    "answer": "The kinase will be attracted to it."
+  },
+  {
+    "question": "What happens when the kinase is immobilized in relation to the phosphatase?",
+    "answer": "The phosphatase is repelled by it."
+  },
+  {
+    "question": "What does kinetic asymmetry describe in this context?",
+    "answer": "Kinetic asymmetry describes the relative heights of energy barriers that control the direction of a reaction in relation to a concentration gradient, in this case, of the enzymes as they move in a molecular system."
+  },
+  {
+    "question": "What is the significance of non-reciprocal interactions between these enzymes?",
+    "answer": "The non-reciprocal interactions allow for molecules to interact with each other and may have played a critical role in the processes by which simple matter became complex, eventually leading to life."
+  },
+  {
+    "question": "What could be the potential applications of understanding kinetic asymmetry?",
+    "answer": "It could provide insight into the complexification of matter and could be used in the design of molecular machines and associated technologies."
+  },
+  {
+    "question": "Which organizations funded this research?",
+    "answer": "The Air Force Office of Scientific Research."
+  }
+]

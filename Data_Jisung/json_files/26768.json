@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the sign test for a median and why is it used?",
+    "answer": "The sign test for a median is a statistical test used to determine if there is sufficient evidence to conclude that the median of a continuous random variable takes on a particular value. It depends on X_i - m_0, where X_i represents the i-th observation in a sample and m_0 is the hypothesized median. If the null hypothesis (H_0: m = m_0) is true, then N-, the number of negative signs obtained upon calculating X_i - m_0, and N+, the number of positive signs, both follow a binomial distribution with parameters n and p=1/2. The test is useful because it completely obliterates the negative effect of outliers."
+  },
+  {
+    "question": "How do you calculate the sign test for a median?",
+    "answer": "To calculate the sign test, you first calculate X_i - m_0 for each observation in the sample. Then, define N- as the number of negative signs obtained and N+ as the number of positive signs. If the null hypothesis is true, both N- and N+ follow a binomial distribution with parameters n and p=1/2."
+  },
+  {
+    "question": "What is the alternative hypothesis for the sign test for a median?",
+    "answer": "The alternative hypothesis for the sign test can be any of three possibilities: H_A: m > m_0, H_A: m < m_0, or H_A: m ≠ m_0. The choice depends on whether you believe the median is greater than, less than, or not equal to the hypothesized value."
+  },
+  {
+    "question": "How do you reject the null hypothesis in the sign test for a median?",
+    "answer": "To reject the null hypothesis, you compare the observed number of negative signs (N-) or positive signs (N+) with their expected values under the binomial distribution. If the observed number is significantly smaller or larger than the expected value, you can reject the null hypothesis at a chosen significance level."
+  },
+  {
+    "question": "What is the P-value in the sign test for a median?",
+    "answer": "The P-value in the sign test is the probability of observing a result as extreme or more extreme than the one obtained, assuming the null hypothesis is true. It is used to determine whether the observed result could have occurred by chance alone."
+  },
+  {
+    "question": "Can the sign test for a median be used for testing the mean?",
+    "answer": "Yes, if we assume that the distribution of X is symmetric, then the sign test can also be used as a valid test for the mean (H_0: μ = μ_0)."
+  },
+  {
+    "question": "What are the advantages and disadvantages of the sign test for a median?",
+    "answer": "Advantages of the sign test include its ability to completely obliterate the negative effect of outliers and its simplicity. Disadvantages include potential loss of useful information about the magnitudes of the X_i - m_0 quantities and the fact that it may not be as powerful as other tests when the data are not symmetric."
+  },
+  {
+    "question": "How does the Wilcoxon signed rank test differ from the sign test for a median?",
+    "answer": "The Wilcoxon signed rank test takes into account the magnitudes of the X_i - m_0 quantities, whereas the sign test only considers their signs. This makes the Wilcoxon signed rank test more powerful when the data are not symmetric."
+  },
+  {
+    "question": "What is an example of using the sign test for a median in practice?",
+    "answer": "An example of using the sign test for a median in practice is given in the context provided, where it is used to determine if there is sufficient evidence to conclude that the median visit length in practices with a large Medicaid load is shorter than 22 minutes."
+  },
+  {
+    "question": "How do you conduct the sign test for a median using Minitab?",
+    "answer": "To conduct the sign test for a median using Minitab, select Stat > Nonparametrics > 1-Sample Sign. This will allow you to input your data and obtain the P-value."
+  }
+]

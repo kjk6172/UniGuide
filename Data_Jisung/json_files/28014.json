@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is STAT 318: Elementary Probability"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "The course covers combinatorial analysis, axioms of probability, conditional probability and independence, discrete and continuous random variables, expectation, limit theorems, and additional topics."
+  },
+  {
+    "question": "Who may not schedule this course for credit?",
+    "answer": "Students who have passed either MATH(STAT) 414 or 418 may not schedule this course for credit."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "The enforced prerequisite at enrollment for this course is MATH 141."
+  },
+  {
+    "question": "Is this course cross-listed with any other course?",
+    "answer": "Yes, this course is cross-listed with MATH 318."
+  },
+  {
+    "question": "What degree program is this course a part of?",
+    "answer": "This course is a part of the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Can students who have passed certain other courses take this one for credit?",
+    "answer": "No, students who have passed MATH(STAT) 414 or 418 cannot take this course for credit."
+  },
+  {
+    "question": "What is the maximum number of credits a student can earn from these two courses?",
+    "answer": "A student cannot earn more than 3 credits from both STAT 318 and MATH 318 combined."
+  },
+  {
+    "question": "Is there any information about the course syllabus or textbooks provided on this website?",
+    "answer": "No, the provided website does not contain information about the course syllabus or textbooks."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the test that we'll learn about in Lesson 22?",
+    "answer": "Kolmogorov-Smirnov Goodness-of-Fit Test"
+  },
+  {
+    "question": "Who developed the Kolmogorov-Smirnov Goodness-of-Fit Test?",
+    "answer": "The test was developed by two probabilists, Andrey Kolmogorov and Vladimir Smirnov."
+  },
+  {
+    "question": "What does the Kolmogorov-Smirnov Goodness-of-Fit Test aim to determine?",
+    "answer": "The test aims to see how well a hypothesized distribution function fits an empirical distribution function."
+  },
+  {
+    "question": "What is an empirical distribution function in the context of this lesson?",
+    "answer": "An empirical distribution function refers to the distribution function derived from observed data."
+  },
+  {
+    "question": "How does the Kolmogorov-Smirnov Goodness-of-Fit Test justify its test statistic?",
+    "answer": "In this lesson, we'll learn about the test but not derive the justification for the Kolmogorov-Smirnov test statistic."
+  },
+  {
+    "question": "What will be attempted in this lesson with the Kolmogorov-Smirnov Goodness-of-Fit Test?",
+    "answer": "We'll try out the test on a few examples."
+  },
+  {
+    "question": "What else will be learned in this lesson regarding the distribution function F(x)?",
+    "answer": "We'll learn how to calculate a confidence band for a distribution function F(x)."
+  },
+  {
+    "question": "Where can you find the previous and next lessons related to this topic?",
+    "answer": "The 'Previous' and 'Next' links lead to Lesson 21.2 - Test for Randomness and Lesson 22.1 - The Test respectively."
+  },
+  {
+    "question": "What is the focus of Lesson 21.2?",
+    "answer": "Lesson 21.2 focuses on a test for randomness."
+  },
+  {
+    "question": "What is the focus of Lesson 22.1?",
+    "answer": "Lesson 22.1 focuses on the details of the Kolmogorov-Smirnov Goodness-of-Fit Test."
+  }
+]

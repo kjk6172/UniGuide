@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What plant was domesticated from its ancestor teosinte in central Mexico beginning about 9,000 years ago?",
+    "answer": "Corn"
+  },
+  {
+    "question": "Who led the team of researchers that conducted a study to understand how root traits evolved during corn domestication?",
+    "answer": "Jonathan Lynch"
+  },
+  {
+    "question": "What are the three major root changes that occurred as part of the transformation from teosinte to corn?",
+    "answer": "Fewer nodal roots, development of multiseriate cortical sclerenchyma, and more seminal roots"
+  },
+  {
+    "question": "What is the OpenSimRoot Model used for in the study?",
+    "answer": "A computer program designed to simulate crop response to soil conditions"
+  },
+  {
+    "question": "Where was the College of Agricultural Sciences located where the OpenSimRoot Model was developed?",
+    "answer": "Penn State's College of Agricultural Sciences"
+  },
+  {
+    "question": "When did carbon dioxide levels rise, favoring deeper root systems according to the study timeline?",
+    "answer": "12,000–8,000 years ago"
+  },
+  {
+    "question": "What was the reason for the reduction in nodal roots and appearance of multiseriate cortical sclerenchyma by 6,000 years ago?",
+    "answer": "Irrigation was introduced, changing nitrogen availability"
+  },
+  {
+    "question": "When did more seminal roots emerge according to the study timeline?",
+    "answer": "Around 3,500 years ago"
+  },
+  {
+    "question": "What is the significance of the findings of the study for the future?",
+    "answer": "The findings may have implications for the future because corn is one of the most important global crops and the climate is changing, with carbon dioxide increasing and soils changing"
+  }
+]

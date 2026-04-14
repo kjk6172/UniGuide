@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is CYBER 221: Overview of Information Security, offering 3 credits."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Topics include security architecture, access control, internet secure applications, principles of information security, security architectures and models, physical security control, operations security, hacks/attacks/defense, systems and programs security, cryptography, network and web security, worms and viruses, planning and managing security, security policies, business continuity plans, disaster recovery plans, and social and legal issues of information security."
+  },
+  {
+    "question": "Does this course involve any hands-on exercises or projects?",
+    "answer": "Yes, a major component of the course includes several hands-on exercises and a final team-based project."
+  },
+  {
+    "question": "What is the purpose of the collaborative and action-learning experiences in this course?",
+    "answer": "The course incorporates collaborative and action-learning experiences wherever appropriate to emphasize writing, speaking, and application of concepts, theories, and technologies."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisites for enrolling in CYBER 221 include SRA 111 and either CMPSC 101, IST 140, or CMPSC 121."
+  },
+  {
+    "question": "What skills will students develop by taking this course?",
+    "answer": "Students will develop writing, speaking, and practical skills through the application of concepts, theories, and technologies that define the course."
+  },
+  {
+    "question": "Is there a final project in this course?",
+    "answer": "Yes, there is a final team-based project as part of the course."
+  },
+  {
+    "question": "What are some examples of topics covered under internet secure applications?",
+    "answer": "Examples of topics covered under internet secure applications include worms and viruses."
+  },
+  {
+    "question": "Does this course cover the planning and management of security policies, business continuity plans, and disaster recovery plans?",
+    "answer": "Yes, students will learn how to plan and manage security, security policies, business continuity plans, and disaster recovery plans."
+  },
+  {
+    "question": "What social and legal issues are covered in this course?",
+    "answer": "The social and legal issues covered in the course include aspects related to information security."
+  }
+]

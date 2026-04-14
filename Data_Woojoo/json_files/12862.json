@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that introduces students to the fundamental principles and basic methods used in solid mechanics?",
+    "answer": "EMCH 500: Solid Mechanics"
+  },
+  {
+    "question": "How many credits are awarded for EMCH 500: Solid Mechanics?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What topics are covered in EMCH 505: Wearable Electronics?",
+    "answer": "Recent advances in wearable electronics, design and analysis of stretchable and dissolvable electronics, manufacturing techniques for biomedical devices, characterization techniques of soft sensors and actuators, applications, and opportunities for these emerging electronics."
+  },
+  {
+    "question": "What is the prerequisite for EMCH 507: Theory of Elasticity and Applications?",
+    "answer": "E MCH213"
+  },
+  {
+    "question": "What is the name of the course that covers the fundamental equations and problems of elasticity theory?",
+    "answer": "EMCH 516: Mathematical Theory of Elasticity"
+  },
+  {
+    "question": "What is the purpose of EMCH 514: Engineering Science and Mechanics Seminar?",
+    "answer": "To study current literature and special problems in engineering mechanics."
+  },
+  {
+    "question": "How many credits can be earned for EMCH 514: Engineering Science and Mechanics Seminar?",
+    "answer": "1 Credit/Maximum of 99"
+  },
+  {
+    "question": "What is the cross-listed course for EMCH 500: Solid Mechanics?",
+    "answer": "ME 560"
+  },
+  {
+    "question": "What is the cross-listed course for EMCH 505: Wearable Electronics?",
+    "answer": "ESC 505"
+  },
+  {
+    "question": "What is the cross-listed course for EMCH 514: Engineering Science and Mechanics Seminar?",
+    "answer": "ESC 514"
+  }
+]

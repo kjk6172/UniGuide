@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the Data Sciences major at Penn State?",
+    "answer": "The primary focus of the Data Sciences major is on the development, evaluation, application, and validation of data science tools themselves."
+  },
+  {
+    "question": "Where can students study the Data Sciences program at Penn State?",
+    "answer": "Students can study this program at any Penn State Campus, with the final year being completed at University Park."
+  },
+  {
+    "question": "What is the curriculum for the Data Sciences major designed to equip students with?",
+    "answer": "The curriculum is designed to equip students with the knowledge and skills needed to elicit, formulate, and solve data sciences problems using modern data science methods, tools, and best practices."
+  },
+  {
+    "question": "What are the three options available for Data Sciences students at Penn State?",
+    "answer": "The three options available for Data Sciences students are Applied Data Sciences, Computational Data Sciences, and Statistical Modeling Data Sciences."
+  },
+  {
+    "question": "Which campus offers the Applied DS option in Data Sciences?",
+    "answer": "The Applied DS option is only available through the College of Information Sciences and Technology and Penn State Abington."
+  },
+  {
+    "question": "What additional training do students in the Computational DS option receive?",
+    "answer": "Students in the Computational DS option receive additional training in Computer Science to be able to design, analyze, implement, and deploy advanced algorithms, hardware and software architectures, and systems for data management and analyses."
+  },
+  {
+    "question": "What additional training do students in the Statistical modeling DS option receive?",
+    "answer": "Students in the Statistical modeling DS option receive additional training in Statistics to be able to formulate, develop, and apply the proper statistical models and methods for data analyses."
+  },
+  {
+    "question": "What is the purpose of the Data Sciences Capstone Course?",
+    "answer": "The Data Sciences Capstone Course prepares students to function effectively as members of interdisciplinary data science teams to harness the potential of data to enable discovery, optimize products and processes, and inform decisions."
+  },
+  {
+    "question": "What are some reasons a student might be interested in studying Data Sciences at Penn State?",
+    "answer": "A student might be interested in studying Data Sciences if they are curious about analyzing information to discover new insights, want to apply data analytics to make strategic decisions, or want to understand how data can be used to visualize phenomena using AI and data science techniques."
+  },
+  {
+    "question": "What entrance requirements must a degree candidate meet to enter the Data Sciences major at Penn State?",
+    "answer": "The degree candidate must complete certain prerequisite courses, including CMPSC 121 or 131, CMPSC 122 or 132, MATH 140, MATH 141, and STAT 200 or DS 200."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "SCM 320: Transport Systems"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What is the strategic role of this course?",
+    "answer": "The strategic role of SCM 320 is to develop an understanding of the strategic role of freight transportation systems in supply chain networks."
+  },
+  {
+    "question": "Who cannot enroll in this course?",
+    "answer": "Baccalaureate business students in Smeal are not eligible to enroll in this course."
+  },
+  {
+    "question": "What topics does the course cover?",
+    "answer": "The course covers components of transportation systems, their technological features, operational processes, and cost conditions. It also focuses on buyer-seller channels for acquiring transportation services and strategic and tactical alternatives for transport procurement."
+  },
+  {
+    "question": "What teaching methodology is used in this course?",
+    "answer": "Instruction in SCM 320 is based on problem-based learning pedagogy."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course?",
+    "answer": "The enforced prerequisites for this course are either SCM 301 or MKTG 301."
+  },
+  {
+    "question": "How does the course emphasize transportation systems?",
+    "answer": "Emphasis is given to the components of transportation systems, including their technological features, operational processes, and cost conditions."
+  },
+  {
+    "question": "What are the strategic alternatives for transport procurement covered in this course?",
+    "answer": "The course covers strategic and tactical alternatives for transport procurement."
+  },
+  {
+    "question": "How does the course approach transportation services acquisition?",
+    "answer": "The course focuses on buyer-seller channels for acquiring transportation services."
+  }
+]

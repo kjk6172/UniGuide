@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the required information for subscribing to weekly EPPIC updates as a student or scholar?",
+    "answer": "The required information for subscribing to weekly EPPIC updates as a student or scholar includes Email Address, First Name, and Last Name."
+  },
+  {
+    "question": "What is the required information for subscribing to monthly EPPIC updates as a faculty or staff member?",
+    "answer": "The required information for subscribing to monthly EPPIC updates as a faculty or staff member includes Email Address, First Name, and Last Name."
+  },
+  {
+    "question": "What is the purpose of the 'How can we help you?' field in the contact form?",
+    "answer": "The 'How can we help you?' field in the contact form allows users to provide additional information or specific requests related to their interaction with EPPIC."
+  },
+  {
+    "question": "What are the available categories for selecting one's role in the contact form?",
+    "answer": "The available categories for selecting one's role in the contact form include Undergraduate Student, Graduate Student, Faculty, Post-Doc, Visiting Scholar, Adviser, and Staff."
+  },
+  {
+    "question": "What happens after submitting the contact form?",
+    "answer": "After submitting the contact form, users will receive EPPIC updates according to their selected subscription frequency (weekly or monthly) and the provided email address."
+  },
+  {
+    "question": "Is it necessary to provide a reason for subscribing in the 'How can we help you?' field?",
+    "answer": "It is not necessary to provide a reason for subscribing in the 'How can we help you?' field, but doing so may help EPPIC tailor their updates to better suit users' needs."
+  },
+  {
+    "question": "Can advisers or staff members also subscribe to weekly EPPIC updates?",
+    "answer": "Yes, advisers and staff members can subscribe to weekly EPPIC updates by selecting the appropriate category in the contact form."
+  },
+  {
+    "question": "What is the purpose of the 'Send' button in the contact form?",
+    "answer": "The 'Send' button in the contact form submits the user's information and any additional comments to EPPIC, initiating the process for subscribing to their updates."
+  },
+  {
+    "question": "Can visiting scholars subscribe to EPPIC updates?",
+    "answer": "Yes, visiting scholars can subscribe to EPPIC updates by selecting the 'Visiting Scholar' category in the contact form."
+  }
+]

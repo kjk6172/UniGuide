@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on protected websites hidden from malicious bots to prevent spamming and other cyber threats."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email address on a Cloudflare-protected website because it's used to reveal the encoded email address."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is protected and optimized for performance by Cloudflare, a service that offers both security and speed enhancements."
+  },
+  {
+    "question": "What is the function of the 'Ray ID' provided on the website?",
+    "answer": "The Ray ID (983992047d0238ac) is a unique identifier for a specific request that Cloudflare received, which can help with troubleshooting and debugging issues."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal on the website?",
+    "answer": "The 'Your IP' section shows the Internet Protocol (IP) address of the device you are using to access the Cloudflare-protected website."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites but not others?",
+    "answer": "Email addresses may be hidden on certain websites due to the implementation of security measures like Cloudflare, which aims to protect them from spam and cyber threats."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer for website owners?",
+    "answer": "Signing up for Cloudflare offers website owners protection against various online threats, as well as performance enhancements that can improve the overall user experience."
+  }
+]

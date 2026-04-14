@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the association between self-rated physical health and morbidity and premature mortality?",
+    "answer": "Self-rated physical health is strongly associated with morbidity and premature mortality."
+  },
+  {
+    "question": "According to a recent report, what was the rural disadvantage in self-rated health compared to urban residents in 2021?",
+    "answer": "During 2021, working-aged adults in small/medium urban counties and rural counties reported worse physical health compared with residents of large urban counties."
+  },
+  {
+    "question": "What are the contributing factors to contemporary rural-urban variations in self-rated health?",
+    "answer": "These differences are largely explained by differences in socioeconomic status, including lower educational attainment, household income, and probability of employment."
+  },
+  {
+    "question": "What public health practices could potentially reduce rural-urban health disparities?",
+    "answer": "Policies addressing intersecting socioeconomic factors, including those that increase access to livable wage jobs, especially for those without a college degree, likely would reduce rural-urban health disparities."
+  },
+  {
+    "question": "What is the prevalence of reporting fair/poor physical health in large urban counties compared to medium/small urban, metro-adjacent rural, and remote rural counties?",
+    "answer": "The prevalence of reporting fair/poor physical health was significantly higher in medium/small urban (31.1%), metro-adjacent rural (40.2%), and remote rural (34.0%) counties than in large urban counties (23.4%)."
+  },
+  {
+    "question": "What socioeconomic factors account for much of the remote rural disadvantage in self-reported health?",
+    "answer": "Adjusted models indicated that socioeconomic factors such as lower education, lower income, lower rates of health insurance coverage, and lower levels of employment account for much of the remote rural disadvantage in self-reported health."
+  },
+  {
+    "question": "What are some limitations of the findings in this report?",
+    "answer": "The data are cross-sectional, and causality should not be inferred. The data were collected approximately 1 year into the COVID-19 pandemic, and reports of self-rated physical health might have been affected by pandemic-related impacts."
+  },
+  {
+    "question": "What is the conclusion of a recent report from the National Academies of Sciences, Engineering, and Medicine regarding working-aged mortality increases?",
+    "answer": "Recent working-aged mortality increases have been most pronounced outside of large metropolitan areas."
+  },
+  {
+    "question": "What is fundamental cause theory and how does it relate to rural health outcomes?",
+    "answer": "Fundamental cause theory suggests that socioeconomic status affects disease outcomes through multiple risk pathways over time. This aligns with previous work illustrating a rural disadvantage in self-rated health that is in part tied to rural-urban differences in sociodemographic characteristics."
+  },
+  {
+    "question": "What is the conclusion of the report about the need for multiple policy strategies to address rural health disparities?",
+    "answer": "A large body of research demonstrates that multiple factors are responsible for the worse rural health profile in the United States, suggesting that multiple policy strategies will be needed to address these disparities."
+  }
+]

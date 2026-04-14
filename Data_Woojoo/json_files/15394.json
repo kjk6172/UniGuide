@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spam and potential cyber threats."
+  },
+  {
+    "question": "What is the role of JavaScript in Cloudflare's email protection?",
+    "answer": "JavaScript is required to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and potential spammers."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' message indicate?",
+    "answer": "The message indicates that the website is protected and optimized for performance by Cloudflare."
+  },
+  {
+    "question": "What is the significance of the 'Cloudflare Ray ID' provided on the page?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier assigned to each request that passes through Cloudflare's network, helping in troubleshooting and identifying issues."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal on the page?",
+    "answer": "The 'Your IP' section reveals the Internet Protocol (IP) address of the user accessing the website protected by Cloudflare."
+  },
+  {
+    "question": "Why might a user be unable to access an email address on a website protected by Cloudflare?",
+    "answer": "A user may be unable to access an email address on a website protected by Cloudflare if they do not have JavaScript enabled in their browser."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's protection for websites?",
+    "answer": "Cloudflare protects websites from various cyber threats, including malicious bots, DDoS attacks, and other forms of harmful traffic, while also optimizing their performance."
+  }
+]

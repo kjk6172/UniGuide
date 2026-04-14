@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is MICRB 201?",
+    "answer": "MICRB 201 is a survey course in Introductory Microbiology that covers the elementary principles of microbial and viral structure, reproduction, genetics, physiology, and their roles in nature."
+  },
+  {
+    "question": "What are the basic topics covered in MICRB 201?",
+    "answer": "The basic topics include: structure and function of the bacterial cell, care, feeding, and controlling the growth of bacteria, how bacteria acquire and use energy, cell component production and life processes, genetic information organization, replication, and expression, viral organization and reproduction, bacterial classification, roles in the terrestrial environment, aquatic environments, human health and disease, microbial role in food spoilage and manufacturing of popular foods like breads, cheeses, wines, beers, and biotechnology."
+  },
+  {
+    "question": "What is the enforced prerequisite for MICRB 201?",
+    "answer": "The enforced prerequisite for MICRB 201 is CHEM 110 or CHEM 110H."
+  },
+  {
+    "question": "What is the role of bacteria in human health and disease?",
+    "answer": "Bacteria play a significant role in human health, both positively and negatively. They can cause diseases but also form beneficial relationships with humans that are closely connected to immunology."
+  },
+  {
+    "question": "What is the study of disease-causing microbes in MICRB 201?",
+    "answer": "The study of disease-causing microbes includes topics on how these organisms are spread and controlled using anti-bacterial and anti-viral agents. Selected diseases are used to explain various mechanisms by which microbes cause illness."
+  },
+  {
+    "question": "What role do microorganisms play in food spoilage?",
+    "answer": "Microorganisms, including bacteria, yeast, and fungi, play a significant role in the spoilage of foods. They can cause food to decompose and become unfit for consumption."
+  },
+  {
+    "question": "What are some examples of popular foods manufactured using microorganisms?",
+    "answer": "Examples include breads, cheeses, wines, beers, and many other fermented food and dairy products."
+  },
+  {
+    "question": "What is the role of bacteria in the rapidly-expanding area of biotechnology?",
+    "answer": "Microorganisms, particularly bacteria, play a crucial role in biotechnology. They are used to yield products of benefit to agriculture and humankind."
+  },
+  {
+    "question": "What ethical, theoretical, and practical issues are addressed in MICRB 201 regarding biotechnology?",
+    "answer": "The course covers controversial issues connected with biotechnology, including ethical, theoretical, and practical issues that need to be addressed by society."
+  },
+  {
+    "question": "What is the significance of the study of microbiology in relation to immunology?",
+    "answer": "The study of disease-causing microbes is intimately connected to immunology, a field that has long been included in the study of microbiology."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are point estimates in statistics?",
+    "answer": "Point estimates, such as the sample proportion (\\(\\hat{p}\\)), the sample mean (\\(\\bar{x}\\)), and the sample variance (\\(s^2\\)) depend on the particular sample selected."
+  },
+  {
+    "question": "What is the difference between a sample proportion and a population proportion?",
+    "answer": "The sample proportion (\\(\\hat{p}\\)) gives the proportion of a selected sample that has a certain characteristic, while the population proportion (\\(p\\)) refers to the proportion of all individuals in the entire population."
+  },
+  {
+    "question": "Why might the bus company want to know the population proportion instead of the sample proportion?",
+    "answer": "The bus company wants to know the population proportion because it is interested in the proportion of all students in town who use the city bus daily, not just a selected sample."
+  },
+  {
+    "question": "What is the problem with using only point estimates to estimate population parameters?",
+    "answer": "Using only point estimates can be misleading because they are based on a specific sample and may not accurately represent the entire population. This can lead to incorrect conclusions."
+  },
+  {
+    "question": "What is a confidence interval in statistics?",
+    "answer": "A confidence interval is an interval (or range) of values that we can be really confident contains the actual unknown population parameter. It has a confidence coefficient or confidence level, which indicates the degree of confidence in the interval."
+  },
+  {
+    "question": "What are typical confidence levels for a confidence interval?",
+    "answer": "Typical confidence levels are 0.90, 0.95, and 0.99, with corresponding confidence coefficients of 0.9, 0.95, and 0.99 respectively."
+  },
+  {
+    "question": "What does a confidence level of 95% mean for a confidence interval?",
+    "answer": "A confidence level of 95% means that we can be 95% confident that the population parameter falls within the specified confidence interval."
+  },
+  {
+    "question": "How does the confidence level affect the confidence in the confidence interval?",
+    "answer": "The greater the confidence level, the more confident we can be that the confidence interval contains the actual population parameter."
+  },
+  {
+    "question": "What is the purpose of using a confidence interval instead of a point estimate?",
+    "answer": "Using a confidence interval provides a range of values within which we can be really confident the population parameter falls, reducing the likelihood of making incorrect conclusions based on a single point estimate."
+  }
+]

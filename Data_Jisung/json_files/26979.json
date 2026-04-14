@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is regression depth in the context of statistical analysis?",
+    "answer": "Regression depth is a quality measure for robust linear regression that provides a center-outward ordering of multivariate observations. It measures the smallest number of residuals that need to change sign to make a hyperplane a nonfit."
+  },
+  {
+    "question": "What does it mean for a regression hyperplane to be a nonfit?",
+    "answer": "A regression hyperplane is called a nonfit if it can be rotated horizontally without passing through any data points. A nonfit is considered a very poor regression hyperplane because it posits no relationship between predictor and response variables."
+  },
+  {
+    "question": "How is the regression depth of a hyperplane calculated?",
+    "answer": "The regression depth of a hyperplane is the minimum number of points whose removal makes the hyperplane into a nonfit."
+  },
+  {
+    "question": "What is the upper bound for the regression depth of n points in p dimensions?",
+    "answer": "The regression depth of n points in p dimensions is upper bounded by ⌈n/(p+1)⌉, where p is the number of variables (i.e., the number of responses plus the number of predictors)."
+  },
+  {
+    "question": "What role does regression depth play when dealing with outliers in data?",
+    "answer": "Regression depth can help provide a measure of a fitted line that best captures the effects due to outliers, especially when other regression lines or hyperplanes may be biased or altered from the traditional ordinary least squares line."
+  },
+  {
+    "question": "What are statistical depth functions?",
+    "answer": "Statistical depth functions provide a center-outward ordering of multivariate observations, which allows one to define reasonable analogues of univariate order statistics."
+  },
+  {
+    "question": "Why is the regression line with high regression depth beneficial in general error models?",
+    "answer": "Hyperplanes with high regression depth behave well in general error models, including skewed or distributions with heteroscedastic errors."
+  },
+  {
+    "question": "What does it mean for points to be passed through by a hyperplane?",
+    "answer": "Points exactly on the hyperplane are considered 'passed through' by the hyperplane."
+  },
+  {
+    "question": "Why is a horizontal hyperplane combinatorially equivalent to a poor regression hyperplane?",
+    "answer": "A horizontal hyperplane posits no relationship between predictor and response variables, making it a very poor regression hyperplane."
+  },
+  {
+    "question": "What are some examples of depth functions that are not discussed in the context provided?",
+    "answer": "There are numerous depth functions, which are not discussed in detail in the given context."
+  }
+]

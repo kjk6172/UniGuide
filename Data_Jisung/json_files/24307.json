@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for security purposes."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare offers performance and security improvements for websites, including caching, DDoS protection, and content delivery network services."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites but not others?",
+    "answer": "Email addresses may be hidden on some websites because they have been protected by Cloudflare or other similar services."
+  },
+  {
+    "question": "What is the significance of the 'Cloudflare Ray ID' provided on the website?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a specific request that helps in debugging and troubleshooting issues related to Cloudflare."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal on the website?",
+    "answer": "The 'Your IP' section reveals your public IP address, which is used by websites to identify your device and location."
+  },
+  {
+    "question": "How can I find out more about Cloudflare's services and features?",
+    "answer": "You can learn more about Cloudflare's services and features by visiting their official website or contacting their support team."
+  }
+]

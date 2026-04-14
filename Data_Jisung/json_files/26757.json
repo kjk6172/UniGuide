@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of Lesson 17?",
+    "answer": "Lesson 17: Contingency Tables focuses on investigating two more applications of the chi-square test, specifically the test for homogeneity and the test for independence."
+  },
+  {
+    "question": "What is the test for homogeneity used for?",
+    "answer": "The test for homogeneity is used to determine whether two or more multinomial distributions are equal."
+  },
+  {
+    "question": "What is an example of a situation where the test for independence can be applied?",
+    "answer": "The test for independence can be used to test for independence of, say, an individual's political affiliation and his/her preference for a particular presidential candidate."
+  },
+  {
+    "question": "What are the objectives of Lesson 17?",
+    "answer": "Upon completion of this lesson, you should be able to conduct a test for homogeneity, conduct a test for independence, understand the proofs in the lesson, and apply the methods learned in the lesson to new situations."
+  },
+  {
+    "question": "What is the humoristic reference in the breadcrumb of Lesson 17?",
+    "answer": "The humoristic reference in the breadcrumb of Lesson 17 is 'homogenized milk... get it?' which plays on the word 'homogeneity' and the process of homogenization in milk production."
+  },
+  {
+    "question": "What lesson precedes Lesson 17?",
+    "answer": "Lesson 16.5 - Using Minitab to Lighten the Workload precedes Lesson 17."
+  },
+  {
+    "question": "What is the next lesson after Lesson 17?",
+    "answer": "The next lesson after Lesson 17 is Lesson 17.1 - Test For Homogeneity."
+  },
+  {
+    "question": "What software might be used to lighten the workload in Lesson 16.5?",
+    "answer": "Minitab might be used to lighten the workload in Lesson 16.5."
+  },
+  {
+    "question": "What is the purpose of using Minitab in Lesson 16.5?",
+    "answer": "The purpose of using Minitab in Lesson 16.5 is to lighten the workload."
+  },
+  {
+    "question": "What is the focus of Lesson 17.1?",
+    "answer": "Lesson 17.1 focuses on conducting a test for homogeneity."
+  }
+]

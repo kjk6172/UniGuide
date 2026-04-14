@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a residuals versus fits plot?",
+    "answer": "A residuals versus fits plot is a scatter plot of residuals on the y-axis and fitted values (estimated responses) on the x-axis. It is used to detect non-linearity, unequal error variances, and outliers."
+  },
+  {
+    "question": "What does a well-behaved residuals versus fits plot look like?",
+    "answer": "A well-behaved residuals versus fits plot has residuals that 'bounce randomly' around the residual = 0 line, suggesting a reasonable linear relationship. The residuals roughly form a horizontal band around the residual = 0 line, indicating equal error variances, and no single residual stands out, suggesting no outliers."
+  },
+  {
+    "question": "What does the residual = 0 line represent in a residuals versus fits plot?",
+    "answer": "The residual = 0 line represents potential observations with residuals equal to zero, indicating that such observations would fall exactly on the fitted regression line."
+  },
+  {
+    "question": "What is the purpose of creating a residuals versus fits plot?",
+    "answer": "The purpose of creating a residuals versus fits plot is to assess the appropriateness of the simple linear regression model and detect non-linearity, unequal error variances, and outliers."
+  },
+  {
+    "question": "How can you create a residuals versus fits plot in Minitab?",
+    "answer": "In Minitab, you can create a residuals versus fits plot by creating a scatterplot with the residuals (e_i) on the vertical axis and the fitted values (y_hat_i) on the horizontal axis."
+  },
+  {
+    "question": "What does it mean if the residuals 'bounce randomly' around the residual = 0 line in a residuals versus fits plot?",
+    "answer": "If the residuals 'bounce randomly' around the residual = 0 line, it suggests that the assumption of a linear relationship is reasonable."
+  },
+  {
+    "question": "What does it mean if the residuals roughly form a horizontal band around the residual = 0 line in a residuals versus fits plot?",
+    "answer": "If the residuals roughly form a horizontal band around the residual = 0 line, it suggests that the variances of the error terms are equal."
+  },
+  {
+    "question": "What does it mean if no single residual stands out in a residuals versus fits plot?",
+    "answer": "If no single residual stands out in a residuals versus fits plot, it suggests that there are no outliers."
+  },
+  {
+    "question": "Why should you be careful when interpreting residuals versus fits plots based on small data sets?",
+    "answer": "You should be careful when interpreting residuals versus fits plots based on small data sets because the data may not be representative and the interpretation may not be reliable."
+  }
+]

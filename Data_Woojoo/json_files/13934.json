@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MKTG 485: Business-to-Business Marketing"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does MKTG 485 belong to?",
+    "answer": "MKTG 485 belongs to the Marketing department."
+  },
+  {
+    "question": "What is the main focus of MKTG 485?",
+    "answer": "The main focus of MKTG 485 is the application of marketing principles to commercial enterprises, industrial firms, government, and other non-profit institutions."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in MKTG 485?",
+    "answer": "The enforced prerequisite for enrolling in MKTG 485 is MKTG 301."
+  },
+  {
+    "question": "How many objects are in this JSON array?",
+    "answer": "This JSON array contains exactly 6 objects."
+  },
+  {
+    "question": "What is the total number of questions and answers in this response?",
+    "answer": "There are a total of 7 questions and answers in this response."
+  },
+  {
+    "question": "Is there any content before or after the JSON array in this response?",
+    "answer": "No, there is no content before or after the JSON array in this response."
+  },
+  {
+    "question": "What is the purpose of this course according to its description?",
+    "answer": "The purpose of MKTG 485, according to its description, is to apply marketing principles to commercial enterprises, industrial firms, government, and other non-profit institutions."
+  },
+  {
+    "question": "What are the possible types of institutions that MKTG 485 focuses on?",
+    "answer": "MKTG 485 focuses on commercial enterprises, industrial firms, government, and other non-profit institutions."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the division focused on hip and knee joint arthroplasty?",
+    "answer": "Division of Hip and Knee Joint Arthroplasty"
+  },
+  {
+    "question": "Where is the Division of Hip and Knee Joint Arthroplasty located?",
+    "answer": "Penn State College of Medicine, Department of Orthopaedics and Rehabilitation, United States"
+  },
+  {
+    "question": "How many research units are associated with the Division of Hip and Knee Joint Arthroplasty?",
+    "answer": "176"
+  },
+  {
+    "question": "What is the minimum collaboration required in the network visualization?",
+    "answer": "1"
+  },
+  {
+    "question": "What is the maximum number of collaborations shown in the network visualization?",
+    "answer": "500"
+  },
+  {
+    "question": "Can collaboration details be viewed by clicking on a line in the diagram?",
+    "answer": "Yes"
+  },
+  {
+    "question": "What information can be accessed by clicking icons in the network visualization?",
+    "answer": "Information about the content"
+  },
+  {
+    "question": "Is it possible to view the results even if they are hidden?",
+    "answer": "Yes, by clicking 'Show the results anyway'"
+  },
+  {
+    "question": "What is the purpose of the Force and Circle elements in the network visualization?",
+    "answer": "They represent research units and researchers respectively"
+  },
+  {
+    "question": "What do the In, Out, and Play symbols indicate in the network visualization?",
+    "answer": "In: Internal collaborations, Out: External collaborations, Play: Collaboration details"
+  }
+]

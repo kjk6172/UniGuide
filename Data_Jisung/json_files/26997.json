@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What type of regression models are linear in the parameters?",
+    "answer": "All the models discussed thus far are linear in the parameters, meaning they are linear in the beta's. Examples include polynomial regression."
+  },
+  {
+    "question": "What is nonlinear regression and how does it differ from linear regression?",
+    "answer": "Nonlinear regression is a type of regression model where the final regression model is not just a linear combination of higher-ordered predictors. In nonlinear regression, the dimension of the parameter vector may or may not be one greater than the number of predictors."
+  },
+  {
+    "question": "Can you provide examples of nonlinear regression models?",
+    "answer": "Examples of nonlinear regression models include: yi = (e^(β0+β1xi))/(1+e^(β0+β1xi)) + εi, yi = (β0+β1xi)/(1+β2e^(β3xi)) + εi, and yi = β0 + (0.4 - β0)e^-β1(xi-5) + εi."
+  },
+  {
+    "question": "What are intrinsically linear models?",
+    "answer": "Intrinsically linear models are nonlinear models that can be made linear in the parameters by a simple transformation. For example, Y = (β0X)/(β1+X) can be rewritten as 1/Y = 1/(β0) + (β1/β0)*1/X, which is linear in the transformed parameters θ0 and θ1."
+  },
+  {
+    "question": "What is the objective function for nonlinear least squares?",
+    "answer": "The objective function for nonlinear least squares is Q = ∑(yi - f(Xi, β))^2."
+  },
+  {
+    "question": "How do we find the minimum of the objective function in nonlinear least squares?",
+    "answer": "To find the minimum of the objective function Q, we first find each of the partial derivatives of Q with respect to βj. Then, we set each of the partial derivatives equal to 0 and replace the parameters βk by their estimated values ĥβk."
+  },
+  {
+    "question": "What are some algorithms for nonlinear least squares estimation?",
+    "answer": "Algorithms for nonlinear least squares estimation include Newton's method, Gauss-Newton algorithm, and Levenberg-Marquardt method."
+  },
+  {
+    "question": "What is the challenge with using Newton's method for nonlinear least squares?",
+    "answer": "Newton's method can be computationally challenging and heavily dependent on good starting values."
+  },
+  {
+    "question": "What is the Gauss-Newton algorithm and what are its advantages and disadvantages?",
+    "answer": "The Gauss-Newton algorithm is a modification of Newton's method that gives a good approximation of the solution. It is not guaranteed to converge, but it often provides a good starting point for more advanced methods like the Levenberg-Marquardt method."
+  },
+  {
+    "question": "What is the Levenberg-Marquardt method and what are its advantages and disadvantages?",
+    "answer": "The Levenberg-Marquardt method can take care of computational difficulties arising from other methods, but it can require a tedious search for the optimal value of a tuning parameter."
+  }
+]

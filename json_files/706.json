@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of Penn State's Web Privacy Statement?",
+    "answer": "The Web Privacy Statement generally describes the privacy practices for Penn State's homepage, www.psu.edu, including how they collect and process personal data."
+  },
+  {
+    "question": "Does Penn State require users to identify themselves while using their public webpages?",
+    "answer": "No, Penn State does not require users to identify themselves while using their public webpages linked from www.psu.edu."
+  },
+  {
+    "question": "What kind of information does Penn State collect automatically when users visit their website?",
+    "answer": "Penn State may automatically collect and store general information about users and their visit to their public webpages, such as IP address, type of browser, date and time accessed, pages visited, etc. This information is not used to contact users personally unless they choose to provide their personal information."
+  },
+  {
+    "question": "Can the automatically collected anonymous information be associated with a user if they provide personal information?",
+    "answer": "Yes, the information that Penn State collects automatically can be associated with a user if they choose to provide their personal information during their visit."
+  },
+  {
+    "question": "Does Penn State share information with third parties?",
+    "answer": "Yes, Penn State may share information with contracted non-Penn State entities, third-party vendors, or service providers to provide services on their behalf or offer ads that might be of interest."
+  },
+  {
+    "question": "Can users opt-out from receiving information from non-Penn State entities?",
+    "answer": "Yes, if a user opts-in to receive information from non-Penn State entities, they can always opt-out directly by using the unsubscribe or opt-out process provided by these organizations."
+  },
+  {
+    "question": "What are cookies and how do they affect users when visiting Penn State's website?",
+    "answer": "Cookies are small text files placed on a user's computer to collect standard Internet log information and visitor behavior information in an anonymous form. Users can accept or decline cookies at their discretion, but declining cookies may limit the full experience of Penn State's website."
+  },
+  {
+    "question": "What tools does Penn State use to help analyze how users interact with their websites?",
+    "answer": "Penn State may use Google Analytics and other similar tools to help analyze how users interact with their websites and provide more personalized content."
+  },
+  {
+    "question": "How can users opt-out of Google Analytics tracking?",
+    "answer": "Users can opt-out of Google Analytics tracking by installing a plugin for most browsers or modifying and deleting the information that Google tracks for remarketing purposes on Google's ad settings page."
+  },
+  {
+    "question": "What should users do if they have comments or questions about Penn State's Web Privacy Statement or Privacy Policy, AD53?",
+    "answer": "Users can direct their comments and inquiries to Penn State via email at privacy@psu.edu."
+  }
+]

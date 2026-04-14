@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What could an AI tool be designed for in remote areas with limited medical access?",
+    "answer": "An AI tool could be designed to diagnose outward signs of disease using computer vision."
+  },
+  {
+    "question": "How can AI help in predicting outbreaks of diseases?",
+    "answer": "AI can be used to predict outbreaks of diseases with greater speed or accuracy."
+  },
+  {
+    "question": "How might AI improve emergency medical triage?",
+    "answer": "AI could potentially better triage emergency medical situations, making better use of limited medical capacity."
+  },
+  {
+    "question": "What is one application of AI in addressing nutritional deficiencies?",
+    "answer": "AI can be leveraged to better identify and treat nutritional deficiencies in at-risk populations."
+  },
+  {
+    "question": "How could AI assist pathologists in their work?",
+    "answer": "AI can help pathologists better identify abnormalities in medical scans."
+  },
+  {
+    "question": "What kind of tool could be created for early and accurate prediction of diabetes?",
+    "answer": "A tool could be created that provides early and accurate prediction of diabetes."
+  },
+  {
+    "question": "How can AI contribute to an early-warning system for dementia?",
+    "answer": "AI can design an early-warning system for dementia using AI to analyze speech and behavior patterns."
+  },
+  {
+    "question": "What tool could be built for entry-level medical diagnosis?",
+    "answer": "A tool could be built to provide entry-level medical diagnosis."
+  },
+  {
+    "question": "What tool could help in diagnosing malaria early and predict its spread patterns?",
+    "answer": "A tool could be imagined that can provide malaria diagnosis early and predict patterns of its spread."
+  },
+  {
+    "question": "How might AI be used to predict and potentially reduce instances of suicide?",
+    "answer": "AI could leverage predictions and reduce instances of suicide."
+  }
+]

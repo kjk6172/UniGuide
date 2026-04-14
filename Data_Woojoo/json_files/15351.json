@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course IST 261?",
+    "answer": "IST 261 is named 'Application Development Design Studio I'."
+  },
+  {
+    "question": "How many credits does IST 261 offer?",
+    "answer": "IST 261 offers 3 credits."
+  },
+  {
+    "question": "Who are the intended students for IST 261?",
+    "answer": "IST and SRA students are the intended students for IST 261."
+  },
+  {
+    "question": "What is the purpose of IST 261?",
+    "answer": "The purpose of IST 261 is to provide opportunities for students to practice technical skills acquired in foundation application design and development courses, specifically IST 140 and IST 242."
+  },
+  {
+    "question": "What is the format of IST 261?",
+    "answer": "IST 261 follows a problem-based and project-oriented format with peer and instructor design critiques as major feedback and assessment mechanisms."
+  },
+  {
+    "question": "What are the deliverables expected in each phase of the systems development lifecycle in IST 261?",
+    "answer": "Students in IST 261 are expected to complete deliverables in each phase of the systems development lifecycle, including problem definition, requirements analysis, design, development, and test."
+  },
+  {
+    "question": "What is a key objective of IST 261?",
+    "answer": "A key objective of IST 261 is to introduce students to the challenges faced in different application design and development activities before exposing them to specific techniques to manage these challenges in upper-division courses."
+  },
+  {
+    "question": "What are the project ideas for IST 261?",
+    "answer": "Project ideas for IST 261 may come from the student or from the instructor; however, projects related to students' other course deliverables will require the agreement of both instructors."
+  },
+  {
+    "question": "What is required from students in terms of a design and development journal in IST 261?",
+    "answer": "Students are required to maintain a design and development journal, which should contain a running account of their design and development ideas, explorations, rationale, and other notes."
+  }
+]

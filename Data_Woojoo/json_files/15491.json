@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where should updates be sent for publication in the Behrend Magazine?",
+    "answer": "Updates can be sent to the Behrend Magazine at What's New with You?"
+  },
+  {
+    "question": "What information is required when submitting an update for the Behrend Magazine?",
+    "answer": "The required information includes the submitter's first name, middle initial, last name (or preferred name), home address, home city and state/province, home zip/postal code, country, home phone, cell phone, email address, employment information, education details, spouse/partner information, and whether permission is granted for publication."
+  },
+  {
+    "question": "What are the options for home states/provinces when submitting an update?",
+    "answer": "The options for home states/provinces include all 50 U.S. states, Washington D.C., and various countries around the world."
+  },
+  {
+    "question": "What are the employment information details required when submitting an update?",
+    "answer": "Employment information includes the employer, job title, work address, work city, work state/province, work zip/postal code, and work country."
+  },
+  {
+    "question": "What education details are required when submitting an update?",
+    "answer": "Education details include the institutions attended, degrees earned, graduation years, Behrend years (if applicable), and additional education information."
+  },
+  {
+    "question": "Can updates be submitted for special news, awards, or honors?",
+    "answer": "Yes, feel free to add special news about job or family to be included in an upcoming issue of the Behrend Magazine."
+  },
+  {
+    "question": "What options are available for Penn State Behrend Alumni Society Board of Directors information requests?",
+    "answer": "Information about the Penn State Behrend Alumni Society Board of Directors can be requested through the submission form."
+  },
+  {
+    "question": "What events and programs can be requested information about?",
+    "answer": "Information can be requested about Alumni Weekend, Alumni Admissions Committee, Penn State Behrend Master's Programs, Job Shadowing Program, FastStart Mentoring Program, Giving to Alumni Scholarships, and other specified events or programs."
+  },
+  {
+    "question": "What is the purpose of the CAPTCHA in the submission form?",
+    "answer": "The CAPTCHA is used to prevent automated bot submissions and ensure that the form is being filled out by a human."
+  },
+  {
+    "question": "Can updates be submitted without granting permission for publication?",
+    "answer": "No, it is necessary to grant permission for updates to be published in the Behrend Magazine."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What should be entered in the 'Email Address' field during registration?",
+    "answer": "The email address should be entered in the 'Email Address' field during registration."
+  },
+  {
+    "question": "Where can a user find the password recovery option on the LISTSERV website?",
+    "answer": "The password recovery option is located next to the 'Password' field, with the text 'Forgot Password?'."
+  },
+  {
+    "question": "What services may not be available during certain hours at Penn State IT?",
+    "answer": "One or more services may not be available during the testing period between 5:00 a.m. and 7:00 a.m., as stated by Penn State IT."
+  },
+  {
+    "question": "Who maintains the LISTSERV system at Penn State?",
+    "answer": "The LISTSERV system is maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can users direct comments and questions about the LISTSERV service?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the LISTSERV website at Penn State?",
+    "answer": "The Pennsylvania State University (PSU) is the copyright owner of the LISTSERV website."
+  },
+  {
+    "question": "Is there any specific accessibility statement for the LISTSERV website at Penn State?",
+    "answer": "Yes, there is a PSU Accessibility statement on the LISTSERV website."
+  },
+  {
+    "question": "What happens during the testing period between 5:00 a.m. and 7:00 a.m. at Penn State IT?",
+    "answer": "During this time, one or more services may not be available due to system tests conducted by Penn State IT."
+  }
+]

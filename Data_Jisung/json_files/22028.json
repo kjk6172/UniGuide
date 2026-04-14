@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I view and pay my semester bill at Penn State World Campus?",
+    "answer": "You can view and pay your bill in LionPATH. An email will be sent to your Penn State email account when your bill is available."
+  },
+  {
+    "question": "What payment options are available for paying my bill in LionPATH?",
+    "answer": "Penn State accepts MasterCard, Discover, American Express, and VISA for bill payment in LionPATH. There is also an electronic check option with no surcharge, and you can pay by mail with a check or money order."
+  },
+  {
+    "question": "Is there a service fee for paying my bill with a credit card?",
+    "answer": "Yes, a 2.25% service fee will be added if you choose to pay with a credit card."
+  },
+  {
+    "question": "Can I pay my bill by mail or phone?",
+    "answer": "No, Penn State cannot accept credit card payments by mail, phone, or in person."
+  },
+  {
+    "question": "What happens if I do not pay my bill by the due date on my billing statement?",
+    "answer": "A 1.5% late-payment fee will be added and an enrollment hold will be placed on your account. You will not be able to enroll in any additional courses until you pay your bill, and any future semester courses you may be enrolled in will be canceled."
+  },
+  {
+    "question": "Can I request an itemized receipt for my payment?",
+    "answer": "Yes, the Penn State World Campus Bursar Office can provide an itemized receipt for your payment if needed. You can submit a request using the provided form."
+  },
+  {
+    "question": "What is the Penn State Installment Payment Plan and how does it work?",
+    "answer": "Penn State's Installment Payment Plan allows you to pay over a period of several months, with payments divided into equal portions of the semester's charges. For the fall and spring semesters, you can pay over a period of four months, and for the summer semester, you can pay over a period of three months."
+  },
+  {
+    "question": "Is there a fee to use the Penn State Installment Payment Plan?",
+    "answer": "Yes, there is a $45 fee to use this plan, payable with the first payment."
+  },
+  {
+    "question": "What is the World Campus Employer Reimbursement and Tuition Deferment Program?",
+    "answer": "This program allows students whose employers offer tuition reimbursement to defer their tuition payments until completion of the semester with no finance or interest charges."
+  },
+  {
+    "question": "How can I participate in the World Campus Employer Reimbursement and Tuition Deferment Program?",
+    "answer": "To participate, you will need to submit an online application. Find complete details and submit the application on the provided page."
+  }
+]

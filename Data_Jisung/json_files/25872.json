@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the online data analytics master's degree program offered by Penn State?",
+    "answer": "Master of Data Analytics"
+  },
+  {
+    "question": "Is this data analytics program offered 100% online?",
+    "answer": "Yes, the program can be completed 100% online."
+  },
+  {
+    "question": "What is the application deadline for the Master of Data Analytics program at Penn State?",
+    "answer": "Apply by November 1 to start on January 12."
+  },
+  {
+    "question": "How many credits are required to complete the Master of Data Analytics program at Penn State?",
+    "answer": "30 credits"
+  },
+  {
+    "question": "What is the cost per credit for the Master of Data Analytics program at Penn State?",
+    "answer": "$1,078 per credit"
+  },
+  {
+    "question": "Are Penn State's graduate IT programs recognized nationally?",
+    "answer": "Yes, they are highly ranked by U.S. News & World Report."
+  },
+  {
+    "question": "What skills will students gain from the Master of Data Analytics program at Penn State?",
+    "answer": "Students will learn to apply data science and analytics to real-world data sets, frame analytics problems, identify data sources, determine analytics methodologies, design and deploy analytics systems at scale, communicate data-driven findings to executive stakeholders, and design, implement, and apply data management techniques using contemporary 'big data' tools."
+  },
+  {
+    "question": "What courses are included in the Master of Data Analytics program at Penn State?",
+    "answer": "The program includes required courses, prescribed courses, electives, and a culminating capstone experience. Some examples of courses include DAAN 545 (Data Mining), IE 575 (Foundations of Predictive Analytics), STAT 500 (Applied Statistics), A-I 570 (Deep Learning), and DAAN 888 (Design and Implementation of Analytics Systems)."
+  },
+  {
+    "question": "Can students earn graduate certificates along the way to their Master of Data Analytics degree at Penn State?",
+    "answer": "Yes, students can earn up to three related graduate certificates while pursuing their master's in data analytics."
+  },
+  {
+    "question": "What is the culminating capstone experience for the Master of Data Analytics program at Penn State?",
+    "answer": "The culminating capstone experience is DAAN 888 (Design and Implementation of Analytics Systems), where students design and implement data science and analytics systems using contemporary tools and techniques."
+  }
+]

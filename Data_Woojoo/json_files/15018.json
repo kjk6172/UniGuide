@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a protected website?",
+    "answer": "Cloudflare provides performance and security enhancements to the website, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "Why was I unable to access the email address psu.edu?",
+    "answer": "The email address was hidden on a Cloudflare-protected website to keep it from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to decode the email address on a Cloudflare-protected website?",
+    "answer": "You must enable JavaScript in your browser to decode the email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "Why does my IP address appear when accessing a Cloudflare-protected website?",
+    "answer": "Your IP address is displayed when you access a Cloudflare-protected website to provide transparency about the source of traffic."
+  },
+  {
+    "question": "What is the purpose of the Ray ID in the Cloudflare performance & security message?",
+    "answer": "The Ray ID is a unique identifier for the request that helps with troubleshooting and debugging issues related to Cloudflare's services."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' message mean?",
+    "answer": "The message indicates that the website you are accessing is protected and enhanced for performance and security by Cloudflare."
+  },
+  {
+    "question": "Why might a website choose to use Cloudflare?",
+    "answer": "A website may choose to use Cloudflare to protect against malicious traffic, improve site performance, and hide sensitive information like email addresses."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary method for secure, cloud-based storage at Penn State?",
+    "answer": "The primary method for secure, cloud-based storage at Penn State is Office365, OneDrive, and Sharepoint solutions."
+  },
+  {
+    "question": "Where can I learn more about OneDrive?",
+    "answer": "You can learn more about OneDrive by clicking on the link provided: Learn more about OneDrive."
+  },
+  {
+    "question": "What storage solution should I use for greater security or large data sets?",
+    "answer": "If your data needs greater security or if you have a large data set that needs more powerful manipulation and computational tools to support, Penn State can help. Please submit a ticket to speak with a research consultant."
+  },
+  {
+    "question": "How can I contact a research consultant at Penn State?",
+    "answer": "To speak with a research consultant at Penn State, please submit a ticket."
+  },
+  {
+    "question": "What should I do if I need assistance finding the right storage solution for my needs at Penn State?",
+    "answer": "Penn State is happy to help find the right fit for your needs. Please submit a ticket to speak with a research consultant."
+  },
+  {
+    "question": "What kind of data manipulation and computational tools are available for large data sets at Penn State?",
+    "answer": "If you have a large data set that needs more powerful manipulation and computational tools to support, Penn State can provide these resources. Please submit a ticket to speak with a research consultant."
+  },
+  {
+    "question": "What is the purpose of OneDrive at Penn State?",
+    "answer": "OneDrive at Penn State is a secure, cloud-based storage solution for general purpose data and collaboration."
+  },
+  {
+    "question": "How can I access the link to learn more about OneDrive?",
+    "answer": "The link to learn more about OneDrive is provided: Learn more about OneDrive."
+  },
+  {
+    "question": "What should I do if I need help with a large data set that requires greater security at Penn State?",
+    "answer": "If you have a large data set that needs greater security, please submit a ticket to speak with a research consultant at Penn State."
+  },
+  {
+    "question": "What is the process for contacting a research consultant at Penn State?",
+    "answer": "To contact a research consultant at Penn State, please submit a ticket."
+  }
+]

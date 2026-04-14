@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research article?",
+    "answer": "Assessment of Variation in Electronic Health Record Capabilities and Reported Clinical Quality Performance in Ambulatory Care Clinics, 2014-2017"
+  },
+  {
+    "question": "Who are the authors of the research article?",
+    "answer": "Paul G. Shekelle, Joseph D. Pane, Denis Agniel, Yunfeng Shi, Juliet Rumball-Smith, Ann Haas, Shira Fischer, Robert S. Rudin, Mark Totten, Julie Lai, Dennis Scanlon, and Cheryl L. Damberg"
+  },
+  {
+    "question": "What journal was the research article published in?",
+    "answer": "JAMA network open"
+  },
+  {
+    "question": "In what year did the study cover for electronic health record capabilities and clinical quality performance?",
+    "answer": "2014-2017"
+  },
+  {
+    "question": "What was the proportion of EHR superusers in 2014 among the clinics surveyed?",
+    "answer": "51%"
+  },
+  {
+    "question": "Did the proportion of EHR superusers increase each subsequent year?",
+    "answer": "Yes, it increased in each subsequent year."
+  },
+  {
+    "question": "What was the difference in scores between EHR superusers and other clinics in 2014?",
+    "answer": "The difference in scores was approximately 0.39"
+  },
+  {
+    "question": "What does the difference in scores translate into in terms of a clinic's rank order in clinical quality?",
+    "answer": "It translates into an approximately 9% difference in a clinic's rank order in clinical quality."
+  },
+  {
+    "question": "Were clinics that progressed to EHR superuser status found to have better gains in clinical quality compared with the gains in clinical quality of static clinics?",
+    "answer": "Yes, clinics that progressed to EHR superuser status had only slightly better gains in clinical quality."
+  },
+  {
+    "question": "What was the publisher of the research article?",
+    "answer": "American Medical Association"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "At which campus can I study the Computer Science minor?",
+    "answer": "The Computer Science minor is offered at Penn State Harrisburg, The Capital College."
+  },
+  {
+    "question": "What are the requirements for a minor in Computer Science at Penn State Harrisburg?",
+    "answer": "The requirements for the minor include 18 credits, with a grade of C or better required for all courses. At least six credits of the minor must be unique from the prescribed courses required by a student's major(s)."
+  },
+  {
+    "question": "What are the prescribed courses for the Computer Science minor at Penn State Harrisburg?",
+    "answer": "The prescribed courses include Intermediate Programming (CMPSC 122 or CMPSC 132), Object Oriented Programming with Web-Based Applications (CMPSC 221 or CMPSC 330), Discrete Mathematics for Computer Science (CMPSC 360), Data Structures (CMPSC 462), and six additional credits of 400-level CMPSC courses."
+  },
+  {
+    "question": "What is the purpose of the minor in Computer Science at Penn State Harrisburg?",
+    "answer": "The minor provides basic proficiency in computer science, with an emphasis on building both a theoretical framework for computer science and providing practical skills needed to apply computer science to other fields of study. It expands opportunities for students seeking careers in various fields that require a strong foundation in computer science."
+  },
+  {
+    "question": "What are the prerequisites for CMPSC 122 at Penn State Harrisburg?",
+    "answer": "CMPSC 121 and MATH 140 are prerequisites for CMPSC 122."
+  },
+  {
+    "question": "Where can I find academic advising information for the Computer Science minor at Penn State Harrisburg?",
+    "answer": "Academic advising information can be found on the Contact tab of the Penn State Harrisburg website, or by contacting Jeremy Blum, Ph.D., Program Chair."
+  },
+  {
+    "question": "What is the role of academic advisers in the university's academic advising program at Penn State Harrisburg?",
+    "answer": "Academic advisers help advisees identify and achieve their academic goals, promote intellectual discovery, and encourage students to take advantage of both in-and out-of class educational opportunities."
+  },
+  {
+    "question": "What is the contact information for Jeremy Blum, Ph.D., Program Chair for Computer Science at Penn State Harrisburg?",
+    "answer": "Jeremy Blum, Ph.D.'s contact information is Olmsted Building, W255a, Middletown, PA 17057, 717-948-6686, and jjb24@psu.edu."
+  },
+  {
+    "question": "Where can I find more information about the Computer Science minor at Penn State Harrisburg?",
+    "answer": "More information can be found on the Penn State Harrisburg website: <https://harrisburg.psu.edu/science-engineering-technology/computer-science-minor>"
+  }
+]

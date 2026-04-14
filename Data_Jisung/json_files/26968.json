@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the method of weighted least squares used for?",
+    "answer": "The method of weighted least squares is used when the ordinary least squares assumption of constant variance in errors (homoscedasticity) is violated, which is called heteroscedasticity."
+  },
+  {
+    "question": "What is the model considered in weighted least squares?",
+    "answer": "βY = Xβ + σ>, where Y is the response vector, X is the design matrix, β is the coefficient vector, and σ> is the error term with a nonconstant variance-covariance matrix."
+  },
+  {
+    "question": "How are weights calculated in weighted least squares?",
+    "answer": "The reciprocal of each variance, σ>>2>2>2>2>2>2>2>2>2>2, is defined as the weight, w>2. A diagonal matrix containing these weights is denoted by W."
+  },
+  {
+    "question": "What is the formula for the weighted least squares estimate?",
+    "answer": "Åβ>WLS = (×X>TWX)>-1>1X>TWY"
+  },
+  {
+    "question": "Why do observations with small error variance have large weights in weighted least squares?",
+    "answer": "An observation with a small error variance has a large weight since it contains relatively more information than an observation with a large error variance (small weight)."
+  },
+  {
+    "question": "What are the circumstances where the weights are known in weighted least squares?",
+    "answer": "The weights are known if the i-th response is an average of n>1 equally variable observations, if the i-th response is a total of n>1 observations, or if variance is proportional to some predictor x>1."
+  },
+  {
+    "question": "How are weights estimated in practice for other types of datasets?",
+    "answer": "In practice, for other types of datasets, the structure of W is usually unknown. So, we have to perform an ordinary least squares (OLS) regression first. Provided the regression function is appropriate, the i-th squared residual from the OLS fit is an estimate of σ>2>2>2>2>2>2>2>2, and the i-th absolute residual is an estimate of σ>."
+  },
+  {
+    "question": "What are some possible variance and standard deviation function estimates in weighted least squares?",
+    "answer": "Some possible variance and standard deviation function estimates include regressing the absolute values of residuals against a predictor, regressing the absolute values of residuals against fitted values, regressing squared residuals against a predictor, or regressing squared residuals against fitted values."
+  },
+  {
+    "question": "What are some key points regarding weighted least squares?",
+    "answer": "Key points regarding weighted least squares include the difficulty in determining estimates of error variances (or standard deviations), weighted least squares estimates of coefficients will usually be nearly the same as the 'ordinary' unweighted estimates, and the use of weights will impact the widths of statistical intervals."
+  }
+]

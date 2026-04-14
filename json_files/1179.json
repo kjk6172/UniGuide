@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the GPA Calculator tool?",
+    "answer": "The GPA Calculator tool is for estimating semester grades and their impact on the cumulative grade-point average."
+  },
+  {
+    "question": "How can I estimate my semester grades with the GPA Calculator?",
+    "answer": "Use the tool to input your estimated grades and see the potential impact on your cumulative GPA."
+  },
+  {
+    "question": "What are the credits associated with each grade (A, A-, B+, etc.) in the GPA Calculator?",
+    "answer": "Credits of A, Credits of A-, Credits of B+, Credits of B, Credits of B-, Credits of C+, Credits of C, Credits of C-, Credits of D, and Credits of F."
+  },
+  {
+    "question": "What does the Recovery Points Calculator measure?",
+    "answer": "The Recovery Points Calculator measures the number of grade points below the minimum 2.00 average that students experience."
+  },
+  {
+    "question": "What are recovery points used for at Penn State?",
+    "answer": "Recovery points are used to determine the appropriate academic recovery plans and for conversations with your academic adviser."
+  },
+  {
+    "question": "How are recovery points calculated?",
+    "answer": "Recovery points = GPA Units x [2 - GPA]"
+  },
+  {
+    "question": "Where can I find the numbers needed for the Recovery Points calculation in LionPATH?",
+    "answer": "In LionPATH under Units Taken Toward GPA in the Academics tab, as well as in the unofficial advising transcript as 'GPA Units.'"
+  },
+  {
+    "question": "What is the minimum cumulative GPA at Penn State?",
+    "answer": "The minimum cumulative GPA at Penn State is 2.00."
+  },
+  {
+    "question": "What happens if my cumulative GPA falls below 2.00 at Penn State?",
+    "answer": "You may be placed in academic warning or suspension, and recovery points can help determine the appropriate academic recovery plans."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I submit an event to the college calendar?",
+    "answer": "You need to be logged into the events platform and have an account to submit an event. If you don't have an account, you can submit a ticket to request access."
+  },
+  {
+    "question": "Where can I find more information about commencement communications?",
+    "answer": "Learn more about commencement communications"
+  },
+  {
+    "question": "What are some best practices for creating an event in Zoom?",
+    "answer": "Considerations include the audience, number of attendees, type of attendees, time of day, participation, and additional notes like using a waiting room, password, registration, breakout rooms, and turning on certain functions before the meeting starts."
+  },
+  {
+    "question": "What are some best practices for promoting events through various channels?",
+    "answer": "Consider adding the event to the college events calendar, submitting content for the Undergraduate Newswire, emailing faculty and staff, emailing students, using digital signs, social media, QR codes, and day of reminders."
+  },
+  {
+    "question": "What should I do if I want to record the event?",
+    "answer": "Let all those in attendance know that it is being recorded. You may want to end recording after the lecture or event speaker is done and not record the Q&A session. Disallow participants from recording. Review your recording settings, turn on audio transcript, save chat, and start recording automatically."
+  },
+  {
+    "question": "What tools does the office provide for PowerPoint Slides and Zoom Backgrounds?",
+    "answer": "Our office has PowerPoint/Zoom templates and backgrounds you're welcome to use."
+  },
+  {
+    "question": "Should any event that is more than an hour long have a break built into the schedule?",
+    "answer": "Yes, any event that is more than an hour long should have a 3–5 minute break built into the schedule."
+  },
+  {
+    "question": "What should I do if I encounter troubleshooting issues during the event?",
+    "answer": "Make sure"
+  },
+  {
+    "question": "What is the recommended time for Lunch and Learns (noon–1:00 p.m.)?",
+    "answer": "Lunch and Learns are good for audiences who are working (alumni, faculty, and staff)."
+  },
+  {
+    "question": "What is the recommended time for late afternoon (3:00–5:00 p.m.)?",
+    "answer": "Late afternoon (3:00–5:00 p.m.) can work well."
+  }
+]

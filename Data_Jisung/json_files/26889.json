@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 6"
+  },
+  {
+    "question": "What is the name of the zip file that contains all the data sets used in this lesson?",
+    "answer": "STAT501_Lesson06.zip"
+  },
+  {
+    "question": "List the names of the text files containing data sets used in this lesson.",
+    "answer": "['alcoholarm.txt', 'allentest.txt', 'coolhearts.txt', 'iqsize.txt', 'peru.txt', 'Physical.txt', 'sugarbeets.txt']"
+  },
+  {
+    "question": "What is the topic of the next page?",
+    "answer": "Minitab Help 6: MLR Model Evaluation"
+  },
+  {
+    "question": "Is there a previous page for this lesson? If yes, what is its title?",
+    "answer": "No previous page was mentioned in the provided context."
+  },
+  {
+    "question": "What procedures are covered in this lesson according to the breadcrumb?",
+    "answer": "The Minitab and R commands for the procedures in this lesson."
+  },
+  {
+    "question": "Is there a link to download the data sets used in this lesson? If yes, what is the URL?",
+    "answer": "No direct link was provided, but the data sets can be found in the STAT501_Lesson06.zip file."
+  },
+  {
+    "question": "What is the name of the lesson according to the breadcrumb?",
+    "answer": "Not explicitly mentioned in the provided context."
+  },
+  {
+    "question": "What is the title of the page before 'Software Help 6'?",
+    "answer": "Home"
+  }
+]

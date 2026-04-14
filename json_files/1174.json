@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What antivirus program should be installed on a computer to access Penn State's Virtual Private Network?",
+    "answer": "An antivirus program should be installed on the computer according to Penn State's IT Security Office. They provide information about several antivirus software options for Windows, Mac, and Linux computers."
+  },
+  {
+    "question": "What is Penn State's official secure network connection?",
+    "answer": "Penn State's official secure network connection is GlobalProtect."
+  },
+  {
+    "question": "Where can students download Microsoft Office 365 applications?",
+    "answer": "Students can download the desktop applications for Word, Excel, Powerpoint, Outlook, and other programs directly from Penn State's Office 365 website."
+  },
+  {
+    "question": "What is OneDrive used for in relation to Penn State's systems?",
+    "answer": "OneDrive provides individual file storage, allowing students to save files online so that they will not be lost in the event of any issues with their computer. Files saved in OneDrive are secure and available by logging in with a Penn State Access Account."
+  },
+  {
+    "question": "What happens to access to Office 365 and OneDrive after leaving Penn State?",
+    "answer": "Access to Office 365, including files saved in OneDrive, will be lost two weeks after graduation or leaving the University."
+  },
+  {
+    "question": "What happens to a student's Penn State email account six months after graduation?",
+    "answer": "A student will lose access to their Penn State email account six months after graduation."
+  },
+  {
+    "question": "How can students save their files on another device?",
+    "answer": "Students can copy the contents of their Penn State folder and create a compressed zip file. The method varies depending on the operating system being used."
+  },
+  {
+    "question": "Where can students find resources to learn technology needed for course assignments?",
+    "answer": "Several resources are available to help students learn the technology they need to complete course assignments. Visit Penn State's Technology Trainings page to learn more."
+  },
+  {
+    "question": "Where should suspected phishing emails be forwarded at Penn State?",
+    "answer": "Suspected phishing emails should be forwarded to [email protected]"
+  },
+  {
+    "question": "Where can students purchase required course materials that require a code for access?",
+    "answer": "Required course materials that need a code for access are usually provided in a new textbook sold by Penn State's provider, Barnes and Noble College (BNC), or they may need to be purchased separately. Please review your course syllabus carefully for required course materials before ordering."
+  }
+]

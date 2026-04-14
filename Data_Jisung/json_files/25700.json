@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the issue that researchers lack enough data to help policy makers make informed decisions about immigration?",
+    "answer": "Researchers still lack enough data -- and enough of the right data -- to help policy makers make better, more informed decisions about immigration, according to a team of sociologists and statisticians."
+  },
+  {
+    "question": "What are some examples of information that is missing in national surveys on immigrant populations?",
+    "answer": "Few of the national surveys on immigrant populations ask respondents about their legal status and insurance coverage, leaving gaps in the current understanding of, for example, the number of undocumented immigrants in the country."
+  },
+  {
+    "question": "What is imputation method used to compensate for missing information in immigration data?",
+    "answer": "Imputation methods are a process used to substitute data for the missing information to estimate these numbers."
+  },
+  {
+    "question": "Why may imputation methods deliver inaccurate results according to Jennifer Van Hook?",
+    "answer": "Van Hook said that many of these methods may deliver inaccurate results, which in turn could affect planning and implementation of policies designed to manage immigration."
+  },
+  {
+    "question": "What could be the unintended consequences if policy makers enact legislation based on inaccurate data according to Jennifer Van Hook?",
+    "answer": "Policy makers won't get the complete picture and could, for example, end up facing a range of unintended consequences if they enact legislation based on inaccurate data."
+  },
+  {
+    "question": "Why are local groups hit hardest by inaccurate estimates according to Jennifer Van Hook?",
+    "answer": "Determining what resources are needed at the local level -- for example, what types of resources a community would need for language classes -- is very difficult to assess without knowing the size of these immigrant communities and where they are living."
+  },
+  {
+    "question": "What survey does provide information on legal status and insurance coverage according to the researchers?",
+    "answer": "The Survey of Income and Program Participation -- SIPP -- one of the few surveys that does inquire about legal status."
+  },
+  {
+    "question": "Why are most surveys reluctant to ask questions about legal status on surveys according to Van Hook?",
+    "answer": "Most surveys do not ask questions, such as 'are you a citizen,' or 'do you have a green card?' because it's just too sensitive an issue because many families are facing the threat that they could be split up and even the threat causes them stress."
+  },
+  {
+    "question": "What is one way to gather more accurate information about legal status according to the researchers?",
+    "answer": "Acknowledging the sensitivity of questions about legal status could be one way to gather more accurate information."
+  }
+]

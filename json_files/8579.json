@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the concept behind the computer developed at Penn State?",
+    "answer": "The computer developed at Penn State is based on 2D molecules, using two-dimensional (2D) materials that are only an atom thick and retain their properties at that scale."
+  },
+  {
+    "question": "What are the two 2D materials used to develop the transistors in the computer?",
+    "answer": "Molybdenum disulfide and tungsten diselenide were used to develop the transistors in the computer."
+  },
+  {
+    "question": "What does CMOS stand for in this context?",
+    "answer": "CMOS stands for Complementary Metal-Oxide Semiconductor, which is technology at the heart of nearly every modern electronic device."
+  },
+  {
+    "question": "Why did the team led by researchers at Penn State develop a computer without silicon?",
+    "answer": "The team aimed to create thinner, faster, and more energy-efficient electronics, as silicon devices begin to degrade as they shrink."
+  },
+  {
+    "question": "What is the key advancement of this research?",
+    "answer": "The key advancement is demonstrating a CMOS computer built entirely from 2D materials, combining large area grown molybdenum disulfide and tungsten diselenide transistors."
+  },
+  {
+    "question": "What operating frequency does the 2D CMOS computer have?",
+    "answer": "The 2D CMOS computer operates at low-supply voltages with minimal power consumption and can perform simple logic operations at frequencies up to 25 kilohertz."
+  },
+  {
+    "question": "Which institute provided the facilities and tools needed to demonstrate this approach?",
+    "answer": "The 2D Crystal Consortium Materials Innovation Platform (2DCC-MIP) at Penn State provided the facilities and tools needed to demonstrate this approach."
+  },
+  {
+    "question": "Which federal funding cuts could threaten progress in research?",
+    "answer": "Recent federal funding cuts could threaten the progress in research, as they have fueled innovation that makes our country safer, our industries more competitive, and our economy stronger."
+  },
+  {
+    "question": "What is the significance of this work in harnessing 2D materials to advance the field of electronics?",
+    "answer": "This work marks a significant milestone in harnessing 2D materials to advance the field of electronics."
+  },
+  {
+    "question": "What is the timeline for the development of 2D material computers compared to silicon technology?",
+    "answer": "Research into 2D materials is relatively recent, only really arising around 2010, while silicon technology has been under development for about 80 years. The development of 2D material computers is expected to be a gradual process, but it is moving more quickly compared to the trajectory of silicon."
+  }
+]

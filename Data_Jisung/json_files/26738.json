@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What method is used to compare the equality of multiple population means with an unknown but common variance?",
+    "answer": "The analysis of variance (ANOVA) method is used."
+  },
+  {
+    "question": "What are the normal distributions being compared in ANOVA?",
+    "answer": "The normal distributions being compared have unknown means (\\mu_1, \\mu_2, ..., \\mu_m) and an unknown but common variance (\\sigma^2)."
+  },
+  {
+    "question": "What is the significance of the common variance assumption in ANOVA?",
+    "answer": "The analysis of variance method assumes that the population variances are equal."
+  },
+  {
+    "question": "How does ANOVA relate to the pooled two-sample t-test?",
+    "answer": "ANOVA can be thought of as an extension of the pooled two-sample t-test."
+  },
+  {
+    "question": "What is the role of Minitab in Lesson 13?",
+    "answer": "Minitab will be used in Lesson 13, but specific details are provided in Lesson 12.3."
+  },
+  {
+    "question": "What is covered in Lesson 13.1?",
+    "answer": "Lesson 13.1 covers the basic idea of ANOVA."
+  },
+  {
+    "question": "What is the purpose of the lesson on using Minitab?",
+    "answer": "The lesson on using Minitab provides details on how to perform ANOVA calculations using Minitab software."
+  },
+  {
+    "question": "What is the significance of the unknown but common variance in ANOVA calculations?",
+    "answer": "The unknown but common variance (\\sigma^2) is a key assumption in ANOVA, as it allows for comparisons across multiple populations."
+  },
+  {
+    "question": "What are some potential applications of ANOVA?",
+    "answer": "ANOVA can be used to compare the means of more than two normally distributed populations with an unknown but common variance."
+  },
+  {
+    "question": "Why is it important to understand ANOVA in statistical analysis?",
+    "answer": "Understanding ANOVA is crucial for comparing multiple population means when the variances are assumed to be equal."
+  }
+]

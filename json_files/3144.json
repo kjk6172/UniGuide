@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What sparked Nicholas Gahman's interest in machine learning and AI?",
+    "answer": "His undergraduate courses in machine learning and artificial intelligence (AI) at Penn State."
+  },
+  {
+    "question": "Where did Nicholas Gahman earn his degrees?",
+    "answer": "He earned them via a customized integrated undergraduate and graduate degree program at Penn State."
+  },
+  {
+    "question": "What is the name of the master's degree that Nicholas Gahman pursued?",
+    "answer": "A master of AI through Penn State Great Valley."
+  },
+  {
+    "question": "What was one of the challenges in Nicholas Gahman's capstone project?",
+    "answer": "Investigating whether machine learning models could accurately reduce the number of cybersecurity alerts that professional analysts needed to triage."
+  },
+  {
+    "question": "What did Nicholas Gahman and his team use for training machine learning models in their capstone project?",
+    "answer": "They used hyper-parameter tuning to train machine learning models on a large hierarchical dataset of cybersecurity incidents."
+  },
+  {
+    "question": "What did Nicholas Gahman's team find in their research for the capstone project?",
+    "answer": "Their results indicated that integrating machine learning into cybersecurity workflows can significantly reduce the workload on human analysts and improve the scalability of incident response systems."
+  },
+  {
+    "question": "What did Nicholas Gahman learn from his ethics course about AI?",
+    "answer": "He learned that understanding why AI tools come to a certain conclusion is one of the keys for mitigating risks and improving the tools' performance."
+  },
+  {
+    "question": "Where did Nicholas Gahman start working after finishing his master's degree?",
+    "answer": "He started working at Lockheed Martin as an AI research engineer."
+  },
+  {
+    "question": "What does Nicholas Gahman find exciting about AI?",
+    "answer": "He finds it exciting due to its myriad applications such as automated driving, cancer and disease detection, stock market predictions, language translations, etc."
+  },
+  {
+    "question": "How does Nicholas Gahman feel about being on the cutting edge of technology?",
+    "answer": "He is more than happy to be on the cutting edge of technology and is looking forward to using his skills in real-world situations."
+  }
+]

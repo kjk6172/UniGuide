@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the nature of time series data?",
+    "answer": "Time series data are intriguing yet complicated information that can be found in various fields such as finance, medicine, and weather."
+  },
+  {
+    "question": "Why is this course important for students?",
+    "answer": "This course aims to provide students with a basic understanding of the nature and basic processes used to analyze time series data."
+  },
+  {
+    "question": "What can be achieved with a good understanding of time series analysis?",
+    "answer": "With a good understanding, one can confidently understand trends within a set of data and potentially make predictions or forecasts."
+  },
+  {
+    "question": "Which software is used for modeling in this course?",
+    "answer": "The software used for modeling in this course is R."
+  },
+  {
+    "question": "What kind of data does the course focus on analyzing?",
+    "answer": "The course focuses on time series data."
+  },
+  {
+    "question": "Why is time series data frequently found in daily life?",
+    "answer": "Time series data is frequently found in daily life because it can be used to analyze various types of data such as financial, medical, or weather-related information."
+  },
+  {
+    "question": "What are the complexities of time series analysis?",
+    "answer": "The complexities of time series analysis lie in being able to use the information to make predictions or forecasts."
+  },
+  {
+    "question": "What is the first step in understanding time series data?",
+    "answer": "The first step in understanding time series data is gaining a basic understanding of its nature and the basic processes used to analyze it."
+  },
+  {
+    "question": "What kind of predictions or forecasts can be made with time series analysis?",
+    "answer": "With time series analysis, one can potentially make predictions or forecasts about trends within a set of data."
+  },
+  {
+    "question": "What is the goal of this course in terms of time series methods?",
+    "answer": "The goal of this course is to provide students with a basic understanding of the nature and basic processes used to analyze time series data, which is a small first step towards being able to confidently understand trends and make predictions or forecasts."
+  }
+]

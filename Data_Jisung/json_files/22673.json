@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare offer for website performance and security?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including email protection, to help protect against malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (9838507f8c99a5ba) is a unique identifier for a specific request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What can I learn about my IP address from the context provided?",
+    "answer": "The context provides information about your IP address (8.46.37.141), which is being used to access the website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean in the context provided?",
+    "answer": "It means that the website you are currently on is using Cloudflare for both performance optimization and security enhancements."
+  },
+  {
+    "question": "Why do email addresses need to be hidden on websites?",
+    "answer": "Email addresses need to be hidden on websites to prevent them from being accessed by malicious bots, spammers, and hackers who may use the information for unsolicited emails or other malicious activities."
+  },
+  {
+    "question": "What is the significance of 'worldcampus.psu.edu' in the context provided?",
+    "answer": "The website 'worldcampus.psu.edu' is the source from which you accessed a page protected by Cloudflare, and email addresses on that page have been hidden to prevent them from being accessed by malicious bots."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of JavaScript on this page?",
+    "answer": "JavaScript is required to decode the email address on this page."
+  },
+  {
+    "question": "Why are email addresses hidden on certain websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites."
+  },
+  {
+    "question": "What is the purpose of the 'Ray ID' on this page?",
+    "answer": "The 'Ray ID' is a unique identifier for a request that Cloudflare uses to help debug issues."
+  },
+  {
+    "question": "What is the IP address shown on this page?",
+    "answer": "The IP address shown is 8.46.37.141."
+  },
+  {
+    "question": "Who provides the performance and security services for this website?",
+    "answer": "Performance & security services for this website are provided by Cloudflare."
+  },
+  {
+    "question": "What is the purpose of the 'Click to reveal' button on this page?",
+    "answer": "The 'Click to reveal' button hides sensitive information, such as IP addresses, by default."
+  },
+  {
+    "question": "Why is JavaScript necessary for decoding email addresses?",
+    "answer": "JavaScript is necessary for decoding email addresses because it allows the browser to interpret and display the hidden email address."
+  }
+]

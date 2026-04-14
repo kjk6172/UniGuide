@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Placenta assessment tool designed to do?",
+    "answer": "The Placenta assessment tool is designed to enable doctors to examine placentas right at the bedside using just a phone. It harnesses computer vision and artificial intelligence to make placenta examination more accessible for low-resource and more-advanced health care institutions alike."
+  },
+  {
+    "question": "Who led the development of the Placenta assessment tool?",
+    "answer": "A multi-national, multi-institutional team led by Penn State researchers developed the new tool."
+  },
+  {
+    "question": "What journal did the research on the Placenta assessment tool get published in?",
+    "answer": "The research was published in the Dec. 13 print edition of Patterns and featured on the journal's cover."
+  },
+  {
+    "question": "What is the goal of the researchers for the PlacentaCLIP+ model?",
+    "answer": "The goal of the researchers for the PlacentaCLIP+ model was to create an accurate, robust tool based on data-driven learning that could be used to reduce complications and improve outcomes across a range of medical demographics."
+  },
+  {
+    "question": "What method did the researchers use to teach a computer program how to analyze pictures of placentas?",
+    "answer": "The researchers used cross-modal contrastive learning, an artificial intelligence method for aligning and understanding the relationship between different types of data — in this case visual images and textual pathological reports — to teach a computer program how to analyze pictures of placentas."
+  },
+  {
+    "question": "What is the potential impact of the Placenta assessment tool on low-resource areas?",
+    "answer": "In low-resource areas, this tool could help doctors quickly spot issues like infections from a placenta. In well-equipped hospitals, the tool can help doctors determine which placentas need further, detailed examination, making the process more efficient and prioritizing the most important cases."
+  },
+  {
+    "question": "Who is the lead author on the study of the Placenta assessment tool?",
+    "answer": "Yimu Pan, a doctoral candidate in the informatics program in the College of Information Sciences and Technology, is the lead author on the study."
+  },
+  {
+    "question": "What is the potential future development of the Placenta assessment tool?",
+    "answer": "The researchers plan to make the tool even smarter by including more types of placental features and adding clinical data to improve predictions while also contributing to research on long-term health. They'll also test the tool in a variety of settings across different hospitals."
+  },
+  {
+    "question": "Who is the corresponding author on the project of the Placenta assessment tool?",
+    "answer": "Alison D. Gernand, associate professor the Penn State College of Health and Human Development (HHD) Department of Nutritional Sciences, is the corresponding author on the project."
+  },
+  {
+    "question": "What organization supported this research on the Placenta assessment tool?",
+    "answer": "The National Institutes of Health National Institute of Biomedical Imaging and Bioengineering supported this research."
+  }
+]

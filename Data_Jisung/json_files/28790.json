@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the NSO Tasklist and why is it important for new Penn State students?",
+    "answer": "The NSO Tasklist is a tool used by new Penn State students to complete their onboarding steps, including scheduling their orientation. It's crucial for students to complete their NSO Tasklist before attending NSO."
+  },
+  {
+    "question": "How can parents and family members support their student in preparing for New Student Orientation (NSO)?",
+    "answer": "Parents and family members can encourage their student to complete their NSO Tasklist, including making a reservation for NSO. They should also learn about FERPA, Delegated Access, and Authorized Payer to understand how they can access their student's academic and financial records."
+  },
+  {
+    "question": "What is FERPA and why is it important for students at Penn State?",
+    "answer": "FERPA (Family Educational Rights and Privacy Act) is a federal law that gives students the right to say who can and cannot access their educational records. It's crucial for students to understand FERPA as they transition to their first year at Penn State."
+  },
+  {
+    "question": "How can parents/family members gain access to their student's academic, registration, and financial records at Penn State?",
+    "answer": "Students may wish to grant access to this information to parents/family members. This access can be granted using Penn State's Delegated Access and Authorized Payer features."
+  },
+  {
+    "question": "What is the cost of a Penn State education and how can students plan for it?",
+    "answer": "The cost of a Penn State education includes more than just tuition. Students should review resources like Tuition.psu.edu and the Student Aid Award Summary in LionPATH to estimate their costs and plan accordingly."
+  },
+  {
+    "question": "What is the process for international students regarding financial aid at Penn State?",
+    "answer": "International students can apply for merit-based and outside scholarships. They can also use a private loan, but need a credit-worthy citizen of the United States to co-sign."
+  },
+  {
+    "question": "What is the Sokolov-Miller Family Financial and Life Skills Center and what services does it offer?",
+    "answer": "The Sokolov-Miller Family Financial and Life Skills Center offers online modules and one-on-one meetings to help students learn how to budget, understand loans, begin saving for their future, and more."
+  },
+  {
+    "question": "What are the immunization requirements for incoming Penn State students?",
+    "answer": "All incoming Penn State students must provide proof of immunization against measles, mumps, rubella, meningococcal conjugate vaccine (Menveo, Menactra, MCV4), and COVID-19 vaccination series."
+  },
+  {
+    "question": "What is Two-Factor Authentication (2FA) and why is it important for Penn State students?",
+    "answer": "Two-Factor Authentication (2FA) is an extra layer of protection that makes it more difficult for someone else to log in to a student's Penn State account. All students are required to enroll in 2FA to access any Penn State system."
+  }
+]

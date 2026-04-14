@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the email address on a website protected by Cloudflare because it is hidden and needs to be decoded for access."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in this context?",
+    "answer": "Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network. It helps with troubleshooting and understanding how requests are being handled."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal?",
+    "answer": "The 'Your IP' section reveals your current Internet Protocol (IP) address, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What service does Cloudflare provide to websites?",
+    "answer": "Cloudflare provides performance and security services to websites by hiding email addresses, protecting them from malicious bots, and improving website speed and security."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to protect them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What happens if I try to access an email address that is protected by Cloudflare without JavaScript enabled?",
+    "answer": "If you try to access an email address protected by Cloudflare without JavaScript enabled, the email address will not be decoded and thus inaccessible."
+  }
+]

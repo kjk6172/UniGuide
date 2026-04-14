@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is INSC 521 about?",
+    "answer": "INSC 521 is a course on Database Design Concepts, which covers the requirements capture, design, and development of relational database applications."
+  },
+  {
+    "question": "What are the prerequisites for INSC 521?",
+    "answer": "The prerequisite for INSC 521 is completion of all IN SC or SWENG core courses, or with instructor or division approval."
+  },
+  {
+    "question": "What does INSC 525 focus on?",
+    "answer": "INSC 525 focuses on Applied Data Mining, providing functional overviews of algorithms used in data mining and using contemporary data mining software for a project."
+  },
+  {
+    "question": "What are the prerequisites for INSC 525?",
+    "answer": "The prerequisite for INSC 525 is SC&IS535 or with instructor or division approval."
+  },
+  {
+    "question": "What does INSC 526 cover?",
+    "answer": "INSC 526 covers Business Process Management and Integration, designing and developing business processes that align business objectives with Information Technology (IT) systems."
+  },
+  {
+    "question": "What is the focus of INSC 531?",
+    "answer": "INSC 531 focuses on Information Technology Law, examining the legal concepts/issues applicable to the field of information technology and to information technology, software engineering, and computer professionals."
+  },
+  {
+    "question": "What are the prerequisites for INSC 531?",
+    "answer": "The prerequisite for INSC 531 is completion of all IN SC core courses or with instructor or division approval."
+  },
+  {
+    "question": "What does INSC 539 explore?",
+    "answer": "INSC 539 explores various emerging theories and technologies in information science, including cloud computing, mobile application, Internet of things, blockchain, machine learning, and artificial intelligence."
+  },
+  {
+    "question": "What is the prerequisite for INSC 561?",
+    "answer": "The prerequisite for INSC 561 is CSE 543 or IST 815."
+  },
+  {
+    "question": "What is the objective of INSC 846?",
+    "answer": "The objective of INSC 846 is to provide a foundation in the principles of network and predictive analytics along with hands-on experience with statistical analysis software for studying the interrelatedness of cyber-social and cyber-technical aspects of our society."
+  }
+]

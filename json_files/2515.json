@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted on the website."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare hides email addresses and other sensitive information on a website to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "How can I get my IP address revealed while using Cloudflare?",
+    "answer": "Your IP address is revealed as '8.46.37.141' on the provided context."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's website protection feature?",
+    "answer": "Cloudflare's website protection feature improves both performance and security for websites that use its services."
+  }
+]

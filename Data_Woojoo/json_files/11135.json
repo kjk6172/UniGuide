@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is University Health Services Lab?",
+    "answer": "University Health Services Lab is an onsite medical laboratory available to all registered students and spouses of students enrolled in the Student Health Insurance Plan (SHIP) for Penn State. It is accredited by the Commission on Laboratory Accreditation (COLA) and approved by the Clinical Laboratory Improvement Amendment (CLIA)."
+  },
+  {
+    "question": "What tests are commonly ordered within the lab?",
+    "answer": "Commonly ordered tests performed within the lab include complete blood count and urinalysis."
+  },
+  {
+    "question": "Who staffs the medical laboratory?",
+    "answer": "The lab is staffed by medical technologists certified by the American Society of Clinical Pathologists (ASCP) and overseen by a board-certified pathologist."
+  },
+  {
+    "question": "How can I request lab work at University Health Services?",
+    "answer": "To request lab work, schedule an appointment by calling UHS or online at myUHS. Please bring a lab order from your clinician to the lab reception desk."
+  },
+  {
+    "question": "What is ID-Now and Xpert Xpress SARS-CoV-2/Flu/RSV?",
+    "answer": "ID-Now and Xpert Xpress SARS-CoV-2/Flu/RSV are tests used for COVID-19 diagnosis."
+  },
+  {
+    "question": "What is STI self-testing at University Health Services?",
+    "answer": "University Health Services offers STI self-testing to detect gonorrhea and chlamydia. Students can pay at the time of service or have charges billed to their student account."
+  },
+  {
+    "question": "What are the fees for laboratory services at University Health Services?",
+    "answer": "Laboratory services are subject to separate charges for each service performed. The fee depends upon the lab study ordered by your clinician. University Health Services accepts insurance for laboratory services."
+  },
+  {
+    "question": "Who processes lab tests not completed at the Student Health Center?",
+    "answer": "University Health Services uses Quest Diagnostics for lab tests not completed at the Student Health Center."
+  },
+  {
+    "question": "What should I do if I have concerns about my private insurance company being notified of STI test results?",
+    "answer": "If you are concerned, it is a good idea to contact your insurance company before you get tested and inquire about their billing policies. Paying at the time of service avoids using your private insurance altogether."
+  },
+  {
+    "question": "What anatomical sites does University Health Services offer self-collection tests for?",
+    "answer": "Currently, University Health Services offers only vaginal and urine gonorrhea and chlamydia self-collection tests due to lab equipment certification."
+  }
+]

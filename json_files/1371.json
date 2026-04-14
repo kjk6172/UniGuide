@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the grading system for undergraduate and graduate students?",
+    "answer": "Grades for undergraduate and graduate students shall be reported by the following letters: A, A-, B+, B, B-, C+, C, D, or F. In addition, the symbols of SA (Satisfactory) and UN (Unsatisfactory) may be recorded on the student's transcript in accordance with Section 49-60."
+  },
+  {
+    "question": "What are the grade-point equivalents for the grades A, A-, B+, B, B-, C+, C, D, and F?",
+    "answer": "Grade Grade-Point Equivalent A 4 A- 3.67 B+ 3.33 B 3 B- 2.67 C+ 2.33 C 2 D 1 F 0"
+  },
+  {
+    "question": "What is the grading system for M.D. candidates?",
+    "answer": "For candidates enrolled in M.D. programs, grading is Pass or Fail in Phase I (pre-clinical), and Honors, High Pass, Pass, or Fail in Phase II and III (clinical)."
+  },
+  {
+    "question": "What does a Pass grade indicate for M.D. candidates?",
+    "answer": "A Pass (P) grade indicates successful completion of all course requirements with a Grade-point equivalent = 4.00."
+  },
+  {
+    "question": "What is the maximum number of times a student can repeat a course?",
+    "answer": "A student is limited to repeat a course only when a grade of less than C was obtained, for a maximum of two (2) attempts."
+  },
+  {
+    "question": "What happens if a student withdraws from the University?",
+    "answer": "When a student withdraws from the University, the symbol W shall be reported for each course, unless an accusation of academic dishonesty has been made against the withdrawing student."
+  },
+  {
+    "question": "What is a deferred grade and how long does a student have to complete outstanding course requirements?",
+    "answer": "A deferred grade (DF) is assigned by an instructor in place of a course grade until outstanding work is completed. Students have up to ten weeks from the final grade reporting deadline to complete work."
+  },
+  {
+    "question": "What should students do if they suspect an error has been made in grading?",
+    "answer": "Each student is responsible for checking the semester grade report for accuracy immediately upon receipt and for informing the instructor of any course in which the student suspects an error has been made in grading."
+  },
+  {
+    "question": "What happens if a deferred grade is not changed to a quality grade by the instructor after ten weeks?",
+    "answer": "A deferred grade that is not changed to a quality grade by the instructor is automatically changed to an F by the Registrar's Office and is factored into the semester and cumulative GPA."
+  }
+]

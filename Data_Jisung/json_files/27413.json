@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the organization whose history, organization, governance, news, and research are detailed on the provided website?",
+    "answer": "NSF MRSEC .org"
+  },
+  {
+    "question": "Who provides support for the Center for Nanoscale Science mentioned on the website?",
+    "answer": "The NSF Grant DMR-2011839, part of the NSF MRSEC Program, Penn State University, Materials Research Institute, and Pennsylvania Ben Franklin Technology Development Fund."
+  },
+  {
+    "question": "What is the email address for Lauren Duenas, a Graduate Research Assistant in the Zarzar Group?",
+    "answer": "lmd6063@psu.edu"
+  },
+  {
+    "question": "Which IRG (Interdisciplinary Research Group) does Lauren Duenas belong to?",
+    "answer": "IRG 2"
+  },
+  {
+    "question": "What department is Lauren Duenas affiliated with?",
+    "answer": "Department of Chemistry"
+  },
+  {
+    "question": "Which center does the Department of Chemistry belong to, as mentioned on the website?",
+    "answer": "The Center for Nanoscale Science"
+  },
+  {
+    "question": "What is one of the featured publications on the website about?",
+    "answer": "High-entropy engineering of the crystal and electronic structures in a Dirac material"
+  },
+  {
+    "question": "What kind of events & seminars are available for industry on the website?",
+    "answer": "Not specified, but it is mentioned that there are events & seminars for industry."
+  },
+  {
+    "question": "What is the contact email address for general inquiries about the website?",
+    "answer": "mri-info@psu.edu"
+  },
+  {
+    "question": "What is the contact email address for website inquiries?",
+    "answer": "mri-web@psu.edu"
+  }
+]

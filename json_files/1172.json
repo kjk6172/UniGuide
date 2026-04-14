@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where can you find the required materials for your courses?",
+    "answer": "You can find the required materials by viewing the course details in LionPATH or using the public class search."
+  },
+  {
+    "question": "When do materials become available through Barnes and Noble College (BNC)?",
+    "answer": "Materials become available four weeks before the start of the semester through BNC."
+  },
+  {
+    "question": "How can you find course materials using LionPATH Class Schedule?",
+    "answer": "Click on your course from the Class Schedule in LionPATH, scroll up to the top of the Class Details page and find a link that reads, 'View the course materials, requirements, and a sample syllabus.' Click this link."
+  },
+  {
+    "question": "What information about your course materials will include?",
+    "answer": "Information about your course materials will include the title, edition, author, ISBN, and sources."
+  },
+  {
+    "question": "How can you order your books and materials through BNC?",
+    "answer": "Shop on the Penn State World Campus section of the virtual bookstore or call 800-325-3252; identify yourself as a Penn State World Campus student and provide your course number(s)."
+  },
+  {
+    "question": "What payment methods are accepted when ordering from BNC?",
+    "answer": "Pay using VISA, MasterCard, Discover, or American Express."
+  },
+  {
+    "question": "When will your order be shipped by BNC?",
+    "answer": "Your order will be shipped within 24 hours."
+  },
+  {
+    "question": "What is the return policy for rented books at BNC?",
+    "answer": "If you're renting books, you must return them at the end of your courses. If they are not postmarked for return within 15 days after the end of your course, you'll be charged a pro-rated rental amount."
+  },
+  {
+    "question": "What is the refund policy for materials returned to BNC?",
+    "answer": "BNC allows books/materials (new or used) to be returned within 14 days of a course's start date or the date received (whichever is later) for a full refund."
+  },
+  {
+    "question": "Where can you find information about JourneyEd, WebApps, and other available tools?",
+    "answer": "Visit the Technology and Software page to learn more about JourneyEd, WebApps, and other available tools."
+  }
+]

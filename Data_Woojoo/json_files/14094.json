@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can one report a problem with the Behrend website?",
+    "answer": "One can report a problem with the Behrend website by filling out a form that requires contact information, problem type, content (if applicable), device and browser details, page containing the problem, problem type, and additional details. A screenshot can also be uploaded."
+  },
+  {
+    "question": "Who should faculty/staff at Behrend contact for assistance with their website?",
+    "answer": "Faculty/staff at Behrend should contact the content creator in their unit before submitting an issue with pages in their website section."
+  },
+  {
+    "question": "What is the email address to contact for assistance with editing a web page at Behrend?",
+    "answer": "[email protected]"
+  },
+  {
+    "question": "What information is required when reporting a problem with the Behrend website?",
+    "answer": "The required information includes contact details, problem type, content (if applicable), device and browser details, page containing the problem, problem type, and additional details. A screenshot can also be uploaded."
+  },
+  {
+    "question": "What are the options for problem type when reporting an issue with the Behrend website?",
+    "answer": "The options for problem type include broken link, broken image, page or file not found, web site is down, web site is slow, and other."
+  },
+  {
+    "question": "What are the options for device when reporting a problem with the Behrend website?",
+    "answer": "The options for device include Desktop or Laptop, Tablet, Mobile Phone, and Other..."
+  },
+  {
+    "question": "What are the options for browser when reporting a problem with the Behrend website?",
+    "answer": "The options for browser include Chrome, Edge, Firefox, Safari, and Other..."
+  },
+  {
+    "question": "Is there a limit to the size of the screenshot that can be uploaded when reporting a problem with the Behrend website?",
+    "answer": "Yes, the upload requirement for a screenshot is one file only with a 5 MB limit."
+  },
+  {
+    "question": "Is there a CAPTCHA when submitting a form to report a problem with the Behrend website?",
+    "answer": "Yes, there is a CAPTCHA when submitting a form to report a problem with the Behrend website."
+  },
+  {
+    "question": "What should content creators at Behrend do if they need assistance with the website?",
+    "answer": "Content creators at Behrend should email [email protected] instead of using the form to report a problem."
+  }
+]

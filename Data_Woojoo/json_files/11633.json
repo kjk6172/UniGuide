@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What information is needed for logging in to the LISTSERV web interface?",
+    "answer": "For logging in to the LISTSERV web interface, you need an email address and password."
+  },
+  {
+    "question": "Where can I find the L-MOVINON home page?",
+    "answer": "The L-MOVINON home page is accessible from the LISTSERV web interface."
+  },
+  {
+    "question": "Is it possible to subscribe or unsubscribe through the LISTSERV web interface?",
+    "answer": "Yes, you can subscribe or unsubscribe through the LISTSERV web interface."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV web interface?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option available on the login page."
+  },
+  {
+    "question": "Who maintains and tests the systems of the LISTSERV service?",
+    "answer": "The systems of the LISTSERV service are maintained by Information Technology at Penn State, and they test systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What should I do if I have comments or questions about the LISTSERV service?",
+    "answer": "You can direct your comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Where can I find the privacy and legal statements for the LISTSERV service?",
+    "answer": "The privacy and legal statements for the LISTSERV service are available on the website."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  }
+]

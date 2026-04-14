@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted on the website."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare hides email addresses and other sensitive information on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "How can I get my IP address revealed while using Cloudflare?",
+    "answer": "Your IP address is revealed as '8.46.37.141' on the provided context."
+  },
+  {
+    "question": "What service provides performance and security for websites?",
+    "answer": "Cloudflare provides performance and security for websites."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (983a1c729c7c8bda) is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does the 'Click to reveal' button show in the provided context?",
+    "answer": "The 'Click to reveal' button shows your IP address, which is '8.46.37.141' in this case."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's 'Click to reveal' feature?",
+    "answer": "Cloudflare's 'Click to reveal' feature allows users to see their IP address, which can be useful for troubleshooting or security purposes."
+  }
+]

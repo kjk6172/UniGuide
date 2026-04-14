@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What do the coefficient of determination R^2 and correlation coefficient r quantify?",
+    "answer": "The coefficient of determination R^2 and the correlation coefficient r quantify the strength of a linear relationship."
+  },
+  {
+    "question": "Can R^2 = 0% and r = 0 suggest that there is no relationship between x and y when the relationship is curvilinear?",
+    "answer": "Yes, it can. Even though there might be a perfect curved relationship between x and y, if R^2 = 0% and r = 0, it suggests that there is no linear relation."
+  },
+  {
+    "question": "What does the multiple coefficients of determination R^2 tell us when the simple linear regression model for one predictor extends to a multiple linear regression model with more than one predictor?",
+    "answer": "The interpretation of R^2 is similar to that of r^2, namely 'R^2 \times 100%' of the variation in the response is explained by the predictors in the regression model (which may be curvilinear)."
+  },
+  {
+    "question": "Should a large R^2 value be interpreted as meaning that the estimated regression line fits the data well?",
+    "answer": "No, a large R^2 value should not be interpreted as meaning that the estimated regression line fits the data well. Another function might better describe the trend in the data."
+  },
+  {
+    "question": "Can the coefficient of determination R^2 and correlation coefficient r be greatly affected by just one data point?",
+    "answer": "Yes, they can. The values of both measures can change significantly when an unusual data point is removed or added."
+  },
+  {
+    "question": "Does correlation imply causation?",
+    "answer": "No, correlation does not imply causation. Other factors may be responsible for the observed relationship between variables."
+  },
+  {
+    "question": "Do ecological correlations tend to overstate the strength of an association?",
+    "answer": "Yes, ecological correlations, which are based on rates or averages, tend to overstate the strength of an association."
+  },
+  {
+    "question": "Does a 'statistically significant' R^2 value imply that the slope β1 is meaningfully different from 0?",
+    "answer": "No, a 'statistically significant' R^2 value does not necessarily mean that the slope β1 is meaningfully different from 0."
+  },
+  {
+    "question": "Does a large R^2 value necessarily mean that a useful prediction of the response ynew or estimation of the mean response μY can be made?",
+    "answer": "No, a large R^2 value does not guarantee a useful prediction or estimation. It is still possible to get prediction intervals or confidence intervals that are too wide to be useful."
+  }
+]

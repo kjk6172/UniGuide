@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done through a process that encodes the email addresses, making it difficult for spammers to access and scrape them."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (Request ID) is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the performance and security of the website."
+  },
+  {
+    "question": "What IP address was used to access the protected email address?",
+    "answer": "The IP address used to access the protected email address was 8.46.37.141."
+  },
+  {
+    "question": "Why is JavaScript required to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it enables the browser to execute the necessary code that decodes and displays the hidden email address."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is benefiting from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What service does Cloudflare offer to protect websites?",
+    "answer": "Cloudflare offers a service that protects websites by filtering malicious traffic, optimizing website performance, and providing various security features such as DDoS protection, SSL encryption, and email address obfuscation."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email address obfuscation feature?",
+    "answer": "Cloudflare's email address obfuscation feature aims to prevent spammers from accessing and scraping email addresses on a website, thereby reducing the amount of unwanted emails received by the website owner."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to protect them from being accessed by malicious bots and spammers, thus reducing the amount of unwanted emails received by the website owner."
+  }
+]

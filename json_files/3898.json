@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research article?",
+    "answer": "Localization of spinal dural arteriovenous fistulas from the spatial relationships of perimedullary vessels on standard MRI"
+  },
+  {
+    "question": "Who are the authors of the research article?",
+    "answer": "Moosavi, Kalapos, Church, Cockroft, and Thamburaj"
+  },
+  {
+    "question": "In which journal was the research article published?",
+    "answer": "Journal of Neurosurgery: Spine"
+  },
+  {
+    "question": "What is the volume number of the journal in which the article was published?",
+    "answer": "40"
+  },
+  {
+    "question": "What is the issue number of the journal in which the article was published?",
+    "answer": "3"
+  },
+  {
+    "question": "On what date was the research article published?",
+    "answer": "March 2024"
+  },
+  {
+    "question": "What is the main goal of the research article?",
+    "answer": "To explore the spatial relationship of perimedullary vessels visualized on MRI to localize the side and the site of spinal dural arteriovenous fistula (SDAVF)"
+  },
+  {
+    "question": "What technique served as the gold standard for identifying the presence and location of SDAVF?",
+    "answer": "Spinal digital subtraction angiography"
+  },
+  {
+    "question": "What was the interrater agreement for the diagnosis of SDAVF with perimedullary vessels on T2-weighted MRI?",
+    "answer": "0.77"
+  },
+  {
+    "question": "What is the sensitivity and accuracy of flow voids on T2-weighted MRI to identify the presence of SDAVF?",
+    "answer": "Sensitivity: 1.0, Accuracy: 0.87"
+  }
+]

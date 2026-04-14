@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the web interface for LISTSERV?",
+    "answer": "The web interface for LISTSERV can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How do I log in to the LISTSERV web interface?",
+    "answer": "To log in, you need to enter your email address and password on the login page of LISTS.PSU.EDU."
+  },
+  {
+    "question": "What happens if I forget my password for LISTSERV?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option available on the login page."
+  },
+  {
+    "question": "Where can I find the archives of LISTSERV messages?",
+    "answer": "The archives for LISTSERV messages can be found on the LISTSERV Archives section of LISTS.PSU.EDU."
+  },
+  {
+    "question": "How do I register for LISTSERV services?",
+    "answer": "Registration can be done by visiting the Register page on LISTS.PSU.EDU and providing your email address, password, and other required details."
+  },
+  {
+    "question": "What is the purpose of the 'Subscribe or Unsubscribe' option in LISTSERV?",
+    "answer": "The 'Subscribe or Unsubscribe' option allows users to manage their subscription status for various LISTSERV lists."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV system?",
+    "answer": "The LISTSERV system is maintained by Information Technology at Penn State, and they test systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What should I do if I encounter any issues or have questions about LISTSERV?",
+    "answer": "For comments, questions, or issues related to LISTSERV, you can contact lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements for LISTSERV?",
+    "answer": "The privacy and legal statements for LISTSERV can be found on the Privacy and Legal Statements section of LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who owns the copyright for LISTSERV?",
+    "answer": "The copyright for LISTSERV is owned by The Pennsylvania State University, as indicated by the 'Copyright' section on LISTS.PSU.EDU."
+  }
+]

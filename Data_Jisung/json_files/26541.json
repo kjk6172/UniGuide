@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are some researchers at Penn State making pioneering developments in Functional Data Analysis?",
+    "answer": "Drs. Francesca Chiaromonte, Bing Li, and Matthew Reimherr."
+  },
+  {
+    "question": "What areas of Functional Data have the contributions of these researchers covered?",
+    "answer": "Predictive modelling, dimension reduction, data privacy, alignment, clustering, motif discovery, independent component analysis, and statistical graphical modelling."
+  },
+  {
+    "question": "What are some biomedical applications utilizing functional data analysis techniques that these researchers have been involved in?",
+    "answer": "Young children's oral bacteria may predict obesity, unusual DNA folding increases the rates mutations, and Staying home, primary care, and limiting contagion hubs may curb COVID-19 deaths."
+  },
+  {
+    "question": "What book on Sufficient Dimension Reduction has Dr. Li authored?",
+    "answer": "Dr. Li has authored a book on Sufficient Dimension Reduction, which includes sections on functional data."
+  },
+  {
+    "question": "Who co-authored an introductory book on Functional Data with Dr. Reimherr?",
+    "answer": "The introductory book on Functional Data was co-authored by Dr. Reimherr."
+  },
+  {
+    "question": "What is the email address of Professor Francesca Chiaromonte at Penn State?",
+    "answer": "fxc11@psu.edu"
+  },
+  {
+    "question": "What are some interests of Professor Yanyuan Ma at Penn State?",
+    "answer": "Semiparametrics, Dimension Reduction, Measurement Error Models, Latent and Missing Variables, Survival Analysis."
+  },
+  {
+    "question": "What is the phone number of Affiliate Professor Matthew Reimherr at Penn State?",
+    "answer": "(814) 865-2544"
+  },
+  {
+    "question": "What are some interests of Matthew Reimherr in the field of statistics?",
+    "answer": "Functional Data Analysis, Longitudinal Data Analysis, Statistical Genetics."
+  },
+  {
+    "question": "Which chair position does Professor Francesca Chiaromonte hold at Penn State?",
+    "answer": "Professor of Statistics, Dorothy Foehr Huck and J. Lloyd Huck Chair in Statistics for the Life Sciences"
+  }
+]

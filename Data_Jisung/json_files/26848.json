@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 2"
+  },
+  {
+    "question": "What is the name of the zip file containing all data sets used in this lesson?",
+    "answer": "STAT501_Lesson02.zip"
+  },
+  {
+    "question": "Which text files are included in the STAT501_Lesson02.zip?",
+    "answer": "couplesheight.txt, handheight.txt, heightgpa.txt, husbandwife.txt, leadcord.txt, mens200m.txt, newaccounts.txt, signdist.txt, skincancer.txt, solutions_conc.txt, whitespruce.txt"
+  },
+  {
+    "question": "What is the purpose of the pages following this one?",
+    "answer": "They cover Minitab and R commands for the procedures in this lesson."
+  },
+  {
+    "question": "Is there a link to the next page about Minitab Help 2: SLR Model Evaluation?",
+    "answer": "Yes, it is located on the same page."
+  },
+  {
+    "question": "What is the title of the previous page?",
+    "answer": "Home"
+  },
+  {
+    "question": "Is there a link to the previous page?",
+    "answer": "Yes, it is located on the breadcrumb."
+  },
+  {
+    "question": "What is the title of the lesson these data sets are used in?",
+    "answer": "STAT501 Lesson 02"
+  },
+  {
+    "question": "What kind of files are contained in the zip file?",
+    "answer": "Text files"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a minor in the context of academic studies?",
+    "answer": "A minor is an academic program that supplements your baccalaureate study, typically requiring six or seven courses (18 - 21 credits) to complete."
+  },
+  {
+    "question": "What are some examples of minors offered at this institution?",
+    "answer": "Examples of minors offered include Accounting (ACNTG), African American Studies (AFAMR), American Studies (AMSTD), Applied Economics (APECN), Anthropology (ANTH), Art (ART_UMNR), Art History (ART H), Asian Studies (ASIA), Biology (BIOL), Bioethics and Medical Humanities (BMH), Business Administration (BADMN), Business (BSBCC), Civic and Community Engagement (CIVCM), Communication Arts and Sciences (CAS), Corporate Communication (CC_UMNR), Criminal Justice (CJ), English (ENGL), Entrepreneurship and Innovation (ENTI), Finance (FNC), Global and International Studies (INSTD), History (HIST), Human Development and Family Studies (HDFS), Human Resource Management (HRMGT_UMNR), Information Sciences and Technology (IST), Latina and Latino Studies (LTNST_UMNR), Management (MGMT_UMNR), Management Information Systems (MISBC_UMNR), Marketing (MRKTG_UMNR), Mathematics Applications (MAPAL), Project and Supply Chain Management (PSCM), Psychology (PSY), Public History (PH), Recreation, Park, and Tourism Management (RPTM), Rehabilitation and Human Services (RHS_UMRN) (with substitutions RHS 401, RHS 402, and RHS 400W for RHS 410), Religious Studies (RLST), Security and Risk Analysis (SRA), Sociology (SOC), Special Education (SPLED), Teaching English to Speakers of Other Languages (TESOL), Women's Studies (WMNST), Writing (WRTNG)."
+  },
+  {
+    "question": "How many courses are typically required to complete a minor?",
+    "answer": "Typically, six or seven courses (18 - 21 credits) are required to complete a minor."
+  },
+  {
+    "question": "What benefits can be gained from earning a minor?",
+    "answer": "Earning a minor enables you to pursue a personal interest, gain specialized knowledge that complements your major, or counterbalance your major with a completely different field of study."
+  },
+  {
+    "question": "Which minor allows students to explore the study of Asian cultures and societies?",
+    "answer": "Asian Studies (ASIA) is a minor that allows students to explore the study of Asian cultures and societies."
+  },
+  {
+    "question": "What minor focuses on the application of mathematics in real-world situations?",
+    "answer": "Mathematics Applications (MAPAL) is a minor that focuses on the application of mathematics in real-world situations."
+  },
+  {
+    "question": "Which minor provides students with knowledge about the history and culture of African Americans?",
+    "answer": "African American Studies (AFAMR) is a minor that provides students with knowledge about the history and culture of African Americans."
+  },
+  {
+    "question": "What minor offers courses in the field of business administration?",
+    "answer": "Business Administration (BADMN) is a minor that offers courses in the field of business administration."
+  },
+  {
+    "question": "Which minor focuses on the study of human development and family studies?",
+    "answer": "Human Development and Family Studies (HDFS) is a minor that focuses on the study of human development and family studies."
+  },
+  {
+    "question": "What minor provides students with knowledge about the principles of marketing?",
+    "answer": "Marketing (MRKTG_UMNR) is a minor that provides students with knowledge about the principles of marketing."
+  }
+]

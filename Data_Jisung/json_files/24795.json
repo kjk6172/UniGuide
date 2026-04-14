@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spamming."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spamming and enhancing security."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript must be enabled in your browser to decode the hidden email addresses on Cloudflare-protected websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites protected by Cloudflare to prevent them from being accessed by malicious bots and potential spammers."
+  },
+  {
+    "question": "What does the 'Ray ID' in the website footer represent?",
+    "answer": "The 'Ray ID' is a unique identifier assigned to each request that passes through Cloudflare's network, helping with troubleshooting and performance analysis."
+  },
+  {
+    "question": "What does Cloudflare offer in terms of website protection?",
+    "answer": "Cloudflare offers both performance and security enhancements for websites, including protecting email addresses from spammers."
+  },
+  {
+    "question": "How can I reveal my IP address on the given website?",
+    "answer": "On the given website, your IP address is automatically displayed when you click to reveal it."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean in the website footer?",
+    "answer": "This phrase indicates that the website is protected and optimized for performance by Cloudflare."
+  }
+]

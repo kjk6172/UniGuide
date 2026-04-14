@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is GitHub?",
+    "answer": "GitHub is a web-based version-control system that facilitates the storage and management of code."
+  },
+  {
+    "question": "Who primarily uses GitHub?",
+    "answer": "GitHub is most commonly used by software developers, but it also offers benefits for those performing academic research."
+  },
+  {
+    "question": "What are some benefits of using GitHub for academic research?",
+    "answer": "Benefits include promoting research transparency, collaboration, and organization."
+  },
+  {
+    "question": "What will attendees learn in the GitHub workshop for academic research?",
+    "answer": "Attendees will learn about the purpose of GitHub, setting up a GitHub repository, integrating GitHub with RStudio, authoring code collaboratively, committing changes through RStudio, handling branches & pull requests."
+  },
+  {
+    "question": "What coding language is the workshop focused on?",
+    "answer": "The workshop is focused on R, but the content covered is transferrable to Python and other coding languages."
+  },
+  {
+    "question": "Who can attend the GitHub workshop for academic research?",
+    "answer": "Anyone familiar with R can attend. No prior-knowledge of Git or GitHub is required."
+  },
+  {
+    "question": "What is APCI in the context of software packages?",
+    "answer": "APCI is a new Age-Period-Cohort Model for describing and investigating inter-cohort differences and life course dynamics."
+  },
+  {
+    "question": "Where can one find more information about APCI?",
+    "answer": "More information about APCI can be found on the R Project website: cran.r-project.org/web/packages/APCI/index.html"
+  },
+  {
+    "question": "What is the purpose of the Age-Period-Cohort Model (APCI)?",
+    "answer": "The Age-Period-Cohort Model (APCI) is used for describing and investigating inter-cohort differences and life course dynamics."
+  },
+  {
+    "question": "What are some potential applications of the Age-Period-Cohort Model (APCI)?",
+    "answer": "Potential applications include studying demographic changes, health outcomes, and social behavior over time."
+  }
+]

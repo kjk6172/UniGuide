@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can students at Penn State access Adobe Creative Cloud software?",
+    "answer": "Students need to request access by going to <https://softwarerequest.psu.edu/Home/Index, using their Penn State credentials if prompted to login, clicking ‘Order' for the Adobe Creative Cloud, agreeing to the 'Conduct Statement' at the bottom of the page and clicking 'Order.' An email confirming access will be sent within a few minutes."
+  },
+  {
+    "question": "Where do students go to order Adobe Creative Cloud software at Penn State?",
+    "answer": "Students should go to <https://softwarerequest.psu.edu/Home/Index to order Adobe Creative Cloud software."
+  },
+  {
+    "question": "What is required to agree to the Conduct Statement when ordering Adobe Creative Cloud at Penn State?",
+    "answer": "Students must click 'Order' at the bottom of the page to agree to the 'Conduct Statement' when ordering Adobe Creative Cloud software at Penn State."
+  },
+  {
+    "question": "What happens after students order Adobe Creative Cloud software at Penn State?",
+    "answer": "Students will receive an email confirming access within a few minutes after ordering Adobe Creative Cloud software at Penn State."
+  },
+  {
+    "question": "Do students need to reinstall any software they already have installed when accessing Adobe Creative Cloud at Penn State?",
+    "answer": "No, students will not need to reinstall any software they already have installed when accessing Adobe Creative Cloud at Penn State."
+  },
+  {
+    "question": "Where can students go for support regarding Adobe Creative Cloud at Penn State?",
+    "answer": "Students can contact the IT Service Desk for support at <https://pennstate.service-now.com/sp?id=get_it_help>"
+  },
+  {
+    "question": "How can students install Adobe Creative Cloud applications on personal devices?",
+    "answer": "Students should go to <www.adobe.com, sign in with their Penn State email address, click the Adobe app launcher icon in the upper right, then click Creative Cloud, under 'Resources' on the right-hand side, click 'Install Creative Cloud app,' and follow the prompts to complete the installation."
+  },
+  {
+    "question": "What is the URL for the Adobe Creative Cloud sign-in page?",
+    "answer": "<www.adobe.com"
+  },
+  {
+    "question": "Where can students find the Adobe app launcher icon to install Creative Cloud applications on personal devices?",
+    "answer": "Students should click the Adobe app launcher icon in the upper right after signing in to <www.adobe.com."
+  },
+  {
+    "question": "Where can students find the 'Install Creative Cloud app' option to install applications on personal devices?",
+    "answer": "Under 'Resources' on the right-hand side, students should click 'Install Creative Cloud app' to install applications on personal devices."
+  }
+]

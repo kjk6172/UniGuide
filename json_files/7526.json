@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where was the study on emerging contaminants conducted?",
+    "answer": "The study was conducted at the Penn State Wastewater Treatment plant and the University's Living Filter."
+  },
+  {
+    "question": "What were the seven emerging contaminants analyzed in the study?",
+    "answer": "The seven emerging contaminants analyzed were acetaminophen, ampicillin, caffeine, naproxen, ofloxacin, sulfamethoxazole, and trimethoprim."
+  },
+  {
+    "question": "What was the goal of the study?",
+    "answer": "The study's goal was to track these compounds through the wastewater treatment plant and ultimately to the wells at the Living Filter to assess the removal efficiency of the plant and the ability of the Living Filter's soil profile to provide further treatment of the compounds that persisted in the effluent."
+  },
+  {
+    "question": "What did the study reveal about the wastewater treatment plant's effectiveness?",
+    "answer": "The study revealed that the wastewater treatment plant effectively removed acetaminophen and caffeine and exhibited seasonal variability in the removal efficiency of the other compounds. The activated sludge component of the plant was the most effective step for reducing contaminant concentrations."
+  },
+  {
+    "question": "What did the study reveal about the soil's ability to filter out contaminants?",
+    "answer": "Concentrations in the groundwater were typically at least one order of magnitude lower than the concentrations in the treatment plant effluent, suggesting that the soil generally acted as an effective biogeochemical filter, except during snowmelt events."
+  },
+  {
+    "question": "Who was the lead researcher for the study?",
+    "answer": "The lead researcher for the study was Brittany Ayers."
+  },
+  {
+    "question": "Where did the funding for the research come from?",
+    "answer": "The research was funded by the Penn State Office of Physical Plant."
+  },
+  {
+    "question": "Who presented the findings of the study at the annual meeting of the American Society of Agricultural and Biological Engineers?",
+    "answer": "Heather Gall, assistant professor of agricultural and biological engineering, presented the findings."
+  },
+  {
+    "question": "What is the Living Filter at Penn State?",
+    "answer": "The Living Filter at Penn State is 600 acres of agricultural and forested land where the University has spray-irrigated all of its treated wastewater since the early 1980s."
+  },
+  {
+    "question": "Why was Penn State an ideal place to look at the movement of pharmaceuticals from wastewater to groundwater?",
+    "answer": "Penn State was an ideal place to look at the movement of pharmaceuticals from wastewater to groundwater because the University has spray-irrigated all of its treated wastewater onto nearly 600 acres of agricultural and forested land known as the Living Filter since the early 1980s, and nearby wells allow researchers to look at concentrations of the chemicals that reached the relatively deep groundwater across the site."
+  }
+]

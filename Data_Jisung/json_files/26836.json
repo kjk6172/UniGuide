@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are we ultimately interested in when conducting simple regression?",
+    "answer": "We are ultimately always interested in drawing conclusions about the population, not the particular sample we observed."
+  },
+  {
+    "question": "What are the two ways of learning about the values of population parameters in simple regression?",
+    "answer": "Confidence intervals and hypothesis tests are two related, but different, ways of learning about the values of population parameters."
+  },
+  {
+    "question": "What is the formula for the confidence interval for \\\\beta_{1}\\",
+    "answer": "The formula for the confidence interval for \\\\beta_{1}\\ in words is: Sample estimate ± (t-multiplier × standard error) and, in notation, is: \\\\(b_1 \\pm t_{(\\alpha/2, n-2)}\\times \\left( \\frac{\\sqrt{MSE}}{\\sqrt{\\sum(x_i-\\bar{x})^2}} \\right)\\)"
+  },
+  {
+    "question": "What does the confidence interval for \\\\beta_{1}\\ give us?",
+    "answer": "The resulting confidence interval not only gives us a range of values that is likely to contain the true unknown value \\\\beta_{1}\\. It also allows us to answer the research question 'is the predictor x linearly related to the response y?' If the confidence interval for \\\\beta_{1}\\ contains 0, then we conclude that there is no evidence of a linear relationship between the predictor x and the response y in the population."
+  },
+  {
+    "question": "What is the null hypothesis for an \\\\alpha-level hypothesis test for the slope parameter \\\\beta_{1}\\?",
+    "answer": "The null hypothesis for an \\\\alpha-level hypothesis test for the slope \\\\beta_{1}\\ is: \\\\(H_{0} \\colon \\beta_{1}= some number \\beta\\)"
+  },
+  {
+    "question": "What is the alternative hypothesis for an \\\\alpha-level hypothesis test for the slope parameter \\\\beta_{1}\\?",
+    "answer": "The alternative hypothesis for an \\\\alpha-level hypothesis test for the slope \\\\beta_{1}\\ is: \\\\(H_{A} \\colon \\beta_{1} ≠ 0\\)"
+  },
+  {
+    "question": "What is the default value of the P-value in Minitab's regression analysis output?",
+    "answer": "The P-value in Minitab's regression analysis output is always calculated assuming the alternative hypothesis is testing the two-tailed \\\\beta_{1}≠ 0\\."
+  },
+  {
+    "question": "What factors affect the width of a confidence interval for \\\\beta_{1}\\?",
+    "answer": "The factors that affect the width of a confidence interval for \\\\beta_{1}\\ are: (1) Confidence level, (2) Mean Square Error (MSE), (3) Spread of predictor x values, and (4) Sample size."
+  },
+  {
+    "question": "What happens to the width of a confidence interval for \\\\beta_{1}\\ as the sample size increases?",
+    "answer": "As the sample size increases, the width of the confidence interval decreases."
+  }
+]

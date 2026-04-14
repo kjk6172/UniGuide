@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named REST 880: Real Estate Development and Analysis."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 2 credits."
+  },
+  {
+    "question": "What does the course cover?",
+    "answer": "The course covers the real estate development process, emphasizing property analysis and deal execution, as well as marketing, management, zoning, and financing. It includes discussions and presentations of various development types including Office, Retail, Hotel, Residential, and Warehouse/industrial."
+  },
+  {
+    "question": "Who will be the speakers in this course?",
+    "answer": "The course lectures will include a variety of speakers that will cover various aspects of the development process."
+  },
+  {
+    "question": "What is the purpose of the semester research project in this course?",
+    "answer": "The purpose of the semester research project is for students to select a site, conduct research, and prepare an appropriate development plan. The project development plan will include a market analysis, project design (including construction costs and preliminary design), and a cash flow pro forma (including financing) to demonstrate the projects feasibility."
+  },
+  {
+    "question": "What is the prerequisite for this course?",
+    "answer": "The prerequisite for this course is REST 560."
+  },
+  {
+    "question": "What kind of projects will students work on in groups during this course?",
+    "answer": "Students will work in groups on a semester project to select a site, conduct research, and prepare an appropriate development plan for various development types including Office, Retail, Hotel, Residential, and Warehouse/industrial."
+  },
+  {
+    "question": "What is the objective of the presentations made by speakers in this course?",
+    "answer": "The material covered in their presentations will be critical to successful completion of the semester research project."
+  },
+  {
+    "question": "What does the cash flow pro forma include in this course's project development plan?",
+    "answer": "The cash flow pro forma includes financing as part of demonstrating the projects feasibility."
+  },
+  {
+    "question": "What is the expected outcome of the semester research project in this course?",
+    "answer": "The expected outcome of the semester research project is a development plan that demonstrates the feasibility of a selected site for various development types including Office, Retail, Hotel, Residential, and Warehouse/industrial."
+  }
+]

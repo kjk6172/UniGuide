@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is DS 120?",
+    "answer": "DS 120 is an introductory course in computer-based scripting languages for use in data analyses."
+  },
+  {
+    "question": "How many credits does DS 120 have?",
+    "answer": "DS 120 has 1 credit."
+  },
+  {
+    "question": "What is the goal of DS 120?",
+    "answer": "The goal of DS 120 is to provide an accessible and brief introduction, preparing students for hands-on data analytics assignments in DS 200."
+  },
+  {
+    "question": "What does DS 120 teach?",
+    "answer": "DS 120 teaches practical skills in data manipulation and preprocessing scripting, including the fundamentals of an interpreted programming language for use in the data sciences."
+  },
+  {
+    "question": "What is expected from students after completing DS 120?",
+    "answer": "It is expected that students gain an overview of the available tools and techniques that allows them to acquire basic proficiency in select techniques in the course of applications in most other courses in Data Sciences."
+  },
+  {
+    "question": "What does DS 120 cover in terms of scripting?",
+    "answer": "DS 120 covers fast manipulation of datasets on the Unix command line, scripting in spreadsheets, and fundamental control structures and data manipulation in a modern interpreted programming language."
+  },
+  {
+    "question": "What is the prerequisite for DS 120?",
+    "answer": "DS 120 has no pre-requisites."
+  },
+  {
+    "question": "Where does DS 120 prepare students for?",
+    "answer": "DS 120 prepares students for hands-on data analytics assignments in DS 200: Introduction to Data Sciences."
+  },
+  {
+    "question": "What is the main focus of DS 120?",
+    "answer": "The main focus of DS 120 is practical skills in data manipulation and preprocessing scripting."
+  },
+  {
+    "question": "What course does DS 120 serve as an introduction to?",
+    "answer": "DS 120 serves as an introduction to DS 200: Introduction to Data Sciences."
+  }
+]

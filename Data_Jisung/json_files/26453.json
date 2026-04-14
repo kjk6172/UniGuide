@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I start recording a meeting on Zoom?",
+    "answer": "Once your meeting has started, click on the 'Record' button in the control bar on the meeting screen."
+  },
+  {
+    "question": "Where is the 'Stop Recording' button located in Zoom?",
+    "answer": "You can find the 'Stop Recording' button at the top of the meeting window or in the control bar."
+  },
+  {
+    "question": "What should I do after stopping my recording on Zoom?",
+    "answer": "First, end the meeting by clicking on the 'Stop Share' button and then select the 'End Meeting For All' option."
+  },
+  {
+    "question": "Where will my recorded Zoom sessions be uploaded?",
+    "answer": "Your recorded Zoom sessions will automatically upload to Kaltura."
+  },
+  {
+    "question": "What is the purpose of the Kaltura - Zoom integration?",
+    "answer": "The Kaltura - Zoom integration allows for automatic uploading of all recorded Zoom sessions to Kaltura."
+  },
+  {
+    "question": "Who has video-creating, editing, and storage capability with Kaltura at Penn State?",
+    "answer": "Both faculty and staff have video-creating, editing, and storage capability with Kaltura at Penn State."
+  },
+  {
+    "question": "How can I use the Kaltura integration in Canvas?",
+    "answer": "You can create videos anywhere you see the Canvas Rich Content Editor by clicking on the Kaltura icon in the editor."
+  },
+  {
+    "question": "Where can I access and start using Kaltura at Penn State?",
+    "answer": "Access the 'Penn State Media Space' to log in and start using Kaltura."
+  },
+  {
+    "question": "Where can I find video tutorials on how to use Kaltura at Penn State?",
+    "answer": "View the 'Penn State Video Tutorials' to learn more about using Kaltura."
+  }
+]

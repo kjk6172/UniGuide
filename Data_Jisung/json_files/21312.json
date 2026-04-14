@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "Department of Geosciences"
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "Under 'About' menu, click on 'Mission and Strategic Plan'"
+  },
+  {
+    "question": "How can I apply for undergraduate programs in Geosciences?",
+    "answer": "Go to 'Undergraduate' > 'Admissions and Aid' > 'How to Apply'"
+  },
+  {
+    "question": "Where can I find a list of the department's faculty members?",
+    "answer": "Under 'Research' > 'Faculty Directory'"
+  },
+  {
+    "question": "What are some research focus areas in the Department of Geosciences?",
+    "answer": "Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, etc. (See 'Research Main Menu' > 'Research Focus Areas')"
+  },
+  {
+    "question": "What is the Africa Array Initiative?",
+    "answer": "It's a research center under the Department of Geosciences (See 'Research Main Menu' > 'Research Centers')"
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions for industry partners?",
+    "answer": "Go to 'Recruiting' > 'News & Events' > 'Upcoming Recruitment Sessions'"
+  },
+  {
+    "question": "How can alumni get involved with the department?",
+    "answer": "Under 'Alumni' > 'Get Involved', options include volunteering, mentoring program, and making a gift"
+  },
+  {
+    "question": "Where can I find information about the department's diversity, equity, inclusion, and belonging initiatives?",
+    "answer": "Under 'About' menu, click on 'Diversity, Equity, Inclusion, and Belonging'"
+  }
+]

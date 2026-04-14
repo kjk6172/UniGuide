@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the website's name?",
+    "answer": "The website's name is LISTSERV, provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I find the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to log in to the LISTSERV web interface?",
+    "answer": "To log in, you need an email address and password."
+  },
+  {
+    "question": "Is there a forgot password option on the website?",
+    "answer": "Yes, there is a 'Forgot Password?' option available."
+  },
+  {
+    "question": "What can I do if one or more services are not available during Penn State IT's system tests?",
+    "answer": "During Penn State IT's system tests between 5:00 a.m. and 7:00 a.m., one or more services may not be available. You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the purpose of the 'Register' option on the website?",
+    "answer": "The 'Register' option allows you to subscribe or unsubscribe from the service."
+  },
+  {
+    "question": "Where can I find archived LISTSERV messages?",
+    "answer": "Archived LISTSERV messages can be found in the 'LISTSERV Archives' section."
+  },
+  {
+    "question": "What is the copyright information for the website?",
+    "answer": "The copyright information for the website is ©Copyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "Is there an accessibility statement for the website?",
+    "answer": "Yes, there is a 'PSU Accessibility' statement available on the website."
+  }
+]

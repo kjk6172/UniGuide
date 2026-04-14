@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the End of Year Review phase in the performance review cycle?",
+    "answer": "The End of Year Review phase is the culmination of the performance review cycle. It follows the Manage Goals phase."
+  },
+  {
+    "question": "What should employees do during their Self-Evaluation?",
+    "answer": "During Self-Evaluation, employees should enter their overall rating, provide a summary of the year's accomplishments, update the goal status, and enter the completion date. They can reference notes from the Manage Goals phase to inform their evaluation statements."
+  },
+  {
+    "question": "Who receives a notification to 'Get Additional Manager Feedback' in Workday?",
+    "answer": "Managers receive a notification to 'Get Additional Manager Feedback' if additional manager feedback is requested."
+  },
+  {
+    "question": "What should managers do during the Manager Evaluation step?",
+    "answer": "During the Manager Evaluation, managers should review the employee self-evaluation and ratings, enter their own comments and ratings, and participate in their unit's performance calibration activity before sharing their ratings with the employee."
+  },
+  {
+    "question": "What is Performance Calibration?",
+    "answer": "Performance Calibration is a process used to gain greater consistency in how performance evaluation ratings are determined across an organization or unit."
+  },
+  {
+    "question": "What should be the focus during the Final Ratings and Acknowledgements step?",
+    "answer": "During the Final Ratings and Acknowledgements, managers should share final ratings and evaluations with the employee, focusing on timely, specific, behaviorally-based, balanced, and actionable feedback."
+  },
+  {
+    "question": "What discussions should happen during the Preparing for Next Cycle step?",
+    "answer": "During the Preparing for Next Cycle, the manager and employee should discuss goals for the next performance year, including current year goals that may carry forward, team priorities, personal development goals, and behaviors or effective knowledge required for the position."
+  },
+  {
+    "question": "What is the End of Year Timeline and Actions Required?",
+    "answer": "The End of Year Timeline includes key actions such as completing Self Evaluation, getting Additional Manager Feedback, completing Manager Evaluation, participating in Calibration conversations, having an End of Year Conversation, entering Manager and Employee Acknowledgements, and preparing for the next cycle."
+  },
+  {
+    "question": "Where can questions related to the end-of-year process be submitted?",
+    "answer": "Questions related to the end-of-year process should be submitted via an inquiry, selecting 'Talent Management/Workplace Learning' as the topic."
+  }
+]

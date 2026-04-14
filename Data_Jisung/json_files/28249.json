@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the research hub at Penn State that focuses on computational and data sciences?",
+    "answer": "Penn State's Computational Research Hub, also known as ICDS (Institute for Computational and Data Sciences)"
+  },
+  {
+    "question": "What is the purpose of ICDS at Penn State?",
+    "answer": "ICDS helps researchers apply big data and big simulation methods across various research landscapes."
+  },
+  {
+    "question": "What services does ICDS offer to its users?",
+    "answer": "Services offered by ICDS include access to the Roar supercomputer, client support helpdesk, research consulting with the RISE team, and more."
+  },
+  {
+    "question": "How can one request an account for using the Roar supercomputer at Penn State?",
+    "answer": "One can request a Roar account by contacting ICDS via email (icds@psu.edu) or phone (814-867-1467)."
+  },
+  {
+    "question": "Where is the ICDS located at Penn State?",
+    "answer": "The location of ICDS at Penn State is 224B Computer Building."
+  },
+  {
+    "question": "What is the purpose of the Roar supercomputer at Penn State's ICDS?",
+    "answer": "The Roar supercomputer provides computational resources for researchers to perform complex simulations and data analysis."
+  },
+  {
+    "question": "How can one get help with using the Roar supercomputer at Penn State?",
+    "answer": "Help with using the Roar supercomputer is available through ICDS's client support helpdesk."
+  },
+  {
+    "question": "What events does ICDS host at Penn State?",
+    "answer": "ICDS hosts events such as Client Support Helpdesk Virtual Office Hours, ICDS Fall Symposium, and more."
+  },
+  {
+    "question": "How can one stay updated on news and announcements from ICDS at Penn State?",
+    "answer": "One can subscribe to ICDS's mailing list to receive updates on news and announcements."
+  },
+  {
+    "question": "What is the purpose of the ICDS RISE team at Penn State?",
+    "answer": "The RISE team at ICDS provides research consulting services to help researchers with their computational needs."
+  }
+]

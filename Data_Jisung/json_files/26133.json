@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the mathematical operation represented by exclamation points?",
+    "answer": "The mathematical operation represented by exclamation points is a factorial, which involves multiplying a given number by all positive whole numbers less than it."
+  },
+  {
+    "question": "How do you calculate 'Four factorial'?",
+    "answer": "'Four factorial' is calculated as 4! = 4 × 3 × 2 × 1 = 24."
+  },
+  {
+    "question": "What is the value of 'Six factorial'?",
+    "answer": "'Six factorial' is calculated as 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720."
+  },
+  {
+    "question": "What is the formula for dividing two factorials?",
+    "answer": "The formula for dividing two factorials is given as \frac{n!}{m!}, where n and m are positive integers. This formula will be useful in discussing probability distributions in STAT 200."
+  },
+  {
+    "question": "What is the result of the expression \frac{3!}{2!}?",
+    "answer": "The result of the expression \frac{3!}{2!} is 3, calculated as (3 × 2 × 1) / (2 × 1) = 3."
+  },
+  {
+    "question": "What is the result of the expression \frac{6!}{2!(6-2)!}?",
+    "answer": "The result of the expression \frac{6!}{2!(6-2)!} is 15, calculated as (6 × 5)/(2) = 30/2 = 15."
+  },
+  {
+    "question": "What is the value of 0!?",
+    "answer": "The value of 0! is 1."
+  },
+  {
+    "question": "How will factorials be applied in STAT 200?",
+    "answer": "Factorials will be applied in STAT 200 when discussing probability distributions. They will be used in formulas that involve dividing factorials."
+  },
+  {
+    "question": "What is the difference between a summation and a factorial?",
+    "answer": "A summation involves adding a series of terms, while a factorial involves multiplying a given number by all positive whole numbers less than it. The website provides information on both summations (A.2) and factorials (A.3)."
+  },
+  {
+    "question": "What is the next topic in the algebra section after factorials?",
+    "answer": "The next topic in the algebra section after factorials is 'Self-Assess' (A.4)."
+  }
+]

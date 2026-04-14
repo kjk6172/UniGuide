@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the exponential form of a probability mass function (p.m.f.)?",
+    "answer": "A p.m.f. can be written in exponential form as: f(x;\theta) = exp[K(x)p(\theta) + S(x) + q(\theta)] with K(x) and S(x) being functions only of x, and p(\theta) and q(\theta) being functions only of the parameter θ. The support being free of the parameter θ."
+  },
+  {
+    "question": "What is the p.m.f. of a Bernoulli random variable in exponential form?",
+    "answer": "The p.m.f. of a Bernoulli random variable can be written in exponential form as: f(x;p) = exp[xln(p) + (1-x)ln(1-p)] with x being the number of successes in n trials, and p being the probability of success."
+  },
+  {
+    "question": "What is the sufficient statistic for the parameter p in a geometric distribution?",
+    "answer": "In a geometric distribution, Y = ∑\\_i=1^n X_i (the sum of the number of trials required to get the first success) is a sufficient statistic for the parameter p."
+  },
+  {
+    "question": "What is the Exponential Criterion in statistics?",
+    "answer": "The Exponential Criterion states that if X1, X2, ..., Xn are a random sample from a distribution with a p.d.f. or p.m.f. of the exponential form, then the statistic: ∑\\_i=1^n K(X_i) is sufficient for θ."
+  },
+  {
+    "question": "What are the conditions for a distribution to have a p.d.f. or p.m.f. that can be written in exponential form?",
+    "answer": "For a distribution to have a p.d.f. or p.m.f. that can be written in exponential form, the support should not depend on the parameter θ and the functions K(x), S(x), p(θ), and q(θ) should satisfy the given conditions."
+  },
+  {
+    "question": "What is the role of the Exponential Criterion in finding sufficient statistics for a parameter?",
+    "answer": "The Exponential Criterion can be used as the first tool to find a sufficient statistic for a parameter, especially when dealing with distributions whose p.d.f. or p.m.f. can be written in exponential form."
+  },
+  {
+    "question": "What is the support of a distribution in statistics?",
+    "answer": "The support of a distribution is the set of all possible values that the random variable can take."
+  },
+  {
+    "question": "What is the difference between a p.d.f. and a p.m.f.?",
+    "answer": "A probability density function (p.d.f.) is used for continuous random variables, while a probability mass function (p.m.f.) is used for discrete random variables."
+  },
+  {
+    "question": "What are the examples of distributions whose p.d.f.'s or p.m.f.'s can be written in exponential form?",
+    "answer": "Examples include Poisson, Normal (N(\\mu, 1)), and Exponential random variables."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is GEOG 361: Cartography--Maps and Map Construction"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the main focus of GEOG 361?",
+    "answer": "The main focus of GEOG 361 is on designing and producing both thematic and reference maps that use symbols and visual hierarchies to make the content readily understood."
+  },
+  {
+    "question": "What are some topics covered in this course?",
+    "answer": "Topics covered in this course include principles of graphic design, map projections, generalization, data classification, and hands-on computer work with geographic information systems (GIS) software."
+  },
+  {
+    "question": "What kind of maps are produced in this course?",
+    "answer": "Maps produced in this course include thematic and reference maps."
+  },
+  {
+    "question": "Why is mapping important in geographic studies?",
+    "answer": "Mapping is crucial to exploring and understanding distributions of geographic phenomena, and it is an important phase of many database-intensive analyses because a map is often the best way to visualize results."
+  },
+  {
+    "question": "What are the objectives of becoming proficient in this course?",
+    "answer": "The objective of becoming proficient in this course is to learn about map projections, generalization, and data classification with the aim of becoming proficient mapmakers."
+  },
+  {
+    "question": "What prerequisites are required for GEOG 361?",
+    "answer": "Prerequisites for GEOG 361 include either GEOG 260 or GEOG 160, and one of several other courses such as GEOG 265, EME 210, GEOSC 210, METEO 273, MATSE 219, FOR 255, CMPSC 101, CMPSC 121, CMPSC 131, IST 140, ERM 300, FORT 260, or WILDL 211."
+  },
+  {
+    "question": "What kind of data sources are used for hands-on computer work in this course?",
+    "answer": "For hands-on computer work in this course, varied digital data sources are used, which may include GIS databases and remotely-sensing imagery."
+  },
+  {
+    "question": "What agencies create the data used for maps in this course?",
+    "answer": "Data used for maps in this course is often created by government mapping agencies."
+  }
+]

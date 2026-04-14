@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Factorization Theorem in statistics?",
+    "answer": "The Factorization Theorem states that if a set of random variables has a joint probability density function (or joint probability mass function) that can be factored into two parts, one depending only on the data through certain functions and the other not depending on any parameters, then those functions are sufficient statistics for the parameters."
+  },
+  {
+    "question": "What is an example of a distribution with two parameters?",
+    "answer": "A normal distribution with mean (\\mu) and variance (\\sigma^2) is an example of a distribution with two parameters."
+  },
+  {
+    "question": "How can we find joint sufficient statistics for the mean and variance of a normal distribution?",
+    "answer": "By applying the Factorization Theorem, we can show that the sufficient statistics for the mean and variance of a normal distribution are Y1 = \\sum\\_i=1^n X_i^2 and Y2 = \\sum\\_i=1^n X_i."
+  },
+  {
+    "question": "What are the one-to-one functions of Y1 and Y2 for a normal distribution?",
+    "answer": "The one-to-one functions of Y1 and Y2 for a normal distribution are \\bar{X} = Y2/n = (1/n) \\sum\\_i=1^n X_i and S_2 = (Y1 - (Y2^2/n))/(n-1) = (1/(n-1)) [\\sum\\_i=1^n X_i^2 - n\\bar{X}^2]."
+  },
+  {
+    "question": "What is the Exponential Criterion in statistics?",
+    "answer": "The Exponential Criterion states that if a set of random variables has a probability density function (or probability mass function) of the exponential form, then the statistics \\sum\\_i=1^n K_1(X_i) and \\sum\\_i=1^n K_2(X_i) are jointly sufficient for the parameters."
+  },
+  {
+    "question": "Can we apply the Exponential Criterion to a normal distribution?",
+    "answer": "Yes, the probability density function of a normal random variable with mean (\\mu) and variance (\\sigma^2) can be written in exponential form, so the Exponential Criterion can be applied to find joint sufficient statistics for \\mu and \\sigma^2."
+  },
+  {
+    "question": "What are the joint sufficient statistics for the mean and variance of a normal distribution using the Exponential Criterion?",
+    "answer": "The Exponential Criterion shows that Y1 = \\sum\\_i=1^n X_i^2 and Y2 = \\sum\\_i=1^n X_i are joint sufficient statistics for the mean and variance of a normal distribution."
+  },
+  {
+    "question": "What is the support of a distribution in statistics?",
+    "answer": "The support of a distribution is the set of all possible values that the random variable can take. It does not depend on the parameters of the distribution."
+  },
+  {
+    "question": "Why do sufficient statistics contain no more information than the original data about the parameters?",
+    "answer": "Sufficient statistics are a minimal sufficient summary of the data, containing all the information necessary to make inferences about the parameters. Any other function of the data that is a function of the sufficient statistics will provide the same information about the parameters."
+  },
+  {
+    "question": "What does it mean for a set of functions to be a minimal sufficient summary of the data?",
+    "answer": "A set of functions is a minimal sufficient summary of the data if any other function of the data that provides the same information about the parameters can be expressed as a function of those statistics."
+  }
+]

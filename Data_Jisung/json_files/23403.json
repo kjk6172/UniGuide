@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on a website protected by Cloudflare?",
+    "answer": "JavaScript must be enabled in your browser to decode the email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "How can I access my hidden email address on a website protected by Cloudflare?",
+    "answer": "You cannot directly access the hidden email addresses on websites protected by Cloudflare due to their protection against malicious bots."
+  },
+  {
+    "question": "What does the Ray ID represent in the context of Cloudflare?",
+    "answer": "The Ray ID is a unique identifier assigned to each request that goes through Cloudflare's network, helping with troubleshooting and debugging."
+  },
+  {
+    "question": "How can I find my IP address as shown on the website protected by Cloudflare?",
+    "answer": "Your IP address is displayed when you click to reveal it on a website protected by Cloudflare. In this example, the IP address is 8.46.37.141."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on benefits from both performance and security enhancements provided by Cloudflare."
+  }
+]

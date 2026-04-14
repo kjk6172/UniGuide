@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID: 9839b46a4ddfe5eb?",
+    "answer": "The Cloudflare Ray ID provides information about the specific Cloudflare data center that handled the request."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "Your IP address, as shown by the website, is 8.46.37.141."
+  },
+  {
+    "question": "How does Cloudflare improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content and optimizing network routing."
+  },
+  {
+    "question": "What is the significance of 'worldcampus.psu.edu' being protected by Cloudflare?",
+    "answer": "Penn State World Campus, represented by 'worldcampus.psu.edu', uses Cloudflare to protect its website from malicious bots and improve its performance."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites?",
+    "answer": "Cloudflare protects websites by hiding email addresses, blocking threats, optimizing performance, and improving security."
+  }
+]

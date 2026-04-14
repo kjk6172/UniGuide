@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the recommended course for the first semester in the Master of Artificial Intelligence program?",
+    "answer": "The recommended courses for the first semester are A-I 801 - Foundations of Artificial Intelligence and either STAT 500 - Applied Statistics or A-I 500 - Quantitative Methods."
+  },
+  {
+    "question": "What is the recommended programming course to be taken early in the Master of Artificial Intelligence program?",
+    "answer": "DAAN 862 - Analytics Programming in Python is recommended to be one of the first courses taken."
+  },
+  {
+    "question": "What is a prerequisite for A-I 570 - Deep Learning in the Master of Artificial Intelligence program?",
+    "answer": "The prerequisite for A-I 570 is STAT 500 / A-I 500."
+  },
+  {
+    "question": "What is a recommended prerequisite for A-I 574 - Natural Language Processing?",
+    "answer": "A recommended prerequisite for A-I 574 is A-I 570."
+  },
+  {
+    "question": "Which course should students complete to graduate from the Master of Artificial Intelligence program at Penn State Great Valley?",
+    "answer": "Students must successfully complete the SARI (Scholarship and Research Integrity) requirement of the Penn State degree in order to graduate."
+  },
+  {
+    "question": "How many elective credits do students need to select in the Master of Artificial Intelligence program?",
+    "answer": "Students must select 9 credits of electives."
+  },
+  {
+    "question": "What are some available elective courses in the Master of Artificial Intelligence program?",
+    "answer": "Some available elective courses include A-I 897 - Special Topics, DAAN 822 - Data Collection and Cleaning, DAAN 871 - Data Visualization, DAAN 881- Data-Driven Decision Making, IE 575 - Foundations of Predictive Analytics, A-I 572 - Reinforcement Learning, and DAAN 545 - Data Mining."
+  },
+  {
+    "question": "What is the prerequisite for INSC 521 - Database Design Concepts in the Master of Artificial Intelligence program?",
+    "answer": "The prerequisite for INSC 521 is STAT 500 / A-I 500."
+  },
+  {
+    "question": "What are the prerequisites for the required capstone course A-I 894 - Research Topic in the Master of Artificial Intelligence program?",
+    "answer": "The prerequisites for A-I 894 are STAT 500 or A-I 500, DAAN 862, A-I 801, A-I 804, A-I 879, A-I 570 and A-I 574."
+  },
+  {
+    "question": "What is the minimum GPA requirement for students throughout the Master of Artificial Intelligence program?",
+    "answer": "Students must maintain a minimum grade point average of 3.0 (B) throughout the program."
+  }
+]

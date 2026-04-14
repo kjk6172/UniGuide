@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the lecture series held in January to March 2025?",
+    "answer": "The 2025 Frontiers of Science lecture series"
+  },
+  {
+    "question": "Who founded the Frontiers of Science lecture series?",
+    "answer": "Abhay Ashtekar, founding director of the Institute for Gravitation and the Cosmos"
+  },
+  {
+    "question": "Who presided over the Frontiers of Science lecture series during its first 25 years?",
+    "answer": "Barbara Kennedy"
+  },
+  {
+    "question": "What is the duration of each lecture in the Frontiers of Science series?",
+    "answer": "From 11:00 a.m. to 12:30 p.m."
+  },
+  {
+    "question": "Where were the lectures held, except for one rescheduled lecture?",
+    "answer": "Either 100 Thomas Building or 001 Chemical and Biomedical Engineering Building"
+  },
+  {
+    "question": "What is the topic of the first lecture in the series?",
+    "answer": "Public interest technologists and the battle for privacy in the quantum age, presented by Sascha Meinrath"
+  },
+  {
+    "question": "What is the topic of the second lecture in the series?",
+    "answer": "How chemistry and physics come together in quantum materials, presented by Xiantao Li"
+  },
+  {
+    "question": "What is the topic of the third lecture in the series?",
+    "answer": "What can quantum computing do for scientific computing?, presented by Abhinav Kandala"
+  },
+  {
+    "question": "What is the topic of the fourth lecture in the series?",
+    "answer": "Accurate quantum computing, presented by Jun Zhu"
+  },
+  {
+    "question": "What is the topic of the fifth lecture in the series?",
+    "answer": "Building a quantum information highway network with topological edge states, presented by Marcos Rigol"
+  }
+]

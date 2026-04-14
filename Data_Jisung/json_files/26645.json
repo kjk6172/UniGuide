@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "STAT 500: Applied Statistics"
+  },
+  {
+    "question": "Who developed the course notes for STAT 500?",
+    "answer": "Penn State's Department of Statistics"
+  },
+  {
+    "question": "What is the license under which these course notes are offered?",
+    "answer": "Creative Commons license CC BY-NC 4.0"
+  },
+  {
+    "question": "Is this course part of a specific program at Penn State's World Campus?",
+    "answer": "Yes, it is part of the Online Master of Applied Statistics program."
+  },
+  {
+    "question": "Who should take this course?",
+    "answer": "Graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "What is the format of this course?",
+    "answer": "This course is cohort-based, which means that there is an established start and end date, and that you will interact with other students throughout the course."
+  },
+  {
+    "question": "What topics are covered in the first lesson of STAT 500?",
+    "answer": "Overview, Minitab"
+  },
+  {
+    "question": "What is the focus of the lessons in weeks 2 and 3 of STAT 500?",
+    "answer": "Collecting and Summarizing Data, Probability"
+  },
+  {
+    "question": "What is the topic of the lesson on July 19th during week 7 of STAT 500?",
+    "answer": "Comparing Two Population Parameters"
+  },
+  {
+    "question": "What is the final lesson in STAT 500 about?",
+    "answer": "Summary and Review"
+  }
+]

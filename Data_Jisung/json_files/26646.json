@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of STAT 100?",
+    "answer": "The purpose of STAT 100 is to help students improve their ability to assess statistical information in both everyday life and other University courses."
+  },
+  {
+    "question": "What should students be able to do after completing Introductory Statistics?",
+    "answer": "Students who successfully complete this course should be able to critically consume statistically-based results reported in popular media, recognize questions for which the investigative process in statistics would be useful, produce and interpret graphical displays and numerical summaries, recognize and explain the central role of variability and randomness in statistics, use statistical models to address a research question, conduct and interpret the results from hypothesis tests and confidence intervals, use StatKey and Minitab Express, appreciate and understand the role of statistics in their own field of study, develop an ability to apply appropriate statistical methods to summarize and analyze data for some routine experimental settings, make sense of data and be able to report the results in appropriate table or statistical terms for inclusion in their thesis or paper, perform appropriate statistical techniques using Minitab and interpret the results/outputs."
+  },
+  {
+    "question": "What is the format of Introductory Statistics?",
+    "answer": "The course has been designed with 11 lessons, including three examinations."
+  },
+  {
+    "question": "What is the role of variability in statistics?",
+    "answer": "Variability plays a central role in statistics as it helps to make generalizations about populations using sample data."
+  },
+  {
+    "question": "What is the role of randomness in designing studies and drawing conclusions?",
+    "answer": "Randomness plays a central role in designing studies and drawing conclusions as it ensures that the results are unbiased and representative of the population."
+  },
+  {
+    "question": "What is the focus of the graduate level course Statistics?",
+    "answer": "The graduate level course provides an introduction to the basic concepts of probability, common distributions, statistical methods, and data analysis."
+  },
+  {
+    "question": "Who are the users of statistics?",
+    "answer": "Users of statistics include researchers, government agencies like the Census Bureau and the Bureau of Labor Statistics, companies like the automakers and drug industry, etc."
+  },
+  {
+    "question": "What is the role of statistics in daily life?",
+    "answer": "Statistics plays a significant role in daily life as it helps to make informed decisions based on data analysis."
+  },
+  {
+    "question": "What is the process of collecting data in Introductory Statistics?",
+    "answer": "The process of collecting data in Introductory Statistics involves analyzing data from a variety of areas and gaining an understanding of the role of statistics in problem-solving."
+  },
+  {
+    "question": "What is the purpose of summarizing data in Introductory Statistics?",
+    "answer": "Summarizing data in Introductory Statistics helps to make sense of the data and prepare it for further analysis."
+  }
+]

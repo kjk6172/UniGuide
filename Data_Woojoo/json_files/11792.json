@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in to the LISTSERV web interface?",
+    "answer": "Logging in to the LISTSERV web interface allows access to various services, such as subscribing or unsubscribing to lists, searching archives, and managing account settings."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How do I register for a new account on LISTSERV?",
+    "answer": "Registration requires an email address and password, which can be provided on the registration page. The email address and password are case-sensitive."
+  },
+  {
+    "question": "What should I do if I forget my password for LISTSERV?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option available on the registration page to help recover it."
+  },
+  {
+    "question": "Is there a specific time when LISTSERV services may not be available?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Who maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "How can I contact LISTSERV for comments or questions?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements related to LISTSERV?",
+    "answer": "The privacy and legal statements for LISTSERV can be found on the LISTSERV home page."
+  },
+  {
+    "question": "Who owns the copyright for LISTSERV?",
+    "answer": "The Pennsylvania State University holds the copyright for LISTSERV."
+  },
+  {
+    "question": "What is PSU Accessibility in relation to LISTSERV?",
+    "answer": "PSU Accessibility refers to accessibility-related information and resources provided by Penn State, which may be applicable to LISTSERV as well."
+  }
+]

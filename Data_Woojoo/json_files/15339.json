@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is DS 200?",
+    "answer": "DS 200 is an introduction to Data Sciences, a discipline focused on harnessing the power of data to advance various scientific fields and improve human lives."
+  },
+  {
+    "question": "How many credits does DS 200 have?",
+    "answer": "DS 200 has 4 credits."
+  },
+  {
+    "question": "What is the main focus of DS 200?",
+    "answer": "The main focus of DS 200 is to introduce students to data sciences, integrating knowledge and skills from computer sciences, statistics, and informatics through scientific methods to extract knowledge, devise predictive models, and communicate insights."
+  },
+  {
+    "question": "What are the elements covered in DS 200?",
+    "answer": "The elements covered in DS 200 include understanding data through exploratory data analysis, statistical inference, building predictive models, and using real-world examples from domains such as life sciences and health sciences."
+  },
+  {
+    "question": "What is the enforced prerequisite for enrolling in DS 200?",
+    "answer": "The enforced prerequisite for enrolling in DS 200 is placement into MATH 21 or higher."
+  },
+  {
+    "question": "Does DS 200 fulfill any GenEd requirements?",
+    "answer": "Yes, DS 200 fulfills the General Education Quantification (GQ) requirement."
+  },
+  {
+    "question": "What are the GenEd learning objectives of DS 200?",
+    "answer": "The GenEd learning objectives of DS 200 include critical and analytical thinking, and key literacies."
+  },
+  {
+    "question": "What teaching methods are used in DS 200?",
+    "answer": "Teaching methods in DS 200 include lectures, hands-on labs, and case studies."
+  },
+  {
+    "question": "In what domains does DS 200 use real-world examples?",
+    "answer": "DS 200 uses real-world examples from domains such as life sciences and health sciences."
+  },
+  {
+    "question": "What skills are students expected to gain from DS 200?",
+    "answer": "Students are expected to gain knowledge and skills in data sciences, including understanding data, statistical inference, building predictive models, and communicating insights."
+  }
+]

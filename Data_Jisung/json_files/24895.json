@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services to websites, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to access an email address hidden behind Cloudflare protection?",
+    "answer": "You must enable JavaScript in your browser to decode the email address hidden behind Cloudflare protection."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does IP stand for in the context of this website?",
+    "answer": "IP stands for Internet Protocol address, which is a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication."
+  },
+  {
+    "question": "Why do I see my IP on this website?",
+    "answer": "Your IP is displayed on this website because it is protected by Cloudflare, and your IP address is used as part of the security measures in place."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is using Cloudflare for both performance optimization and security enhancement."
+  }
+]

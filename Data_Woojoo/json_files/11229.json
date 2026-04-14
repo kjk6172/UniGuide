@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to a website."
+  },
+  {
+    "question": "Why was I unable to access the email address psu.edu?",
+    "answer": "The email address was hidden by Cloudflare to prevent it from being accessed by malicious bots."
+  },
+  {
+    "question": "What should I do to decode the email address on a website protected by Cloudflare?",
+    "answer": "You must enable JavaScript in your browser to decode the email address."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "Cloudflare Ray ID (9837cd477f40424c) is a unique identifier for a specific request that helps with troubleshooting and performance analysis."
+  },
+  {
+    "question": "What can be inferred about the IP address provided?",
+    "answer": "The IP address (2604:fa00:123:82:4d7c:147e:2082:b21e) is an example of an IPv6 address."
+  },
+  {
+    "question": "What does the phrase 'Email Protection' mean in the context provided?",
+    "answer": "In this context, 'Email Protection' refers to the protection of email addresses on a website from being accessed by malicious bots or spammers."
+  },
+  {
+    "question": "Why is JavaScript required for accessing email addresses on websites protected by Cloudflare?",
+    "answer": "JavaScript is required for decoding the hidden email addresses on websites protected by Cloudflare."
+  }
+]

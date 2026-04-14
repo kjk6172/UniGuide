@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of some data mining and statistical learning methods?",
+    "answer": "The focus of some data mining and statistical learning methods is on building models to predict a quantitative or qualitative output based on a collection of inputs."
+  },
+  {
+    "question": "What is the goal of other data mining and statistical learning methods?",
+    "answer": "The goal of other data mining and statistical learning methods is simply to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What does this course aim to do in the field of machine learning?",
+    "answer": "This course aims to take an applied approach to understand the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in the field of machine learning."
+  },
+  {
+    "question": "What computational tools are used for understanding large, complex datasets?",
+    "answer": "Various computational tools are used for understanding large, complex datasets, including those found in data mining and statistical learning methods."
+  },
+  {
+    "question": "Which programming language is often used in this course for modeling?",
+    "answer": "R is the programming language often used in this course for modeling."
+  },
+  {
+    "question": "What type of linear modeling does the course cover in univariate analysis?",
+    "answer": "The course covers univariate linear modeling in its analysis."
+  },
+  {
+    "question": "What is the next step after univariate linear modeling in this context?",
+    "answer": "The next step after univariate linear modeling is multivariate methods."
+  },
+  {
+    "question": "What other field does machine learning overlap with regarding data analysis?",
+    "answer": "Machine learning overlaps with data mining in regards to data analysis."
+  },
+  {
+    "question": "What is the purpose of statistical modeling in this context?",
+    "answer": "Statistical modeling in this context is used to understand and make predictions based on large, complex datasets."
+  },
+  {
+    "question": "What are multivariate methods in machine learning?",
+    "answer": "Multivariate methods in machine learning are techniques that analyze multiple variables simultaneously."
+  }
+]

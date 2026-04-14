@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Are people using ChatGPT as a search engine?",
+    "answer": "Anecdotal evidence suggests that people are turning to ChatGPT for a first response, but it's not yet clear if this trend is widespread. A study by Penn State researchers found that their participants tended mostly to use Google first."
+  },
+  {
+    "question": "What makes users trust ChatGPT and other online information sources?",
+    "answer": "According to the researchers, users trust ChatGPT for its interactive features and conversational nature. They also appreciate the edit function in Wikipedia and the transparency of Google's search results."
+  },
+  {
+    "question": "How does ChatGPT compare to Google search and Wikipedia?",
+    "answer": "ChatGPT is more conversational and interactive, while Google provides diverse search results and labels sponsored ads. Wikipedia allows for user editing, which increases trust in its information."
+  },
+  {
+    "question": "What are the potential future developments of search engines and AI?",
+    "answer": "The researchers predict that search engines will continue to incorporate large language models to improve communication with users and provide more focused, conversational interactions. They also aim to overcome the deficits of each technology."
+  },
+  {
+    "question": "What are some best practices when using ChatGPT for specific, accurate answers?",
+    "answer": "Users should evaluate the information for its central message, cross-verify with other sources, consider the authenticity of information, and understand how generative AI works."
+  },
+  {
+    "question": "What is the issue with the accuracy of generative AI systems like ChatGPT?",
+    "answer": "Generative AI systems are susceptible to hallucinating, meaning they can generate incorrect information. This makes it important for users to fact-check their responses."
+  },
+  {
+    "question": "What was the example of lawyers using ChatGPT in a case?",
+    "answer": "Two New York lawyers used ChatGPT when compiling a brief for a case, and the judge later found that the precedents that ChatGPT cited were bogus."
+  },
+  {
+    "question": "What is the role of S. Shyam Sundar in this research?",
+    "answer": "S. Shyam Sundar is the James P. Jimirro Professor of Media Effects at Penn State and director of the Center for Socially Responsible Artificial Intelligence. He was involved in the study about what makes people trust ChatGPT and other online information sources."
+  },
+  {
+    "question": "Who conducted the preliminary study on people's use of ChatGPT?",
+    "answer": "The preliminary study was conducted by S. Shyam Sundar's lab at Penn State, but it did not show any evidence to support the anecdotal evidence about people using ChatGPT as a first response instead of Google."
+  },
+  {
+    "question": "Who is Yongnam Jung and what is his role in this research?",
+    "answer": "Yongnam Jung is a doctoral candidate at Penn State. He was involved in the study about what makes people trust ChatGPT and other online information sources, focusing on the participants' use cases and skepticism about the results."
+  }
+]

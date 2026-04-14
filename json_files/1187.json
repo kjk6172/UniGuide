@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of this form?",
+    "answer": "This form is for general inquiries for Student Disability Services."
+  },
+  {
+    "question": "Who should complete the Student Disability Services Registration Form?",
+    "answer": "If you are a current student, please complete the Student Disability Services Registration Form."
+  },
+  {
+    "question": "What information is required for the general inquiry form?",
+    "answer": "The form requires First Name, Last Name, Penn State email (if available), and a brief explanation of why you are requesting to be contacted by our disability services team."
+  },
+  {
+    "question": "Is it necessary to have a Penn State email for the general inquiry form?",
+    "answer": "While a Penn State email is preferred, it's not mandatory if you don't have one."
+  },
+  {
+    "question": "Is there an option to indicate military or veteran status on the form?",
+    "answer": "Yes, the form includes options for 'Yes' and 'No' regarding membership in the United States military or being a veteran."
+  },
+  {
+    "question": "What happens after submitting the general inquiry form?",
+    "answer": "After submission, you will be contacted by our disability services team based on your response."
+  },
+  {
+    "question": "Is there a specific reason mentioned for contacting the disability services team?",
+    "answer": "Yes, you are required to provide a brief explanation of why you are requesting to be contacted by our disability services team."
+  },
+  {
+    "question": "What should I do if I am not a current student?",
+    "answer": "If you are not a current student, this form is not applicable. Please contact Student Disability Services directly for assistance."
+  },
+  {
+    "question": "Can I submit the general inquiry form multiple times?",
+    "answer": "It's recommended to provide all necessary information in one submission to avoid confusion."
+  }
+]

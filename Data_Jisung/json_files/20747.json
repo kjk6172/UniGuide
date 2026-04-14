@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security enhancements for websites, such as caching content to reduce load times and blocking malicious traffic."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "How can I find my IP address as shown on the website?",
+    "answer": "Your IP address can be found by clicking on the 'Click to reveal' link, which will display your IP address."
+  },
+  {
+    "question": "What does Cloudflare offer for websites that want protection similar to what is described on this page?",
+    "answer": "Cloudflare offers website protection services, including email protection, performance optimization, and security enhancements. Interested users can sign up for these services."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' statement mean?",
+    "answer": "The statement means that the website is protected and optimized for performance by Cloudflare's services."
+  }
+]

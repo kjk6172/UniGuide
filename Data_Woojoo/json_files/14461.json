@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named STAT 460: Intermediate Applied Statistics."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers review of hypothesis testing, goodness-of-fit tests, regression, correlation analysis, completely randomized designs, randomized complete block designs, and latin squares."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in this course?",
+    "answer": "The prerequisite for enrolling in this course is STAT 200 or STAT 240 or STAT 250 or STAT 401."
+  },
+  {
+    "question": "What is the purpose of the prerequisites?",
+    "answer": "The prerequisites ensure that students have a sufficient foundation in statistics to succeed in this intermediate-level course."
+  },
+  {
+    "question": "Can a student enroll in STAT 460 without any of the listed prerequisites?",
+    "answer": "No, a student must fulfill one of the listed prerequisites to enroll in STAT 460."
+  },
+  {
+    "question": "What are the prerequisite courses for STAT 460?",
+    "answer": "The prerequisite courses for STAT 460 are STAT 200, STAT 240, STAT 250, or STAT 401."
+  },
+  {
+    "question": "What is the purpose of the review of hypothesis testing in this course?",
+    "answer": "The review of hypothesis testing provides students with a foundation for understanding and applying statistical tests to make decisions based on data."
+  },
+  {
+    "question": "Why are completely randomized designs, randomized complete block designs, and latin squares important in statistics?",
+    "answer": "These design methods help ensure that experimental results are unbiased and reliable by controlling for extraneous variables and minimizing errors."
+  },
+  {
+    "question": "What is the significance of correlation analysis in statistics?",
+    "answer": "Correlation analysis helps researchers determine the strength and direction of the relationship between two or more variables, which can provide insights into causal relationships and predictive models."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the third condition of the linear regression model?",
+    "answer": "The third condition — the 'N' condition — of the linear regression model is that the error terms are normally distributed."
+  },
+  {
+    "question": "How can we learn whether it is reasonable to assume that the error terms are normally distributed?",
+    "answer": "We can use a 'normal probability plot of the residuals' as a way of learning whether it is reasonable to assume that the error terms are normally distributed."
+  },
+  {
+    "question": "What is the basic idea behind any normal probability plot?",
+    "answer": "If the data follow a normal distribution with mean μ and variance σ^2, then a plot of the theoretical percentiles of the normal distribution versus the observed sample percentiles should be approximately linear."
+  },
+  {
+    "question": "What is the pth percentile value in a normal distribution?",
+    "answer": "The pth percentile value reduces to just a 'Z-score' (or 'normal score') when we assume that μ = 0 and σ^2 = 1."
+  },
+  {
+    "question": "What is the sample pth percentile of any data set?",
+    "answer": "The sample pth percentile of any data set is, roughly speaking, the value such that p% of the measurements fall below the value."
+  },
+  {
+    "question": "How do we create a normal probability plot of residuals?",
+    "answer": "A normal probability plot of the residuals is a scatter plot with the theoretical percentiles of the normal distribution on the x-axis and the sample percentiles of the residuals on the y-axis."
+  },
+  {
+    "question": "What does the diagonal line in a normal probability plot represent?",
+    "answer": "The diagonal line (which passes through the lower and upper quartiles of the theoretical distribution) provides a visual aid to help assess whether the relationship between the theoretical and sample percentiles is linear."
+  },
+  {
+    "question": "What does a normal probability plot suggest when it is approximately linear?",
+    "answer": "A normal probability plot suggests that the error terms are indeed normally distributed."
+  },
+  {
+    "question": "What happens when there is one outlier in the residuals?",
+    "answer": "When there is one extreme outlier, the relationship between the theoretical percentiles and sample percentiles is approximately linear with the exception of one data point. We could proceed with the assumption that the error terms are normally distributed upon removing the outlier from the data set."
+  },
+  {
+    "question": "What does a normal probability plot look like when the residuals are skewed?",
+    "answer": "A normal probability plot looks clearly non-linear when the residuals are skewed, indicating that the condition that the error terms are normally distributed is not met."
+  }
+]

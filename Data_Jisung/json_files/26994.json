@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the probability mass function for a Poisson distribution with value Y = y?",
+    "answer": "The probability mass function for a given value Y = y in a Poisson distribution is μ^{-μμyy}, where μ is the mean rate of occurrence."
+  },
+  {
+    "question": "How does the Poisson regression model relate to the Poisson distribution?",
+    "answer": "In Poisson regression, the dependent variable Y is an observed count that follows the Poisson distribution. The rate μ is determined by a set of p - 1 predictors X."
+  },
+  {
+    "question": "What is the expression for the fundamental Poisson regression model?",
+    "answer": "The fundamental Poisson regression model is Y ~ μexp(Xμt), where Y is the dependent variable, X is a matrix of predictors, and μ is the coefficient vector."
+  },
+  {
+    "question": "What is the log-likelihood function for the Poisson regression model?",
+    "answer": "The log-likelihood function for the Poisson regression model is ln(L) = ∑i y>i - Xμt>i - ln(y!), where i indexes observations and ! denotes factorial."
+  },
+  {
+    "question": "How is the maximum likelihood estimate (MLE) of μ calculated in Poisson regression?",
+    "answer": "The MLE of μ in Poisson regression is found by solving Xμt = ∑i y>i - ln(y!), which is equivalent to Xμt = Y, assuming no intercept term."
+  },
+  {
+    "question": "What is the role of the deviance statistic in Poisson regression?",
+    "answer": "The deviance statistic measures the difference between the observed and expected values under the fitted model. It is used for hypothesis testing and model comparison."
+  },
+  {
+    "question": "How does overdispersion affect the Poisson regression model?",
+    "answer": "Overdispersion occurs when the variance of Y exceeds its mean, which can be addressed by using quasi-likelihood methods or generalized linear models with a negative binomial distribution."
+  },
+  {
+    "question": "What is the pseudo R-squared in Poisson regression?",
+    "answer": "The pseudo R-squared in Poisson regression is defined as 1 - (D(μ) / D(μ≈0)), where D(μ) is the deviance under the fitted model and D(μ≈0) is the deviance when only an intercept term is included."
+  },
+  {
+    "question": "What are hat values in Poisson regression?",
+    "answer": "Hat values measure the influence of each observation on the overall fit of the model. A large hat value indicates that the corresponding observation has a high leverage."
+  },
+  {
+    "question": "What are Studentized residuals in Poisson regression?",
+    "answer": "Studentized residuals are standardized versions of earlier residuals, such as Pearson and deviance residuals. They help to identify influential observations and outliers."
+  }
+]

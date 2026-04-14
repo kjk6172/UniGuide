@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the fields that alumni can select for their degree in Psychology at Penn State?",
+    "answer": "Alumni can receive a BS, BA, MS/PHD in Psychology with specializations in Clinic, Cognitive, Social, Developmental, I/O, or other."
+  },
+  {
+    "question": "After graduation, do alumni have the option to attend graduate or professional school?",
+    "answer": "Yes, alumni can choose to attend graduate or professional school after graduating from Penn State."
+  },
+  {
+    "question": "If an alumnus chooses to attend graduate or professional school after graduation, what information is required for the survey?",
+    "answer": "The survey requires the field in which they attended graduate or professional school."
+  },
+  {
+    "question": "What details are required for the alumni's contact information?",
+    "answer": "The survey requires the alumnus' first name, last name, preferred prefix (if any), email, address, city, state, and zip code."
+  },
+  {
+    "question": "What is the first job that an alumnus had after graduating from Penn State?",
+    "answer": "The survey asks for the alumnus' first job after graduating from Penn State."
+  },
+  {
+    "question": "What information is required for the alumnus' current job details?",
+    "answer": "The survey requires the alumnus' current job title, company/organization/industry."
+  },
+  {
+    "question": "Can an alumnus briefly describe their career path after graduation from Penn State?",
+    "answer": "Yes, the survey allows alumni to provide a brief description of their career path after graduating from Penn State."
+  },
+  {
+    "question": "What is the best thing that an alumnus learned at Penn State?",
+    "answer": "The survey asks alumni what they consider the best thing they learned at Penn State."
+  },
+  {
+    "question": "Can an alumnus become an active Alumni and Friend of the Department?",
+    "answer": "Yes, alumni can choose to become an active Alumni and Friend of the Department."
+  },
+  {
+    "question": "What are the options for responding to the question about becoming an active Alumni and Friend of the Department?",
+    "answer": "Alumni can respond 'Yes' or 'No'. If they choose 'Yes', they can also specify their preferred method of communication (email)."
+  }
+]

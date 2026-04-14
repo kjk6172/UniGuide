@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access all the instructional videos available on LionSafe Platform?",
+    "answer": "All 'how-to' instructional videos are available in the LionSafe Channel, which is in Kaltura, Penn State's Media Space."
+  },
+  {
+    "question": "What is the purpose of using the LionSafe Waste Request?",
+    "answer": "The LionSafe Waste Request is used to submit Chemical or Radioactive waste pickups. It provides an overview of how to navigate the Waste Request module and submit pickup requests that involve chemical or radioactive materials."
+  },
+  {
+    "question": "Where can I find an overview of the LionSafe environment?",
+    "answer": "An overview of the LionSafe environment is available in the LionSafe 101."
+  },
+  {
+    "question": "What are LionSafe Assessments and Findings used for?",
+    "answer": "LionSafe Assessments and Findings are used for the Penn State Community. Assessments include the full inspection and audit forms and records. Findings are specific safety items requiring corrective action and resolution."
+  },
+  {
+    "question": "How can I create a Self-Led Assessment in the LionSafe Assessment Dashboard?",
+    "answer": "In the LionSafe Assessment Dashboard, you can create a new Self-Led Assessment from the list of available Assessment forms which can be performed by Penn State community members via the Community Portal."
+  },
+  {
+    "question": "What is the purpose of the LionSafe Chemical Safety Dashboard?",
+    "answer": "The LionSafe Chemical Safety Dashboard is used to maintain chemical inventories for the Penn State Community."
+  },
+  {
+    "question": "How can I use LionSafe General Requests?",
+    "answer": "LionSafe General Requests are used to report a general safety concern to EHS. They can also be used to request a service, consultation, training, or supply items from EHS. General Requests should not be used to report emergencies, incidents, or injuries."
+  },
+  {
+    "question": "What should be reported through the LionSafe Event Report?",
+    "answer": "Events that require reporting and investigation happen at Penn State and should be reported to EHS through LionSafe to prevent a similar recurrence."
+  },
+  {
+    "question": "Where can I find information about navigating Kaltura, Penn State's Media Space?",
+    "answer": "Information about navigating within Kaltura, Penn State's Media Space is available in the 'Getting to Know Kaltura' section."
+  },
+  {
+    "question": "What can I learn about LionSafe People, Delegates, and Rosters?",
+    "answer": "In the LionSafe People, Delegates, and Rosters, you can learn how to create a Delegate who can also edit their chemical inventories, equipment, Findings, and assessments. You can also add personnel to view your inventory and learn how to add them as Roster Members."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named DART 205: Creative Coding: Scripting for Art and Design."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What is the focus of DART 205?",
+    "answer": "DART 205 focuses on creative work that is exploratory and experimental, engaging students in studio research methods to advance their skills and critical competence in new media."
+  },
+  {
+    "question": "What kind of projects are students expected to create in this course?",
+    "answer": "Students apply computation concepts based on readings and discussions of key texts about interactive design, media art, and game design to the creation of original interactive projects."
+  },
+  {
+    "question": "What is the objective of the scripting exercises in DART 205?",
+    "answer": "The scripting exercises in DART 205 aim to teach students to develop applications using both a top-down and bottom-up design process."
+  },
+  {
+    "question": "What is the purpose of the iterative design process in DART 205?",
+    "answer": "Students use an iterative design process to develop more ambitious computational projects, producing detailed design treatments and working prototypes before turning in final applications."
+  },
+  {
+    "question": "What skills does DART 205 aim to provide students with?",
+    "answer": "DART 205 aims to give students the requisite computational and conceptual skills to take more advanced new media, digital arts, and media design courses in the School of Visual Arts."
+  },
+  {
+    "question": "What degree program is DART 205 associated with?",
+    "answer": "DART 205 is associated with the Bachelor of Arts: Arts program."
+  },
+  {
+    "question": "What kind of experiences does DART 205 introduce students to?",
+    "answer": "DART 205 introduces object-oriented programming fundamentals for the production of expressive interactive experiences such as animations, interfaces, and games."
+  },
+  {
+    "question": "What are some examples of projects that students might create in DART 205?",
+    "answer": "Examples of projects that students might create in DART 205 include animations, interfaces, and games."
+  }
+]

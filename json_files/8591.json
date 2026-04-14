@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are ferroelectrics and what makes them useful?",
+    "answer": "Ferroelectrics are special materials with polarized positive and negative charges that can be reversed when external electricity is applied. They are useful for data storage and wireless communication applications."
+  },
+  {
+    "question": "What is proximity ferroelectricity and how was it demonstrated?",
+    "answer": "Proximity ferroelectricity is a phenomenon where turning a non-ferroelectric material into one may be possible simply by stacking it with another ferroelectric material. The discovery offers a new way to make ferroelectric materials without modifying their chemical formulation."
+  },
+  {
+    "question": "Who led the team that demonstrated proximity ferroelectricity and where were they from?",
+    "answer": "The team was led by scientists from Penn State, including Jon-Paul Maria, professor of materials science and engineering at Penn State."
+  },
+  {
+    "question": "What are the implications of proximity ferroelectricity for next-generation processors, optoelectronics, and quantum computing?",
+    "answer": "The discovery has implications for next-generation processors, optoelectronics, and quantum computing as it offers a new way to make ferroelectric materials without degrading several useful properties."
+  },
+  {
+    "question": "What journal was the research published in?",
+    "answer": "The researchers published their findings in the journal Nature on Jan 8, 2025."
+  },
+  {
+    "question": "Which two new families of ferroelectrics were developed by scientists at the University of Kiel in Germany and Penn State?",
+    "answer": "Scientists at the University of Kiel in Germany and Penn State have developed new families of nitride and oxide ferroelectric materials."
+  },
+  {
+    "question": "What material did Jon-Paul Maria and his team previously develop that offers enticing performance but requires trade-offs?",
+    "answer": "Jon-Paul Maria and his team previously developed magnesium-substituted zinc oxide thin films, which offer desirable properties but are not ferroelectric by themselves."
+  },
+  {
+    "question": "How much of the total volume of the stack can the ferroelectric layer represent in proximity ferroelectricity?",
+    "answer": "The ferroelectric layer can represent as little as 3% of the total volume of the stack."
+  },
+  {
+    "question": "What could be the technology's use for developing next-generation optics applications for electronics?",
+    "answer": "The technology could be especially useful for developing next-generation optics applications for electronics, such as finding ways to use less energy and changing the way processors talk to each other using light instead of electronics."
+  },
+  {
+    "question": "What organizations provided support to researchers on this project?",
+    "answer": "Penn State's Center for Three-Dimensional Ferroelectric Microelectronics Manufacturing (3DFeM2), the U.S. Department of Energy, the U.S. National Science Foundation, and the U.S. Department of Defense provided support to researchers on this project."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is CMPSC 263: Blockchain and Modern Web Development."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the focus of CMPSC 263?",
+    "answer": "The primary focus of CMPSC 263 is on the technical aspects and development behind blockchain technology, including Web3 development and JavaScript basics."
+  },
+  {
+    "question": "What will students learn in this course?",
+    "answer": "Students will be taught the fundamentals of web development, blockchain-based application and architectures, smart contracts for running blockchains as decentralized applications, introduction to UI development, and applications of blockchain in industry."
+  },
+  {
+    "question": "What does this class teach regarding blockchain technology and web development?",
+    "answer": "This class teaches the implementation of blockchain technology and web development in the modern world."
+  },
+  {
+    "question": "What is a prerequisite for enrollment in CMPSC 263?",
+    "answer": "The enforced prerequisite at enrollment for CMPSC 263 is either CMPSC 132 or CMPSC 122."
+  },
+  {
+    "question": "What are the two possible prerequisites for CMPSC 263?",
+    "answer": "The two possible prerequisites for enrollment in CMPSC 263 are CMPSC 132 and CMPSC 122."
+  },
+  {
+    "question": "What topics will students learn about blockchain-based applications?",
+    "answer": "Students will learn about blockchain-based application and architectures in this course."
+  },
+  {
+    "question": "What is the purpose of smart contracts in CMPSC 263?",
+    "answer": "In CMPSC 263, students will be taught to use smart contracts for running blockchains as decentralized applications."
+  },
+  {
+    "question": "What is the goal of the UI development section in CMPSC 263?",
+    "answer": "The goal of the introduction to UI development section in CMPSC 263 is to teach students about user interface development."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named MIS 204: Introduction to Management Information Systems."
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the MIS (Management Information Systems) department."
+  },
+  {
+    "question": "What is the main focus of the course?",
+    "answer": "The course provides an overview of the role of information systems in business process design and current technologies used for obtaining, storing, securing, and communicating information within a business organization."
+  },
+  {
+    "question": "What are some specific examples of business problems and issues that the course covers?",
+    "answer": "The course focuses on accounting, finance, marketing, supply chain operations, and general management."
+  },
+  {
+    "question": "How will problem-solving skills be reinforced in the course?",
+    "answer": "Problem solving skills will be reinforced by assigning problem sets to students to do on their own."
+  },
+  {
+    "question": "What is the General Education category for this course?",
+    "answer": "The course falls under the General Education: Quantification (GQ) category."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for this course?",
+    "answer": "The GenEd Learning Objectives for this course are Critical and Analytical Thinking, and Integrative Thinking."
+  },
+  {
+    "question": "What tools will students learn to develop and use in this course?",
+    "answer": "Students will learn to develop and use popular spreadsheet and database tools."
+  },
+  {
+    "question": "What is the purpose of the course in terms of business operations and decision-making?",
+    "answer": "The course aims to provide concepts and principles for developing and using information systems in support of operations and decision-making within a business organization."
+  }
+]

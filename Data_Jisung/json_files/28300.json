@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the certificate program offered by Penn State's Earth and Mineral Sciences department?",
+    "answer": "Geospatial Big Data Analytics"
+  },
+  {
+    "question": "In which campus can one study this Geospatial Big Data Analytics program at Penn State?",
+    "answer": "The requirements for the undergraduate certificate may be completed at any campus location offering the specified courses."
+  },
+  {
+    "question": "What is the purpose of the Geospatial Big Data Analytics certificate program?",
+    "answer": "The 12-credit Geospatial Big Data Analytics certificate aims to provide students with advanced knowledge and skills related to leveraging the growing array of geographically linked big data."
+  },
+  {
+    "question": "What are some learning objectives for this program?",
+    "answer": "Students will demonstrate an understanding of the breadth of methods and techniques available for handling large volumes of heterogeneous, rapidly-changing data. They will also use multiple methods and techniques to conduct spatial analyses of big data and apply resulting analyses to problems within their own discipline."
+  },
+  {
+    "question": "What are some examples of sources for geospatial data in this program?",
+    "answer": "Geospatial data come from a variety of sources, including sensors (from satellites, to cameras and other sensing devices carried by UAVs), GPS-enabled devices (in vehicles, smart phones, cameras, human wearable devices, and even ones small enough to mount on migrating songbirds), citizen science efforts producing volunteered geospatial data, address-linked public health records, retail transactions, and location-linked social media posts."
+  },
+  {
+    "question": "What are the program requirements for an undergraduate certificate in Geospatial Big Data Analytics?",
+    "answer": "To earn an undergraduate certificate, a minimum of 12 credits is required. Students must select 9 additional credits, including at least 3 credits in Analytics and 3 credits in Big Data."
+  },
+  {
+    "question": "What are some examples of courses offered for this program?",
+    "answer": "Examples of courses include Intermediate GIS Programming (GEOG 365), Environmental Data Analytics (EMSC 460), Geovisualization (GEOG 461), and Advanced Spatial Analysis (GEOG 464)."
+  },
+  {
+    "question": "What are the prerequisites for some of the courses in this program?",
+    "answer": "Prerequisites for some courses include GEOG 260 or GEOG 160, and GEOG 265 or GEOG 161 or EME 210 or GEOSC 210 or METEO 273 or MATSE 219 or FOR 255 or FORT 260 or WILDL 210 or EARTH 2 or EARTH 103N or EARTH 303 or METEO 101."
+  },
+  {
+    "question": "What career paths are available for students earning the Geospatial Big Data Analytics certificate?",
+    "answer": "Students can find employment in various organizations spanning business, government, and nonprofit sectors. Examples include American Red Cross, Amnesty International, BAE Systems, Boeing, Esri, Federal Emergency Management Agency, NASA, National Geographic, National Park Service, United Nations, U.S. Army Corps of Engineers, U.S. Census Bureau, local, regional, and state planning agencies, environmental and engineering consulting firms, State Department, and humanitarian organizations."
+  },
+  {
+    "question": "What opportunities are available for graduate studies for students with a certificate in Geospatial Big Data Analytics?",
+    "answer": "Alumni enter graduate and professional programs in various fields such as geography, planning, international development, urban studies, sustainability, environmental sciences, ecology, geographic information sciences, information technology, environmental informatics, geodesign, business administration, supply chain management, emergency management, law, and education."
+  }
+]

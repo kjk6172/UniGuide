@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can Minitab be used to translate or 'code' a column of numbers into another column of numbers?",
+    "answer": "Minitab can be used to translate or 'code' a column of numbers into another column of numbers by using the Recode function. This procedure is particularly useful for creating dummy indicator variables for qualitative predictor variables that you'd like to include in your regression model."
+  },
+  {
+    "question": "What should be specified in the box labeled 'Recode values in the following columns'?",
+    "answer": "In the box labeled 'Recode values in the following columns', specify the name of the numeric variable that you want to code."
+  },
+  {
+    "question": "What method should be specified in the box labeled 'Method' for recoding values?",
+    "answer": "In the box labeled 'Method', specify a method for recoding the values. For instance, to recode a range of values, type the numeric values in the boxes labeled 'Lower endpoint' and 'Upper endpoint' and the 'Recoded Value' that you want this range to represent."
+  },
+  {
+    "question": "What should be done after specifying the method for recoding values?",
+    "answer": "After specifying the method for recoding values, select OK. The new variable should appear in your worksheet."
+  },
+  {
+    "question": "Can more than one numeric variable be coded at once in Minitab?",
+    "answer": "No, if you have more than one numeric variable to create, each one has to be coded separately."
+  },
+  {
+    "question": "What is an example of using Minitab to code a numeric variable into another numeric variable?",
+    "answer": "In the example provided, Minitab is used to code the numeric variable 'length' into the numeric variable 'dummy'. The new variable 'dummy' takes on value 0 if 'x' ≤ 10 and 1 if 'x' > 10."
+  },
+  {
+    "question": "What data set is used in the example provided?",
+    "answer": "In the example provided, the data set 'puttgolf.txt' containing data on the lengths of putts (x) and the percentage of successful putts (y) made by professional golfers during 15 tournaments is used."
+  },
+  {
+    "question": "What type of regression function is being fitted to the data in the example provided?",
+    "answer": "In the example provided, a two-piece piecewise linear regression function connected at 'x' = 10 is being fitted to the data."
+  },
+  {
+    "question": "What is the purpose of creating a new numeric dummy variable in the example provided?",
+    "answer": "In the example provided, the purpose of creating a new numeric dummy variable 'dummy' is to differentiate between putts that are 10 feet or less from the hole and those that are more than 10 feet from the hole."
+  }
+]

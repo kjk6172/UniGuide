@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who was the Lindsay Visiting Assistant Professor Program created to honor?",
+    "answer": "The Lindsay Visiting Assistant Professor Program was created in 2015 to honor Professor Bruce Lindsay, a leading statistician, mentor, and long-time faculty member of Penn State Statistics."
+  },
+  {
+    "question": "Who is Carlos J. Soto and what is his academic background?",
+    "answer": "Carlos J. Soto received his Ph.D. in Biostatistics from Florida State University in 2020. He also holds an MS in Mathematics from the University of Wisconsin - Milwaukee (2015) and an AB in Mathematics from Ripon College (2011)."
+  },
+  {
+    "question": "What is Danning Li's research focus and where did she work before joining Penn State?",
+    "answer": "Danning Li's research areas include random matrix theory, high-dimensional statistical inference, empirical process, and applications to biological science, network science, and social science. Before joining Penn State as a Lindsay Visiting Assistant Professor in 2017, she worked as an Assistant Professor of Statistics at Jilin University, China."
+  },
+  {
+    "question": "What are Zhou Lan's primary research interests?",
+    "answer": "Zhou Lan's primary research interests are in the areas of Bayesian nonparametrics, Bayesian methods, spatial statistics, spatial random fields, and neuroimaging."
+  },
+  {
+    "question": "What is Marzia Cremona's main area of research interest?",
+    "answer": "Marzia Cremona's primary research interests are in the areas of statistical learning, computational statistics, and statistical 'omics'."
+  },
+  {
+    "question": "What was Daisy Philtron's research focus as a Lindsay Assistant Professor?",
+    "answer": "As a Lindsay Assistant Professor, Daisy Philtron's research interests focused on statistical approaches to the analysis of biological and genetic data and the pedagogy of teaching statistics."
+  },
+  {
+    "question": "What project did Daisy Philtron work on with Dr. Ben Shaby as a Lindsay Fellow?",
+    "answer": "As a Lindsay Fellow, Daisy Philtron worked with Dr. Ben Shaby on a project combining diverse data types into a single integrated analysis. They developed a Bayesian three-groups model to classify genetic targets as belonging to one of three groups: beneficial, deleterious, or null."
+  },
+  {
+    "question": "What efforts did Daisy Philtron lead in revitalizing Penn State's largest statistics course?",
+    "answer": "During her time as a Lindsay Fellow, Daisy Philtron led an effort to revitalize Penn State's largest statistics course. She planned and implemented an effort to change Stat 200, an intro course with an enrollment of nearly 2000 each semester, from a traditional curriculum to a simulation-based curriculum."
+  },
+  {
+    "question": "What is the focus of Li's current research?",
+    "answer": "In current research, Li is working with her co-authors to develop power enhancement tests for high-dimensional means, covariance matrices, regression models, and related network models."
+  },
+  {
+    "question": "What was the main contribution of Zhou Lan in his research?",
+    "answer": "Zhou Lan's major contribution is 'spatial modeling of positive definite matrices, with applications to diffusion tensor imaging (DTI)'. DTI is a popular neuroimaging tool used to reveal the brain's tissue structure."
+  }
+]

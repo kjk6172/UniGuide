@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the general formula for the confidence interval (t-interval) for the mean response (μY) when the predictor values are Xh?",
+    "answer": "Sample estimate ± (t-multiplier × standard error)"
+  },
+  {
+    "question": "How is the standard error of the fit at Xh defined?",
+    "answer": "σ(hat{y}_{h})=σ⁴(\textbf{X}_{h}^{\textrm{T}}(\textbf{X}^{\textrm{T}}\textbf{X})^{-1}\textbf{X}_{h})."
+  },
+  {
+    "question": "What is the formula for the confidence interval?",
+    "answer": "δy_h ± t_{(1-ς/2, n-p)} × σ(δy_{h})"
+  },
+  {
+    "question": "What does δy_h represent in the context of the confidence interval formula?",
+    "answer": "δy_h is the 'fitted value' or 'predicted value' of the response when the predictor values are Xh."
+  },
+  {
+    "question": "What does t_(1-ς/2, n-p) represent in the context of the confidence interval formula?",
+    "answer": "δt_(1-ς/2, n-p) is the 't-multiplier'."
+  },
+  {
+    "question": "What does the t-multiplier have degrees of freedom?",
+    "answer": "The t-multiplier has (n - p) degrees of freedom because the confidence interval uses the mean square error (MSE) whose denominator is (n - p)."
+  },
+  {
+    "question": "What factors affect the width of the t-interval for the mean response (δY)?",
+    "answer": "The width of the interval decreases as the mean square error (MSE) decreases, as we decrease the confidence level, as we increase the sample size n, and the closer Xh is to the average of the sample's predictor values."
+  },
+  {
+    "question": "When can we use the formula for the confidence interval for δY?",
+    "answer": "δXh is within the 'scope of the model.' But, note that Xh does not have to be an actual observation in the data set."
+  },
+  {
+    "question": "What are the LINE conditions for using the formula for the confidence interval for δY?",
+    "answer": "The formula works okay even if the error terms are only approximately normal. And, if you have a large sample, the error terms can even deviate substantially from normality."
+  }
+]

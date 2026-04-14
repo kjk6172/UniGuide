@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the topic of Lesson 5 on the academic website?",
+    "answer": "Lesson 5 is about Confidence Intervals for Proportions."
+  },
+  {
+    "question": "What percentage does (1 - alpha) represent in this lesson's context?",
+    "answer": "(1 - alpha) represents a confidence level of 90% or 90%. In other words, it means that the calculated interval contains the true population proportion 90% of the time."
+  },
+  {
+    "question": "What is the focus of the lesson regarding a population proportion p?",
+    "answer": "The lesson derives formulas for a (1 - alpha)100% confidence interval for a population proportion p."
+  },
+  {
+    "question": "What does the lesson cover about the difference in two population proportions?",
+    "answer": "The lesson also covers the derivation of formulas for a (1 - alpha)100% confidence interval for the difference between two population proportions, specifically p1 - p2."
+  },
+  {
+    "question": "What is the purpose of the confidence intervals derived in this lesson?",
+    "answer": "The confidence intervals are used to estimate the range within which the true population proportion lies with a specified level of certainty (1 - alpha)."
+  },
+  {
+    "question": "What is the next topic after Lesson 5: Confidence Intervals for Proportions?",
+    "answer": "The next topic is Lesson 5.1 - One Proportion."
+  },
+  {
+    "question": "What was the previous topic before Lesson 5: Confidence Intervals for Proportions?",
+    "answer": "The previous topic was 4.3 - Two Variances."
+  },
+  {
+    "question": "What is the significance of the breadcrumb navigation on the academic website?",
+    "answer": "The breadcrumb navigation provides a path or trail that shows the user's current location within the website's structure and allows them to navigate back to previous sections."
+  },
+  {
+    "question": "What is the purpose of the 'Previous' and 'Next' links in the breadcrumb navigation?",
+    "answer": "The 'Previous' and 'Next' links allow users to navigate through the lessons sequentially, either going back to a previous lesson or moving forward to the next one."
+  },
+  {
+    "question": "What is the role of the numbers in the breadcrumb navigation?",
+    "answer": "The numbers in the breadcrumb navigation represent the specific lesson number within the course, providing users with an understanding of their current position and the order of the lessons."
+  }
+]

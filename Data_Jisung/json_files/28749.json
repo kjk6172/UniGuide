@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course MATH 251H?",
+    "answer": "The course MATH 251H is named 'Honors Ordinary and Partial Differential Equations'."
+  },
+  {
+    "question": "How many credits does MATH 251H have?",
+    "answer": "MATH 251H has 4 credits."
+  },
+  {
+    "question": "What topics are covered in MATH 251H?",
+    "answer": "Topics covered in MATH 251H include various techniques for solving first and second order ordinary differential equations, an introduction to numerical methods, solving systems of two ordinary differential equations, nonlinear differential equations and stability, Laplace transforms, Fourier series, and partial differential equations."
+  },
+  {
+    "question": "What is the typical delivery format for MATH 251H?",
+    "answer": "The typical delivery format for MATH 251H is four 50-minute lectures per week."
+  },
+  {
+    "question": "What are the typical assessment tools for MATH 251H?",
+    "answer": "Typical assessment tools for MATH 251H include examinations, quizzes, homework, and writing assignments."
+  },
+  {
+    "question": "How does the honors version of MATH 251H differ from the non-honors version?",
+    "answer": "The honors version of MATH 251H is typically more theoretical and will often include more sophisticated problems. Certain topics are often discussed in more depth and are sometimes expanded to include applications which are not visited in the non-honors version of the course."
+  },
+  {
+    "question": "What is the enforced prerequisite for enrolling in MATH 251H?",
+    "answer": "The enforced prerequisite for enrolling in MATH 251H is either MATH 141, MATH 141B, MATH 141E, MATH 141G, or MATH 141H."
+  },
+  {
+    "question": "What degree program is associated with the prerequisite for MATH 251H?",
+    "answer": "The prerequisite for MATH 251H is associated with the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Is there an honors designation for MATH 251H?",
+    "answer": "Yes, MATH 251H has an honors designation."
+  },
+  {
+    "question": "What is the purpose of MATH 251H according to its description?",
+    "answer": "MATH 251H serves as an introduction to ordinary and partial differential equations."
+  }
+]

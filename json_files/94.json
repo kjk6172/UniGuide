@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the PhD program in Biostatistics?",
+    "answer": "Biostatistics PhD, Hershey, PA"
+  },
+  {
+    "question": "Where is the Clinical Research MS program located?",
+    "answer": "Hershey, PA"
+  },
+  {
+    "question": "What is the name of the DrPH Doctor of Public Health Program?",
+    "answer": "Public Health Science DrPH Program, Hershey, PA"
+  },
+  {
+    "question": "Where is the Epidemiology PhD program located?",
+    "answer": "Hershey, PA"
+  },
+  {
+    "question": "What is the location of the Health Policy and Administration (HPA) PhD program?",
+    "answer": "State College, PA"
+  },
+  {
+    "question": "What is the name of the Masters in Homeland Security - Public Health Preparedness (MPS)?",
+    "answer": "World Campus"
+  },
+  {
+    "question": "Where is the Integrated Undergraduate-Graduate Accelerated Master of Public Health located?",
+    "answer": "Hershey, PA"
+  },
+  {
+    "question": "What are the combined degree options offered at Penn State College of Medicine?",
+    "answer": "['JD/DrPH, Hershey, PA', 'MD/MPH Program, Hershey, PA']"
+  },
+  {
+    "question": "Where is the JD/MPH joint degree offered through Penn State College of Medicine in partnership with Penn State Dickinson Law?",
+    "answer": "Carlisle, PA"
+  },
+  {
+    "question": "Where is the Penn State Law Program for the JD/MPH joint degree located?",
+    "answer": "University Park campus"
+  }
+]

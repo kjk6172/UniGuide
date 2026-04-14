@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is an identity matrix?",
+    "answer": "An identity matrix is a square matrix where every diagonal entry is 1 and all the other entries are 0."
+  },
+  {
+    "question": "How can you identify a diagonal entry in a matrix?",
+    "answer": "The diagonal entries of a matrix are the entries where the column and row number are the same. For example, in a 3x3 matrix, a\\{2,2} is a diagonal entry."
+  },
+  {
+    "question": "What is the trace of an n x n matrix?",
+    "answer": "The trace of an n x n matrix is the sum of all the diagonal entries. In other words, for an n x n matrix A, trace(A) = tr(A) = ∑\\_i=1^n a\\{i,i}."
+  },
+  {
+    "question": "What are some properties of the trace?",
+    "answer": "The trace has some useful properties, namely that for same size square matrices A and B and scalar c, tr(A) = tr(A^T), tr(A + B) = tr(B + A) = tr(A) + tr(B), tr(AB) = tr(BA), and tr(cA) = c*tr(A)."
+  },
+  {
+    "question": "What is the determinant of a square matrix?",
+    "answer": "The determinant of a square, 2 x 2 matrix A is det(A) = |A| = (a\\{1,1} * a\\{2,2}) - (a\\{1,2}*a\\{2,1}). For a 3 x 3 matrix B, the determinate is det(B) = b\\{1,3}(b\\{2,1} b\\{3,2} - b\\{2,2} b\\{3,1}) - b\\{2,3}(b\\{1,1} b\\{3,2} - b\\{1,2} b\\{3,1}) + b\\{3,3}(b\\{1,1} b\\{2,2} - b\\{1,2} b\\{2,1})."
+  },
+  {
+    "question": "How do you find the determinate of a n x n matrix?",
+    "answer": "To find the determinate of a n x n matrix, choose a row or column like column 1, and take the determinates of the 'minor' matrices inside the original matrix. This is known as Laplace's formula."
+  },
+  {
+    "question": "What is Laplace's Formula?",
+    "answer": "Laplace's Formula for finding the determinate of a matrix A is det(A) = ∑\\_i=1^n (-1)^(i+j) a\\{i,j} det(A\\_{-i,-j}) where A\\_{-i,-j} is matrix A with row i and column j removed."
+  },
+  {
+    "question": "What is the determinant of the identity matrix?",
+    "answer": "The determinant of the identity matrix is 1."
+  },
+  {
+    "question": "What is the relationship between the determinant and matrix multiplication?",
+    "answer": "If A and B are square matrices with the same dimensions, then det(AB) = det(A)*det(B). If A is a n x n square matrix and c is a scalar, then det(cA) = c^n * det(A)."
+  }
+]

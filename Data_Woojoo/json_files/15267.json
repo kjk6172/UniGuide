@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is considered a veteran according to the United States Veterans Administration?",
+    "answer": "A former member of the Armed Forces of the United States (Army, Navy, Marine Corps, Air Force, and Coast Guard) who served on active duty and was discharged under conditions that were other than dishonorable."
+  },
+  {
+    "question": "Is there a minimum number of days a student must have served on active duty to be considered a Veteran?",
+    "answer": "No, there is no minimum number of days a student must have served on active duty to be considered a Veteran."
+  },
+  {
+    "question": "What does the term 'periods of active duty for training' refer to?",
+    "answer": "Periods of active duty for training refers to periods of active duty pursuant to an enlistment in The National Guard or Reserves, which does not qualify a student as a Veteran."
+  },
+  {
+    "question": "Who are considered veterans if they were former or current members of the National Guard or Reserves?",
+    "answer": "Former or current members of the National Guard or Reserves are not considered to be Veterans unless they had prior or subsequent service with an active component of the Armed Forces."
+  },
+  {
+    "question": "What is Chapter 30: G.I. Bill® for?",
+    "answer": "Chapter 30: G.I. Bill® is for a veteran who enlisted on or after July 1, 1985, through the present, and who participated in the new educational program."
+  },
+  {
+    "question": "What is Chapter 32: Veterans Educational Assistance Program (VEAP) for?",
+    "answer": "Chapter 32: Veterans Educational Assistance Program (VEAP) is for a person who enlisted after December 31, 1976, and who contributed to the Veterans Educational Assistance program."
+  },
+  {
+    "question": "What is Chapter 33: Post-9/11 GI Bill®?",
+    "answer": "Chapter 33: Post-9/11 GI Bill® is a new GI Bill® for individuals who served on active duty on or after September 11, 2001. Provisions include tuition and fees, basic housing allowance, and a stipend for books and supplies."
+  },
+  {
+    "question": "Who is eligible for Chapter 35: Survivors' and Dependents' Educational Assistance Program Benefits?",
+    "answer": "Dependents who are applying for survivors' and dependents' benefits for the first time, whose parents or spouse must have received a 100% disability rating due to a service-connected injury, or their parents or spouse must have died while on active duty or as a result of a service-related condition."
+  },
+  {
+    "question": "What is Chapter 1606: Reserve G.I. Bill® for?",
+    "answer": "Chapter 1606: Reserve G.I. Bill® is for Reservists who signed at least a six-year contract on or after July 1, 1985, and who have served at least 180 days of active service."
+  }
+]

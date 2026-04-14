@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I search for messages about John Kennedy on LISTSERV?",
+    "answer": "Type 'John Kennedy' in the search box. This will show all the messages that contain the words 'John' and 'Kennedy' close to one another."
+  },
+  {
+    "question": "How can I limit the search to the exact phrase 'John Kennedy'?",
+    "answer": "Surround John Kennedy in single quotation marks like 'John Kennedy'."
+  },
+  {
+    "question": "How can I get a wider range of results for messages about John Kennedy or JFK?",
+    "answer": "Use (John Kennedy) OR JFK."
+  },
+  {
+    "question": "How can I search for words that are not necessarily close to one another on LISTSERV?",
+    "answer": "Use 'AND'. For instance, Mozart AND Beethoven would show all the messages that mention both composers."
+  },
+  {
+    "question": "How can I make a search case sensitive on LISTSERV?",
+    "answer": "Enclose it in double quotation marks."
+  },
+  {
+    "question": "What options are available for sorting the results of a search on LISTSERV?",
+    "answer": "Sort By options include Date/Time (Most Recent First), Date/Time (Chronological), Subject (A-Z), Subject (Z-A), List name (A-Z), List name (Z-A)."
+  },
+  {
+    "question": "How can I restrict my search to messages whose subject line contains specific search words on LISTSERV?",
+    "answer": "Use the 'Subject Line Contains' search box and type the search words directly."
+  },
+  {
+    "question": "Can I restrict my search to messages posted by a particular person on LISTSERV?",
+    "answer": "Yes, you can enter the email address of the person in the search box. For example, john xyz.com."
+  },
+  {
+    "question": "What should I know about non-English searches on LISTSERV?",
+    "answer": "Every effort has been made to make ISO-8859-* searches work as transparently as possible, but messages are archived in various formats and each presents its own challenges."
+  }
+]

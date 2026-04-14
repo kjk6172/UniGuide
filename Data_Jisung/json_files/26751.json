@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the composition of the Penn State student population according to the given context?",
+    "answer": "The Penn State student population is 60% female and 40% male."
+  },
+  {
+    "question": "What was the gender distribution in a sample of 100 students from Penn State?",
+    "answer": "In a sample of 100 students, there were 53 females and 47 males."
+  },
+  {
+    "question": "Can we conclude that the given sample is representative of the Penn State student population based on gender distribution?",
+    "answer": "No, we cannot conclusively say that the sample is representative of the population as it deviates from the expected 60% female and 40% male ratio."
+  },
+  {
+    "question": "What kind of question does the lesson 'Lesson 16: Chi-Square Goodness-of-Fit Tests' aim to answer?",
+    "answer": "The lesson aims to answer questions about how well data fits a probability model, such as whether a sample is representative of a population."
+  },
+  {
+    "question": "What are nonparametric methods mentioned in the context?",
+    "answer": "Nonparametric methods are not specified in the provided context, but they are typically statistical methods that do not make assumptions about the underlying distribution of data."
+  },
+  {
+    "question": "In which section of the lesson is the discussion on nonparametric methods located?",
+    "answer": "The discussion on nonparametric methods is located in Section 3 of the lesson."
+  },
+  {
+    "question": "What is the title of the first subsection in Lesson 16?",
+    "answer": "The first subsection in Lesson 16 is '16.1 - The General Approach'."
+  },
+  {
+    "question": "What is the purpose of the Chi-Square Goodness-of-Fit Tests as described in the lesson?",
+    "answer": "The purpose of the Chi-Square Goodness-of-Fit Tests, as described in the lesson, is to determine how well data fits a probability model, such as whether a sample is representative of a population."
+  },
+  {
+    "question": "What is the expected gender distribution for the Penn State student population according to the given context?",
+    "answer": "The expected gender distribution for the Penn State student population is 60% female and 40% male."
+  }
+]

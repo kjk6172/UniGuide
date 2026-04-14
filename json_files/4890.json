@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Honorlock's Online Proctoring system?",
+    "answer": "Honorlock's Online Proctoring is a system for detecting academic integrity violations while students complete their assessments in Canvas or other 3rd party assessment tools. It uses human proctors alongside machine learning algorithms to review patterns in webcam video and other digital evidence."
+  },
+  {
+    "question": "Why might online proctoring be appropriate for certain disciplines?",
+    "answer": "Online proctoring may benefit disciplines that require high stakes exams for certification or licensure, such as Nursing or Law."
+  },
+  {
+    "question": "What are some common causes of academic dishonesty among students?",
+    "answer": "Common causes include ignorance, desperation, temptation, and misplaced value."
+  },
+  {
+    "question": "How can instructors address ignorance as a cause of academic dishonesty?",
+    "answer": "Instructors can provide clear policies and expectations in the syllabus, offer course orientation, and provide links to resources and support."
+  },
+  {
+    "question": "What are some strategies for addressing desperation as a cause of academic dishonesty?",
+    "answer": "Strategies include offering more frequent low-stakes assignments, providing opportunities for frequent, timely feedback, and being flexible when possible."
+  },
+  {
+    "question": "How can instructors address temptation as a cause of academic dishonesty?",
+    "answer": "Instructors can create question pools and multiple versions of assessments, explain the value of the struggle, and communicate consequences for cheating."
+  },
+  {
+    "question": "What are some pros of online proctoring?",
+    "answer": "Pros include addressing academic integrity issues with minimal additional effort from the instructor, providing proctoring at a distance, and creating a degree of consistency in the test taking environment."
+  },
+  {
+    "question": "What are some cons of online proctoring?",
+    "answer": "Cons include perceptions related to privacy and excessive monitoring, potential equity issues, high costs, and the possibility of missed violations."
+  },
+  {
+    "question": "When should Honorlock's Online Proctoring be limited to?",
+    "answer": "Honorlock should be limited to specific use cases such as high-stakes exams (30%+ overall grade), online or fully remote courses, assessments at locations where testing centers or other physical proctoring options are available, and selectively for students who cannot attend in-person proctored exams."
+  },
+  {
+    "question": "What resources can help instructors navigate academic integrity issues?",
+    "answer": "Instructors can contact their local instructional design or faculty development resources for help reflecting on course design and teaching practice, and providing practical solutions."
+  }
+]

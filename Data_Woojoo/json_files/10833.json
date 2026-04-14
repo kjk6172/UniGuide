@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is The Labor School at Penn State?",
+    "answer": "The Labor School is an outreach program by Penn State that provides low-cost education and training programs for workers and their organizations throughout Pennsylvania."
+  },
+  {
+    "question": "What kind of programs does The Labor School offer?",
+    "answer": "The Labor School offers multi-union programs, special events, workshops on current issues, and assists unions, labor councils, and federations by designing education programs or providing instructors and speakers."
+  },
+  {
+    "question": "What are the goals of The Labor School's programs?",
+    "answer": "The school's programs aim to promote recognition of shared challenges facing workers and foster collaboration among different unions."
+  },
+  {
+    "question": "Where can I find more information about The Labor School's events?",
+    "answer": "You can visit their website at https://ler.la.psu.edu/outreach/labor-school for the latest updates on events, workshops, and programs."
+  },
+  {
+    "question": "What kind of filters are available to view The Labor School's events?",
+    "answer": "Filters include sorting by title (A-Z or Z-A) or date (earliest to latest or latest to earliest), audience, experience (Hybrid, In-Person, Virtual), and a search bar."
+  },
+  {
+    "question": "What happens if there are no scheduled events on The Labor School's calendar?",
+    "answer": "If there are no scheduled events, the website will display a message encouraging users to check back later for new opportunities."
+  },
+  {
+    "question": "Who can attend The Labor School's events?",
+    "answer": "The Labor School's events are open to Alumni, Faculty, Graduate Students, Prospective Students, Public, Staff, and Undergraduate Students."
+  },
+  {
+    "question": "What is the primary contact for The Labor School?",
+    "answer": "The primary contact information for The Labor School can be found on their website."
+  },
+  {
+    "question": "Can I filter The Labor School's events by date?",
+    "answer": "Yes, you can filter events by specific dates using the provided date filter."
+  },
+  {
+    "question": "What happens if I apply filters and no results are found?",
+    "answer": "If no events match the applied filters, a message will be displayed indicating 'No filtered events found'."
+  }
+]

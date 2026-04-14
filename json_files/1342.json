@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the federal law that protects the privacy of student education records?",
+    "answer": "The Family Educational Rights and Privacy Act of 1974 (FERPA, also known as the Buckley Amendment)"
+  },
+  {
+    "question": "Who has access to a student's educational records at Penn State?",
+    "answer": "University officials who have legitimate educational interests"
+  },
+  {
+    "question": "What is directory information at Penn State?",
+    "answer": "Information that may be made available publicly by the appropriate educational record custodian, unless the student has blocked disclosure of such information"
+  },
+  {
+    "question": "How can a student block the disclosure of their directory information at Penn State?",
+    "answer": "By setting a confidentiality hold on their records in LionPATH or by contacting the Office of the University Registrar"
+  },
+  {
+    "question": "What is the process for faculty and staff to release a student's education records without prior written consent?",
+    "answer": "The release of non-directory information to parties outside of the University is restricted to the appropriate educational record custodian and only if the custodian has a signed and dated authorization to release statement from the student"
+  },
+  {
+    "question": "What should faculty and staff do when asked for information about a student by anyone external to the University?",
+    "answer": "Check to see if the student has blocked disclosure of directory information. If they have, respond that we have no record of the person"
+  },
+  {
+    "question": "What is the purpose of the FERPA Guidelines for Faculty and Staff at Penn State?",
+    "answer": "To provide practical guidelines to faculty and staff members on how to correctly manage student data in compliance with FERPA requirements"
+  },
+  {
+    "question": "What should faculty and staff do when asking for a student's PSU ID over the phone?",
+    "answer": "Be aware that the student may not be in a private environment, and only ask for the last four digits of the PSU ID"
+  },
+  {
+    "question": "What should faculty and staff do when conducting research using student information at Penn State?",
+    "answer": "Receive approval from the Office of Research Protections/Institutional Review Board and ensure compliance with FERPA requirements"
+  },
+  {
+    "question": "What is the purpose of the Consent to Release Education Records form at Penn State?",
+    "answer": "To facilitate the collection of written consent from the student for release of his/her educational record"
+  }
+]

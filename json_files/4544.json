@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the new research collaboratory aiming to harness the power of data to improve health?",
+    "answer": "Digital Collaboratory for Precision Health Research"
+  },
+  {
+    "question": "Who is the project lead for the Digital Collaboratory for Precision Health Research?",
+    "answer": "Vasant Honavar"
+  },
+  {
+    "question": "What is the goal of the Digital Collaboratory for Precision Health Research?",
+    "answer": "To establish a secure infrastructure for studying health conditions through shared data, and to analyze disparate data sets using computation and data to better understand why different health problems occur in different demographics"
+  },
+  {
+    "question": "What is the main challenge in working with health data according to Vasant Honavar?",
+    "answer": "Electronic health records contain sensitive information, and there are many barriers to sharing health data"
+  },
+  {
+    "question": "How does Penn State's solution aim to allow investigators to analyze health data while adhering to data access and use policies that safeguard sensitive information?",
+    "answer": "By allowing researchers with approved projects to integrate and analyze the relevant data sets on the platform using reproducible and shareable analytic workflows, while keeping the personal health data secure"
+  },
+  {
+    "question": "What is the vision for the infrastructure created by the Digital Collaboratory for Precision Health Research?",
+    "answer": "To build this infrastructure once, and to do it right, so as to enable interdisciplinary teams of researchers across the university to focus on using the data effectively to answer important research questions, and ultimately, improve population and individual health outcomes"
+  },
+  {
+    "question": "What are some examples of potential causes that a group of researchers studying risk factors contributing to breast cancer could examine with the infrastructure created by the Digital Collaboratory for Precision Health Research?",
+    "answer": "Data from multiple sources for a more comprehensive understanding of potential causes, such as clinical measures of obesity, location of grocery stores, and availability of safe, walkable streets"
+  },
+  {
+    "question": "What are some strategic priorities that the Digital Collaboratory for Precision Health Research aims to bolster at Penn State?",
+    "answer": "Driving Digital Innovation and Enhancing Health"
+  },
+  {
+    "question": "Who is a collaborator on the project and what is her position at Penn State?",
+    "answer": "Susan McHale, distinguished professor of human development and family studies and demography, director of the Social Science Research Institute, and co-director of Penn State's Clinical and Translational Science Institute"
+  },
+  {
+    "question": "What is the source of the seed funding provided for the Digital Collaboratory for Precision Health Research?",
+    "answer": "The University"
+  }
+]

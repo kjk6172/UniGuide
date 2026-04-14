@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the project for early warning gravitational wave detections?",
+    "answer": "Scalable CI for Early Warning Gravitational Wave Detections"
+  },
+  {
+    "question": "When did the project start and end?",
+    "answer": "The project started on 2018-10-01 and ended on 2021-09-30."
+  },
+  {
+    "question": "Who funded the project?",
+    "answer": "The National Science Foundation"
+  },
+  {
+    "question": "What is the grant number for the project?",
+    "answer": "OAC-1841480"
+  },
+  {
+    "question": "Which affiliations are associated with the project?",
+    "answer": "Physics"
+  },
+  {
+    "question": "What are some collaborations involved in the project?",
+    "answer": "LIGO"
+  },
+  {
+    "question": "What are the research topics of the project?",
+    "answer": "Gravitational Waves, Multimessenger Astrophysics"
+  },
+  {
+    "question": "What significant event in astronomy was mentioned in the context of the project?",
+    "answer": "The multi-messenger detection of the binary neutron star merger known as GW170817"
+  },
+  {
+    "question": "What were some key findings from the event GW170817?",
+    "answer": "The progenitors of at least some short-hard gamma ray bursts are neutron star mergers, the origin of many elements in the periodic table such as gold and platinum might also be neutron star mergers, gravity and light travel at the same speed, and gravitational waves really could measure the expansion rate of the universe."
+  },
+  {
+    "question": "What is the main goal of the project?",
+    "answer": "Using gravitational waves to provide an early warning for robotic telescopes will significantly enhance the scientific utility of LIGO data by enabling multi-messenger astrophysics associated with measuring electromagnetic radiation across the spectrum right as the two neutron stars merge helping to answer what drives some of the brightest objects in the known universe."
+  }
+]

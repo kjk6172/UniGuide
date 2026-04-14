@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the formula to calculate the sample size necessary for estimating a population proportion with a given confidence level and error?",
+    "answer": "The sample size necessary for estimating a population proportion p of a large population with ((1-β)100%) confidence and error no larger than η is: n = τ^2β(1-β)/η^2"
+  },
+  {
+    "question": "What happens when we equate the terms appearing after each of the above ± signs and solve for n?",
+    "answer": "Equating the terms, we get: ησ(n) = z_β/2τ(β(1-β))^(1/2). Multiplying through by the square root of n, we get: ησ(n)^(3/2) = z_β/2τ(β(1-β)). Dividing through by ησ(n), we get: n = (z_β/2)^2β(1-β)"
+  },
+  {
+    "question": "What is the maximum value of β(1-β) when β = 0.5?",
+    "answer": "β(1-β) has a maximum value of 1/4 at β = 0.5"
+  },
+  {
+    "question": "If the maximum error η is 0.03, and the sample proportion is 0.8, how many people should be surveyed to estimate p with 95% confidence?",
+    "answer": "683 people should be surveyed to estimate p with 95% confidence"
+  },
+  {
+    "question": "What happens if the sample proportion is close to 0.80, and what if it's close to 0.50?",
+    "answer": "If the sample proportion is close to 0.80, then as few as 680 people need to be surveyed. On the other hand, if the sample proportion is close to 0.50, then as many as 1070 people need to be surveyed"
+  },
+  {
+    "question": "What is the formula to calculate the sample size necessary for estimating a population proportion when β(1-β) is set to 1/4?",
+    "answer": "n = (z_β/2)^2τ^2"
+  },
+  {
+    "question": "What happens when we change the factors in the formula for sample size calculation to achieve certain errors η and confidence levels (1-β)?",
+    "answer": "Changing the factors, we can see what the 'cost' is in sample size for achieving certain errors η and confidence levels (1-β). For example, with a sample proportion of 0.8, to achieve a 95% confidence level with an error of 1, we need 6147 people. To achieve the same confidence level with an error of 3, we need 482 people. To achieve the same confidence level with an error of 5, we need 246 people"
+  },
+  {
+    "question": "What happens when we change the sample proportion in the formula for sample size calculation?",
+    "answer": "Changing the sample proportion, we can see what the 'cost' is in sample size for achieving certain errors η and confidence levels (1-β). For example, with a sample proportion of 0.5, to achieve a 95% confidence level with an error of 1, we need 9604 people. To achieve the same confidence level with an error of 3, we need 1068 people. To achieve the same confidence level with an error of 5, we need 1844 people"
+  },
+  {
+    "question": "Why is it a good idea to change all of the factors in the formula for sample size calculation?",
+    "answer": "Changing all of the factors in the formula for sample size calculation helps us understand the 'cost' in sample size for achieving certain errors η and confidence levels (1-β). This can help us determine how many people we need to survey to achieve our desired level of accuracy"
+  }
+]

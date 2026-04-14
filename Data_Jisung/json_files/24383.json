@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted and can only be decoded with JavaScript."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including protecting them from malicious bots and hiding email addresses."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "How can I find my IP address while on the website protected by Cloudflare?",
+    "answer": "You can click on 'Your IP:' to reveal your IP address while on a website protected by Cloudflare."
+  },
+  {
+    "question": "What is the significance of the text 'Performance & security by Cloudflare' on the website?",
+    "answer": "The text 'Performance & security by Cloudflare' indicates that the website is using Cloudflare for performance and security enhancements."
+  },
+  {
+    "question": "What does it mean if my IP address is revealed as 8.46.37.141 while on a website protected by Cloudflare?",
+    "answer": "8.46.37.141 is your IP address while you are connected to the internet, and it's being shown because you're on a website protected by Cloudflare."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How do you find a regression model in Minitab?",
+    "answer": "Select Stat >> Regression >> Regression >> Fit Regression Model, specify the response and predictor(s), and then select OK."
+  },
+  {
+    "question": "What information is required to run a regression in Minitab?",
+    "answer": "You need to specify the response and the predictor(s)."
+  },
+  {
+    "question": "How do you find the output of a regression in Minitab?",
+    "answer": "The output will appear in the session window."
+  },
+  {
+    "question": "How do you move back to the Main Menu after running a regression in Minitab?",
+    "answer": "Back up to the Main Menu."
+  },
+  {
+    "question": "How do you find a prediction for a specific value using Minitab's Predict function?",
+    "answer": "Select Stat >> Regression >> Regression >> Predict, specify the response and the x value or column name containing multiple x values, select Options to specify the Confidence level (default is 95%), then select OK."
+  },
+  {
+    "question": "What data set contains the heights and weights of a sample of males between the ages of 19 and 26 years?",
+    "answer": "htwtmales.txt"
+  },
+  {
+    "question": "What is the regression equation for weight (wt) based on height (ht) using the htwtmales.txt data set in Minitab?",
+    "answer": "wt = -60.6 + 0.755 ht"
+  },
+  {
+    "question": "What is a 95% prediction interval for the weight of a randomly selected male, aged 19 to 26, who is 170 centimeters tall using Minitab?",
+    "answer": "(47.0975, 88.2413)"
+  },
+  {
+    "question": "What is a 95% confidence interval for the average weight of all males, aged 19 to 26, who are 170 centimeters tall using Minitab?",
+    "answer": "(61.4855, 73.8533)"
+  }
+]

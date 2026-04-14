@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What condition is Paddy Ssentongo working to better understand?",
+    "answer": "Tick-borne babesiosis, often referred to as 'American malaria'"
+  },
+  {
+    "question": "Why was Ssentongo's work limited in understanding tick-borne babesiosis?",
+    "answer": "Lack of real-world data on co-infections and mortality outcomes in large, diverse populations"
+  },
+  {
+    "question": "What resource did Ssentongo use to conduct his babesiosis research?",
+    "answer": "Penn State Clinical and Translational Science Institute (CTSI)"
+  },
+  {
+    "question": "What global platform does CTSI provide access to for data sharing and collaboration?",
+    "answer": "TriNetX, a network of academic institutions, pharmaceutical companies, and over a hundred health care organizations across 30 countries"
+  },
+  {
+    "question": "How many anonymized cases of babesiosis did Ssentongo's team access through TriNetX?",
+    "answer": "More than 3,000 cases from over 10 years across the United States"
+  },
+  {
+    "question": "What was the rate of co-infection between babesiosis and Lyme disease found in Ssentongo's study?",
+    "answer": "Four in every 10 patients with babesiosis also had Lyme disease"
+  },
+  {
+    "question": "What journal did Ssentongo's team publish their findings in?",
+    "answer": "Open Forum Infectious Diseases"
+  },
+  {
+    "question": "Why might multiple infections result in better survival outcomes for patients with babesiosis?",
+    "answer": "Possible reasons include better activation of the immune system or the main treatment for Lyme disease, doxycycline, revealing babesiosis-specific symptoms earlier"
+  },
+  {
+    "question": "Who are some other authors on Ssentongo's study from Penn State?",
+    "answer": "Vernon Chinchilli, Djibril Ba, Natasha Venugopal, and Yue Zhang"
+  },
+  {
+    "question": "What tools is Ssentongo developing with support from CTSI's machine learning experts?",
+    "answer": "AI tools to forecast disease risks and personalize treatment"
+  }
+]

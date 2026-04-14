@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the institution from which the context is taken?",
+    "answer": "The Pennsylvania State University"
+  },
+  {
+    "question": "What are the different categories of study available at Penn State University?",
+    "answer": "Undergraduate, Graduate, Penn State Dickinson Law, and College of Medicine"
+  },
+  {
+    "question": "Where can one find the academic calendar for Penn State University?",
+    "answer": "On the 'Academic Calendar' section on the website"
+  },
+  {
+    "question": "What options are available for searching within the Penn State University website?",
+    "answer": "One can search by 'This Site', 'Penn State', 'People', 'Departments'"
+  },
+  {
+    "question": "What are some resources provided by Penn State University?",
+    "answer": "LionPATH, CollegeNET, Canvas"
+  },
+  {
+    "question": "What is the purpose of the 'Print Options' feature on the website?",
+    "answer": "It allows users to print the page or download the complete bulletin PDFs"
+  },
+  {
+    "question": "Which bulletins can be downloaded as PDFs from the website?",
+    "answer": "Undergraduate Bulletin, Graduate Bulletin, Penn State Dickinson Law Bulletin, College of Medicine Bulletin"
+  },
+  {
+    "question": "What is the purpose of the 'Toggle menu' feature on the website?",
+    "answer": "It allows users to expand or collapse the menu for easier navigation"
+  },
+  {
+    "question": "What is the purpose of the 'Catalog Home' section on the website?",
+    "answer": "It seems to be a starting point for accessing various academic bulletins and catalogs"
+  },
+  {
+    "question": "What is the purpose of the 'Skip to Content' feature on the website?",
+    "answer": "It allows users to bypass navigation elements and go directly to the main content"
+  }
+]

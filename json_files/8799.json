@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the research described in the article?",
+    "answer": "The research focuses on manipulating electrons based on their energy in relation to momentum, called 'valley degree of freedom', in a material called bilayer graphene."
+  },
+  {
+    "question": "How does the color-coding of the roads work in this experiment?",
+    "answer": "The color-coding of the roads is controlled by the topology of the waveguides, which are electron waveguides created by gates defined with extreme precision using state-of-the-art electron beam lithography. The colors represent the valley index of the electrons."
+  },
+  {
+    "question": "What happens when a blue car (electron) encounters a four-way intersection in this experiment?",
+    "answer": "If the electron cannot change color, it is forbidden from traveling onward. It will have to turn either left or right."
+  },
+  {
+    "question": "What is the controlled partition called that allows smooth tuning of the percentage of electrons turning right or left?",
+    "answer": "The controlled partition is called a 'beam splitter'."
+  },
+  {
+    "question": "Who are the contributors to the Science paper titled 'A Valley Valve and Electron Beam Splitter'?",
+    "answer": "Contributors include Jing Li (lead author, now a director's postdoctoral fellow at Los Alamos National Lab), Jun Zhu (corresponding author and professor of physics at Penn State), Rui-Xing Zhang, Zhenxi Yin, Jianxiao Zhang, Professor Chaoxing Liu, all of Penn State; Kenji Watanabe and Takashi Taniguchi of the National Institute for Material Science, Tsukuba, Japan."
+  },
+  {
+    "question": "What organizations provided funding for this work?",
+    "answer": "The National Science Foundation and the Office of Naval Research in the U.S. and the Elemental Strategy Initiative in Japan supported this work."
+  },
+  {
+    "question": "Where is Jun Zhu a member?",
+    "answer": "Jun Zhu is a member of Penn State's Center for Two-Dimensional and Layered Materials."
+  },
+  {
+    "question": "What is the next challenge for Zhu's team after building their devices to operate at room temperature?",
+    "answer": "The next challenge will be to try to build their devices to operate at room temperature rather than at the very cold temperatures they currently need."
+  },
+  {
+    "question": "What is the potential outcome of successfully building topological roads and shuttling electrons in large-area bilayer graphene and hexagonal boron nitride?",
+    "answer": "The potential outcome is creating a city of topological roads and shuttling electrons to places they need to go, all without resistance. This would be very cool."
+  },
+  {
+    "question": "Who can be contacted for more information about this research?",
+    "answer": "Contact Walt Mills at wem12@psu.edu or Alexis Mersel at aem1@psu.edu."
+  }
+]

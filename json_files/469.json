@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How much is the per-credit tuition rate for undergraduate students taking 11 or fewer credits in the 2025–26 academic year?",
+    "answer": "$638"
+  },
+  {
+    "question": "What is the per-credit tuition rate for undergraduate students taking 11 or fewer credits in the 2026–27 academic year?",
+    "answer": "$644"
+  },
+  {
+    "question": "How much does it cost for undergraduate students to take 12–19 credits per semester during the 2025–26 academic year?",
+    "answer": "$7,755 per semester"
+  },
+  {
+    "question": "What is the tuition rate for undergraduate students taking more than 19 credits in the 2025–26 academic year?",
+    "answer": "The flat tuition rate plus the regular per credit hour rate for each credit above 19"
+  },
+  {
+    "question": "How much is the per-credit tuition rate for graduate students taking 11 or fewer credits in the 2025–26 academic year?",
+    "answer": "$1,037 per credit"
+  },
+  {
+    "question": "What is the tuition cost for graduate students taking 12 or more credits per semester during the 2025–26 academic year?",
+    "answer": "$12,448 per semester"
+  },
+  {
+    "question": "How much does it cost for undergraduate students to take 12–19 credits per semester during the 2026–27 academic year?",
+    "answer": "$7,833 per semester"
+  },
+  {
+    "question": "What is the tuition rate for undergraduate students taking more than 19 credits in the 2026–27 academic year?",
+    "answer": "The flat tuition rate plus the regular per credit hour rate for each credit above 19"
+  },
+  {
+    "question": "How much is the per-credit tuition rate for graduate students taking 11 or fewer credits in the 2026–27 academic year?",
+    "answer": "$1,048 per credit"
+  },
+  {
+    "question": "What is the tuition cost for graduate students taking 12 or more credits per semester during the 2026–27 academic year?",
+    "answer": "$12,572 per semester"
+  }
+]

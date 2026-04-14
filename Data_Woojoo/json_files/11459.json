@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What services may not be available during certain hours at Penn State IT?",
+    "answer": "During 5:00 a.m. and 7:00 a.m., one or more services may not be available due to system testing."
+  },
+  {
+    "question": "How can I register for the LISTSERV service?",
+    "answer": "You can register by visiting LISTS.PSU.EDU and providing an Email Address and Password."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV service?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option available on the registration page."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the L-BKRHSTUD Home page."
+  },
+  {
+    "question": "What is the purpose of the 'Search Archives' feature?",
+    "answer": "The 'Search Archives' feature allows users to search through previous messages in the LISTSERV."
+  },
+  {
+    "question": "Where can I find information about subscribing or unsubscribing from a list on the LISTSERV service?",
+    "answer": "You can find information about subscribing or unsubscribing by visiting the Subscribe or Unsubscribe section on the LISTSERV home page."
+  },
+  {
+    "question": "What is the email address to direct comments and questions about the LISTSERV service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  }
+]

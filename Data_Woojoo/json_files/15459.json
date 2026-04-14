@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the program being discussed in this context?",
+    "answer": "Information Technology, B.S. (University College)"
+  },
+  {
+    "question": "Which campus can a student study this program on?",
+    "answer": "Any Penn State Campus"
+  },
+  {
+    "question": "What is the purpose of the Information Technology program?",
+    "answer": "The program prepares students to implement and use information technology to solve problems within organizations, providing a theoretical framework and real-world experiences."
+  },
+  {
+    "question": "What skills does the program cover?",
+    "answer": "Programming and systems development, networking, databases, project management, and information security are some of the areas covered in the program."
+  },
+  {
+    "question": "Are there specific options within the Information Technology program?",
+    "answer": "Yes, there are several options available including Application Development, Business Applications, Cybersecurity, Networking, Security and Risk Analysis, Specialized Technology, and others."
+  },
+  {
+    "question": "Which campuses offer the Application Development option?",
+    "answer": "Abington, Altoona, Beaver, Berks, Brandywine, Lehigh Valley, Schuylkill, Scranton, York"
+  },
+  {
+    "question": "What does the Business Applications option focus on?",
+    "answer": "The Business Applications option prepares students to pursue careers in Information technology solving business organizational problems with an emphasis on systems processes and business operations integration."
+  },
+  {
+    "question": "Which campuses offer the Cybersecurity option?",
+    "answer": "Altoona, Beaver, Berks, Brandywine, Lehigh Valley, Mont Alto, New Kensington, Schuylkill, Scranton, Shenango, York"
+  },
+  {
+    "question": "What does the Cybersecurity option prepare students for?",
+    "answer": "The Cybersecurity option prepares students to protect information infrastructure and data from attacks and unauthorized access."
+  },
+  {
+    "question": "Which campuses offer the Networking option?",
+    "answer": "Abington, DuBois, Mont Alto, Shenango"
+  }
+]

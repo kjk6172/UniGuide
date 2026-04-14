@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services for websites, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to access an email address hidden behind Cloudflare protection?",
+    "answer": "You need to enable JavaScript in your browser to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "How can I check my IP address while using Cloudflare?",
+    "answer": "While using Cloudflare, you can click on 'Your IP' to reveal your current IP address."
+  },
+  {
+    "question": "What does the Ray ID in the Cloudflare performance & security message represent?",
+    "answer": "The Ray ID is a unique identifier for a specific request that helps with troubleshooting and debugging issues related to Cloudflare's services."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content, optimizing images, and minimizing latency."
+  },
+  {
+    "question": "Is it necessary to enable JavaScript for all websites to work properly?",
+    "answer": "No, enabling JavaScript is only required for websites protected by Cloudflare to decode hidden email addresses or other content."
+  }
+]

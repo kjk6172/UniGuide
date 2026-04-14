@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in to the LISTSERV web interface?",
+    "answer": "Logging in to the LISTSERV web interface allows access to various services such as subscribing or unsubscribing, searching archives, and managing account settings."
+  },
+  {
+    "question": "Where can I find the LISTSERV home page?",
+    "answer": "The LISTSERV home page is located at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What services might be unavailable during Penn State IT's system tests?",
+    "answer": "During Penn State IT's system tests between 5:00 a.m. and 7:00 a.m., one or more services may not be available."
+  },
+  {
+    "question": "How can I reset my password if I forget it?",
+    "answer": "There is an option to recover your password on the login page, labeled 'Forgot Password?'."
+  },
+  {
+    "question": "Who maintains and provides this service?",
+    "answer": "The service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What should I do if I have comments or questions about the service?",
+    "answer": "Direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Is there a privacy and legal statement for this service?",
+    "answer": "Yes, there is a Privacy and Legal Statements section on the LISTSERV home page."
+  },
+  {
+    "question": "What copyright information is associated with the service?",
+    "answer": "The service is copyrighted by The Pennsylvania State University in 2020."
+  },
+  {
+    "question": "Is there an accessibility statement for the service?",
+    "answer": "Yes, there is a PSU Accessibility section on the LISTSERV home page."
+  },
+  {
+    "question": "What information do I need to provide when registering for the first time?",
+    "answer": "When registering for the first time, you will need to provide an email address and a password."
+  }
+]

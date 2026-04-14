@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare services."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thereby reducing spam and enhancing security."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing decoded email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript must be enabled in your browser to decode the hidden email addresses on Cloudflare-protected websites."
+  },
+  {
+    "question": "Why are some email addresses hidden on certain websites?",
+    "answer": "Email addresses may be hidden on certain websites protected by Cloudflare to prevent them from being accessed by malicious bots, thereby reducing spam and enhancing security."
+  },
+  {
+    "question": "What is the function of Cloudflare's performance & security service?",
+    "answer": "Cloudflare offers a performance and security service that aims to improve website speed and protect against various online threats, such as DDoS attacks and malicious bots."
+  },
+  {
+    "question": "What is the significance of the 'Ray ID' displayed on Cloudflare-protected websites?",
+    "answer": "The Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, helping with troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does the 'IP' displayed on Cloudflare-protected websites represent?",
+    "answer": "The IP address displayed on Cloudflare-protected websites represents the Internet Protocol address of the user accessing the website, which can be used for various purposes such as traffic analysis and security."
+  },
+  {
+    "question": "What is the purpose of the 'Click to reveal' feature on Cloudflare-protected websites?",
+    "answer": "The 'Click to reveal' feature on Cloudflare-protected websites allows users to view their IP address, which can be useful for troubleshooting or security purposes."
+  },
+  {
+    "question": "What is the role of Cloudflare in website protection?",
+    "answer": "Cloudflare offers a comprehensive suite of services that aim to protect websites from various online threats such as DDoS attacks, malicious bots, and email spam, while also improving performance."
+  }
+]

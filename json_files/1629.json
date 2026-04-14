@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the allowed time off for an employee's death in the family?",
+    "answer": "An employee is allowed off work with full pay up to 40 hours."
+  },
+  {
+    "question": "How much time off is allowed for an employee's partner's death?",
+    "answer": "No time off is allowed for an employee's partner."
+  },
+  {
+    "question": "What is the allowed time off for an employee's parent's death?",
+    "answer": "An employee is allowed off work with full pay up to 40 hours."
+  },
+  {
+    "question": "How much time off is allowed for a sibling's death?",
+    "answer": "An employee is allowed off work with full pay up to 40 hours."
+  },
+  {
+    "question": "What is the allowed time off for a partner of a sibling's death?",
+    "answer": "An employee is allowed off work with partial pay up to 8 hours."
+  },
+  {
+    "question": "How much time off is allowed for a child or stepchild's death?",
+    "answer": "An employee is allowed off work with full pay up to 40 hours."
+  },
+  {
+    "question": "What is the allowed time off for a partner of a child or stepchild's death?",
+    "answer": "An employee is allowed off work with full pay up to 40 hours."
+  },
+  {
+    "question": "How much time off is allowed for a grandchild's death?",
+    "answer": "An employee is allowed off work with full pay up to 40 hours."
+  },
+  {
+    "question": "What is the allowed time off for a grandparent's death?",
+    "answer": "An employee is allowed off work with partial pay up to 8 hours."
+  },
+  {
+    "question": "How much time off is allowed for an aunt or uncle's death?",
+    "answer": "An employee is allowed off work with partial pay up to 8 hours."
+  }
+]

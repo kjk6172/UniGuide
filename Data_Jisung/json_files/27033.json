@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can you perform regression analysis in Minitab?",
+    "answer": "In Minitab, you can perform regression analysis by selecting Stat >> Regression >> Regression, then Specify the response and the predictor variable(s)."
+  },
+  {
+    "question": "What is the purpose of storing residuals in a regression analysis?",
+    "answer": "Storing residuals in a regression analysis helps to evaluate the model's fit, identify outliers, and assess the assumptions made during the analysis."
+  },
+  {
+    "question": "How can you specify the type of residuals to be stored in Minitab?",
+    "answer": "In Minitab, you can specify the type of residuals (and/or influence measures) to be stored by selecting Diagnostic Measures, then choosing the desired residual type."
+  },
+  {
+    "question": "What is the process for storing influence measures in Minitab?",
+    "answer": "The process for storing influence measures in Minitab is similar to that of residuals. You select Diagnostic Measures, then choose the desired influence measure."
+  },
+  {
+    "question": "How can you access the stored residuals or influence measures in Minitab?",
+    "answer": "After storing the residuals or influence measures, they will be available in your worksheet."
+  },
+  {
+    "question": "What is an example of a dataset where standardized residuals might be used?",
+    "answer": "An example of a dataset where standardized residuals might be used is the Gesell adaptive scores and ages (in months) of n = 21 children with cyanotic heart disease."
+  },
+  {
+    "question": "What does the 'adaptive.txt' dataset contain in this example?",
+    "answer": "The 'adaptive.txt' dataset contains the Gesell adaptive scores and ages (in months) of n = 21 children with cyanotic heart disease."
+  },
+  {
+    "question": "What is the purpose of splitting a worksheet based on the value of a variable in Minitab?",
+    "answer": "Splitting a worksheet based on the value of a variable in Minitab allows for separate analysis of different subgroups within the data."
+  },
+  {
+    "question": "What is the purpose of the 'Video Review' option in this context?",
+    "answer": "The 'Video Review' option provides additional guidance and visual demonstrations on how to perform certain operations, such as splitting a worksheet or storing residuals."
+  }
+]

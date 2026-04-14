@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to websites by hiding email addresses, blocking malicious traffic, and optimizing content delivery."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, helping with troubleshooting and identifying issues."
+  },
+  {
+    "question": "What is the IP address shown on the website protected by Cloudflare?",
+    "answer": "The IP address shown on the website protected by Cloudflare is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website I am currently on?",
+    "answer": "Performance & security for the current website is provided by Cloudflare."
+  },
+  {
+    "question": "What happens if I disable cookies on my browser while accessing a website protected by Cloudflare?",
+    "answer": "Disabling cookies may prevent you from accessing email addresses hidden on websites protected by Cloudflare."
+  },
+  {
+    "question": "Why do some email addresses appear hidden on certain websites?",
+    "answer": "Email addresses may be hidden on websites to protect them from being accessed by malicious bots and spammers, as is the case with websites protected by Cloudflare."
+  },
+  {
+    "question": "What benefits does a website gain from using Cloudflare?",
+    "answer": "A website gains performance improvements, security enhancements, and protection against malicious traffic when using Cloudflare."
+  }
+]

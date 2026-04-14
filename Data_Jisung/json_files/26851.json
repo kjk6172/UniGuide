@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the typical steps involved in regression analysis?",
+    "answer": "Typical regression analysis involves the following steps: Model formulation, Model estimation, Model evaluation, and Model use."
+  },
+  {
+    "question": "What have we learned so far about simple linear regression?",
+    "answer": "So far, we have learned how to formulate and estimate a simple linear regression model. We have also learned about some model evaluation methods."
+  },
+  {
+    "question": "What are the two specific research questions that will be focused on in this lesson?",
+    "answer": "The two specific research questions that will be focused on in this lesson are: What is the average response for a given value of the predictor x?, and What is the value of the response likely to be for a given value of the predictor x?"
+  },
+  {
+    "question": "What will we learn about calculating and interpreting in this lesson?",
+    "answer": "In particular, we will learn how to calculate and interpret: A confidence interval for estimating the mean response for a given value of the predictor x, and A prediction interval for predicting a new response for a given value of the predictor x."
+  },
+  {
+    "question": "What are the objectives of this lesson?",
+    "answer": "Upon completion of this lesson, you should be able to: Distinguish between estimating a mean response (confidence interval) and predicting a new observation (prediction interval), Understand the factors that affect the width of a confidence interval for a mean response, Understand why a prediction interval for a new response is wider than the corresponding confidence interval for a mean response, Know the formula for a prediction interval depends strongly on the condition that the error terms are normally distributed, while the formula for the confidence interval is not so dependent on this condition for large samples, and Know the types of research questions that can be answered using the materials and methods of this lesson."
+  },
+  {
+    "question": "What does the provided zip file contain?",
+    "answer": "The provided zip file contains all the data sets used in this lesson."
+  },
+  {
+    "question": "What are the names of the data sets contained in the provided zip file?",
+    "answer": "The data sets contained in the provided zip file are STAT501_Lesson03.zip, skincancer.txt, and student_height_weight.txt."
+  },
+  {
+    "question": "What is the focus of Section 3.1 - The Research Questions?",
+    "answer": "Section 3.1 - The Research Questions focuses on distinguishing between estimating a mean response (confidence interval) and predicting a new observation (prediction interval)."
+  },
+  {
+    "question": "What factors affect the width of a confidence interval for a mean response?",
+    "answer": "The factors that affect the width of a confidence interval for a mean response include sample size, variance of error terms, and correlation between predictor and response variables."
+  },
+  {
+    "question": "Why is a prediction interval for a new response wider than the corresponding confidence interval for a mean response?",
+    "answer": "A prediction interval for a new response is wider than the corresponding confidence interval for a mean response because it accounts for both the variability in the data and the uncertainty about the value of the predictor variable for the new observation."
+  }
+]

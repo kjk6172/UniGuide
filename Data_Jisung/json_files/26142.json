@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is power analysis in the context of statistical research?",
+    "answer": "Power analysis is a procedure used by researchers to determine if a test contains enough power to make a reasonable conclusion. It can also be used to calculate the number of samples required to achieve a specified level of power."
+  },
+  {
+    "question": "Why is power analysis important in statistical research?",
+    "answer": "Power analysis is important because it allows researchers to determine if their test has enough power to make a reasonable conclusion, and it can also be used to calculate the minimum sample size required to detect a difference that meets the needs of their research."
+  },
+  {
+    "question": "What does the p-value represent in a statistical test?",
+    "answer": "The p-value represents the probability of obtaining the observed data or more extreme data if the null hypothesis is true. A small p-value suggests that the null hypothesis is unlikely to be true."
+  },
+  {
+    "question": "What happens when the p-value computed from the data is larger than α = 0.05?",
+    "answer": "When the p-value computed from the data is larger than α = 0.05, one would fail to reject the null hypothesis because this p-value is greater than the predetermined significance level."
+  },
+  {
+    "question": "What are the two possible cases for which we failed to reject the null hypothesis when the p-value is larger than α = 0.05?",
+    "answer": "The null hypothesis is a reasonable conclusion, or the sample size is not large enough to either accept or reject the null hypothesis, i.e., additional samples might provide additional evidence."
+  },
+  {
+    "question": "What is the power of a hypothesis test if the true population mean were μ = 175 in the example provided?",
+    "answer": "The power of the hypothesis test is 0.8713 if the true population mean were μ = 175."
+  },
+  {
+    "question": "What is the formula for calculating the sample size needed to achieve a specified level of power in a one-tailed test?",
+    "answer": "The formula for calculating the sample size needed to achieve a specified level of power in a one-tailed test is n = d^2(Z_α + Z_β)^2/(μ_0−μ_a)^2."
+  },
+  {
+    "question": "What is the formula for calculating the sample size needed to achieve a specified level of power in a two-tailed test?",
+    "answer": "The formula for calculating the sample size needed to achieve a specified level of power in a two-tailed test is n = d^2(Z_α/2 + Z_β)^2/(μ_0−μ_a)^2."
+  },
+  {
+    "question": "What happens when Type I error α is decreased in a statistical test?",
+    "answer": "When Type I error α is decreased, Type II error β will increase if the sample size is fixed."
+  }
+]

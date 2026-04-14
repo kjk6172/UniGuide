@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that has been hidden by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including hiding email addresses from malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the given context?",
+    "answer": "The Cloudflare Ray ID (9838d431acca9bd3) is a unique identifier for a specific request that passed through Cloudflare's network."
+  },
+  {
+    "question": "What is my IP address as shown in the given context?",
+    "answer": "The IP address shown in the given context is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website mentioned in the context?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser on the given website?",
+    "answer": "Without enabling JavaScript, you will not be able to decode the hidden email address on the given website."
+  },
+  {
+    "question": "Why do websites use Cloudflare for protection against malicious bots and spammers?",
+    "answer": "Websites use Cloudflare for protection against malicious bots and spammers because it hides email addresses, making them inaccessible to these threats."
+  }
+]

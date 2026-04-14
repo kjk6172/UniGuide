@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the training program for employees who operate equipment or are required to work in an area where servicing or maintenance of equipment (lockout/tagout activity) is performed?",
+    "answer": "Lockout/Tagout Affected Employee Training"
+  },
+  {
+    "question": "What is the format of Lockout/Tagout Affected Employee Training?",
+    "answer": "The training consists of reading a document."
+  },
+  {
+    "question": "Is Lockout/Tagout Affected Employee Training a one-time required training?",
+    "answer": "Yes, it is a one-time required training."
+  },
+  {
+    "question": "What safe work practices are covered in Lockout/Tagout Affected Employee Training?",
+    "answer": "Safe work practices for working near locked/tagged out energy sources are covered."
+  },
+  {
+    "question": "How can an employee document completion of Lockout/Tagout Affected Employee Training?",
+    "answer": "By printing out the form and returning it to your supervisor."
+  },
+  {
+    "question": "What is the name of the training program for employees who service equipment that may release any form of hazardous energy?",
+    "answer": "Lockout/Tagout Authorized Employee"
+  },
+  {
+    "question": "What procedures are covered in Lockout/Tagout Authorized Employee Training?",
+    "answer": "Procedures for safely deenergizing and securing energy sources are covered."
+  },
+  {
+    "question": "What is the format of Lockout/Tagout Authorized Employee Training?",
+    "answer": "The training is instructor-led."
+  },
+  {
+    "question": "Is Lockout/Tagout Authorized Employee Training a one-time required training?",
+    "answer": "Yes, it is a one-time required training."
+  },
+  {
+    "question": "Who should contact for obtaining Lockout/Tagout Authorized Employee Training if they work in specific Units/locations/Groups?",
+    "answer": "If you work in one of these Units/locations/Groups, please contact your Safety Officer (your College's or Work Unit's): 1) OPP - Don Fronk, 2) ARL - Scott Yonushonis, 3) ABS - Steve Engler, 4) College of Engineering - Mike Houser, 5) ANY Commonwealth Campus - Pete Muldoon, Brandi Baros, Joe Mazzoni, George Benko, Drew Phillips."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of Lesson 20 on the academic website?",
+    "answer": "Lesson 20: The Wilcoxon Tests"
+  },
+  {
+    "question": "What are the three hypothesis tests that will be investigated in Lesson 20?",
+    "answer": "the sign test for a median, the signed rank test for a median, and the Wilcoxon test for testing the equality of two distributions"
+  },
+  {
+    "question": "What assumptions are made in these distribution-free methods compared to those made when learning about hypothesis tests about population parameters?",
+    "answer": "The assumptions made are much less stringent, particularly with regards to the normality of the data."
+  },
+  {
+    "question": "Which specific population parameter's hypothesis test assumptions are less stringent in distribution-free methods?",
+    "answer": "The assumption made when conducting hypothesis tests about the mean (\\mu) and proportion (p)"
+  },
+  {
+    "question": "What is the first section of Lesson 20 titled?",
+    "answer": "19.2 - For Any Percentile"
+  },
+  {
+    "question": "What is the next section after 19.2 in Lesson 20?",
+    "answer": "20.1 - The Sign Test for a Median"
+  },
+  {
+    "question": "What type of data distribution assumptions are relaxed in distribution-free methods?",
+    "answer": "Distribution-free methods relax some of the distributional assumptions, particularly those related to the normality of the data."
+  },
+  {
+    "question": "What is the purpose of Lesson 20 according to the provided context?",
+    "answer": "The purpose of Lesson 20 is to investigate three hypothesis tests that are distribution-free, meaning they relax some of the stringent distributional assumptions made in other hypothesis testing procedures."
+  },
+  {
+    "question": "What is the title of the section immediately preceding Lesson 20?",
+    "answer": "19.2 - For Any Percentile"
+  },
+  {
+    "question": "What is the title of the next section after Lesson 20 in the academic website content?",
+    "answer": "Not provided in the context"
+  }
+]

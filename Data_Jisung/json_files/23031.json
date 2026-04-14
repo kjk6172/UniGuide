@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "GEOG 868: Spatial Database Management for Geospatial Professionals"
+  },
+  {
+    "question": "What topics does the course cover?",
+    "answer": "The course covers advanced topics in the storage, management, and retrieval of geospatial data using common proprietary and open-source relational database technologies."
+  },
+  {
+    "question": "What is the role of data stewards in an organization?",
+    "answer": "Data stewards who maintain an organization's information systems have a crucial role as access to accurate data is a cornerstone on which all successful organizations are built."
+  },
+  {
+    "question": "What software will be used in this course?",
+    "answer": "The course uses Microsoft Access, PostgreSQL, PostGIS, QGIS, ArcGIS Pro, and ArcSDE. Most of these software packages are free or available at no cost to PSU students."
+  },
+  {
+    "question": "What book is recommended as a reference for Lessons 3-4?",
+    "answer": "'PostGIS in Action', 2nd Edition by Regina O. Obe and Leo S. Hsu (ISBN: 9781617291395)"
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "GEOG 484 or equivalent experience"
+  },
+  {
+    "question": "What percentage of the course grade is based on individual projects?",
+    "answer": "50% of the course grade is based on eight individual projects"
+  },
+  {
+    "question": "What is the purpose of the final project in this course?",
+    "answer": "The final project aims to synthesize previous lessons and demonstrate a student's understanding of the course material."
+  },
+  {
+    "question": "How much time should students expect to spend on class work per week?",
+    "answer": "Students can expect to spend an average of 10 - 12 hours per week on class work."
+  }
+]

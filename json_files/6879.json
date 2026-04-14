@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Which university's engineering student teams earned recognition in the 17th annual University Design Competition for Addressing Airport Needs?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "What is the name of the program from which these student teams are from at Penn State?",
+    "answer": "Engineering Leadership Development program in the School of Engineering Design and Innovation"
+  },
+  {
+    "question": "How many student teams from Penn State earned recognition in the competition?",
+    "answer": "Five"
+  },
+  {
+    "question": "In which category did one team from Penn State place first in the 17th annual University Design Competition?",
+    "answer": "Airport operations and maintenance"
+  },
+  {
+    "question": "What was the project name of the team that placed first in airport operations and maintenance category?",
+    "answer": "RunwAI"
+  },
+  {
+    "question": "Who is the faculty adviser for the team that placed first in airport operations and maintenance category?",
+    "answer": "Abbie Canale"
+  },
+  {
+    "question": "In which category did another Penn State team place third in the 17th annual University Design Competition?",
+    "answer": "Airport environmental interactions"
+  },
+  {
+    "question": "What is the project name of the team that placed third in airport environmental interactions category?",
+    "answer": "Infrared Beam Sensor System for Escalator and Moving Walkway Power Consumption Reduction"
+  },
+  {
+    "question": "Who is the faculty adviser for the team that placed third in airport environmental interactions category?",
+    "answer": "Abbie Canale"
+  },
+  {
+    "question": "How many student teams from Penn State earned honorable mention in the 17th annual University Design Competition?",
+    "answer": "Three"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does a student initiate the process for seeking academic accommodations due to a disability?",
+    "answer": "A student must complete the online Introductory Questionnaire."
+  },
+  {
+    "question": "What should a student do after submitting the Introductory Questionnaire?",
+    "answer": "The student will receive a registration packet via their PSU email address."
+  },
+  {
+    "question": "What additional information is required from students seeking accommodations?",
+    "answer": "Students must submit diagnostic documentation from the licensed professional currently treating them for the diagnosis they are seeking accommodations."
+  },
+  {
+    "question": "How can a student submit their diagnostic documentation?",
+    "answer": "Students should securely upload their documentation using their PSU credentials."
+  },
+  {
+    "question": "What happens after the Introductory Questionnaire, registration packet, and diagnostic documentation have been received and reviewed?",
+    "answer": "The student will be contacted to schedule an intake appointment with the Student Disability Resources Coordinator."
+  },
+  {
+    "question": "What is the purpose of the intake interview?",
+    "answer": "The intake interview determines accommodations based on the submitted documentation."
+  },
+  {
+    "question": "What will a student receive after the intake interview if their request for accommodations is granted?",
+    "answer": "An accommodation letter will be sent to the student."
+  },
+  {
+    "question": "Who should a student share their accommodation letter with?",
+    "answer": "The student must share the accommodation letter with each professor whose class they wish to use the accommodations in."
+  },
+  {
+    "question": "What should a student do if they encounter a proxy or internal server error when accessing the form?",
+    "answer": "Use a private/incognito web browser to resolve the issue."
+  },
+  {
+    "question": "Is there any specific format for the diagnostic documentation that students need to submit?",
+    "answer": "Yes, each student is required to submit diagnostic documentation from the licensed professional currently treating them for the diagnosis they are seeking accommodations. Documentation Guidelines should be followed."
+  }
+]

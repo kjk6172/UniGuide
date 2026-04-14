@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the capacity of Bookstore 001?",
+    "answer": "Bookstore 001 has a capacity of 29 student workstations."
+  },
+  {
+    "question": "What multimedia equipment does Bookstore 001 have?",
+    "answer": "Bookstore 001 includes an Extron-controlled Room, Document Camera, LCD Projector, DVD/VCR, Automated Projection Screen, Podium PC, laptop connection available on the podium, integrated sound system, additional digital display on the podium for extending PC Desktop, automated presentation lighting, and automatic 'OFF' when unoccupied."
+  },
+  {
+    "question": "Is Bookstore 001 a controlled classroom?",
+    "answer": "Yes, Bookstore 001 is a controlled classroom. Contact the registrar's office to find available times for this room."
+  },
+  {
+    "question": "What is the capacity of Bookstore 002?",
+    "answer": "Bookstore 002 has a capacity of 10 student workstations."
+  },
+  {
+    "question": "What multimedia equipment does Bookstore 002 have?",
+    "answer": "Bookstore 002 includes an Overhead Projector, LCD Projector, Projection Screen, Podium PC."
+  },
+  {
+    "question": "Is Bookstore 002 a controlled classroom?",
+    "answer": "Yes, Bookstore 002 is a controlled classroom assigned to the Information Sciences & Technology program. To secure its use, please contact the campus registrar's office."
+  },
+  {
+    "question": "Does Bookstore 001 have an automated projection screen?",
+    "answer": "Yes, Bookstore 001 has an Automated Projection Screen."
+  },
+  {
+    "question": "What is the purpose of the Vision Remote Control Software in Bookstore 001?",
+    "answer": "The Instructor PC in Bookstore 001 comes with Vision Remote Control Software, which allows for control of the computer from the podium."
+  },
+  {
+    "question": "Does Bookstore 002 have an integrated sound system?",
+    "answer": "Yes, Bookstore 002 has an Integrated Sound System."
+  },
+  {
+    "question": "What is the purpose of the additional digital display on the podium in Bookstore 001?",
+    "answer": "The additional digital display on the podium in Bookstore 001 allows for extending the PC Desktop."
+  }
+]

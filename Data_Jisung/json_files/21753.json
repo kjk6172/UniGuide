@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the provided example, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (9837d3bf2bffd6a3 in this case) is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was JavaScript required to decode the email address?",
+    "answer": "JavaScript was required to decode the email address because it is encrypted and can only be decoded with the help of JavaScript in the user's browser."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare provides a service that protects websites from various threats, including malicious bots and DDoS attacks. It also improves website performance by caching static content and optimizing the delivery of dynamic content."
+  },
+  {
+    "question": "What happens if I disable JavaScript in my browser?",
+    "answer": "If you disable JavaScript in your browser, you will not be able to access email addresses that are protected by Cloudflare or use some of its features."
+  },
+  {
+    "question": "Why do websites use Cloudflare?",
+    "answer": "Websites use Cloudflare for improved performance and security. It helps protect them from various threats, optimizes the delivery of content, and hides sensitive information like email addresses from malicious bots."
+  }
+]

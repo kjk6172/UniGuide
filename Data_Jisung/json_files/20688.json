@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What number should be called for any life-threatening emergency at Penn State?",
+    "answer": "Call 911"
+  },
+  {
+    "question": "What is the phone number to call for a chemical, biological, or radiological incident that does not pose an immediate threat to life or the environment during regular business hours?",
+    "answer": "(814) 865-6391"
+  },
+  {
+    "question": "What is the phone number to call for a chemical, biological, or radiological incident that does not pose an immediate threat to life or the environment during non-business hours?",
+    "answer": "(814) 863-1111"
+  },
+  {
+    "question": "What should be done if the spill of a small quantity of a chemical, biological, or radioactive material is familiar and the individual has been trained in proper clean-up procedures?",
+    "answer": "Follow those instructions"
+  },
+  {
+    "question": "Where can one find Emergency Action Guides to assist with various types of emergencies at Penn State?",
+    "answer": "Penn State has developed Emergency Action Guides"
+  },
+  {
+    "question": "What is the primary telephone service used by Penn State to enable users to make and receive phone calls external to the Penn State community?",
+    "answer": "Microsoft Teams Phone (TEAMS phone)"
+  },
+  {
+    "question": "How can one establish their 'emergency location' associated with their TEAMS phone to support 911 location identification?",
+    "answer": "Follow the instructions for Teams Calling and 911 Emergency Location"
+  },
+  {
+    "question": "What informational sheets provide additional guidance for specific types of spills, releases, exposures, or injuries and appropriate recovery and reporting requirements at Penn State?",
+    "answer": "The following informational sheets provide additional guidance"
+  },
+  {
+    "question": "What should be done in case of an asbestos incident at Penn State?",
+    "answer": "Refer to the Asbestos information sheet"
+  },
+  {
+    "question": "What should be done in case of a blood spill at Penn State and what are the reporting requirements?",
+    "answer": "Refer to Blood Spill Reporting Requirements"
+  }
+]

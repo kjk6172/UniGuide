@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the email address."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does the 'Ray ID' represent in the context provided?",
+    "answer": "The Ray ID is a unique identifier for the request that Cloudflare assigned to help with debugging and troubleshooting issues."
+  },
+  {
+    "question": "What is the IP address shown in the context?",
+    "answer": "The IP address shown is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website mentioned in the context?",
+    "answer": "Cloudflare provides performance and security for the website."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why is it important to enable cookies when accessing a website protected by Cloudflare?",
+    "answer": "Enabling cookies is not explicitly mentioned as necessary in the provided context, but they are often required for proper functioning of websites."
+  },
+  {
+    "question": "What service does Cloudflare offer to protect websites from malicious bots and improve performance?",
+    "answer": "Cloudflare offers a service that protects websites from malicious bots and improves performance by hiding email addresses, among other features."
+  }
+]

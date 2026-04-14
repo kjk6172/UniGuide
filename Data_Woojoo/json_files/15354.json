@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course with code IST 361?",
+    "answer": "IST 361 is named 'Application Development'."
+  },
+  {
+    "question": "In which degree programs does IST 361 appear as a required course?",
+    "answer": "IST 361 appears in the Information Technology, B.S. (University College), Information Technology, B.S. (Berks), Information Technology, B.S. (Abington), and Information Technology, B.S. (Altoona) degree programs."
+  },
+  {
+    "question": "What is the level from which IST 361 can be taken in the Enterprise Technology Integration, B.S. (Capital) program?",
+    "answer": "IST 361 can be taken at the course level in the Enterprise Technology Integration, B.S. (Capital) program."
+  },
+  {
+    "question": "What is the alternative to IST 261 in the Cybersecurity Analytics and Operations, B.S. (University College) program?",
+    "answer": "IST 4 or IST 361 may be substituted as an alternative to IST 261 in the Cybersecurity Analytics and Operations, B.S. (University College) program."
+  },
+  {
+    "question": "What is the prerequisite for GEOG 361, GEOG 362, and GEOG 363 in the Geographic Information Science minor?",
+    "answer": "The prerequisite for GEOG 361, GEOG 362, and GEOG 363 in the Geographic Information Science minor is either IST 140 or CMPSC 131."
+  },
+  {
+    "question": "What is the prerequisite for the Geospatial Big Data Analytics certificate?",
+    "answer": "The prerequisite for the Geospatial Big Data Analytics certificate is either IST 140, CMPSC 131, or IST 121."
+  },
+  {
+    "question": "What is the prerequisite for the Geographic Information Science certificate?",
+    "answer": "The prerequisite for the Geographic Information Science certificate is either IST 140, CMPSC 131, or IST 121."
+  },
+  {
+    "question": "In which degree program does HCDD 361 appear as a required course?",
+    "answer": "HCDD 361 appears in the Information Technology, B.S. (Berks) degree program."
+  },
+  {
+    "question": "What is the name of the course with code HCDD 361?",
+    "answer": "HCDD 361 is named 'Application Development'."
+  },
+  {
+    "question": "In which degree programs does HCDD 361 appear as an alternative to IST 361?",
+    "answer": "HCDD 361 appears as an alternative to IST 361 in the Information Technology, B.S. (Berks) and Cybersecurity Analytics and Operations, B.S. (University College) degree programs."
+  }
+]

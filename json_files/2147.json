@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should I do if my question does not require an immediate response?",
+    "answer": "Use the form provided to submit a question to the Division of Undergraduate Studies at University Park."
+  },
+  {
+    "question": "What information is required when submitting a question through the form?",
+    "answer": "First Name, Last Name, Email (preferably PSU email), Penn State ID, whether you are currently a DUS student or not, purpose of your question, your adviser, major(s) you are considering, if you have reviewed the entrance to major requirements for those majors, if you checked ETMs, and your question."
+  },
+  {
+    "question": "How can I find information about available majors?",
+    "answer": "You can use the Bulletin to search for majors: <https://bulletins.psu.edu/programs/#filter=.filter_22>"
+  },
+  {
+    "question": "What should I do if my adviser is not listed?",
+    "answer": "Select 'No' to the 'Are you a DUS student?' question and the form will be submitted to the general DUS email."
+  },
+  {
+    "question": "What are controlled majors and why should I consider non-controlled majors as a parallel plan?",
+    "answer": "Controlled majors have specific entrance requirements. If you are striving for a controlled major, it is recommended to also look into non-controlled majors as a parallel plan."
+  },
+  {
+    "question": "What is the purpose of the CAPTCHA in the form?",
+    "answer": "The CAPTCHA is used to confirm that the user is not a computer program and to prevent spam submissions."
+  },
+  {
+    "question": "How can I find out who my adviser is?",
+    "answer": "Select your adviser from the list provided in the form."
+  },
+  {
+    "question": "What should I do if I have already reviewed the entrance to major requirements for my chosen majors?",
+    "answer": "Indicate 'Yes' when asked if you have reviewed the entrance to major requirements for those majors."
+  },
+  {
+    "question": "What is the purpose of checking ETMs (Electronic Time Management System)?",
+    "answer": "Checking ETMs helps ensure that you are aware of any holds or issues that may affect your ability to register for classes."
+  },
+  {
+    "question": "How can I find out how my classes are going this semester?",
+    "answer": "This information is typically available through the university's online student portal."
+  }
+]

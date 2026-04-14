@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the provided website content belongs to?",
+    "answer": "Department of Geosciences"
+  },
+  {
+    "question": "Can you find information about the department head on the website?",
+    "answer": "Yes, there is a section dedicated to 'Meet the Department Head'."
+  },
+  {
+    "question": "What are some focus areas of research in the Geosciences department?",
+    "answer": "Research focus areas include Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, among others."
+  },
+  {
+    "question": "Is there a section dedicated to faculty honors and awards on the website?",
+    "answer": "Yes, there is a section called 'Faculty Honors and Awards'."
+  },
+  {
+    "question": "Can students find information about undergraduate majors on the website?",
+    "answer": "Yes, there is an 'Undergraduate Main Menu - Col 1' that includes 'Why Geosciences?', 'Meet Our Students', 'Career Outlook', and more."
+  },
+  {
+    "question": "Is it possible to find information about graduate degree programs on the website?",
+    "answer": "Yes, there is a 'Graduate Main Menu - Col 1' that includes 'Graduate Degree Programs', 'Graduate Majors', and more."
+  },
+  {
+    "question": "Can students find information about research centers in the Geosciences department?",
+    "answer": "Yes, there is a section called 'Research Main Menu - Col 4' that lists research centers like Africa Array Initiative, Astrobiology Research Center (ARC), and more."
+  },
+  {
+    "question": "Is there a section dedicated to alumni awards and recognition on the website?",
+    "answer": "Yes, there is an 'Alumni Main Menu - Col 2' that includes 'Awards and Recognition', 'EMS Alumni Awards', and more."
+  },
+  {
+    "question": "Can students find information about academic advising on the website?",
+    "answer": "Yes, there is an 'Undergraduate Main Menu - Col 3' that includes 'Academic Advising'."
+  },
+  {
+    "question": "Is it possible to find information about internships and career resources for graduate students on the website?",
+    "answer": "Yes, there is a section called 'Graduate Student Thesis Topics', 'Internships and Career Resources' under 'Graduate Main Menu - Col 3'."
+  }
+]

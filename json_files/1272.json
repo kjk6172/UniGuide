@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the three delivery systems for courses available at this university?",
+    "answer": "Resident Instruction, Continuing Education, and World Campus"
+  },
+  {
+    "question": "Where can students register for credit courses?",
+    "answer": "Students register at specified times and locations for credit courses."
+  },
+  {
+    "question": "What is the minimum cumulative grade point average required to enroll for more than a typical credit load in any one semester by all delivery systems?",
+    "answer": "A student must have a cumulative grade point average of at least 2.0."
+  },
+  {
+    "question": "What is the maximum number of credits a student can enroll in per semester?",
+    "answer": "No student shall be permitted to enroll in more than 24 credits per semester."
+  },
+  {
+    "question": "Who can place an academic registration hold on students?",
+    "answer": "Authorized individuals (e.g., Associate Deans for Undergraduate Education, Academic Affairs Officers, or Senior Directors or any of their appropriate academic designees) within five broad areas can place an academic registration hold on students."
+  },
+  {
+    "question": "What are the five broad areas where academic registration holds can be placed?",
+    "answer": "Academic (College, enrollment unit, or campus designate), Conduct (Office of Student Accountability and Conflict Response), Financial (Bursar, Housing), Global Programs (International Students and Study Abroad), Medical (University Health Services)"
+  },
+  {
+    "question": "What is the definition of a full-time undergraduate student?",
+    "answer": "A full-time undergraduate student is defined as one scheduling course credits at the rate of 12 or more per semester in all delivery systems of instruction."
+  },
+  {
+    "question": "What is the typical load for a full-time undergraduate student?",
+    "answer": "The typical load for a full-time undergraduate student is defined to be from 12 to 19 course credits per semester."
+  },
+  {
+    "question": "Who can enroll in a 400-level course without fifth-semester classification or membership in The Schreyer Honors College?",
+    "answer": "Special permission to enroll may be granted to any other student by the head of the department or chairperson of the program sponsoring the course."
+  },
+  {
+    "question": "What is auditing and what are its implications for tuition, grades, and credit load?",
+    "answer": "Auditing requires regular class attendance with the intent to learn the content of the course without receiving a grade or credit. When a student audits a class, the credits become part of that semester's credit load but are not used in the determination of full-time status and tuition must be paid for the audit."
+  }
+]

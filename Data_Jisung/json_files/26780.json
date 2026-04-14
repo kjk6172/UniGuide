@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the probability that Horse A will win the local race, given the bet amounts?",
+    "answer": "The probability that Horse A will win is: P(A) = 0.10"
+  },
+  {
+    "question": "What is the probability that Horse B will win the local race, given the bet amounts?",
+    "answer": "The probability that Horse B will win is: P(B) = 0.30"
+  },
+  {
+    "question": "What is the probability that Horse C will win the local race, given the bet amounts?",
+    "answer": "The probability that Horse C will win is: P(C) = 0.22"
+  },
+  {
+    "question": "What is the probability that Horse D will win the local race, given the bet amounts?",
+    "answer": "The probability that Horse D will win is: P(D) = 0.38"
+  },
+  {
+    "question": "What are the odds against Horse A winning the local race?",
+    "answer": "The odds against A are: Odds against A = 9 to 1"
+  },
+  {
+    "question": "What are the odds against Horse B winning the local race?",
+    "answer": "The odds against B are: Odds against B = 7/3 to 1"
+  },
+  {
+    "question": "What are the odds against Horse C winning the local race?",
+    "answer": "The odds against C are: Odds against C = 39/11 to 1"
+  },
+  {
+    "question": "What are the odds against Horse D winning the local race?",
+    "answer": "The odds against D are: Odds against D = 31/19 to 1"
+  },
+  {
+    "question": "What is the payout for a \\\\$2 bet on Horse A if the track takes 17%?",
+    "answer": "The payout for A is: Payout for A = $20.00"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the Accessibility of Information and Communications Technology policy at Penn State?",
+    "answer": "The Pennsylvania State University's policy establishes terms, authority, responsibility, standards, and procedures for ensuring equal access to information, programs, and activities in accordance with the Americans with Disabilities Act (ADA) and Section 504 of the Rehabilitation Act of 1973."
+  },
+  {
+    "question": "What does 'Accessible' mean according to this policy?",
+    "answer": "According to the policy, 'Accessible' means a person with a disability is afforded the opportunity to acquire the same information, engage in the same interactions, and enjoy the same services within the same time frame as a person without a disability, in an equally effective and integrated manner."
+  },
+  {
+    "question": "What is considered 'Active ICT' according to this policy?",
+    "answer": "According to the policy, 'Active ICT' means technology that is regularly accessed by people greater than or equal to 5 times per year."
+  },
+  {
+    "question": "What does 'Archived ICT' mean according to this policy?",
+    "answer": "According to the policy, 'Archived ICT' means technology containing core administrative or academic information that is no longer available to a wide audience but is subject to record retention plans."
+  },
+  {
+    "question": "What does 'Equally Effective Alternate Access Plan' mean according to this policy?",
+    "answer": "According to the policy, an 'Equally Effective Alternate Access Plan' describes how to provide alternate access to the same information or services offered by a less-than-accessible technology."
+  },
+  {
+    "question": "What is considered under 'Information and Communication Technology' according to this policy?",
+    "answer": "According to the policy, 'Information and Communication Technology' includes internet and intranet websites, content delivered in digital form, electronic books, learning management systems, classroom technology, student response systems, and more."
+  },
+  {
+    "question": "What should be done with Legacy ICT according to this policy?",
+    "answer": "According to the policy, when feasible, Legacy ICT should be updated to comply with the standards. If it does not meet the standards and a request for equal access has been received, the unit responsible must make it accessible or obtain an Equally Effective Alternate Access Plan."
+  },
+  {
+    "question": "What is the role of 'Accessibility (Web) Liaisons' according to this policy?",
+    "answer": "According to the policy, Accessibility Liaisons are responsible for helping ensure that ICT purchased, developed, and deployed conform with the standards."
+  },
+  {
+    "question": "What should be displayed on all web pages and web-based applications according to this policy?",
+    "answer": "According to the policy, all web pages and web-based applications must display a statement or link to a statement referring to a commitment to accessibility by the University, college, department, program, or unit."
+  }
+]

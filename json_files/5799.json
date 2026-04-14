@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Beescape?",
+    "answer": "Beescape is a web-based tool developed by Penn State University to help beekeepers, gardeners, urban planners, growers, researchers, and land managers assess the quality of their landscapes for supporting bees and other pollinators."
+  },
+  {
+    "question": "How can I use Beescape?",
+    "answer": "You can use Beescape to investigate factors related to pollinator health in your local area or geographical area of interest. The tool provides an easy way for you to explore the landscapes surrounding your location."
+  },
+  {
+    "question": "What is the first step to using Beescape?",
+    "answer": "The first step is to open Beescape and enter a location."
+  },
+  {
+    "question": "How do I enter a location in Beescape?",
+    "answer": "On the left side of the screen, find the search bar, located under the Beescape logo. Type in the desired location or click the autofill option."
+  },
+  {
+    "question": "What tool allows me to 'draw a point' on the map in Beescape?",
+    "answer": "The Point tool below the search box, on the left side of the screen, allows you to 'draw a point' on the map."
+  },
+  {
+    "question": "How can I view the land use graph in Beescape?",
+    "answer": "The Land Use graph is located in the column on the right side of your desktop screen. Land Use is the second heading."
+  },
+  {
+    "question": "What are the top two land uses for a 3 mile range of Centre Hall, PA as of November 2024?",
+    "answer": "As of November 2024, Forest and Pasture/Hay were the top highest land uses for a 3 mile range of Centre Hall, PA."
+  },
+  {
+    "question": "How do the top land uses in a 1 mile area compare to the 3 mile circle?",
+    "answer": "As of November 2024, a 1 mile area in the middle of Centre Hall indicated a higher percentage of developed land and smaller percentage of forest compared to the 3 mile view."
+  },
+  {
+    "question": "Which habitat quality factor is lowest for the selected region?",
+    "answer": "Looking at the bar chart, which of the five habitat quality factors is lowest for the selected region? View this lowest factor on the map by clicking the appropriate radio button. The answer varies based on the specific location."
+  },
+  {
+    "question": "What is the economic value for a 5 mile region in State College as of the current data?",
+    "answer": "Your value will differ slightly based on differences in data input over time and the precise location of your circle, but you should see an economic value near $300,000."
+  }
+]

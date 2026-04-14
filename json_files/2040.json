@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who can re-enroll as a degree candidate at the University?",
+    "answer": "Students who left the University in good standing, students who were not enrolled for one semester (except those not enrolled during the summer session), students on academic leave of absence and returning to the University, adult learners enrolled in a program that permits a break in otherwise continuous fall/spring enrollments, students who have received a baccalaureate or an associate degree from the University and wish to pursue a second undergraduate degree, students who have been placed on academic warning, suspension, or dismissal, and students who have been dismissed or suspended from the University for nonacademic reasons and cleared for re-enrollment."
+  },
+  {
+    "question": "What is required for a student to be re-enrolled into the same program they were previously enrolled in?",
+    "answer": "If the student was not last enrolled in the Division of Undergraduate Studies and that program is not approved for administrative enrollment control, then the re-enrollment request is immediately approved."
+  },
+  {
+    "question": "What happens if a student requests re-enrollment into a different program than the one they were previously enrolled in?",
+    "answer": "The re-enrollment request requires review of the dean of the college or director of the Division of Undergraduate Studies. After final determination by the dean or director, the Registrar is notified of the re-enrollment decision and the Registrar notifies the student."
+  },
+  {
+    "question": "What if a student's cumulative grade point average was less than 2.00 when they left the University?",
+    "answer": "If the student is requesting re-enrollment when last enrolled their cumulative grade point average was less than 2.00, then to be considered for re-enrollment, students must submit an academic recovery plan and a statement from an academic adviser."
+  },
+  {
+    "question": "What happens if a student is not approved to re-enroll into the requested program?",
+    "answer": "The student may apply for re-enrollment into a different program."
+  },
+  {
+    "question": "Who decides whether a student is cleared for re-enrollment after dismissal or suspension for nonacademic reasons?",
+    "answer": "The director of the Office of Student Accountability and Conflict Response."
+  },
+  {
+    "question": "What are some circumstances that may prevent a person from being re-enrolled into their previous degree program?",
+    "answer": "Changes in the candidate's academic credentials and the candidate's previous degree program, including termination of that degree program."
+  },
+  {
+    "question": "What is the minimum cumulative grade point average required for a student to request re-enrollment to the University?",
+    "answer": "A student must have a cumulative grade point average of 2.0 or higher to request re-enrollment."
+  },
+  {
+    "question": "What is the process for students who left the University not in good standing to be considered for re-enrollment?",
+    "answer": "Students must submit an academic recovery plan and a statement from an academic adviser, or they must be cleared for re-enrollment by the director of the Office of Student Accountability and Conflict Response."
+  },
+  {
+    "question": "What is the role of the Registrar in the re-enrollment process?",
+    "answer": "The Registrar informs the student and the dean of the college of the re-enrollment decision, notifies the student after final determination by the dean or director, and may place a registration hold to ensure proper advising occurs."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain?",
+    "answer": "The website's main domain is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains this service?",
+    "answer": "This service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems daily?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can I find the L-NUTRGR archives?",
+    "answer": "The L-NUTRGR archives can be found at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can I log in to access the website's services?",
+    "answer": "You can log in by visiting LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the email address for comments and questions regarding this service?",
+    "answer": "The email address for comments and questions is lsvmaint@psu.edu."
+  },
+  {
+    "question": "Where can I find information about nutrition graduate students on this website?",
+    "answer": "Information about nutrition graduate students can be found under the 'Nutrition Graduate Students' section on LISTS.PSU.EDU."
+  },
+  {
+    "question": "How do I subscribe or unsubscribe from a listserv archive?",
+    "answer": "You can subscribe or unsubscribe by visiting the 'Subscribe or Unsubscribe' option on LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the email address for the L-NUTRGR listserv?",
+    "answer": "The email address for the L-NUTRGR listserv is L-NUTRGR@LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can I add or delete owners on this website?",
+    "answer": "To add or delete owners, follow the style provided in the context, one owner per line, with the Owner keyword, their email address, a space, and their name in parenthesis."
+  }
+]

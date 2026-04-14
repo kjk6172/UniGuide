@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the college that has been a leader in engineering education and research for over a century?",
+    "answer": "The College of Engineering at Penn State"
+  },
+  {
+    "question": "Which department focuses on the scientific and engineering aspects of planning, designing, analyzing, constructing, and operating buildings?",
+    "answer": "Department of Architectural Engineering"
+  },
+  {
+    "question": "What field is concerned with the design, development, testing, and production of aircraft, spacecraft, and related systems and equipment?",
+    "answer": "Aerospace engineering"
+  },
+  {
+    "question": "Which department integrates engineering fundamentals with biological, agricultural, and environmental sciences?",
+    "answer": "Department of Agricultural and Biological Engineering"
+  },
+  {
+    "question": "What field combines the principles of chemistry, biology, mathematics, and physics to solve societal issues in human health, environmental sustainability, and energy?",
+    "answer": "Chemical Engineering"
+  },
+  {
+    "question": "Which department prepares students to become future leaders in the areas of medical device design, instrumentation, medical imaging, healthcare management, biomedical research, and academia?",
+    "answer": "Department of Biomedical Engineering"
+  },
+  {
+    "question": "What field educates future engineers through solid science and engineering principles by identifying engineering challenges, creating pioneering solutions, and leading the industry with research discoveries and design innovations?",
+    "answer": "Department of Civil and Environmental Engineering"
+  },
+  {
+    "question": "Which school provides engineering education in fields that are at the forefront of 21st century technology: computation, cyber security, communications, materials, machine learning, power/energy systems, and information processing?",
+    "answer": "School of Electrical Engineering and Computer Science"
+  },
+  {
+    "question": "What department encompasses the many different scientific principles and associated mathematics that underlie engineering?",
+    "answer": "Department of Engineering Science and Mechanics"
+  },
+  {
+    "question": "Which department trains Industrial Engineers (IEs) to be problem solvers that have an eye toward innovation and sustainability, working in a variety of fields to develop solutions for challenges in management, manufacturing, logistics, health systems, retail, service, and ergonomics?",
+    "answer": "Department of Industrial and Manufacturing Engineering"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Hall effect and how does it occur?",
+    "answer": "The Hall effect occurs only in electrical conductors or semiconductors in the presence of a magnetic field. It is characterized by a newly formed voltage, called the Hall voltage, that can be measured perpendicularly to the current and is directly proportional to the applied current."
+  },
+  {
+    "question": "What is the nonreciprocal Hall effect and how does it differ from the conventional Hall effect?",
+    "answer": "The nonreciprocal Hall effect does not require a magnetic field. Unlike the conventional Hall effect, which is driven by a force induced by the magnetic field, the nonreciprocal Hall effect arises from flowing conduction electrons interacting with textured platinum nanoparticles."
+  },
+  {
+    "question": "What is the relationship between the Hall voltage and the applied current in the nonreciprocal Hall effect?",
+    "answer": "The Hall voltage is always proportional to the square of the current in the nonreciprocal Hall effect."
+  },
+  {
+    "question": "Who led the research on the nonreciprocal Hall effect and where was it published?",
+    "answer": "The research was co-led by Zhiqiang Mao from Penn State and Liang Fu from MIT. It was published in Nature Materials."
+  },
+  {
+    "question": "What materials were used in the study of the nonreciprocal Hall effect?",
+    "answer": "The study involved microstructures comprising textured platinum nanoparticles deposited on silicon."
+  },
+  {
+    "question": "At what temperature was the nonreciprocal Hall effect observed in this study?",
+    "answer": "The nonreciprocal Hall effect was observed at room temperature in this study, which is unusual because such investigations typically require low temperatures of less than minus 280 degrees Fahrenheit."
+  },
+  {
+    "question": "What are some potential applications of the nonreciprocal Hall effect?",
+    "answer": "The nonreciprocal Hall effect could have potential applications in technologies like quantum rectification, photodetection, terahertz communication, imaging, and energy harvesting."
+  },
+  {
+    "question": "Who were the co-authors affiliated with Penn State in this study?",
+    "answer": "The co-authors affiliated with Penn State included Lujin Min, Seng Huat Lee, Yu Wang, Sai Venkata Gayathri Ayyagari, Leixin Miao, Nasim Alem, and other collaborators."
+  },
+  {
+    "question": "Which organizations provided funding for this research?",
+    "answer": "This research was supported by Penn State, the U.S. National Science Foundation, the U.S. Army Research Laboratory and the U.S. Army Research Office through the Institute for Soldier Nanotechnologies, the David and Lucile Packard Foundation, and the Funai Overseas Scholarship."
+  },
+  {
+    "question": "When was this research published?",
+    "answer": "This research was published on October 21, 2024."
+  }
+]

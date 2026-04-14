@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that has been hidden by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including protecting them from malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are some email addresses hidden on certain websites?",
+    "answer": "Email addresses may be hidden on certain websites due to Cloudflare's protection, which aims to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID: 9837bd8a0e4fc593?",
+    "answer": "The Cloudflare Ray ID (9837bd8a0e4fc593) is a unique identifier for a specific request that helps in troubleshooting and debugging issues related to the performance and security of the website."
+  },
+  {
+    "question": "What does the 'Your IP' section display on the Cloudflare protected page?",
+    "answer": "The 'Your IP' section displays your Internet Protocol (IP) address, which is a unique identifier for devices connected to a computer network."
+  }
+]

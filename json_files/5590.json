@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, you can sign up for Cloudflare if you have a website and are interested in protecting it."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a website protected by Cloudflare?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the email address."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting a website?",
+    "answer": "Cloudflare provides performance and security for websites."
+  },
+  {
+    "question": "What does the Ray ID represent in the context provided?",
+    "answer": "Ray ID is a unique identifier assigned to each request that goes through Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown in the context?",
+    "answer": "The IP address shown is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website mentioned in the context?",
+    "answer": "Performance & security is provided by Cloudflare."
+  },
+  {
+    "question": "What does the 'You are unable to access this email address psu.edu' message mean?",
+    "answer": "The message means that the email address on the psu.edu website is hidden and cannot be accessed directly."
+  },
+  {
+    "question": "Why might a website owner want to protect their site with Cloudflare?",
+    "answer": "A website owner may want to protect their site with Cloudflare for performance and security reasons."
+  }
+]

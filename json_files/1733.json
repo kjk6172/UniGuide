@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the university that the context is about?",
+    "answer": "Penn State University"
+  },
+  {
+    "question": "Where is Penn State University's undergraduate admissions office located?",
+    "answer": "201 Shields Bldg, 664 Curtin Road, University Park, PA 16802"
+  },
+  {
+    "question": "What is the phone number for Penn State University's undergraduate admissions office?",
+    "answer": "814-865-5471"
+  },
+  {
+    "question": "What are the operating hours for Penn State University's undergraduate admissions office?",
+    "answer": "8:30 a.m. - 4:30 p.m. ET, Monday - Friday"
+  },
+  {
+    "question": "Can I visit Penn State Scranton?",
+    "answer": "Yes, Penn State Scranton offers virtual and on-campus visit opportunities for prospective students and guests. Pre-registration is required."
+  },
+  {
+    "question": "How can I schedule a visit to Penn State Scranton?",
+    "answer": "You can use the calendar provided on their website to schedule a visit that fits best for you."
+  },
+  {
+    "question": "What is the purpose of the 'Not Scheduled' legend in the context?",
+    "answer": "It indicates that a visit has not yet been scheduled."
+  },
+  {
+    "question": "What does the Penn State University logo with the Nittany Lion Shield represent?",
+    "answer": "It is the official logo of Penn State University."
+  },
+  {
+    "question": "Where can I find more information about Penn State University?",
+    "answer": "You can explore more on their website or follow them on Instagram."
+  }
+]

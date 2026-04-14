@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including email protection."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (98387e28ef26d6c1) is a unique identifier for a specific request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What can we infer about the IP address 8.46.37.141?",
+    "answer": "The IP address 8.46.37.141 is the user's IP address as revealed by the website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is optimized for performance and secured by Cloudflare's services."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to prevent them from being accessed by malicious bots and spammers, as well as to protect users' privacy."
+  },
+  {
+    "question": "What is the significance of the 'You must enable Javascript in your browser in order to decode the e-mail address' statement?",
+    "answer": "This statement indicates that JavaScript is required to reveal the hidden email address on a website protected by Cloudflare."
+  }
+]

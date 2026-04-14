@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "Renewable and Sustainable Energy Systems"
+  },
+  {
+    "question": "What level is this course offered at?",
+    "answer": "This is a graduate-level course."
+  },
+  {
+    "question": "What does this course cover?",
+    "answer": "The course provides a comprehensive understanding of the conversion principles and technology behind various renewable energy sources, and examines the issues involved in the integration of these sources for heat, power, and transportation needs."
+  },
+  {
+    "question": "What are the objectives of this course?",
+    "answer": "Upon successful completion of this course, students will be able to understand the principles of operation of various renewable energy technologies, conduct preliminary resource assessments, analyze energy technologies from a systems perspective, articulate technical challenges for each source, and discuss economic, technical, and sustainability issues involved in the integration of renewable energy systems."
+  },
+  {
+    "question": "What are the recommended textbooks for this course?",
+    "answer": "Boyle's 'Renewable Energy: Power for a Sustainable Future' and Tester et al.'s 'Sustainable Energy, Choosing Among Options'."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "The course includes discussions, quizzes, homework assignments, exams, and a team project."
+  },
+  {
+    "question": "How many hours per week should students expect to spend on classwork?",
+    "answer": "Students can expect to spend an average of 8-10 hours per week on classwork."
+  },
+  {
+    "question": "What is the course project about?",
+    "answer": "The course project requires students to work together on a feasibility study for a renewable energy development project in a location of their choice using the technologies and tools presented in this class."
+  },
+  {
+    "question": "How many lessons are there in total?",
+    "answer": "There are 10 lessons in total."
+  }
+]

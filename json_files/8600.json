@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the grant for and who received it?",
+    "answer": "Tao Zhou, assistant professor of engineering science and mechanics and of biomedical engineering at Penn State, received a five-year, $1.83 million grant from the U.S. National Institutes of Health to develop a soft and stretchable tissue-like electronic device for the treatment of resistant high blood pressure."
+  },
+  {
+    "question": "What is the current situation with medications for treating high blood pressure?",
+    "answer": "More than 10 million Americans do not respond to the treatments, according to the American Heart Association."
+  },
+  {
+    "question": "What are the limitations of existing non-medication-based strategies that treat high blood pressure?",
+    "answer": "Existing devices have significant limitations that precludes their practical application. They are made of stiff materials and unable to stretch in response to the carotid artery wall's periodic expansion and contraction, which can cause tissue damage and inflammation. Devices also must be sutured to the carotid artery wall, which introduces further damage to the tissue on which they were implanted."
+  },
+  {
+    "question": "How does electrical stimulation of the neck reduce blood pressure in patients?",
+    "answer": "Electrical stimulation of relevant nerves on the neck can activate the baroreflex, which can modulate patient blood pressure."
+  },
+  {
+    "question": "What will be the key features of Zhou's device, and how will it benefit hypertension patients?",
+    "answer": "We adopt soft and stretchable yet resilient hydrogel-based materials for the fabrication of the devices to better match the mechanical properties of tissues and to reduce tissue damage and inflammation after implantation. Owing to its intrinsic stretchability, the whole device can deform as the artery wall expands and contracts, thus minimizing constraint and damage to the carotid artery. We also will adopt a bioadhesive component in the proposed system to eliminate the need for suturing electrical devices on carotid artery walls, thus significantly decreasing the invasiveness of implanted devices and increasing the safety, stability and functionality of the device."
+  },
+  {
+    "question": "Who are Zhou's collaborators on the grant?",
+    "answer": "Collaborators on the grant include John Bisognano, clinical professor of cardiovascular medicine and internal medicine at the University of Michigan, and Umar Farooq, associate professor of nephrology at the Penn State College of Medicine."
+  },
+  {
+    "question": "What is the role of Zhou's collaborators in this project?",
+    "answer": "They are experts in resistant hypertension and provide clinically relevant insights on this project."
+  },
+  {
+    "question": "Where does Zhou hold co-hires?",
+    "answer": "Zhou is a co-hire with the Huck Institutes of the Life Sciences and the Materials Research Institute as part of the Center for Neural Engineering."
+  },
+  {
+    "question": "What is the timeline for this research project?",
+    "answer": "The grant is for five years."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was developed by Penn State agricultural engineers for the first time?",
+    "answer": "A prototype ‘end-effector' capable of deftly removing unwanted apples from trees"
+  },
+  {
+    "question": "Why is manual thinning labor-intensive and economically infeasible?",
+    "answer": "Because the shrinking labor force in apple production makes it so"
+  },
+  {
+    "question": "What is the annual total production of apples in the U.S.?",
+    "answer": "Nearly 10 billion pounds"
+  },
+  {
+    "question": "What is the value of the annual apple crop in the U.S.?",
+    "answer": "Nearly $3 billion"
+  },
+  {
+    "question": "Who is a leader in agricultural robotics research at Penn State?",
+    "answer": "Long He, assistant professor of agricultural and biological engineering"
+  },
+  {
+    "question": "What is green-fruit thinning?",
+    "answer": "The process of discarding excess fruitlets in early summer, mainly to increase the remaining fruit size and quality"
+  },
+  {
+    "question": "What was the result of Magni Hussain's fruit-removal-dynamics tests?",
+    "answer": "He found that fruit removal using the pulling method resulted in a high occurrence of spur-end stem detachment"
+  },
+  {
+    "question": "What is the success rate of green-fruit removal for all end-effector prototype experiments?",
+    "answer": "Over 90%"
+  },
+  {
+    "question": "Where was the work on the end-effector done?",
+    "answer": "At Penn State's Fruit Research and Extension Center in Biglerville, in south-central Pennsylvania"
+  },
+  {
+    "question": "What is Magni Hussain currently working on for the next stage of the research?",
+    "answer": "The machine-vision component of the overall robotic system"
+  }
+]

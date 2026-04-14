@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is honeydew and what insects produce it?",
+    "answer": "Honeydew is the excretion product of sap-sucking insects such as aphids, mealybugs, whiteflies, and psyllids."
+  },
+  {
+    "question": "What is the importance of honeydew in agroecosystems?",
+    "answer": "Honeydew is an important food source for many beneficial insects, including pollinators and natural enemies of pests."
+  },
+  {
+    "question": "Why is systemic insecticide contamination in honeydew a concern?",
+    "answer": "Systemic insecticides in honeydew can be toxic to beneficial insects such as parasitic wasps and pollinating hoverflies."
+  },
+  {
+    "question": "What are the common crops that are treated with systemic insecticides?",
+    "answer": "Large-acreage crops like corn, wheat, rice, and barley are commonly treated with systemic insecticides."
+  },
+  {
+    "question": "Which scientific study found that honeydew is a novel route of exposure to neonicotinoids?",
+    "answer": "A 2019 study published in the Proceedings of the National Academy of Sciences by some of the co-authors."
+  },
+  {
+    "question": "What did the field study conducted by the research team find about neonicotinoids and soybean plants?",
+    "answer": "The field study found that neonicotinoids from soybean plants reached honeydew excreted by soybean aphids 30-40 days after the seeds were sown."
+  },
+  {
+    "question": "What is the recommendation of the research team regarding the use of systemic insecticides?",
+    "answer": "The researchers recommend restricting the use of highly water-soluble systemic insecticides that are persistent in the environment and those that have a broad-spectrum activity to avoid nontarget impacts on beneficial insects through honeydew and other avenues of exposure."
+  },
+  {
+    "question": "What is the impact of honeydew contaminated with systemic insecticides on insect populations?",
+    "answer": "The review study suggests that honeydew contaminated with systemic insecticides may play a role in insect declines and affect the population dynamics of herbivores, biological control agents, and pollinators."
+  },
+  {
+    "question": "Who were the other institutions involved in the research?",
+    "answer": "The research team included scientists from Wageningen University, Universitat de València, and the University of Minnesota."
+  },
+  {
+    "question": "Which organizations funded this work?",
+    "answer": "Spain's National Institute for Agriculture and Food Research and Technology, the European Union, and the U.S. Department of Agriculture's National Institute of Food and Agriculture partially funded this work."
+  }
+]

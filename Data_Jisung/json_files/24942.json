@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for protection against malicious bots and spammers."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "A Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' mean?",
+    "answer": "It means that the website you are visiting can see your public IP address, which is 8.46.37.141."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content and optimizing the delivery of dynamic content, reducing load times for users."
+  },
+  {
+    "question": "How can I protect my own website with Cloudflare?",
+    "answer": "To protect your own website with Cloudflare, you need to sign up for an account and configure Cloudflare to handle the traffic for your domain."
+  },
+  {
+    "question": "What is the significance of 'worldcampus.psu.edu' in this context?",
+    "answer": "Worldcampus.psu.edu is the website that uses Cloudflare for email protection and performance optimization."
+  }
+]

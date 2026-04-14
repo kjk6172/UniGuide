@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I connect to a Penn State University Solstice Pod for the first time?",
+    "answer": "You'll learn how to do this in a video, where you'll install the client and connect using the Solstice client's Discovered Displays and Enter IP tabs."
+  },
+  {
+    "question": "How can I connect to a PSU Solstice Pod using the Solstice client on machines older than four years?",
+    "answer": "The Asset Management team will proactively reach out to you during a replacement cycle and set it up in your office."
+  },
+  {
+    "question": "What additional connection methods are available for the Solstice Pod?",
+    "answer": "Besides Discovered Displays and Enter IP, other methods may be available but were not specified in the context."
+  },
+  {
+    "question": "How can I install the Solstice client?",
+    "answer": "The video will show you how to do this."
+  },
+  {
+    "question": "What should I do if my machine is older than four years and I need to connect to a PSU Solstice Pod?",
+    "answer": "The Asset Management team will proactively reach out to you during a replacement cycle and set it up in your office."
+  },
+  {
+    "question": "What happens when my machine is replaced during the replacement cycle?",
+    "answer": "The Asset Management team will order, configure, and set up the device in your office."
+  },
+  {
+    "question": "Do I need to migrate data between the old machine and the new machine?",
+    "answer": "No, with the shift to OneDrive and Cloud-based storage solutions, the team no longer migrates data between machines."
+  },
+  {
+    "question": "Where should I store my files and data for a smooth transition to a new machine?",
+    "answer": "It is important to store the files and data that you need in one of the cloud-based storage solutions like Office365's OneDrive."
+  },
+  {
+    "question": "What are the benefits of using Cloud-based storage solutions like Office365's OneDrive?",
+    "answer": "Using these solutions eliminates the need for data migration between machines during replacements."
+  }
+]

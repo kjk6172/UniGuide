@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the 'Log In' section on the Penn State website?",
+    "answer": "The 'Log In' section on the Penn State website is used for accessing a password-protected site, requiring users to enter their Penn State User ID and password."
+  },
+  {
+    "question": "What happens if a user forgets their password on the Penn State website?",
+    "answer": "If a user forgets their password on the Penn State website, they can click on 'Lost your password?' to recover it."
+  },
+  {
+    "question": "Are there language options available for the Penn State website?",
+    "answer": "Yes, the Penn State website offers multiple language options including English (United States), Arabic, Bengali, Chinese, Czech, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese (Brazil), Russian, Spanish, Swedish, Thai, Turkish, and Vietnamese."
+  },
+  {
+    "question": "Is there an option to remember the user's login details on the Penn State website?",
+    "answer": "Yes, the Penn State website offers a 'Remember Me' option which allows users to stay logged in for future visits."
+  },
+  {
+    "question": "What is the purpose of the 'Guest login here' option on the Penn State website?",
+    "answer": "The 'Guest login here' option on the Penn State website provides access for guests who do not have a Penn State User ID."
+  },
+  {
+    "question": "How can users sign in to their site on the Penn State website?",
+    "answer": "Users can sign in to their site on the Penn State website by logging in with their Penn State User ID."
+  },
+  {
+    "question": "What is the significance of the 'Authorization Required' message on the Penn State website?",
+    "answer": "The 'Authorization Required' message on the Penn State website indicates that access to the site requires a password."
+  },
+  {
+    "question": "Is it possible to log in with an email address instead of a user ID on the Penn State website?",
+    "answer": "Based on the provided context, it appears that users need to enter their Penn State User ID to log in. However, it's possible that email addresses may also be accepted as login credentials, but this is not explicitly stated."
+  },
+  {
+    "question": "What information does a user need to provide to log in on the Penn State website?",
+    "answer": "A user needs to provide their Penn State User ID and password to log in on the Penn State website."
+  }
+]

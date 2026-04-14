@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the Associate Department Head in the Penn State Statistics department?",
+    "answer": "Le Bao"
+  },
+  {
+    "question": "What are Le Bao's areas of interest?",
+    "answer": "Bayesian Models, Statistical Computing, Small Area Estimation, Diagnostics for Complicated Statistical Models, Applications in Public Health and Social Sciences"
+  },
+  {
+    "question": "Who is the Assistant Professor of Statistics at Penn State?",
+    "answer": "Stephen Berg"
+  },
+  {
+    "question": "What are Stephen Berg's areas of interest?",
+    "answer": "Spatial Statistics, Computational Statistics, Environmental Statistics"
+  },
+  {
+    "question": "Who is the Dorothy Foehr Huck and J. Lloyd Huck Chair in Statistics for the Life Sciences at Penn State?",
+    "answer": "Francesca Chiaromonte"
+  },
+  {
+    "question": "What are Francesca Chiaromonte's areas of interest?",
+    "answer": "High-dimensional & Undersampled data, Dimension Reduction & Feature Selection Methods, Regression & Multivariate Methods, Bioinformatics, 'Omics' & Biomedical applications, Meteorology, Climate, Economics applications"
+  },
+  {
+    "question": "Who is the Professor of Marketing and Statistics at Penn State?",
+    "answer": "Duncan Fong"
+  },
+  {
+    "question": "What are Duncan Fong's areas of interest?",
+    "answer": "Marketing Research, Marketing Analytics, Bayesian Analysis, Operations & Supply Chain Management"
+  },
+  {
+    "question": "Who is the Professor Emeritus of Statistics at Penn State?",
+    "answer": "David Hunter"
+  },
+  {
+    "question": "What are David Hunter's areas of interest?",
+    "answer": "Computational Statistics, Network Analysis, Mixture Models"
+  }
+]

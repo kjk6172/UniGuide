@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on Cloudflare-protected websites."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the service."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' mean?",
+    "answer": "It means that the website can see your public IP address, which is 8.46.37.141. This information may be used for various purposes such as logging and security."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content, optimizing images, minifying CSS and JavaScript files, and reducing latency through its global network of data centers."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare for a website owner?",
+    "answer": "The benefits of using Cloudflare for a website owner include improved performance, enhanced security, protection against DDoS attacks, and email address obfuscation to prevent spam."
+  },
+  {
+    "question": "What is the role of Cloudflare in decoding hidden email addresses?",
+    "answer": "Cloudflare's role in decoding hidden email addresses is to encode them initially and then decode them when JavaScript is enabled in the user's browser."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the main focus of Lesson 19?",
+    "answer": "Lesson 19 focuses on calculating a confidence interval for percentiles of a population, without making any assumptions about the distribution of the data."
+  },
+  {
+    "question": "What are the objectives of Lesson 19?",
+    "answer": "The objectives of Lesson 19 are to learn how to calculate a confidence interval for a median using order statistics and to learn how to calculate a confidence interval for any population percentile using order statistics."
+  },
+  {
+    "question": "What is the assumption made about the data in Lesson 19?",
+    "answer": "The only assumption made about the data in Lesson 19 is that it is continuous."
+  },
+  {
+    "question": "What is a point estimate of a population percentile mentioned in the lesson?",
+    "answer": "A sample percentile is a point estimate of a population (or distribution) percentile, as discussed in the previous lesson."
+  },
+  {
+    "question": "Why is it important to calculate confidence intervals for percentiles?",
+    "answer": "Just as it is a good idea to calculate confidence intervals for other population parameters, such as means and variances, it would be a good idea to learn how to calculate a confidence interval for percentiles of a population."
+  },
+  {
+    "question": "What method is used to calculate a confidence interval for a median in Lesson 19?",
+    "answer": "Order statistics are used to calculate a confidence interval for a median in Lesson 19."
+  },
+  {
+    "question": "What method is used to calculate a confidence interval for any population percentile in Lesson 19?",
+    "answer": "Order statistics are also used to calculate a confidence interval for any population percentile in Lesson 19."
+  },
+  {
+    "question": "What is the next section after Lesson 19: Distribution-Free Confidence Intervals for Percentiles?",
+    "answer": "The next section after Lesson 19 is 19.1 - For A Median."
+  },
+  {
+    "question": "What is the previous section before Lesson 19: Distribution-Free Confidence Intervals for Percentiles?",
+    "answer": "The previous section before Lesson 19 is 18.3 - Sample Percentiles."
+  }
+]

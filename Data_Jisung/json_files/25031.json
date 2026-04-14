@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (Request ID) is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the performance and security of websites protected by Cloudflare."
+  },
+  {
+    "question": "What does IP stand for in this context?",
+    "answer": "IP, or Internet Protocol address, is a unique string of numbers that identifies each computer using the internet. In this context, it refers to the user's IP address from which they accessed the website."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare improves the performance of websites by caching static content closer to users, reducing latency. It also provides security features such as DDoS protection, bot management, and SSL encryption."
+  },
+  {
+    "question": "What is the purpose of hiding email addresses on a website?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots, which can lead to spamming and other cyber threats."
+  },
+  {
+    "question": "What happens when I click to reveal my IP address?",
+    "answer": "Clicking to reveal your IP address in this context would display the numerical representation of your Internet Protocol address, which identifies your device on a computer network using the Internet Protocol for communication between internet-connected devices."
+  },
+  {
+    "question": "What does Cloudflare offer for website owners?",
+    "answer": "Cloudflare offers performance and security solutions for website owners. It can help improve website speed, protect against cyber threats such as DDoS attacks, and manage bots accessing the site."
+  },
+  {
+    "question": "Why is JavaScript required to decode email addresses on a website?",
+    "answer": "JavaScript is required to decode email addresses on websites protected by Cloudflare because it enables the decoding of hidden email addresses, making them visible for users."
+  }
+]

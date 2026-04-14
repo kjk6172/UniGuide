@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done through a process that encodes the email address, making it unreadable to bots but still accessible to humans."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in tracking and troubleshooting issues related to the performance and security of the website."
+  },
+  {
+    "question": "What is my IP as shown by the website?",
+    "answer": "Your IP as shown by the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was the email address hidden on the website?",
+    "answer": "The email address was hidden on the website to keep it from being accessed by malicious bots."
+  },
+  {
+    "question": "Is JavaScript necessary to access the hidden email address?",
+    "answer": "Yes, you must enable JavaScript in your browser to decode and access the hidden email address."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites by hiding email addresses and other sensitive information, making it difficult for malicious bots to access them."
+  },
+  {
+    "question": "How can I enable JavaScript in my browser?",
+    "answer": "The method to enable JavaScript in your browser varies depending on the browser you are using. You can find specific instructions for enabling JavaScript in your browser by searching online."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to prevent spam and other malicious activities by hiding email addresses on websites from bots."
+  }
+]

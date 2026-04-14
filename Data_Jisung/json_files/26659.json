@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the definition of statistics according to the academic website?",
+    "answer": "Statistics is the art and science of using sample data to make generalizations about populations."
+  },
+  {
+    "question": "What skills should students who complete the Statistical Modeling course be able to demonstrate?",
+    "answer": "Students who successfully complete this course should be able to critically consume statistically-based results reported in popular media, recognize questions for which the investigative process in statistics would be useful, produce and interpret graphical displays and numerical summaries, recognize and explain the central role of variability in the field of statistics, recognize and explain the central role of randomness in designing studies and drawing conclusions, use statistical models to address a research question, conduct and interpret the results from hypothesis tests and confidence intervals, use and interpret the results from StatKey and Minitab Express, select appropriate methods of multivariate data analysis, write SAS and/or Minitab programs to carry out multivariate data analyses, and interpret results of multivariate data analyses."
+  },
+  {
+    "question": "What is the structure of the Statistical Modeling course?",
+    "answer": "The course is organized into three five-week segments. It covers topics such as analysis of variance (ANOVA), univariate linear modeling, multivariate methods, data mining and statistical learning methods, machine learning, and time series methods."
+  },
+  {
+    "question": "What software is used in the Statistical Modeling course?",
+    "answer": "The course uses SAS and Minitab Express for statistical analysis. Additionally, the Multivariate Methods course uses R for univariate linear modeling and multivariate methods."
+  },
+  {
+    "question": "What is the focus of the Data Mining and Statistical Learning Methods course?",
+    "answer": "This course takes an applied approach to understand the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in data mining and statistical learning. The goal is to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What is the purpose of the Time Series Methods course?",
+    "answer": "This course provides students with a basic understanding of the nature and basic processes used to analyze time series data. The goal is to help students understand trends that might exist within a set of data and the complexities of being able to use this information to make predictions or forecasts."
+  },
+  {
+    "question": "What level is the Statistical Modeling course offered at?",
+    "answer": "The Statistical Modeling course is a graduate-level course."
+  },
+  {
+    "question": "Is the Statistical Modeling course cohort-based?",
+    "answer": "Yes, the Statistical Modeling course is cohort-based, which means that there is an established start and end date, and that you will interact with other students throughout the course."
+  },
+  {
+    "question": "What topics are covered in the first segment of the Statistical Modeling course?",
+    "answer": "The first segment of the Statistical Modeling course covers analysis of variance (ANOVA), including randomization and blocking, single and multiple factor designs, crossed and nested factors, quantitative and qualitative factors, random and fixed effects, split plot and repeated measures designs, crossover designs and analysis of covariance (ANCOVA)."
+  },
+  {
+    "question": "What topics are covered in the third segment of the Statistical Modeling course?",
+    "answer": "The third segment of the Statistical Modeling course covers multivariate methods and machine learning."
+  }
+]

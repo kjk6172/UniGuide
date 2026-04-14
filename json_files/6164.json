@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who developed the NYC Urban Heat Portal?",
+    "answer": "The portal was developed by researchers in the College of Arts and Architecture's Stuckeman School at Penn State and the Department of Urban Policy at Hunter College, along with technologists and environmental advocates."
+  },
+  {
+    "question": "Who is Travis Flohr and what is his role in the project?",
+    "answer": "Travis Flohr is an assistant professor of landscape architecture at Penn State and an affiliate researcher with the University's Institute of Energy and the Environment. He helped develop the spatial framework and methodology for analyzing neighborhood-scale heat risk."
+  },
+  {
+    "question": "What is the purpose of the NYC Urban Heat Portal?",
+    "answer": "The portal aims to shed light on how rising temperatures affect New York City's neighborhoods, make complex heat exposure data accessible and actionable for policymakers, planners, and community groups."
+  },
+  {
+    "question": "What is the Outdoor Heat Exposure Index (OHEI) and what does it measure?",
+    "answer": "The OHEI combines environmental factors such as mean radiant temperature, surface temperature, cool roofs, tree canopy, and permeable surfaces to estimate localized heat risk."
+  },
+  {
+    "question": "What data is available on the NYC Urban Heat Portal?",
+    "answer": "Users can explore 10 years of daily summer weather data, identify areas experiencing the most frequent extreme heat advisories, and downloadable data for research, planning, and advocacy."
+  },
+  {
+    "question": "Who funded the development of the NYC Urban Heat Portal?",
+    "answer": "The portal was developed in collaboration with BetaNYC and funded in part by NASA's Applied Sciences program."
+  },
+  {
+    "question": "Which community-based organizations contributed to the design process of the portal?",
+    "answer": "The portal reflects input from numerous community-based organizations including WE ACT, El Puente, South Bronx Unite and others who contributed through interviews and workshops during the design process."
+  },
+  {
+    "question": "What is the goal of the NYC Urban Heat Portal?",
+    "answer": "The goal is to help communities use science to drive change and empower local groups to advocate for more resilient, equitable urban environments."
+  },
+  {
+    "question": "Who can access and use the data from the NYC Urban Heat Portal?",
+    "answer": "The portal is a public resource that makes complex heat exposure data accessible and actionable for policymakers, planners, and community groups."
+  },
+  {
+    "question": "What is the significance of East Elmhurst in relation to urban heat risk in New York City?",
+    "answer": "East Elmhurst faces medium-high heat risk due to elevated surface temperatures, low tree canopy, and limited cool roofs. It ranks above both the NYC and Queens averages in heat exposure."
+  }
+]

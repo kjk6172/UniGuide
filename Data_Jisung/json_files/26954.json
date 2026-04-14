@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is multicollinearity in the context of regression analysis?",
+    "answer": "Multicollinearity exists when two or more predictors in a regression model are moderately or highly correlated."
+  },
+  {
+    "question": "Why is multicollinearity problematic in regression analysis?",
+    "answer": "When multicollinearity exists, it can lead to issues such as the estimated regression coefficient of any one variable depending on which other predictors are included in the model, decreased precision of estimated regression coefficients, and different conclusions from hypothesis tests for ηλ = 0 depending on which predictors are in the model."
+  },
+  {
+    "question": "What are the effects of multicollinearity on the marginal contribution of a predictor variable?",
+    "answer": "The marginal contribution of any one predictor variable in reducing the error sum of squares depends on which other predictors are already in the model when multicollinearity exists."
+  },
+  {
+    "question": "What is the difference between structural multicollinearity and data-based multicollinearity?",
+    "answer": "Structural multicollinearity refers to a situation where the predictors are inherently correlated due to the nature of the variables, while data-based multicollinearity arises from the specific data used in the analysis."
+  },
+  {
+    "question": "How can variance inflation factors (VIF) help detect multicollinearity?",
+    "answer": "VIF values greater than 5 or 10 are often used as a threshold to indicate the presence of multicollinearity in a regression model."
+  },
+  {
+    "question": "What are two ways to reduce data-based multicollinearity?",
+    "answer": "Two common methods for reducing data-based multicollinearity are removing one of the highly correlated predictors or combining them into a single composite variable."
+  },
+  {
+    "question": "How does centering the predictors in a polynomial regression model help reduce structural multicollinearity?",
+    "answer": "Centering the predictors in a polynomial regression model helps to reduce structural multicollinearity by making the predictor variables more linearly independent."
+  },
+  {
+    "question": "What are some other regression pitfalls that should be considered?",
+    "answer": "Other regression pitfalls include extrapolation, nonconstant variance, autocorrelation, overfitting, excluding important predictor variables, missing data, power, and sample size."
+  },
+  {
+    "question": "Where can I find the code files for Lesson 12?",
+    "answer": "The code files for Lesson 12 can be found in the STAT501_Lesson12.zip file."
+  }
+]

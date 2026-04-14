@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the EHS training program related to hazardous chemicals?",
+    "answer": "Hazard Communication (HazCom) Training"
+  },
+  {
+    "question": "Who should take the Hazard Communication (HazCom) Training?",
+    "answer": "Employees who use hazardous chemicals in non-laboratory work areas, such as machine shops, maintenance shops, garage areas, and janitorial/custodial storage areas."
+  },
+  {
+    "question": "Is the Hazard Communication (HazCom) Training required?",
+    "answer": "Yes, it is a one-time required training for employees who use hazardous chemicals."
+  },
+  {
+    "question": "What topics are covered in the Hazard Communication (HazCom) Training?",
+    "answer": "The training covers labeling systems, Safety Data Sheets, chemical hazards, and safe work practices."
+  },
+  {
+    "question": "Is there a Part 2 for the Hazard Communication (HazCom) Training?",
+    "answer": "Yes, Part 2 is work group-specific HazCom training provided by supervisors."
+  },
+  {
+    "question": "Which work areas/labs are exempt from the requirements of the Hazard Communication (HazCom) Program?",
+    "answer": "Work areas/labs currently operating under the PSU Laboratory & Research Safety Plan are exempt."
+  },
+  {
+    "question": "Where can I find the Hazard Communication (HazCom) Training?",
+    "answer": "The training is available on Penn State's Learning Resource Network (LRN)."
+  },
+  {
+    "question": "Who should take the Hazard Communication Supervisor Training?",
+    "answer": "Supervisors/managers who have been tasked with providing Hazard Communication training to their employees."
+  },
+  {
+    "question": "Is the Hazard Communication Supervisor Training a one-time requirement?",
+    "answer": "Yes, it is a one-time requirement."
+  },
+  {
+    "question": "What does the Hazard Communication Supervisor Training consist of?",
+    "answer": "The training consists of a review of the Hazard Communication PowerPoint presentation pertaining to the specific work group/site, and providing participants with a clear understanding of how to edit the presentation to include their site-specific information."
+  }
+]

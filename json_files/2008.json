@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of Fleet service?",
+    "answer": "Fleet service allows you to reserve a bus, trolley, van, or car for your next trip, event, or daily vehicle rental. You can also book a driver for your trip."
+  },
+  {
+    "question": "How can I make a reservation through Fleet?",
+    "answer": "Reservations can be made through the Fleet Vehicle Reservation Form. For long-term reservations, you need to email a completed Long-Term Vehicle Assignment Request form."
+  },
+  {
+    "question": "What is the policy for canceling a Fleet vehicle rental?",
+    "answer": "Failure to pick up a Fleet vehicle on the rental day or to cancel at least one business day prior to the scheduled rental date will result in a $50 no-show fee."
+  },
+  {
+    "question": "What are the different types of vehicles available for rent?",
+    "answer": "Vehicles include mid-size sedans, mid-size hybrids, full-size sedans, large passenger vans, minivans, mid-size 4WD, full-size 4WD, and large 4WD."
+  },
+  {
+    "question": "What are the daily and monthly rates for a mid-size sedan?",
+    "answer": "The daily rate for a mid-size sedan is $37 + $0.12/mile, and the monthly rate is $769 + $0.26/mile."
+  },
+  {
+    "question": "What are the daily and monthly rates for a large passenger van?",
+    "answer": "The daily rate for a large passenger van is $101 + $0.18/mile, and the monthly rate is $1,189 + $0.36/mile."
+  },
+  {
+    "question": "What are the driver rates for weekdays, weekends, and University holidays?",
+    "answer": "Weekday driver rate is $62/hour, weekend rate is $79/hour, and University holiday rate is $109/hour."
+  },
+  {
+    "question": "Where can I find Fleet Operations contact information?",
+    "answer": "Fleet Operations can be reached at 814-865-7571 or by email at [email protected] Their location is 1 Fleet Operations Building, University Park, PA 16802."
+  },
+  {
+    "question": "Where can I find the policy for driving a fleet vehicle and insurance requirements?",
+    "answer": "You can learn about driving a fleet vehicle, insurance requirements, and how to report an accident by visiting the Policy section on the Fleet website."
+  },
+  {
+    "question": "How can I view my Fleet invoices?",
+    "answer": "You can login to the A&BS Sales Portal for Fleet invoices."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I receive news relevant to Psychology majors from the Penn State Department?",
+    "answer": "Subscribe to the 'L-PSYMAJOR' listserv by sending an email to LISTSERV@LISTS.PSU.EDU with 'SUBSCRIBE L-PSYMAJOR Your Name' in the body of the message."
+  },
+  {
+    "question": "Who is allowed to post messages on the 'L-PSYMAJOR' listserv?",
+    "answer": "Only representatives designated by the Psychology Department are allowed to post messages on the L-PSYMAJOR listserv."
+  },
+  {
+    "question": "What will happen if I subscribe to the 'L-PSYMAJOR' listserv?",
+    "answer": "You will receive occasional emails with news relevant to Psychology majors from the Penn State Department."
+  },
+  {
+    "question": "Will I receive a lot of unsolicited email from the 'L-PSYMAJOR' listserv?",
+    "answer": "No, the L-PSYMAJOR list is 'edited', so you will not receive a lot of unsolicited email."
+  },
+  {
+    "question": "How can I unsubscribe from the 'L-PSYMAJOR' listserv?",
+    "answer": "Send an email to LISTSERV@LISTS.PSU.EDU with 'SIGNOFF L-PSYMAJOR' in the body of the message."
+  },
+  {
+    "question": "What should I write in the subject line when subscribing or unsubscribing from the 'L-PSYMAJOR' listserv?",
+    "answer": "Nothing, the command should be written in the body of the email, not the subject line."
+  },
+  {
+    "question": "Do all psychology majors at Penn State automatically receive emails from the 'L-PSYMAJOR' listserv?",
+    "answer": "Yes, if email addresses were available for them."
+  },
+  {
+    "question": "Can I add myself to the 'L-PSYMAJOR' listserv if my email address was not provided by default?",
+    "answer": "Yes, you can add yourself to the L-PSYMAJOR listserv by sending an email to LISTSERV@LISTS.PSU.EDU with 'SUBSCRIBE L-PSYMAJOR Your Name' in the body of the message."
+  },
+  {
+    "question": "What is the email address for subscribing or unsubscribing from the 'L-PSYMAJOR' listserv?",
+    "answer": "LISTSERV@LISTS.PSU.EDU"
+  }
+]

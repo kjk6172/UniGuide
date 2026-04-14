@@ -1,0 +1,42 @@
+[
+  {
+    "question": "If X_i are Bernoulli random variables with parameter p, is the maximum likelihood estimator (MLE) of p an unbiased estimator of p?",
+    "answer": "Yes, the MLE of p is an unbiased estimator of p because E(\\hat{p}) = p."
+  },
+  {
+    "question": "If X_i are normally distributed random variables with mean μ and variance σ^2, are the MLEs of μ and σ^2 unbiased for their respective parameters?",
+    "answer": "Yes, the MLE of μ is an unbiased estimator because E(\\bar{X}) = μ. However, the MLE of σ^2 is a biased estimator because E(\\hat{\\sigma}^2) = (n-1)\\sigma^2/n."
+  },
+  {
+    "question": "What is an unbiased estimator of σ^2 if X_i are normally distributed random variables with mean μ and variance σ^2?",
+    "answer": "S^2 is an unbiased estimator of σ^2 because E(S^2) = σ^2."
+  },
+  {
+    "question": "Why is the MLE of σ^2 biased for normally distributed random variables?",
+    "answer": "The MLE of σ^2 is biased because E(\\hat{\\sigma}^2) = (n-1)\\sigma^2/n, which is not equal to σ^2."
+  },
+  {
+    "question": "What method can be used when it's impossible to find maximum likelihood estimators in a convenient closed form?",
+    "answer": "The 'method of moments' can be used as an alternative method for finding estimators when numerical methods must be used to maximize the likelihood function."
+  },
+  {
+    "question": "Is S unbiased as an estimator of σ for normally distributed random variables?",
+    "answer": "No, S is not an unbiased estimator of σ for any model."
+  },
+  {
+    "question": "What is the expected value of a chi-square random variable?",
+    "answer": "The expected value of a chi-square random variable is its degrees of freedom."
+  },
+  {
+    "question": "Why is E(\\hat{p}) = p for Bernoulli random variables?",
+    "answer": "E(\\hat{p}) = p because if X_i is a Bernoulli random variable with parameter p, then E(X_i) = p."
+  },
+  {
+    "question": "Why is E(\\bar{X}) = μ for normally distributed random variables?",
+    "answer": "E(\\bar{X}) = μ because if X_i is a normally distributed random variable with mean μ and variance σ^2, then E(X_i) = μ."
+  },
+  {
+    "question": "What is the formula for the MLE of σ^2 for normally distributed random variables?",
+    "answer": "The formula for the MLE of σ^2 for normally distributed random variables is \\hat{\\sigma}^2 = \\left(\\frac{1}{n}\\sum\\limits_{i=1}^nX_i^2\\right) - \\bar{X}^2."
+  }
+]

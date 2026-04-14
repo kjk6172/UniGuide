@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the method used to reduce autocorrelation in weighted least squares?",
+    "answer": "The method used to reduce autocorrelation in weighted least squares is generalized least squares, which is a more general method that can handle a more complicated variance-covariance structure."
+  },
+  {
+    "question": "What is the difference between weighted least squares and generalized least squares?",
+    "answer": "Weighted least squares uses a diagonal matrix to help correct for non-constant variance, while generalized least squares uses a non-diagonal weighting matrix to handle models with correlated errors."
+  },
+  {
+    "question": "What is the objective of the generalized least squares estimator?",
+    "answer": "The objective of the generalized least squares estimator (Aitken estimator) is to find a matrix μ such that Var(μδβ) = μωμΔΛ = σ=2<3=<3><3>n<3>n, where σ is the standard deviation and ΔΛ is the identity matrix."
+  },
+  {
+    "question": "How is the generalized least squares estimator calculated?",
+    "answer": "The generalized least squares estimator (βμ>GLS</sub>) is given by βμ>GLS</sub> = (<sup>x</sup>T<sup>-1</sup>X</sup>)<sup>-1</sup><sup>x</sup>T<sup>-1</sup>Y, where <sup>x</sup> is the transpose of X."
+  },
+  {
+    "question": "Why is it difficult to choose a weighting matrix in generalized least squares?",
+    "answer": "It is difficult to choose a weighting matrix (ω) in generalized least squares because it contains n(n+1)/2 parameters, which are too many parameters to estimate. Restrictions must be imposed on the weighting matrix to make the method usable."
+  },
+  {
+    "question": "What are the restrictions that must be imposed on the weighting matrix in generalized least squares?",
+    "answer": "The estimate will heavily depend on these assumed restrictions, so restrictions must be imposed on the weighting matrix (ω) to make the method of generalized least squares usable."
+  },
+  {
+    "question": "What is the Aitken estimator in statistics?",
+    "answer": "The Aitken estimator is another name for the generalized least squares estimator."
+  },
+  {
+    "question": "What is the variance-covariance structure of errors in a model with correlated errors?",
+    "answer": "In a model with correlated errors, the errors have a more complicated variance-covariance structure (such as σ(1) given earlier for the AR(1) model)."
+  },
+  {
+    "question": "What is the role of the weighting matrix in generalized least squares?",
+    "answer": "The weighting matrix (ω) in generalized least squares is used to handle models with correlated errors and to correct for non-constant variance."
+  }
+]

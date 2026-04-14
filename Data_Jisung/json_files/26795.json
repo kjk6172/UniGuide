@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the method used for developing a hypothesis test in situations where both null and alternative hypotheses are composite?",
+    "answer": "The likelihood ratio test"
+  },
+  {
+    "question": "Can the likelihood ratio test be used when the hypotheses are simple?",
+    "answer": "Yes, it can be used even when the hypotheses are simple, but it is most commonly used when the alternative hypothesis is composite."
+  },
+  {
+    "question": "What is assumed in the lesson about the probability density (or mass) function?",
+    "answer": "It is assumed that we know the functional form of the probability density (or mass) function, but we don't know the value of one (or more) of its parameters."
+  },
+  {
+    "question": "What kind of data does the lesson focus on?",
+    "answer": "The lesson focuses on data where we might know that the data come from a normal distribution, but we don't know the mean or variance of the distribution."
+  },
+  {
+    "question": "Why is performing a hypothesis test about the unknown parameter(s) important?",
+    "answer": "Performing a hypothesis test about the unknown parameter(s) is important because it helps to make inferences and draw conclusions about the data based on the assumed probability distribution."
+  },
+  {
+    "question": "What is the main goal of the lesson?",
+    "answer": "The main goal of the lesson is to learn how to apply the likelihood ratio test for hypothesis testing."
+  },
+  {
+    "question": "What is the previous topic in the lesson series?",
+    "answer": "The previous topic is 26.2 - Uniformly Most Powerful Tests"
+  },
+  {
+    "question": "What is the next topic in the lesson series?",
+    "answer": "27.1 - A Definition and Simple Example"
+  },
+  {
+    "question": "What does the likelihood ratio test help to determine?",
+    "answer": "The likelihood ratio test helps to determine which of the two hypotheses provides a better fit for the data."
+  },
+  {
+    "question": "Why is the likelihood ratio test most commonly used when the alternative hypothesis is composite?",
+    "answer": "The likelihood ratio test is most commonly used when the alternative hypothesis is composite because it allows for more flexibility in testing various alternatives."
+  }
+]

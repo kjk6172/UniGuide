@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What does the University strongly recommend for face masks indoors on campuses in counties designated by the CDC to have high COVID-19 Community Levels?",
+    "answer": "The University strongly recommends face masks be worn indoors."
+  },
+  {
+    "question": "What does the University encourage anyone to do on campuses in counties with low or medium COVID-19 Community Levels regarding masking indoors?",
+    "answer": "The University encourages anyone who wishes to wear a mask indoors on these campuses to continue to do so."
+  },
+  {
+    "question": "What are the CDC's county-by-county COVID-19 Community Levels based on?",
+    "answer": "The levels are based on the number of new COVID-19 cases in each county as well as new hospital admissions and hospital capacity."
+  },
+  {
+    "question": "How can students at Penn State Schuylkill upload their vaccination records?",
+    "answer": "Students at Penn State Schuylkill can upload their vaccination records through myUHS."
+  },
+  {
+    "question": "Where can faculty and staff upload an image of their COVID-19 vaccination card?",
+    "answer": "Faculty and staff can upload an image of their COVID-19 vaccination card into Penn State's Salesforce Health Cloud."
+  },
+  {
+    "question": "Where can one find further details about the University's response to the coronavirus pandemic?",
+    "answer": "Further details are available by visiting VirusInfo.psu.edu."
+  },
+  {
+    "question": "What does Penn State's main website, VirusInfo.psu.edu, contain links to?",
+    "answer": "The site's resources page contains links to dedicated resources for students and employees; information on testing, contact tracing and monitoring for the campus community; classroom and office guidance; and policies on masking and social distancing."
+  },
+  {
+    "question": "What website offers support for remote learning, resources for academic advising and tutoring, and contact information?",
+    "answer": "KeepLearning.psu.edu"
+  },
+  {
+    "question": "Where can course instructors find information on effective teaching, technology training, webinars and support as they update and teach their courses?",
+    "answer": "KeepTeaching.psu.edu"
+  },
+  {
+    "question": "Before returning to campus, students are asked to verify that they understand what behavioral requirements and guidelines via which platform?",
+    "answer": "Students are asked to verify that they understand the behavioral requirements and guidelines via LionPath"
+  }
+]

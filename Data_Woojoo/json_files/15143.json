@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is BIOL 427: Evolution, offering 3 credits."
+  },
+  {
+    "question": "What will students study in this course?",
+    "answer": "Students will study the theory of evolution and examine it at various levels, from macroevolution and the fossil record to microevolutionary processes at the population level. The course will also cover genomes evolving from bacteria to multicellular organisms, the evolution of body plans in plants and animals, and the molecular underpinnings of these developmental transitions. Human evolution and evolutionary medicine will also be discussed."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisites for this course at enrollment are either (1) BIOL 220W or BIOL 220M and BIOL 230W or BIOL 230M or BMB 251 or BMB 251H, or (2) BIOL 220W or BIOL 220M and ENVST 200."
+  },
+  {
+    "question": "What topics will the course cover regarding human evolution?",
+    "answer": "The course will use the concepts learned to understand human evolution, including how the genome revolution has shed light on evolutionary medicine."
+  },
+  {
+    "question": "Which subjects are covered in BIOL 220W and BIOL 220M?",
+    "answer": "The specific subjects covered in BIOL 220W and BIOL 220M are not specified in the provided context."
+  },
+  {
+    "question": "What topics are covered in BIOL 230W and BIOL 230M?",
+    "answer": "The specific subjects covered in BIOL 230W and BIOL 230M are not specified in the provided context."
+  },
+  {
+    "question": "What topics are covered in BMB 251 and BMB 251H?",
+    "answer": "The specific subjects covered in BMB 251 and BMB 251H are not specified in the provided context."
+  },
+  {
+    "question": "What is ENVST 200 about?",
+    "answer": "The specific subject covered in ENVST 200 is not specified in the provided context."
+  },
+  {
+    "question": "What will students learn about evolutionary medicine in this course?",
+    "answer": "Students will learn how the genome revolution has shed light on evolutionary medicine."
+  },
+  {
+    "question": "What is the purpose of studying macroevolution and microevolutionary processes at the population level?",
+    "answer": "The purpose of studying macroevolution and microevolutionary processes at the population level is to gain a comprehensive understanding of biological evolution, ranging from large-scale changes in species over time (macroevolution) to smaller-scale genetic changes within populations (microevolution)."
+  }
+]

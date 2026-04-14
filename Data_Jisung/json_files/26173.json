@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of the given webpage?",
+    "answer": "The main topic of the given webpage is 'Working with Digital Content'."
+  },
+  {
+    "question": "What kind of introductions can be found on this page?",
+    "answer": "This page contains quick introductions that can help create and manage digital content."
+  },
+  {
+    "question": "What is the purpose of these introductions?",
+    "answer": "The purpose of these introductions is to assist in creating and managing digital content."
+  },
+  {
+    "question": "What other topics are mentioned as part of this tutorial section?",
+    "answer": "Other topics mentioned in the tutorial section include SPSS and Cloud Storage."
+  },
+  {
+    "question": "Is there a previous topic listed in the breadcrumb navigation?",
+    "answer": "Yes, the previous topic listed in the breadcrumb navigation is not specified but it's likely related to the 'tutorials' section."
+  },
+  {
+    "question": "What is the next topic listed in the breadcrumb navigation?",
+    "answer": "The next topic listed in the breadcrumb navigation is 'Cloud Storage'."
+  },
+  {
+    "question": "Can these introductions be used for managing digital content?",
+    "answer": "Yes, these quick introductions can be used to help manage digital content."
+  },
+  {
+    "question": "What does the 'digital content' section cover in this tutorials category?",
+    "answer": "The 'digital content' section covers various quick introductions that can help create and manage digital content."
+  },
+  {
+    "question": "Is there a specific software mentioned for creating or managing digital content?",
+    "answer": "No, the webpage does not specify any particular software for creating or managing digital content."
+  },
+  {
+    "question": "What is the purpose of the 'SPSS' topic listed in the breadcrumb navigation?",
+    "answer": "Without further context, it's unclear what the purpose of the 'SPSS' topic is. However, given its presence in the tutorials section, it may be related to data analysis or statistical software."
+  }
+]

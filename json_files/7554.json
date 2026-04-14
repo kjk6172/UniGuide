@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What material did the researchers modify to achieve better bioelectronic devices?",
+    "answer": "The researchers modified an existing biocompatible material called PEDOT:PSS."
+  },
+  {
+    "question": "Who co-led the team of researchers that took steps toward achieving a biocompatible material for better bioelectronics?",
+    "answer": "Enrique Gomez co-led the team."
+  },
+  {
+    "question": "What potential advances in the health care field could soft bioelectronic devices hold?",
+    "answer": "Soft bioelectronic devices hold potential for many advances in the health care field."
+  },
+  {
+    "question": "Why have researchers faced hurdles in identifying materials for bioelectronics?",
+    "answer": "Researchers have faced hurdles in identifying materials that are biocompatible while still maintaining all necessary characteristics to operate effectively."
+  },
+  {
+    "question": "What is the potential of organic bioelectronics and organic electrochemical transistors (OECTs)?",
+    "answer": "There is tremendous interest in creating organic bioelectronics and OECTs, as they could have a wide range of biomedical applications."
+  },
+  {
+    "question": "What is one limiting factor for organic bioelectronics and OECTs?",
+    "answer": "One limiting factor is identifying nontoxic materials that can conduct electricity, interact with ions, and operate efficiently in aqueous environments."
+  },
+  {
+    "question": "Why does PEDOT:PSS's structural stability decline significantly when placed in aqueous environments?",
+    "answer": "PEDOT:PSS's structural stability declines significantly when placed in aqueous environments because PEDOT:PSS is a single material made from two components, one of which is water soluble."
+  },
+  {
+    "question": "What did the researchers do to make PEDOT:PSS structurally stable in wet environments?",
+    "answer": "The researchers start with PEDOT:PSS in solution and then add ionic salts, which cause it to self-assemble into fibers with a unique structure that remains stable in wet environments."
+  },
+  {
+    "question": "What is the range of potential applications for PEDOT:PSS?",
+    "answer": "Given that PEDOT:PSS is transparent, flexible, stretchable, conductive and biocompatible, the range of potential applications is exciting — extending well beyond the biomedical sector."
+  },
+  {
+    "question": "Who provided support for the work done by the researchers?",
+    "answer": "The work was done with support from the Office of Naval Research."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was the mystery that scientists were trying to solve?",
+    "answer": "How did molten salt breach its metal container?"
+  },
+  {
+    "question": "Which institution co-led the research team investigating the corrosion phenomenon?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "What is the proposed use of molten salt in next-generation nuclear reactors and fusion power?",
+    "answer": "As a coolant"
+  },
+  {
+    "question": "Which 3D imaging technique was used to reveal the tiniest connected passages linking two sides of the solid container?",
+    "answer": "Electron tomography"
+  },
+  {
+    "question": "What is the name of the new mechanism of corrosion discovered by the research team?",
+    "answer": "One-dimensional wormhole corrosion"
+  },
+  {
+    "question": "How does the molten salt 'dig' through metal, according to the researchers' findings?",
+    "answer": "By selectively removing atoms from the material during corrosion, forming 1D wormholes along 2D defects, called grain boundaries, in the metal"
+  },
+  {
+    "question": "What is the potential impact of understanding this new mechanism of corrosion on advanced materials?",
+    "answer": "It could lead to the intentional design of such structures to enable more advanced materials"
+  },
+  {
+    "question": "Which university is associated with co-corresponding author Michael Short?",
+    "answer": "Massachusetts Institute of Technology (MIT)"
+  },
+  {
+    "question": "What is the primary funding source for this research work?",
+    "answer": "FUTURE (Fundamental Understanding of Transport Under Reactor Extremes), an Energy Frontier Research Center funded by the Department of Energy, Office of Science, Basic Energy Sciences."
+  },
+  {
+    "question": "What is the goal of the researchers for the next step in their research?",
+    "answer": "To understand how this process evolves as a function of time and how they can capture the phenomenon with simulation to help understand the mechanisms"
+  }
+]

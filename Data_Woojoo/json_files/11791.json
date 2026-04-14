@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the listserv that provides notifications for road, sidewalk, and parking lot closings on the University Park campus?",
+    "answer": "The listserv is named ROADC-L."
+  },
+  {
+    "question": "How can one access the archives of the ROADC-L listserv?",
+    "answer": "To access the archives, you need to log in and then navigate to the LISTSERV Archives section."
+  },
+  {
+    "question": "Where can I find the email address for subscribing or unsubscribing from the ROADC-L listserv?",
+    "answer": "The email address for subscribing or unsubscribing is ROADC-L@LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who created the ROADC-L listserv?",
+    "answer": "The listserv was created by whv on 6/29/2001."
+  },
+  {
+    "question": "Where is the service provided and maintained for the ROADC-L listserv?",
+    "answer": "The service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems daily, which may affect the availability of one or more services?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where should comments and questions regarding the ROADC-L listserv be directed?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the website providing information about the ROADC-L listserv?",
+    "answer": "The copyright owner is The Pennsylvania State University."
+  },
+  {
+    "question": "Is there a specific page to return to the LISTSERV homepage from the ROADC-L listserv?",
+    "answer": "To return to the LISTSERV homepage, use the link LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can one add or delete owners on the ROADC-L listserv?",
+    "answer": "To add or delete owners, follow the style provided in the context, with each owner listed on a separate line, starting with the Owner keyword, their email address, a space, and their name in parenthesis."
+  }
+]

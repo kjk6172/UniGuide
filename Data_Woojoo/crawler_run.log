@@ -1,0 +1,2777 @@
+WARN parse_fail_first
+WARN empty_qa https://rockethics.psu.edu/fellowships-and-awards/doctoral-fellowships/
+SKIP https://sites.psu.edu/standuppsu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://rockethics.psu.edu/fellowships-and-awards/rock-ethics-undergraduate-fellows/
+WARN parse_fail_first
+WARN empty_qa https://rockethics.psu.edu/events/
+WARN parse_fail_first
+WARN empty_qa https://rockethics.psu.edu/care-ethics-otherwise-a-conference/
+WARN parse_fail_first
+WARN empty_qa https://rockethics.psu.edu/people/
+SKIP https://www.psu.edu/news/social-science-research-institute/story/conference-political-divisions-draws-international status=network_error
+SKIP https://www.psu.edu/news/rock-ethics-institute/story/philosopher-kate-manne-give-2025-lippin-lecture-ethics status=blocked
+SKIP https://rockethics.psu.edu/media-highlights status=http_404
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=4397&bledit=1&appealcode=AE14S status=blocked
+WARN no_main_text https://rockethics.psu.edu/wp-admin
+WARN parse_fail_first
+WARN empty_qa https://cjrc.la.psu.edu/classifications/graduate-student-assistants/
+SKIP https://cjrc.la.psu.edu/research/ status=http_404
+WARN no_main_text https://cjrc.la.psu.edu/wp-admin
+WARN no_main_text https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DeaCrsBtiYA4&data=05%7C01%7Cbtj7%40psu.edu%7C2c8e58d80fb24b6d315908dba8abcbd3%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638289228030331484%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=E1pg8f5bX0ze%2B2uvh6C9Vd8%2FbRaefmeczy4Uo35L%2FdA%3D&reserved=0
+SKIP https://events.la.psu.edu/event/lippin-lecture-2024/ics status=not_html
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/audience/alumni/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/audience/faculty/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/audience/graduate-students/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/audience/public/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/audience/staff/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/audience/undergraduate-students/
+WARN no_main_text https://events.la.psu.edu/manage/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/faculty-staff/
+SKIP https://www.psu.edu/faculty-and-staff/ status=http_502
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/faculty-staff/office-of-research-and-graduate-studies/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/about/creating-a-livable-planet/
+WARN no_main_text https://la.psu.edu/wp-admin
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/future-students/academics/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/beyond-the-classroom/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/future-students/admissions/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/future-students/admissions/future-paterno-fellows-faqs/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/academics/policies/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/academics/deans-list/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/academics/commencement/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/current-students-funding/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/current-students-funding/academic-scholarships/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/current-students-funding/enrichment-funding/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/current-students-funding/schwartz-fellows-program/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/beyond-the-classroom/internships/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/beyond-the-classroom/student-organizations/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/beyond-the-classroom/professional-development/assess-your-strengths/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/career-enrichment-network/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/student-services/paterno-fellows-program/
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/graduate-admissions/how-to-apply/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/graduate-students/graduate-funding/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/graduate-students/research/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/graduate-students/graduate-alliance-for-diversity-and-inclusion/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/event/2025-lippin-lecture-in-ethics/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/career-enrichment-network/
+SKIP https://events.la.psu.edu/event/liberal-arts-harrisburg-career-exploration-day/ics status=not_html
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/graduate-students/graduate-funding/#grad-internship
+SKIP https://events.la.psu.edu/event/graduate-internship-program-application-deadline/ics status=not_html
+SKIP https://events.la.psu.edu/event/deloitte-info-session/ics status=not_html
+SKIP https://events.la.psu.edu/event/writing-targeted-cover-letters-3/ics status=not_html
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/event/afr-global-virtual-forum-esther-ajayi-lowo/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/event/crim-speaker-series-miranda-galvin-and-riley-tucker/
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/groups/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/faculty-staff/office-of-research-and-graduate-studies
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/prospective-students/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/advising/meet-our-team/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/advising/advising-faq/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/majors-and-minors/political-science/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/student-life/study-abroad/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/student-life/semester-in-washington-program/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/job-scholarship-opportunities/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/careers-and-internships/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/undergraduate/careers-and-internships/political-science-internships-and-career-enrichment-network-information-session/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/graduate/why-study-at-penn-state/frequently-asked-questions/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/graduate/graduate-student-accomplishments/graduate-student-publications/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/alumni/news-and-awards/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/alumni/board-of-visitors/board-of-visitors-biographical-information/
+WARN parse_fail_first
+WARN empty_qa https://polisci.la.psu.edu/people/
+WARN no_main_text https://polisci.la.psu.edu/wp-admin
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/academics/education-abroad-opportunities
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/center-european-studies-maastricht-university
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/south-africa-ciee-cape-town-arts-and-sciences
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/south-korea-ciee-seoul-arts-and-sciences
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-buenos-aires-argentina
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-rabat-morocco
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/chile-ciee-santiago-politics-social-justice-and-language
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-leeds-united-kingdom
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-amman-jordan
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-dakar-senegal
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-nairobi-kenya
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/ecuador-msid-quito-studies-international-development
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-shanghai-china
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-tel-aviv-israel
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-dublin-ireland
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-london-united-kingdom
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-paris-france
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-rome-italy
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/sia-education-abroad-santiago-chile
+WARN parse_fail_first
+WARN empty_qa https://www.sia.psu.edu/crcc-asia-shanghai-summer-internship
+SKIP http://gpglobalea.gp.psu.edu/index.cfm?FuseAction=Programs.ViewProgram&Program_ID=13274 status=network_error
+SKIP http://gpglobalea.gp.psu.edu/index.cfm?FuseAction=Programs.ViewProgram&Program_ID=13282 status=network_error
+SKIP http://gpglobalea.gp.psu.edu/index.cfm?FuseAction=Programs.ViewProgram&Program_ID=13275 status=network_error
+SKIP https://events.la.psu.edu/event/reading-series-robin-becker/ics status=not_html
+WARN parse_fail_first
+WARN empty_qa https://eppic.la.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://eppic.la.psu.edu/services/
+WARN parse_fail_first
+WARN empty_qa https://eppic.la.psu.edu/services/workshops-for-international-students-and-scholars/
+WARN parse_fail_first
+WARN empty_qa https://eppic.la.psu.edu/services/individual-consultations/
+SKIP https://eppic.la.psu.edu/?post_type=services&p=208 status=http_404
+SKIP https://eppic.la.psu.edu/?page_id=486 status=http_404
+SKIP https://eppic.la.psu.edu/?post_type=research-projects&p=347 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://eppic.la.psu.edu/services
+WARN no_main_text https://eppic.la.psu.edu/wp-admin/
+SKIP https://events.la.psu.edu/event/grip-sp26-application-deadline/ics status=not_html
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/scholarships
+WARN parse_fail_first
+WARN empty_qa https://arc.la.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://democracy.psu.edu/about/center-for-democratic-deliberation
+WARN parse_fail_first
+WARN empty_qa https://events.la.psu.edu/groups/center-for-human-evolution-and-diversity/
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/studentorgs
+WARN parse_fail_first
+WARN empty_qa https://mes.la.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/equity-inclusion-diversity
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/paterno-fellows
+WARN parse_fail_first
+WARN empty_qa https://psuvotes.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://german.la.psu.edu/german/german-graduate-program/graduate-seminars/
+WARN parse_fail_first
+WARN empty_qa https://german.la.psu.edu/german/resources-german/
+WARN parse_fail_first
+WARN empty_qa https://german.la.psu.edu/slavic/slavic-courses/
+WARN parse_fail_first
+WARN empty_qa https://german.la.psu.edu/news/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/liberal-arts/story/professor-receives-teachers-slavic-and-east-european-languages-award/
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=2749&bledit=1&appealcode=AE14B status=blocked
+WARN no_main_text https://german.la.psu.edu//wp-admin
+SKIP https://events.la.psu.edu/event/a-materialist-defense-of-utopian-thought/ics status=not_html
+SKIP https://events.la.psu.edu/event/german-day-2026/ics status=not_html
+WARN parse_fail_first
+WARN empty_qa https://german.la.psu.edu/news/phd-alum-lauren-brooks-receives-fulbright-fellowship/
+WARN parse_fail_first
+WARN empty_qa https://german.la.psu.edu/alumni/german-graduate-alumni-testimonials/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/find-a-resource/
+SKIP https://directory.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=7406 status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/student-services/academic-advising/meet-the-academic-advisers/
+WARN parse_fail_first
+WARN empty_qa https://success.psu.edu/academic-life-coaching
+SKIP https://gradschool.psu.edu/graduate-student-life/professional-development/accelerate-to-industry/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/reslife/ra
+WARN parse_fail_first
+WARN empty_qa https://ed.psu.edu/counselor-education-services
+SKIP https://www.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=4779 status=forbidden_403
+WARN no_main_text https://financialliteracy.psu.edu/mentoring-program/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/graduate-students/find-research-opportunities/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/chaiken-center-for-student-success/first-gen/
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/beyond-the-classroom/internships/#internship-job-search
+WARN no_main_text https://orgcentral.psu.edu/organization/mcla
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/current-students/paterno-fellows-program/
+WARN parse_fail_first
+WARN empty_qa https://redfolder.psu.edu/
+SKIP https://studentaffairs.psu.edu/involvement-student-life/student-services/voter-registration-election-information/where-register status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/beyond-the-classroom/internships/#internship-importance
+WARN parse_fail_first
+WARN empty_qa http://www.collegian.psu.edu/opinion/columnists/article_f7574c62-1fea-11e7-af7a-2b9f7fbbf943.html
+SKIP https://sociology.la.psu.edu/alumni/make-a-gift/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/people/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/criminal-justice-policy-administration/
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/undergraduate/department-resources/honors-program/honors-faqs/
+SKIP https://sociology.la.psu.edu/undergraduate/study-aboard/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/graduate/
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/graduate/sociology/concentrations/
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/graduate/criminology/research/student-research/
+SKIP https://sociology.la.psu.edu/graduate/dual-title-degrees/mps-in-applied-demography/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/graduate/department-resources/financial-support/
+WARN parse_fail_first
+WARN empty_qa https://sociology.la.psu.edu/alumni/alumni-awards/past-recipients/
+WARN no_main_text https://sociology.la.psu.edu/wp-admin
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/health/staff
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/department-directory/university-health-services/notice-privacy-practices
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/alumni/visit-campus/
+SKIP https://la.psu.edu/alumni/make-a-gift/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/people/krr5072/
+WARN parse_fail_first
+WARN empty_qa https://brand.la.psu.edu/visual-identity/
+SKIP https://brand.la.psu.edu/visual-identity/our-design-process/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://brand.la.psu.edu/directory/kathy-swidwa/
+WARN parse_fail_first
+WARN empty_qa https://brand.la.psu.edu/directory/ainsley-braun/
+WARN parse_fail_first
+WARN empty_qa https://brand.la.psu.edu/directory/vama-maniar/
+WARN parse_fail_first
+WARN empty_qa https://brand.la.psu.edu/directory/josh-mcauliffe/
+WARN no_main_text https://brand.la.psu.edu/wp-admin/
+SKIP https://cafelaura.psu.edu/living-lab status=forbidden_403
+SKIP https://blog.worldcampus.psu.edu/the-history-of-old-main/ status=http_404
+SKIP https://pennstatelaw.psu.edu/penn-state-law/student-life/student-organizations/national-security-law-society status=http_404
+SKIP https://palmermuseum.psu.edu/join-give/ status=blocked
+WARN no_main_text https://map.psu.edu/?id=1134#!bm/?ct/25403?m/637791?s/palmer
+WARN no_main_text https://www.map.psu.edu/?id=1134#!ce/25402?ct/59509,33177,25403,26748,26749,26750,27255,0,25900,26614,32609,35800,35803,50841,79743?m/648230?s/
+WARN no_main_text https://www.map.psu.edu?id=1134#!m/267549?ce/26718?ct/33177,25403,26748,26749,26750,27255,57434?mc/40.79800788666052,-77.86516070365906?z/18?lvl/0
+WARN parse_fail_first
+WARN empty_qa https://la.psu.edu/people/czl5859/
+WARN parse_fail_first
+WARN empty_qa https://transportation.psu.edu/gated-parking-decks
+WARN no_main_text https://www.map.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?SUBED1=L-psupark&A=1
+SKIP https://transportation.psu.edu/login status=blocked
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?INDEX
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?REPORT&z=4
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?SUBED1=L-PSUPARK&A=1
+WARN parse_fail_first
+WARN empty_qa http://lists.psu.edu/cgi-bin/wa
+SKIP http://its.psu.edu/ status=network_error
+SKIP http://www.psu.edu/ur/copyright.html status=http_404
+WARN no_main_text https://www.absecom.psu.edu/PARKING_SPECIAL_EVENTS/admin-pages/admin-search.cfm
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?INDEX&X=&Y=
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?REPORT&z=4&X=&Y=
+SKIP https://www.sia.psu.edu/content/rsvp-2017-sia-welcome-picnic status=http_404
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=BRANDYWINE-L
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=HN-STUDENTS
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=JTIT-L
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=L-HEADLINES-TODAY-EXTERNAL-HTML
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=L-HEADLINES-TODAY-FACULTY-HTML
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=L-HEADLINES-TODAY-STAFF-HTML
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=L-HEADLINES-TODAY-STUDENT-HTML
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=L-PASEAGRANTNEWS
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=L-YKSTUDENTS
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=MACENTERPRISE
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=PHYSHARE
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=POLMETH
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=TEI-GRAPHICS-SIG
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=TEI-LINGUISTICS
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=TEI-MS-SIG
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=TEI-PUB-SIG
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?A0=TEI-SIGS
+SKIP http://cgs.psu.edu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://lists.psu.edu/cgi-bin/wa?SUBED1=YAWRITE&A=1
+SKIP http://cgs.la.psu.edu/events/eventshere/tickling-giants status=http_404
+SKIP https://sia.psu.edu/gradRSVP status=http_404
+SKIP https://pennstatelaw.psu.edu/form/harold-hongju-koh-talk-registration status=http_404
+SKIP http://csre.psu.edu/ status=network_error
+SKIP http://pennstatelaw.psu.edu/form/harold-hongju-koh-talk-registration status=http_404
+WARN parse_fail_first
+WARN empty_qa https://glis.la.psu.edu/major/honors-thesis-guidelines-global-and-international-studies/
+WARN parse_fail_first
+WARN empty_qa https://glis.la.psu.edu/alumni/
+WARN no_main_text https://glis.la.psu.edu/wp-admin
+WARN parse_fail_first
+WARN empty_qa https://glis.la.psu.edu/news/congratulations-to-zion-sykes-global-and-international-studies-undergraduate-student/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/academics/story/college-liberal-arts-selects-spring-2019-student-marshals/
+SKIP http://www.commencement.psu.edu/media/live/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/impact/story/fostering-opportunity/
+WARN parse_fail_first
+WARN empty_qa https://sip.la.psu.edu/people/kub290/
+WARN parse_fail_first
+WARN empty_qa https://sites.psu.edu/sommermitchell/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/athletics/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/
+WARN no_main_text https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.pheaa.org%2Ffunding-opportunities%2Fother-educational-aid%2Ffoster-education.shtml&data=04%7C01%7Ccac34%40psu.edu%7Ca9040fc605e642ad625808d8b1d64020%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C637454881038228522%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=CQ77To2lpeCiDQ3%2BS8c15H2XXHFJosZ0Q8sm8%2Bpy5m8%3D&reserved=0
+SKIP https://www.solutionsnetwork.psu.edu/pages/donate status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.solutionsnetwork.psu.edu/people
+SKIP https://www.solutionsnetwork.psu.edu/login/forgot-password status=blocked
+SKIP https://www.solutionsnetwork.psu.edu/registration status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.solutionsnetwork.psu.edu/prevention-trial/safe-and-healthy-communities-initiative
+SKIP https://sites.psu.edu/smart/ status=http_410
+SKIP https://global.psu.edu/article/global-engagement-and-leadership-experience-gele status=http_404
+SKIP http://equity.psu.edu/faculty-pathway-sfm/advancement-program status=http_404
+SKIP http://equity.psu.edu/faculty-pathway-sfm/faculty-templates status=http_404
+SKIP http://equity.psu.edu/faculty-pathway-sfm/support-funds status=http_404
+SKIP http://equity.psu.edu/faculty-pathway-sfm/toolkit status=http_404
+SKIP http://equity.psu.edu/faculty-pathway-sfm/resources status=http_404
+SKIP http://equity.psu.edu/faculty-pathway-sfm/exit-interviews status=http_404
+SKIP https://actiontogether.psu.edu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://www.solutionsnetwork.psu.edu/prevention-trial
+WARN parse_fail_first
+WARN empty_qa https://www.solutionsnetwork.psu.edu/prevention-trial/efforts-to-prevent-child-sexual-abuse
+SKIP https://ed.psu.edu/directory/rmj19 status=http_404
+SKIP https://polisci.la.psu.edu/people/cws58533 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/bunton-waller-scholars-program
+SKIP https://sia.psu.edu/events/designing-your-career-what-will-it-be-and-how-will-you-get-there status=blocked
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/employment-opportunities
+SKIP https://equity.psu.edu/equity/login status=blocked
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/schedule
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/staff/zam5182
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/staff/cat6124
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/staff/alf5951
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/staff/pma5467
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/scholars-programs/staff/omb2
+SKIP https://www.sia.psu.edu/node/56 status=http_404
+SKIP https://www.sia.psu.edu/node/11224 status=http_404
+SKIP https://www.sia.psu.edu/node/13 status=http_404
+SKIP https://www.sia.psu.edu/node/23453 status=http_404
+SKIP https://www.sia.psu.edu/node/96 status=http_404
+SKIP https://www.sia.psu.edu/node/39330 status=http_404
+SKIP https://secure.gradsch.psu.edu/registrations/writing/?utm_source=Graduate+School+Program+Heads&utm_campaign=845a4a6e44-EMAIL_CAMPAIGN_2018_05_18_COPY_01&utm_medium=email&utm_term=0_8969d35e92-845a4a6e44-168544797 status=blocked
+SKIP https://csre.psu.edu/event/clark/#Registration status=network_error
+SKIP https://csre.psu.edu/event/clark/ status=network_error
+SKIP http://militaryappreciation.psu.edu/event/todays-women-warriors/ status=http_404
+SKIP https://w2.pennstatelaw.psu.edu/forms/reunion-weekend-alumni/ status=http_404
+SKIP https://www.sia.psu.edu/faculty/foreman status=http_404
+SKIP https://www.sia.psu.edu/faculty/wadhia status=http_404
+SKIP http://cgs.la.psu.edu/events/eventshere/film-screening-of-matangi-maya-m-i-a status=http_404
+SKIP https://www.sia.psu.edu/content/rsvp-sia-fall-graduation-reception-current-students-and-faculty status=http_404
+SKIP https://www.sia.psu.edu/node/25359 status=http_404
+SKIP https://studentaffairs.psu.edu/thecenter status=forbidden_403
+SKIP https://www.psu.edu/news/rss/student-affairs/center-character-conscience-and-public-purpose/rss.xml status=not_html
+SKIP https://www.psu.edu/news/student-affairs/story/voter-registration-feature-psu-votes-information-now-lionpath-accounts status=blocked
+SKIP https://www.psu.edu/news/student-affairs/story/pulitzer-prize-winning-author-jon-meacham-give-lecture-university-park status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/university-park/story/penn-state-makes-washington-monthlys-2021-best-colleges-student-voting
+SKIP http://gradschool.psu.edu/exhibition/guidelines/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/involvement-student-life/student-services/voter-registration
+SKIP https://studentaffairs.psu.edu/stand-state status=forbidden_403
+SKIP https://sia.psu.edu/news/professor-jett-to-give-series-of-public-talks-on-iran-nuclear-deal-trump-administration status=blocked
+SKIP http://www.bloomberg.com/news/articles/2016-06-09/wall-streeJDM514@psu.edut-vet-wins-majority-of-ballots-in-peru-knife-edge-vote status=http_404
+SKIP http://news.psu.edu/story/387679/2016/01/15/impact/lost-boy-american-diplomat-one-refugee%E2%80%99s-amazing-story status=http_404
+WARN parse_fail_first
+WARN empty_qa http://www.psuvotes.psu.edu
+WARN parse_fail_first
+WARN empty_qa http://greaterpennstate.psu.edu/
+SKIP http://www.geosc.psu.edu/academic-faculty/alley-richard status=http_404
+SKIP http://sites.psu.edu/khanjanmehta/ status=http_410
+SKIP http://comm.psu.edu/people/individual/krishna-jayakar status=network_error
+SKIP http://www.geog.psu.edu/people/yapa-lakshman status=http_404
+SKIP https://www.bellisario.psu.edu/departments/summer-camps/summer-camp-details status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/student-organizations
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/graduate-student-resources
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/graduate/ph-d-dual-degree-womens-gender-and-sexuality-studies
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/graduate/m-a-in-media-studies/iug
+SKIP https://pennstatelaw.psu.edu/jdmaster-arts-ma-media-studies status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/research/centers/feminist-technocultures-lab
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/events/details/bellisario-college-brownbag-series-9
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/people#diversityandinclusion
+SKIP http://live.psu.edu/story/63732#rssCommunications status=http_404
+SKIP http://live.psu.edu/story/57028#rssCommunications status=http_404
+SKIP http://live.psu.edu/story/43548 status=http_404
+SKIP http://live.psu.edu/story/63049#rssCommunications status=http_404
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/bellisario-communications/film-production-ba/#suggestedacademicplantext
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources
+SKIP https://www.sia.psu.edu/content/us-foreign-policy-new-administration-where-will-we-go-here status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/about/college-history/1950s-school-formation
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/departments/summer-camps/summer-camp-updates-2025
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/advising/academic-warning-and-academic-suspension
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/hollywood-program/hollywood-program-snapshots
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/hollywood-program/hollywood-program-board
+SKIP https://www.bellisario.psu.edu/current/diversity/advancing-equity-diversity-and-inclusion-bellisario-plan status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/facilities-technology/buildings-classroom-technology
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/facilities-technology/computer/faqs-student-computer-information
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/bellisario-fellows/apply-bellisario-college-fellow
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/current/peer-mentors
+SKIP https://www.bellisario.psu.edu/graduate/m-a-in-media-studies/jd-ma-joint-degree status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/graduate/m-a-dual-degree-womens-gender-and-sexuality-studies
+WARN no_main_text https://www.bellisario.psu.edu/graduate/grad-student-resources
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships/internships
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships/internships/internship-sites
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships/internships/internship-prospect-information-form
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships/nittany-lion-careers
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships/career-development-and-support
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships/career-outcomes
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/career-services-and-internships/scheduling-an-appointment
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/research/centers/john-curley-center-for-sports-journalism/qas-alumni-under-30
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/research/centers/holocaust-genocide-and-human-rights-education-initiative-at-penn-state/about-us
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/research/centers/medialab/facility-media-lab
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/research/centers/medialab/people-media-lab
+SKIP https://www.bellisario.psu.edu/research/centers/medialab/merl-checkout status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/research/centers/feminist-technocultures-lab/femtechlab-funding-opportunities
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/news-events/lecture-programs/n-n-oweida-lecture-in-journalism-ethics
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/news-events/lecture-programs/pockrass-memorial-lecture
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/news-events/awards/bart-richards-award-for-media-criticism/award-submission
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/alumni/alumni-notes
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/alumni/adpr/ad-pr-board-meeting-rsvp
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/alumni/alumni-awards
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/alumni/carnegie-society
+SKIP https://www.bellisario.psu.edu/alumni/make-a-gift status=blocked
+SKIP https://www.bellisario.psu.edu/alumni/make-a-gift/honor-roll status=blocked
+SKIP https://www.bellisario.psu.edu/alumni/make-a-gift/bellisario-media-center-technology-fund status=blocked
+SKIP https://www.bellisario.psu.edu/alumni/make-a-gift/corporate-associates-program status=blocked
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/academic-integrity
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/aejmc-and-strategic-plan
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/college-meeting-minutes
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/digital-measures
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/events-resources-and-support
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/finance-and-travel-resources
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/graduate-student-resources/graduate-program-handbook
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/graduate-student-resources/professional-policies-for-graduate-study1
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/graduate-student-resources/documents-and-forms
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/graduate-student-resources/documents-and-forms/job-negotiation-recap
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/monday-memos
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/research-resources
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/teaching-tuesdays
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/teaching-resources
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/teaching-resources/syllabus-language
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/teaching-resources/undergraduate-teaching-assistant-ugta-help-in-the-classroom
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/badging
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/badging/badging-intake-form
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/faculty-mentorship-program
+WARN no_main_text https://www.bellisario.psu.edu/faculty-staff-resources/bellisario-college-academic-integrity-policy-and-procedures
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/powwow/head-staff
+WARN parse_fail_first
+WARN empty_qa https://www.bellisario.psu.edu/feedback
+SKIP https://sustainability.psu.edu/about-us/about-the-institute/strategic-plan/ status=http_404
+SKIP https://www.opp.psu.edu/sustainability/recycling-waste-management status=http_404
+WARN parse_fail_first
+WARN empty_qa http://sustainability.psu.edu/recycling-and-composting#recycling-composting
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/intaf/
+SKIP http://news.psu.edu/story/434296/2016/10/27/academics/penn-state-faculty-present-conflict-resolution-swedish-embassy status=http_404
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/acctg/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/acct/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/amd/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/adted/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/aersp/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/afam/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/abe/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/aeps/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/anat/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/apdem/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/art/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/aed/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/arth/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ai/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/asia/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/abiol/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/astro/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/athtr/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/bbh/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/bmmb/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/bioe/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/bchem/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/biol/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/bms/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/busad/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/blaw/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/che/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/chem/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/chns/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ce/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cams/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cas/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/csd/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/comm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cedev/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cmpsy/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cied/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cmed/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cmpsc/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/csc/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/cned/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ci/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/c_s/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/daan/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/emgt/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/esm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/eefe/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/engr/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/edsgn/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/esc/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/engl/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ent/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/epc/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/fdsc/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/for/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/genet/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/geog/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/geosc/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/hadm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/hpa/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/hied/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/hist/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/hm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/hdfs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/hrer/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ie/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/it/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/japns/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/lgwr/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/larch/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/lled/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/la/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ling/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/mngmt/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/mfgse/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/matse/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/math/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/mthed/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/me/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/micro/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/mbiom/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/mcibs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/music/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/brass/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/percn/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/voice/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/nuce/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/nurs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/nutr/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ot/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/path/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/png/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/pharm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/phil/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/phys/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/phsio/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/psio/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ppath/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/psy/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/padm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/phs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ppol/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/rptm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/spsy/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/sts/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/ssed/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/socth/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/msw/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/soc/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/sweng/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/span/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/spled/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/scm/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/sysen/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/thea/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/turf/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/wmnst/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/university-course-descriptions/graduate/wfed/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=INTAF%20504
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=INTAF%20803
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=PLSC%20568
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=INTAF%20815
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=INTAF%20816
+SKIP https://opp.psu.edu/contact/report-energy-waste status=http_404
+SKIP https://sia.psu.edu/news/sia-students-receive-professional-development-grants-funded-by-giving-tuesday-gifts status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/national-womens-history-month-celebrated-campus-events-throughout-march/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-campuses-celebrate-commemorate-black-history-month/
+SKIP https://sites.google.com/psu.edu/explore-education-abroad/upcoming-events-announcements/fall-2024-study-abroad/jennifer-garcia-ruiz-jordan?authuser=0 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/liberal-arts/story/liberal-arts-student-intern-advocates-human-rights-south-africa/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-community-celebrates-campus-pride-month-april-1/
+SKIP https://csre.psu.edu/2023/02/intelligence-expert-cardillo/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/resources-support-available-those-impacted-tyre-nichols-killing/
+SKIP https://news.psu.edu/story/673468/2021/10/21/academics/new-international-%E2%80%AFaffairs-grad-certificate-designed-former-us status=http_404
+SKIP https://csre.psu.edu/2021/07/fall-2021-grant-program/ status=network_error
+SKIP https://sia.psu.edu/news/sia-board-member-makes-gift-to-create-student-emergency-fund status=blocked
+WARN parse_fail_first
+WARN empty_qa https://news.psu.edu/story/640947/2020/12/03/administration/draft-reports-racism-bias-community-safety-initiatives-posted
+WARN parse_fail_first
+WARN empty_qa https://news.psu.edu/story/637522/2020/11/02/campus-life/oct-30-open-forum-election-available-online-viewing
+SKIP https://news.psu.edu/event/633827/2020/10/07/election-security-in-the-2020-election status=http_404
+WARN parse_fail_first
+WARN empty_qa https://news.psu.edu/story/623188/2020/06/14/academics/penn-state-plans-resume-campus-work-and-learning-fall-semester
+SKIP https://news.psu.edu/story/596289/2019/11/04/research/nsf-grant-advance-understanding-violent-extremists%E2%80%99-online-behavior?utm_source=newswire&utm_medium=email&utm_term=596407_HTML&utm_content=11-04-2019-21-33&utm_campaign=Penn%20State%20Today status=http_404
+SKIP https://csre.psu.edu/2018/12/grady-inaugural-csre-faculty-fellow/ status=network_error
+SKIP https://www.cee.psu.edu/news/2018-new-faculty.aspx status=http_404
+SKIP http://agsci.psu.edu/international/news/2017/cas-early-career-research-award-winners-from-the-rural-sociological-society?utm_campaign=International+Programs+News&utm_medium=email&utm_source=newsletter&utm_content=newsletter_title status=network_error
+SKIP http://www.collegian.psu.edu/news/campus/article_f4f15d8a-88f8-11e5-99ed-4b41db46b2ba.html status=http_404
+SKIP http://www.la.psu.edu/alumni/leaders/alumni-honorees-old/joseph-dethomas status=http_404
+SKIP https://sia.psu.edu/news/international-relations-simulation-gives-students-negotiation-experience status=blocked
+SKIP https://sia.psu.edu/news/yvette-chang-88-announces-10-000-gift-to-sia status=blocked
+SKIP https://sia.psu.edu/news/yvette-chang-88-announces-10-000-gift-to-sia-2 status=blocked
+SKIP https://sia.psu.edu/news/professor-simon-gives-presentations-on-economic-and-technological-developments-in-china status=blocked
+SKIP https://directory.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=4406 status=forbidden_403
+WARN no_main_text https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.jrurstud.2024.103405&data=05%7C02%7Ccvh5484%40psu.edu%7C310cae26d11d491eeba008dcdf13f1d7%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638630527188916243%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=0h5ZdfcmSJvjmK7uopfTbc3RUR3QQaAs2v57O13hcOY%3D&reserved=0
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdoi.org%2F10.1177%2F01622439211052685&data=05%7C02%7Ccvh5484%40psu.edu%7C310cae26d11d491eeba008dcdf13f1d7%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638630527188957382%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=sjWXZkbXnd357%2FdYZzN%2BPgZdcwebVz2gENJCdK3Vylo%3D&reserved=0 status=forbidden_403
+SKIP https://intranet.sia.psu.edu/external-scholarship-database status=network_error
+SKIP https://global.psu.edu/node/292 status=http_404
+SKIP https://bulletins.psu.edu/graduate/programs/majors/accounting-behrend/ status=blocked
+SKIP https://bulletins.psu.edu/graduate/programs/majors/accounting-capital/ status=blocked
+SKIP https://bulletins.psu.edu/graduate/programs/majors/accounting-great-valley/ status=blocked
+SKIP https://bulletins.psu.edu/graduate/programs/majors/accounting-smeal/ status=blocked
+SKIP https://bulletins.psu.edu/graduate/programs/majors/accounting-analytics/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/acoustics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/aerospace-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/african-american-diaspora-studies/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/african-studies/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/agricultural-biological-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/american-studies/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/animal-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/applied-linguistics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/architecture/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/art-history/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/artificial-intelligence/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/athletic-training/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/biochemistry-microbiology-molecular-biology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/bioethics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/biogeochemistry/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/biomedical-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/business-administration-capital/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/business-administration-great-valley/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/business-administration-smeal-professional/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/business-administration-smeal-research/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/chemical-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/civil-engineering-capital/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/civil-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/climate-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/clinical-translational-sciences/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/clinical-research/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/communication-arts-sciences/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/communications/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/community-economic-development/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/comparative-international-education/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/comparative-literature/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/computer-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/counselor-education/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/criminal-justice/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/criminology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/curriculum-instruction/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/cybersecurity-analytics-operations/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/demography/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/education/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/education-policy-leadership/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/education-development-community-engagement/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/educational-leadership/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/educational-psychology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/educational-theory-policy/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/electrical-engineering-capital/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/electrical-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/energy-mineral-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/engineering/
+SKIP https://bulletins.psu.edu/graduate/programs/majors/engineering-design-innovation/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/engineering-leadership-innovation-management/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/engineering-management-capital/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/engineering-management-great-valley/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/engineering-systems/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/english/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/enterprise-architecture-business-transformation/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/environmental-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/finance/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/food-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/forest-resources/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/geosciences/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/health-policy-administration/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/history/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/homeland-security/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/hospitality-management/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/human-resources-employment-relations/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/informatics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/information-systems/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/international-agriculture-development/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/kinesiology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/labor-global-workers-rights/
+WARN parse_fail_first
+WARN empty_qa https://www.it.psu.edu/support/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/laboratory-animal-medicine/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/landscape-architecture/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/language-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/leadership-development/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/marketing-analytics-insights/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/mass-communications/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/materials-science-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/mathematics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/mechanical-engineering-capital/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/mechanical-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/media-studies/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/meteorology-atmospheric-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/microbiome-sciences/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/molecular-cellular-integrative-biosciences/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/music/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/neuroscience-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/nutritional-sciences/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/operations-research/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/organization-development/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/philosophy/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/physics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/plant-biology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/plant-pathology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/political-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/psychology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/public-administration/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/public-health/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/quality-manufacturing-management/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/recreation-park-tourism-management/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/renewable-energy-sustainability-systems/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/rural-sociology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/school-psychology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/social-behavioral-neuroscience/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/social-data-analytics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/social-work/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/sociology/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/software-engineering/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/soil-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/spanish/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/spatial-data-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/statistics/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/strategic-management-executive-leadership/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/supply-chain-management/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/taxation/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/teaching-english-second-language/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/transdisciplinary-research-environment-society/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/wildlife-fisheries-science/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/womens-gender-sexuality-studies/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/majors/workforce-education-development/
+SKIP https://secure.gradsch.psu.edu/gpms/index.cfm?searchType=fac&prog=GEOG status=blocked
+WARN parse_fail_first
+WARN empty_qa http://bulletins.psu.edu/graduate/programs/majors/african-studies/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SOC%20527
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=GEOG%20596
+SKIP http://gradschool.psu.edu/graduate-education-policies/gcac/gcac-600/phd-dissertation-committee-formation/ status=http_404
+WARN parse_fail_first
+WARN empty_qa http://bulletins.psu.edu/graduate/programs/majors/demography/
+WARN parse_fail_first
+WARN empty_qa http://bulletins.psu.edu/graduate/programs/majors/operations-research/
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/graduate-education-policies/gsad/gsad-900/gsad-901-graduate-assistants/
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=1829.1978.2597.2598&bledit=1&appealcode=AD52Z status=blocked
+SKIP https://intranet.sia.psu.edu/admissions/how-apply status=network_error
+SKIP https://sia.creativeservices.psu.edu/ status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/why-penn-state-sia status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/academics status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/admissions status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/career-services status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/about status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/people/faculty status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/information-for/alumni status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/intranet status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/information-for/employers status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/information-for/peace-corps-volunteers status=forbidden_401
+SKIP https://sia.creativeservices.psu.edu/information-for/u-s-military-and-veterans status=forbidden_401
+SKIP https://secure.gradsch.psu.edu/gpms/index.cfm?searchType=facprog=REA status=blocked
+WARN parse_fail_first
+WARN empty_qa http://gradschool.psu.edu/prospective-students/how-to-apply/
+WARN parse_fail_first
+WARN empty_qa http://gradschool.psu.edu/prospective-students/how-to-apply/new-applicants/requirements-for-graduate-admission/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=BA%20512
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=BA%20817
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=REST%20570
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=REST%20830
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=REST%20840
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=REST%20885
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=REST%20890
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ECON%20502
+SKIP https://msread.smeal.psu.edu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/certificates/applied-statistics-graduate-credit-certificate-program/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/certificates/business-analytics-graduate-credit-certificate-program/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/certificates/translational-science-graduate-credit-certificate-program/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/graduate/programs/certificates/sensory-consumer-science-graduate-credit-certificate-program/
+SKIP https://bulletins.psu.edu/undergraduate/colleges/behrend/accounting-bs/ status=blocked
+SKIP http://sia.psu.edu/main.cfm?m=faculty&p=simon status=http_404
+SKIP http://elibrary.law.psu.edu/cgi/viewcontent.cgi?article=1052&context=jlia status=not_html
+SKIP https://bulletins.psu.edu/undergraduate/colleges/behrend/accounting-minor/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/behrend/financial-controllership-certificate/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/behrend/general-business-as/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/behrend/secondary-education-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MATH%20140
+WARN parse_fail_first
+WARN empty_qa https://senate.psu.edu/students/policies-and-rules-for-undergraduate-students/82-00-and-83-00-degree-requirements/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=FIN%20301
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MGMT%20301
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SCM%20445
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SCM%20460
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=BA%20241
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SCM%20455
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=FIN%20471
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MGMT%20461
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MGMT%20430
+SKIP https://greaterallegheny.psu.edu/academics/project-supply-chain-management status=http_404
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20444
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20450W
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20478
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20480
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20496
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20497
+SKIP https://www.york.psu.edu/content/suggested-academic-plan-project-and-supply-chain-management status=not_html
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/academics/academic-programs/open-lab-student-experience
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/admission
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/giving
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/graduate-programs/master-of-business-administration/how-to-apply
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/graduate-programs/master-of-business-administration/request-information
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/myaccount.cgi?context= status=blocked
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1010&context=jlia status=not_html
+SKIP http://mediasite.dsl.psu.edu/Mediasite/Play/295ec6ea408e47ca90c84d4d26ae7fbd1d status=network_error
+WARN no_main_text https://plu.mx/plum/a/?repo_url=https://insight.dickinsonlaw.psu.edu/jlia/vol1/iss2/1
+SKIP https://plu.mx/pennstatelaw/a/?repo_url=https://insight.dickinsonlaw.psu.edu/jlia/vol1/iss2/1 status=http_404
+SKIP http://sia.psu.edu/main.cfm?m=faculty&p=leverett status=http_404
+SKIP https://www.sia.psu.edu/events/beyond_the_rhetoric status=http_404
+WARN parse_fail_first
+WARN empty_qa https://insight.dickinsonlaw.psu.edu/authors.html
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20315
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20345
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20430
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20445
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ENGL%20202C
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20387
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20433
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20415
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20447
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=IB%20404
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=IB%20464
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/myaccount.cgi status=blocked
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/person/allison-counasse
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/person/jonathan-kinnear
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/person/alecia-hollinger
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/cdn-cgi/l/email-protection#d2b0b6a5b7b0a6b7b3bf92a2a1a7fcb7b6a7
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1062&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1051&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1052&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1053&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1054&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1055&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1056&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1057&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1058&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1059&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1060&context=jlia status=not_html
+SKIP https://insight.dickinsonlaw.psu.edu/cgi/viewcontent.cgi?article=1061&context=jlia status=not_html
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/management-information-systems/advice
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=BLAW%20341
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/cdn-cgi/l/email-protection#88e5eee7bec8f8fbfda6edecfd
+SKIP http://sia.psu.edu/faculty/simon status=http_404
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20301W
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/agricultural-sciences/agribusiness-management-bs/
+SKIP https://pure.psu.edu/en/organisations/penn-state-erie-the-behrend-college/persons/ status=forbidden_403
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting/black-school-accounting-newsletter-2024-25 status=blocked
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting/black-school-accounting-newsletter-2023-24 status=blocked
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting/black-school-accounting-newsletter-2022-23 status=blocked
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting/black-school-accounting-newsletter-2021-22 status=blocked
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting/black-school-accounting-newsletter-2020-21 status=blocked
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting/black-school-accounting-newsletter-2019-20 status=blocked
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting status=blocked
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/finance/black-school-finance-newsletter-2024-25
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/finance/black-school-finance-newsletter-2023-24
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/interdisciplinary-business-engineering-studies/ibe-newsletter-2024-25
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/interdisciplinary-business-engineering-studies/ibe-newsletter-2022-23
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/international-business/black-school-international-business-newsletter-2022-23
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/management-information-systems/newsletter-2024-25
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/marketing/newsletter-2024-25
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/marketing/newsletter-2023-24
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/marketing/newsletter-2020-21
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/project-and-supply-chain-management/newsletter-2024-25
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/project-and-supply-chain-management/newsletter-2023-24
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/project-and-supply-chain-management/newsletter-2020-21
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/academic-programs/project-and-supply-chain-management/newsletter-2019-20
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/school-of-business/research-outreach/itc-projects
+SKIP https://bulletins.psu.edu/undergraduate/colleges/capital/accounting-bs/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/capital/biology-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/capital/communication-sciences-disorders-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/capital/english-bhum/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/capital/human-development-family-studies-bs/
+SKIP https://bulletins.psu.edu/undergraduate/colleges/capital/information-sciences-technology-accounting-minor/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/capital/multidisciplinary-studies-aa/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=CMPSC%20101
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=IST%20110
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SRA%20231
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=AGBM%20101
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SRA%20311W
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SRA%20468
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ENGL%2015S
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ENGL%2030T
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-security-and-risk-analysis-information-and-cybersecurity-bachelor-of-science-degree/upcoming-events/military-student-experience-webinar-20251007
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-security-and-risk-analysis-information-and-cybersecurity-bachelor-of-science-degree/upcoming-events/how-online-learning-works-20251014
+SKIP https://www.worldcampus.psu.edu/brochure/1256/view status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/stars-faqs
+SKIP https://accounts.psu.edu/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-cybersecurity-analytics-and-operations-bachelor-of-science-degree
+SKIP https://behrend.psu.edu/school-of-business/academic-programs/accounting/minor status=blocked
+WARN parse_fail_first
+WARN empty_qa https://berks.psu.edu/academics/baccalaureate-degrees
+WARN parse_fail_first
+WARN empty_qa https://berks.psu.edu/alumni
+WARN parse_fail_first
+WARN empty_qa https://berks.psu.edu/baccalaureate-degrees
+WARN parse_fail_first
+WARN empty_qa https://berks.psu.edu/estudiantes-latinos
+SKIP https://berks.psu.edu/international-students-after-acceptance status=forbidden_403
+SKIP https://berks.psu.edu/scholarships-awards status=forbidden_403
+SKIP https://tuition.psu.edu/tuitiondynamic/tuitionandfees.aspx status=http_404
+SKIP https://berks.psu.edu/fall/berks status=http_404
+SKIP https://berks.psu.edu/content/sra-degree-flyer status=not_html
+WARN parse_fail_first
+WARN empty_qa https://berks.psu.edu/academics/registrar
+WARN parse_fail_first
+WARN empty_qa https://berks.psu.edu/admission/estudiantes-latinos
+SKIP http://tuition.psu.edu/CostEstimate.aspx status=http_404
+SKIP https://berks.psu.edu/covid status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://altoona.psu.edu/offices-divisions/academic-affairs/registrar/academic-calendar
+WARN parse_fail_first
+WARN empty_qa https://altoona.psu.edu/admissions
+WARN parse_fail_first
+WARN empty_qa https://altoona.psu.edu/student-success/help-tool
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/business-administration/security-risk-analysis-bs/career-opportunities
+SKIP https://harrisburg.psu.edu/business-administration/information-sciences-technology-accounting-minor status=blocked
+WARN parse_fail_first
+WARN empty_qa https://altoona.psu.edu/prospective-students
+WARN parse_fail_first
+WARN empty_qa https://altoona.psu.edu/diversity-equity-inclusion-belonging/global-programs
+WARN parse_fail_first
+WARN empty_qa https://altoona.psu.edu/admissions/applying/dual-enrollment-program
+WARN parse_fail_first
+WARN empty_qa https://altoona.psu.edu/offices-divisions/academic-affairs/misciagna-family-center-performing-arts/community-art-classes
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/agricultural-sciences/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=AGBM%20102
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=AGBM%20106
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=AGBM%20308W
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=AGBM%20407
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SOC%201
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20250
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=BA%20342
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=AGBM%20496
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ENGL%20137H
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ENGL%20138T
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/academics/undergraduate/majors/agribusiness-management
+WARN parse_fail_first
+WARN empty_qa https://liveon.psu.edu/berks/contracts
+WARN parse_fail_first
+WARN empty_qa https://liveon.psu.edu/berks/upper-class-housing-options
+WARN parse_fail_first
+WARN empty_qa https://liveon.psu.edu/berks/terms-conditions
+SKIP https://liveon.psu.edu/berks/contract-signing-statements status=blocked
+WARN no_main_text http://www.fixit.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-information-sciences-and-technology-bachelor-of-science-degree/upcoming-events/military-student-experience-webinar-20251007
+WARN no_main_text https://plu.mx/plum/a/?repo_url=https://insight.dickinsonlaw.psu.edu/jlia/vol2/iss2/11
+SKIP https://plu.mx/pennstatelaw/a/?repo_url=https://insight.dickinsonlaw.psu.edu/jlia/vol2/iss2/11 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-agribusiness-management-bachelor-of-science-degree/upcoming-events/military-student-experience-webinar-20251007
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-agribusiness-management-bachelor-of-science-degree/upcoming-events/how-online-learning-works-20251014
+SKIP https://www.worldcampus.psu.edu/brochure/1466/view status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-agricultural-biosecurity-and-food-defense-graduate-certificate
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/health-human-development/kinesiology-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/bellisario-communications/advertising-public-relations-ba/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/nursing/nursing-bsn/
+SKIP https://bulletins.psu.edu/undergraduate/colleges/smeal-business/accounting-bs/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/arts-architecture/art-bfa/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/arts-architecture/integrative-arts-ba/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/eberly-science/mathematics-ba/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/education/world-languages-k-12-education-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/earth-mineral-sciences/geobiology-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/human-centered-design-development-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/education/education-public-policy-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/education/rehabilitation-human-services-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/arts-architecture/graphic-design-bdes/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/arts-architecture/music-education-bme/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/bellisario-communications/film-production-ba/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/cybersecurity-analytics-operations-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/information-technology-ethics-compliance-bs/
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/person/david-f-dieteman-ma-jd
+SKIP http://ist.psu.edu/current-students/student-organizations/world-campus-technology-club status=http_404
+SKIP http://studentblog.worldcampus.psu.edu/ status=network_error
+SKIP http://alumni.psu.edu/students/blue-white-society status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-enterprise-technology-integration-bachelor-of-science-degree/upcoming-events/virtual-open-house-afternoon-session-41
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-enterprise-technology-integration-bachelor-of-science-degree/upcoming-events/military-student-experience-webinar-20251007
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-enterprise-technology-integration-bachelor-of-science-degree/upcoming-events/how-online-learning-works-20251014
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/intercollege/longevity-aging-generational-studies-minor/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/intercollege/military-studies-minor/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=EARTH%202
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=EARTH%20100
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=EGEE%20102
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=FDSC%20105
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=GEOSC%2021
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=CED%20410
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=GEOSC%20451
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=NUTR%20497
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SOC%20422
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=FOR%20308
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=GEOSC%20310
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=HIST%20453
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=PHIL%20132
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=GEOG%2020
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=GEOSC%20303
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=COMM%20459
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=FOR%20470
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=EGEE%20401
+SKIP https://www.psu.edu/news/rss/information-sciences-and-technology/rss.xml status=not_html
+SKIP http://giveto.psu.edu/brandywine status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://www.brandywine.psu.edu/admission
+WARN parse_fail_first
+WARN empty_qa https://www.brandywine.psu.edu/admission/events
+WARN parse_fail_first
+WARN empty_qa https://www.brandywine.psu.edu/cdn-cgi/l/email-protection#394c415e0a79494a4c175c5d4c
+SKIP http://tuition.psu.edu/tuitiondynamic/TuitionAndFees.aspx status=http_404
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/altoona/
+SKIP https://bulletins.psu.edu/undergraduate/colleges/altoona/accounting-bs/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/altoona/biology-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/altoona/criminal-justice-as/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/altoona/english-ba/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/altoona/environmental-studies-ba/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=CYBER%20100
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=CYBER%20100S
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=IST%20256
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ITECH%20495
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ACCTG%20202
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=BA%20100
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=CMPSC%20330
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=ETI%20300W
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=IST%20411
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20390
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MIS%20431
+SKIP https://greaterallegheny.psu.edu/academics/information-technology status=http_404
+SKIP https://www.worldcampus.psu.edu/brochure/1396/view status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-business-architecture-graduate-certificate
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-enterprise-information-and-security-technology-architecture-graduate-certificate
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/admissions/prepare-to-apply#Minimum-Requirements-200174
+SKIP https://secure.gradsch.psu.edu/app/gradapp/ status=blocked
+SKIP https://www.raise.psu.edu/pennstatewilkesbarre status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://wilkesbarre.psu.edu/alumni-and-friends
+WARN parse_fail_first
+WARN empty_qa https://wilkesbarre.psu.edu/community-outreach
+WARN parse_fail_first
+WARN empty_qa https://wilkesbarre.psu.edu/visitors/directions
+WARN parse_fail_first
+WARN empty_qa http://athletics.wb.psu.edu
+SKIP http://canvas.psu.edu status=blocked
+SKIP http://launch.lionpath.psu.edu status=network_error
+SKIP http://linkedlearning.psu.edu status=network_error
+SKIP https://my.voip.psu.edu status=blocked
+WARN parse_fail_first
+WARN empty_qa http://worklion.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://wilkesbarre.psu.edu/registrar/individual-class-cancellations
+SKIP http://schedule.psu.edu status=network_error
+SKIP https://behrend.psu.edu/school-of-business/student-mentoring-programs/professional-mentoring-program status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/smeal-business/
+SKIP http://www.smeal.psu.edu/scis/recruit status=network_error
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20301H
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=SCM%20421
+SKIP http://www.engr.psu.edu/hese/projects/mashavu.html status=http_404
+SKIP https://behrend.psu.edu/taxonomy/term/185/feed/all status=not_html
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/story/46716/2019/12/06/degrees-all-penn-state-campuses-recognized-chinese-ministry-education
+WARN parse_fail_first
+WARN empty_qa https://behrend.psu.edu/story/45986/2019/11/05/anthropology-alumnus-establishes-endowment-encourage-facultystudent-research
+WARN parse_fail_first
+WARN empty_qa https://wilkesbarre.psu.edu/person/auraleah-grega
+WARN parse_fail_first
+WARN empty_qa https://wilkesbarre.psu.edu/learning-center/request-assistance
+SKIP https://pennstatelearning.psu.edu/sp-24-study-smarter-workshops status=forbidden_403
+SKIP https://istudy.psu.edu/tutorials/ status=network_error
+SKIP https://news.smeal.psu.edu status=network_error
+SKIP https://www.smeal.psu.edu/alumni/support-smeal status=network_error
+SKIP http://www.smeal.psu.edu/scis status=network_error
+SKIP https://www.smeal.psu.edu/integrity/integrity-resources status=network_error
+SKIP https://undergrad.smeal.psu.edu/majors/marketing status=network_error
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20440
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20449
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20472
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MKTG%20495A
+SKIP http://https://intranet.smeal.psu.edu/brand status=network_error
+SKIP https://www.psu.edu/news/rss/information-sciences-and-technology/privacy-and-cybersecurity-informatics/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://raise.psu.edu/contact/
+SKIP https://www.psu.edu/news/information-sciences-and-technology/story/nick-and-melinda-berardis-gift-names-college-ist-student/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/university-college/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/university-college/biology-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/university-college/criminal-justice-as/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/university-college/cybersecurity-analytics-operations-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/university-college/human-development-family-studies-bs/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/university-college/mining-technology-as/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/university-college/multidisciplinary-studies-ba/
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=RPTM%20120
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=RPTM%20456
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=RPTM%20101
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=RPTM%20300Y
+SKIP http://www.smeal.psu.edu/marketing status=network_error
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=CAS%20283
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=HM%20201
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=MGMT%20100
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=RPTM%20201
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=RPTM%20295A
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/supporting-courses
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/career-opportunities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/rptm-graduate-career-opportunities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/kurt-hahn-consortium-values-and-experiential-learning-1
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/outdoor-recreation-protected-area-and-environmental-education-research-group
+SKIP https://greaterallegheny.psu.edu/academics/recreation-park-tourism-management status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-recreation-park-and-tourism-management-bachelor-of-science-degree
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-recreation-park-and-tourism-management-bachelor-of-science-degree#how-to-apply
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-recreation-park-and-tourism-management-bachelor-of-science-degree#request-information
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-recreation-park-and-tourism-management-bachelor-of-science-degree/upcoming-events/military-student-experience-webinar-20251007
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-recreation-park-and-tourism-management-bachelor-of-science-degree/upcoming-events/how-online-learning-works-20251014
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-recreation-park-and-tourism-management-bachelor-of-science-degree/upcoming-events/financial-aid-basics-20251021
+SKIP https://www.worldcampus.psu.edu/brochure/3766/view status=not_html
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hdfs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/deans-office
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/facilities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/office-faculty-affairs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/visit-and-apply-0
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/news
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/contact
+SKIP https://hhd.psu.edu/rptm/alumni/donate status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate-program
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/bachelor-science-rptm-world-campus
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/meeting-and-event-management-certificate
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/commercial-recreation-and-tourism-management-option
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/community-recreation-management-option
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/advising/appointments
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/rptm-weekly-digest-archive
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/undergraduate-program-goals
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/aurora
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/aurora/orion-expedition
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/diversity-equity-inclusion/get-involved
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentoring
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-organizations
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/alumni/career-opportunities-alumni
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/commencement
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/recreation-park-and-tourism-management-graduate-program
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/ms-recreation-park-and-tourism-management
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/student-profiles/visiting-scholars-program
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/graduate-student-funding-opportunities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/ms-recreation-park-and-tourism-management/graduate-handbook
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/graduate-student-directory
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/student-research
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate-faculty/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/contact/graduate-program
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/travel-and-tourism
+WARN no_main_text https://orgcentral.psu.edu/organization/outing
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/recreation-park-and-tourism-management-alumni
+SKIP https://www.alumni.psu.edu/s/1218/16/interior.aspx?pgid=6384 status=forbidden_403
+SKIP https://www.alumni.psu.edu/s/1218/16/interior.aspx?pgid=6367 status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/alumni-information-update
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/alumni/get-involved/hosting-student-interns
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/hhd-alumni-society
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/alumni-profiles/recreation-park-and-tourism-managment
+SKIP https://www.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=5023 status=forbidden_403
+SKIP https://directory.alumni.psu.edu/s/1218/16/interior.aspx?pgid=6645 status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/Deans-Lecture-Series
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/contact/administration
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/advising/contact/advisers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Research/Research-Labs-and-Initiatives/Golf-Teaching-and-Research-Center/Contact-Us
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/travel-and-tourism/researchers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/development/development-and-alumni-relations-contacts
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/jen-emigh
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/meet-department-head
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/strategic-plan-2020-2025
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/julia-skrabacz-25-discovering-dream
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/matt-truesdale-10-catching-dream-job
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/will-nyer-air-force-be-reckoned
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/kelly-richter-19-persistently-pouring
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/taschet-murphy-16-excelling-beyond-bell
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/olivia-dorko-she-reads-she-travels-she-becomes
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/billy-sellers-20-making-splash
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/caitlyn-doyle-pga-14-golfing-extra-mile
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/morgan-crump-phd-23-right-path
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/sean-durant-23-work-hard-and-be-nice-people
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/emma-duffy-kaxom-opportunities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/hussam-baloush-24-main-event
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/kelli-mcfadden-banjo-enthusiast
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/chloe-kramer-opening-doors-opportunity
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/josh-tremblay-pga-02-player-and-network-development-pro
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/where-world-jenny-harchak-14
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/mathias-weinzen-19-options-unlimited
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/lynde-metzler-19-full-circle-fun
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/amy-welshimer-where-project-puffin-and-passion-meet
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/jeremy-wdowiak-17-comfort-uncomfortable
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/drs-frank-guadagnolo-and-deb-kerstetter-80-90-professors-emerita
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rptm-team-roster-dan-merrell-pga-13
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/eva-blankenhorn-21-making-and-interpreting-history
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rptm-team-roster-jen-emigh-01
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/ryan-franks-fishing-opportunities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rptm-team-roster-skylar-peters
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/jonathan-gold-pga-08-pre-med-pga
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/melanie-tracey-22-naturally-naturalist
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/cameron-lee-renaissance-man
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/mike-ross-10-meadville-meet-play-chill
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rptm-team-roster-dr-carter-hunt
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rptm-team-roster-dr-jen-agans
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rachel-inglesino-19-sucker-music-industry
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/katie-kubis-21-big-energy-big-apple
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rachel-guiher-04-therapeutic-recreation-specialist
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/nick-otto-finding-his-own-path
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/dan-newhart-04-phillies-fiesta
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/aleah-gramling-military-kid-mwr-internship
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/courtney-meehan-07-path-success
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/alex-toth-pittsburgh-pickleball-pro
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/rptm-faculty-staff-serving-community-triumphantly
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/jake-toliver-12-sean-noonan-us-open-operations
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/john-piacentino-center-penn-state-degree
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/about/postcards-field/ryan-warren-world-campus-national-park-service
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/pga-professional-golf-management-4
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Undergraduate/Major-Recreation-Park-and-Tourism-Management/PGA-Professional-Golf-Management/Current-Students
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/pga-professional-golf-management-1000-hole
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/pga-professional-golf-management-pgm/pga
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/pga-professional-golf-management/facilities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/pga-professional-golf-management/internships
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Undergraduate/Major-Recreation-Park-and-Tourism-Management/PGA-Professional-Golf-Management/Tournament-Series
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/contact-us
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/major-recreation-park-and-tourism-management/pga-professional-golf-management-0
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/meeting-and-event-management-certificate/meetings-and-event-management-certificate
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/rptm-world-campus/snowsports-certificate
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/rptm-world-campus/professional-snowsports/prior-learning
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/summer-session
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/honors-study-recreation-park-and-tourism-management/recreation-park-and-tourism
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/honors-study-recreation-park-and-tourism-management/rptm-honors-thesis-guide
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/honors-study-recreation-park-and-tourism-management/rptm-honors-thesis-guide/first
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/honors-study-recreation-park-and-tourism-management/rptm-honors-thesis-guide/funding
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/honors-study-recreation-park-and-tourism-management/rptm-honors-thesis-guide-0
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/honors-study-recreation-park-and-tourism-management/rptm-honors-thesis-guide/time
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/advising/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/career-opportunities/rptm-student-athletes
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/aurora/aurora-employment
+WARN no_main_text https://discoverwest.psu.edu/events?categories=9661
+SKIP https://discoverwest.psu.edu/organization/accounting-club status=blocked
+WARN no_main_text https://discoverwest.psu.edu/organization/marketing-club
+WARN no_main_text https://discoverwest.psu.edu/organization/bat
+WARN no_main_text https://discoverwest.psu.edu/organization/delta-sigma-pi
+WARN no_main_text https://discoverwest.psu.edu/organization/penn-state-behrend-entrepreneur-club
+SKIP https://discoverwest.psu.edu/organization/psb-fbla-pbl status=http_404
+WARN no_main_text https://discoverwest.psu.edu/organization/financial-management-association
+WARN no_main_text https://discoverwest.psu.edu/organization/financial-planning-association-club
+WARN no_main_text https://discoverwest.psu.edu/organization/psb-international-business-club
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/visit-and-apply
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/alumni/alumni
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/grad-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/community-health-and-well-being
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/community-health-and-well-being/researchers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/outdoor-recreation-protected-area-and-environmental-education-research-group
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Research/Research-Labs-and-Initiatives/Golf-Teaching-and-Research-Center
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Research/Research-Labs-and-Initiatives/Golf-Reaching-and-Research-Center/Research
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Undergraduate/Major-Recreation-Park-and-Tourism-Management/PGA-Professional-Golf-Management/GTRC/Teaching
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Research/Research-Labs-and-Initiatives/Golf-Teaching-and-Research-Center/Services
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Research/Research-Labs-and-Initiatives/Golf-Teaching-and-Research-Center/Innovative-Technology
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/RPTM/Research/Research-Labs-and-Initiatives/Golf-Teaching-and-Research-Center/Industry-Sponsors
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/kurt-hahn-consortium-values-and-experiential-learning/about
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/kurt-hahn-consortium-values-and-experiential-learning/study
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/kurt-hahn-consortium-values-and-experiential-learning-0
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/research-labs-and-initiatives/kurt-hahn-consortium-values-and-experiential-learning/kurt
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/research/facilities-and-training-sites
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/contact/alumni
+WARN no_main_text https://discoverwest.psu.edu/organization/management-information-system-club
+WARN no_main_text https://discoverwest.psu.edu/organization/national-organization-for-business-and-engineering
+WARN no_main_text https://discoverwest.psu.edu/organization/the-project-and-supply-chain-management-club
+WARN no_main_text https://discoverwest.psu.edu/organization/society-of-undergraduate-economists
+WARN no_main_text https://discoverwest.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/affiliate-faculty
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/rptm-apg/events
+SKIP https://hhd.psu.edu/node9764 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/undergraduate/advising-OLD
+SKIP https://hhd.psu.edu/node13176 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/rptm/graduate/student-organizations
+SKIP http://bulletins.psu.edu/bulletins/whitebook/university_course_descriptions.cfm?letter=R&dept=RPTM status=http_404
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd/contact/communications-and-marketing
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact
+SKIP https://hhd.psu.edu/saml/login status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about-health-and-human-development
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/Environmental-Health-Sciences
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/hhd-graduate-student-council
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/college-health-and-human-development-alumni
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/instagram-ambassadors
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profiles
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/graduate-students
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni-achievements/alumni-profiles
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/faculty-profile
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/volunteer-leaders
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/awards/college
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/majors-and-minors
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/nso
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/deans-welcome-meeting
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/schedule-appointment-your-adviser
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/financial-aid-and-college-scholarships
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/advising-resources
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/leadership-EDGE
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/engaged-learning
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/internship-coordinators
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/honors-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/engaged-learning/research-fellowships
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/engaged-learning/global-engagement
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/career-development
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/academic-integrity-college-of-health-and-human-development
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/enforcement-recommended-preparation/prerequisite-override-form
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd-student-info
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/degree-options
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title-degree-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/student-profiles
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/Environmental-Health-Sciences-OLD
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/online-outreach/online-education
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/online-outreach/professional-personal-development-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/outreach/prior-learning-assessment
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/online-outreach/faculty-resources
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/online-outreach/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/research-news
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/faculty-and-research
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/research/research-expertise
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/hhd-alumni-society/hhd-alumni-society-board-members
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/events/distinguished-alumni-speaker-series
+SKIP https://secure.ddar.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=3228&cid=18833&appealcode=17BAK status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/news
+SKIP https://hhd.psu.edu/donate status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/dean
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/office-diversity-equity-inclusion-and-belonging
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/facilities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/human-resources
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/research-0
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hdfs/contact
+SKIP https://hhd.psu.edu/faculty-staff/communications-and-marketing/social-media/submit-social-media-post status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/environmental-health/community-events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/environmental-health/community-events/past-events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/environmental-health/faculty-affiliates
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/environmental-health/strategic-faculty-hiring
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/environmental-health/importance-environmental-health-science
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/events/outreach
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/alumni-profiles
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty/profile/csd/kathy-drager
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty/profile/hpa/mark-sciegaj
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty/profiles/bbh/danica-slavish
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/profile/hdfs/lisa-gatzke-kopp
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/undergraduate-student
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/research-centers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/diversity-equity-inclusion/about/welcome-message
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/welcome-first-year-students
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/diversity-equity-inclusion/diversity-and-inclusion-our-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/alumni-connections/alumni-profiles
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/alumni-connections/alumni-profiles/alumni-spotlight-corey-brisseau
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/alumni-connections/alumni-profiles/alumni-spotlight-faheemah-mustafaa
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/diversity-equity-inclusion/support-and-services/scholarship-opportunities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/first-generation-students
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/first-generation-students/first-generation-spotlight
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/first-generation-students/first-generation-spotlight/my-story-melissa
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/diversity-and-inclusion/first-generation-students/first-generation-spotlight/my-story-richard
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/diversity-equity-inclusion/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/diversity-equity-inclusion/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/commencement/spring-2022-marshals
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/commencement/spring-2021-marshals
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/commencement/spring-2020-marshals
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/college-health-and-human-development-strategic-plans/strategic-plan-2014-19
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-1-supporting-student-success
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-1/objective-1-3
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-1/objective-1-4
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-1/objective-1-6
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-2-supporting-research-innovation
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-2-supporting-research-innovation/objective-2-2
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-4/objective-4-1
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-4/objective-4-4
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan/goal-4/objective-4-5
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan-2021-25/highlights
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/strategic-plan-2021-25/highlights-year-1
+SKIP https://hhd.psu.edu/hhd/about/donate status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/getting-started/spend-summer-day
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/minors
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/honors-programs/honors-advisers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/academic-integrity-procedures-dealing-academic-integrity-violations
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/academic-integrity/university-regulations
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/academic-integrity/faculty-instructions-handling-cases-academic-dishonesty
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/change-campus
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/change-campus/change-campus-policy
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/enforcement-recommended-preparation
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/learning-support
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd/undergraduate/advising/policies-and-procedures
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/policies-and-procedures/change-majorentrance-major
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/procedure-repeating-courses
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/policies-and-procedures/re-enrollment
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/policies-and-procedures/forms
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/policies-and-procedures/forms/academic-action-plan
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/policies-and-procedures/forms/commencement-walk-request
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/policies-and-procedures/forms/third-course-attempt-request
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/directory
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/scholarship-awarding
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/baccalaureate-degree-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/associate-degree-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/student-handbook/suggested-academic-plans
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/minors
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/credit-certificate-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/career-information
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/undergraduate-adviser-and-student-handbook/frequently-asked-questions-faqs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/advising/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-organizations/roars-program/how-it-works
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-organizations/roars-program/competency-areas
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-organizations/roars-program/reward-levels
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-organizations/roars-program/organization-standings
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/leadership-EDGE/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/bbh
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/our-storybbh/biobehavioral-health-student-benefits-givingtuesday
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/bbh/courtney-cann
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/bbh/danielle-kovalsky
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/bbh/marc-neith
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/bbh/rhoda-moise
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/csd
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/our-storycsd/hands-experience-field-thanks-giving-tuesday
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/csd/erin-carpenter
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/csd/farlah-cadely
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/csd/maggie-lamb
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/csd/nimisha-muttiah
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hpa
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hpa/luke-pile
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hpa/sharon-qi
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hpa/sherika-smith
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/shm
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/shm/carolyn-low
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-profiles/hospitality-management/student-spotlight-kevin-de-jesus
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/shm/kristina-trainer
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/shm/puneet-kumar
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-profiles/hospitality-management/student-spotlight-raymond-chen
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hdfs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profiles/hdfs/emily-pressler
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hdfs/hayley-ahlefeld
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hdfs/katelyn-celani
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hdfs/kathleen-zadzora
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/hdfs/kenya-crawford
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/kines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/kines/arie-yoder
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/kines/christopher-blaszka
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/kines/deshawn-baker
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/kines/melissa-minniti
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/kines/nicole-vairo
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/rptm
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/rptm/abby-michael
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/rptm/cassaundra-soars
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/profile/undergraduate/rptm/christina-platt
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/rptm/jeremiah-gorske
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/profile/student-research
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/student-research-spotlight/student-research-spotlight-alexis-basciano
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/student-research-spotlight/student-research-spotlight-arthur-minahan
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/profiles/student-research-spotlight/student-research-spotlight-kysesen-maravich
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-profiles/student-research/student-research-spotlight-madison-galascio
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/student-profiles/student-research/passion-improve-lives-through-their-health-care
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/take-professor-lunch
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/scholarships
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/financial-aid-and-college-scholarships/college-scholarships/scholarship-inquiries
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/summer-session/2024-hhd-summer-session-courses
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/undergraduate-news/hhdstudentinfo-fellowships
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/undergraduate-news/hhdstudentinfo-career
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/undergraduate-news/hhdstudentinfo-upcoming-events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/undergraduate-news/hhdstudentinfo-submit-your-newsletter-item
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/undergraduate-news/hhdstudentinfo-archived-newsletters
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/contact/hhd-campus-college-contact-and-referral-representatives
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/bbh
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/discover-hhd/first-year-seminars
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/discover-hhd/first-year-seminars/first-year-peer-assistants
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/discover-hhd/passport
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/discover-hhd/passport/about
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/discover-hhd/passport/activities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/discover-hhd/hhd-passport/prizes-participating-hhd-passport-activities-and-events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/discover-hhd/hhd-passport/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/csd
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/hdfs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/shm
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/kines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/nutritional-sciences
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/rptm
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/career-and-professional-development/hhd-career-week/hhd-professional-development-week
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/hhd-career-fair
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/internships-and-career-opportunities/career-areas-major/careers-athletic-training
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/internships-and-career-opportunities/career-areas-major/careers-hospitality
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/internships-and-career-opportunities/career-areas-major/careers-kinesiology
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/internships-and-career-opportunities/career-areas-major/careers-nutritional-sciences
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/internships-and-career-opportunities/career-areas-major/careers-recreation-park-and
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/career-and-professional-development/career-development-events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/engaged-learning/leadership-career-and-professional-development
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/leadership-EDGE/program-experience
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/engaged-learning/service-and-civic-engagement
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/experiential-education-spotlights
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/experiential-education-spotlights/experiential-education-recreation-park-and-tourism
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/instagram-ambassadors/hpa
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/discover-hhd/instagram-ambassadors/nutr
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate-research-grants
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/undergraduate/undergraduate-activities-and-events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title-degree-programs/social-and-behavioral-neuroscience
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title-degree-programs/social-and-behavioral-neuroscience/social-and-behavioral
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title-degree-programs/social-and-behavioral-neuroscience/sbn-frequently-asked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title/TREES
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title/TREES/current-students
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title/TREES/alumni-profiles
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title/TREES/Dual-Title-degrees
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title/TREES/People
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/dual-title/TREES/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/profile/mha/derek-hartman
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/student-profiles/graduate/mha/Imani-Adegbuyi
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/profile/rptm/will-rice
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/graduate-student-council/graduate-student-council
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/graduate/visit-and-apply/request-information-graduate-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/events/alumni-virtual-events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/events/distinguished-alumni-speaker-series/Journey-to-the-Center-of-the-Mind
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/events/distinguished-alumni-speaker-series/dis-labeled-you-are-not-who-they-say-you-are
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/distinguished-speaker-series-2017-janet-rosenzweig
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/events/distinguished-alumni-speaker-series/nutrition-education-through-entertainment
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/events/distinguished-alumni-speaker-series/space-program-after-shuttle-columbia-tragedy
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumnialumni-profilescandid-careers/anjelica-fortunato
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/candid-career/bbh/brittany-hawkins
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/anjelica-fortunato-1
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/alumni-profiles/candid-careers/biobehavioral-health/jibreel-oliver
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/announcement/obituary-lu-magnusson
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/college-health-and-human-development-mentoring-program
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentor-student/becoming-protege
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentor-student/mentoring-program-materials-and-resources
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentor-student/mentoring-program-faqs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentor-student/hhd-mentoring-program-dates
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentor-student/mentoring-program-application
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentor-student/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/mentor-student/testimonials
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/biobehavioral-health-apg/biobehavioral-health-apg
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/biobehavioral-health-apg/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/biobehavioral-health-apg/get-involved_old
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/biobehavioral-health-apg/careers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd/alumni/csd
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd/alumni/get-involved/join-affiliate-program-group/communication-sciences-and-disorders-apg/csd-apg
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd/alumni/hpa
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/board-members
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/hpa-alumni
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/alumni/evelyn
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hpa/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/alumni/morgan
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/mission
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/links
+SKIP https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/health-policy-and-administration-apg/donate status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/about
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/hdfs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/alumni-8
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/alumni-7
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/alumni-4
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/alumni-3
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/awards
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/board
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/human-development-and-family-studies-apg/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/kinesiology-apg/about-board
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/kinesiology-apg/contact-us
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas/ndas
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas/ndas-1
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas-0
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas-2
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas-1
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas/awards
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas/ndas-0
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas/ndas-3
+SKIP https://secure.ddar.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=4329 status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/nutrition-and-dietetics-alumni-society-ndas/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/pshrs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/penn-state-hotel-restaurant-society-pshrs/penn
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/penn-state-hotel-restaurant-society-pshrs/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/penn-state-hotel-restaurant-society-pshrs/penn-1
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/recreation-park-and-tourism-management-apg/board
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/join-affiliate-program-group/recreation-park-and-tourism-management-apg
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/hhd-alumni-society-board-pages
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/get-involved/hhd-alumni-society/affiliate-program-group-presidents
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/candid-careers-health-policy-and-administration
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-bill-burmeister
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-brent-fuller
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-heather-haefner
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-joseph-thear
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-paul-kempinski
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-sara-emery
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-tracey-baker
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-tyshawn-toney
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/candid-career-victoria-stewart
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/awards/
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/awards/alumni-society/previous-award-recipients
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/awards/previous-award-recipients/2020-hhd-alumni-society-fall-award-recipients
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/alumni-profiles/health-policy-and-administration
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/alumni-profiles/human-development-and-family-studies
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/alumni-profiles/recent-alumni
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/profile/rptm/steve-sue-landes
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/alumni-profiles/kinesiology
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/alumni/candid-careers-nutritional-sciences
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/henderson-transformation
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/henderson-transformation/student-engagement
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/henderson-transformation/support-the-transformation
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/research/events
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/research/department-research
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/development
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/finance
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/administration/iss-information-systems-and-services
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/faculty-and-staff/faculty-senators-and-ombudspersons
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs/athletic-training
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs/biobehavioral-health
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs/communication-sciences-and-disorders
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs/hospitality-management
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs/human-development-and-family-studies
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs/kinesiology
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/undergraduate-programs/nutritional-sciences
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs/biobehavioral-health
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs/health-policy-and-administration
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs/hospitality-management
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs/human-development-and-family-studies
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs/kinesiology
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs/nutritional-sciences
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/graduate-programs/recreation-park-and-tourism-management
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/contact/student-advising-and-engagement/student-organizations
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/departments
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/outreach/pennsylvania-nursing-home-administrator-training-program
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/outreach/professional-and-personal-development-programs/nursing-home-administrators-program/course
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/outreach/professional-and-personal-development-programs/nursing-home-administrators-program/contact
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/outreach/programs-youth-and-families/creating-opportunities-young-hospitality-leaders-coyhl
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/academic-affairs-guidelines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/academic-affairs/guidelines-course-instructional-mode-selection
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/facilities
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty-guidelines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/faculty-recruitment
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/sabbatical-leaves
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/professional-development
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/workload-guidelines-ntl-research-faculty
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/workload-guidelines-ntl-teaching-faculty
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/workload-guidelines-tenure-line-faculty
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/faq-about-faculty-workload-guidelines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/faculty/office-faculty-affairs/guidelines-assessment-teaching-effectiveness-reviews
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/finance-guidelines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/graduate-education-guidelines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/graduate-education/graduate-student-support-allocation-gssa-and-policies
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/graduate-education/graduate-faculty-nomination-evaluation-committee
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/human-resources-guidelines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/human-resources/guidelines-unpaid-joint-and-adjunct-appointments
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/human-resources/full-time-staff-position-type-classifications
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration-guidelines
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-allocating-sponsored-project-effort/work-plan
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/guidelines/research-administration/bridge-funding-support-researchers-maintain-activity-between
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-for-research-centers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-research-centers/leadership
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-research-centers/extramurally-funded
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-research-centers/evaluation-existing
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-research-centers/launch-new-centers
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-research-centers/sunsetting-center
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/faculty-staff/guidelines/research-administration/guidelines-research-centers/center-designation
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/awards/college-awards/carol-clark-ford-staff-achievement-award/past-recipients
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/awards/college-awards/faculty-sustainability-award/faculty-sustainability-award
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/awards/college-awards/hhd-faculty-sustainability-award/past-recipients
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/awards/college/diversity-achievement-award/nomination-form
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/about/awards/college-awards/joyce-hopson-king-diversity-achievement-award/past-recipients
+WARN parse_fail_first
+WARN empty_qa https://hhd.psu.edu/awards/college/martha-marty-adams-undergraduate-advising-award/nomination-form
+WARN parse_fail_first

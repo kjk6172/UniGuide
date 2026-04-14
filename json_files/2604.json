@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted on the website."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "How can I find my IP address as shown on the website?",
+    "answer": "Your IP address can be found by clicking on the 'Click to reveal' link."
+  },
+  {
+    "question": "Who provides performance and security for websites through Cloudflare?",
+    "answer": "Performance and security for websites is provided by Cloudflare."
+  },
+  {
+    "question": "What does the 'Click to reveal' link show on the website?",
+    "answer": "The 'Click to reveal' link shows your IP address."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's unique identifier (Ray ID)?",
+    "answer": "Cloudflare's Ray ID is used to identify and trace requests that pass through its network."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the hospital infection risk dataset about?",
+    "answer": "The hospital infection risk dataset consists of a sample of n = 58 hospitals in the east and north-central U.S. (Hospital Infection Data Region 1 and 2 data). The response variable is y = infection risk (percent of patients who get an infection) and the predictor variable is x = average length of stay (in days)."
+  },
+  {
+    "question": "What is the regression equation for InfctRsk?",
+    "answer": "InfctRsk = -1.160 + 0.5689 Stay"
+  },
+  {
+    "question": "What is the predicted value of InfctRsk when Stay = 10?",
+    "answer": "The predicted value of InfctRsk when Stay = 10 is 4.52885."
+  },
+  {
+    "question": "What are the 95% confidence interval for E(Y) when Stay = 10?",
+    "answer": "(4.259, 4.798)"
+  },
+  {
+    "question": "What is the multiplier for 95% confidence in this dataset?",
+    "answer": "The multiplier for 95% confidence is 2.00324."
+  },
+  {
+    "question": "What are the prediction intervals (PI) for a future hospital with an average length of stay of 10 days?",
+    "answer": "(2.45891, 6.59878)"
+  },
+  {
+    "question": "Why are the prediction intervals wider than the confidence intervals in this dataset?",
+    "answer": "This is due to the formulas used for calculating them."
+  },
+  {
+    "question": "What do the limits of the prediction intervals (on the right) represent in this dataset?",
+    "answer": "The limits of the prediction intervals on the right describe the location of individual y-values."
+  },
+  {
+    "question": "Why are the limits for E(Y) close to the line in this dataset?",
+    "answer": "The limits for E(Y) are close to the line to estimate the 'true' location of the line."
+  }
+]

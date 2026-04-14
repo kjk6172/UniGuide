@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements for websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots, such as spammers."
+  },
+  {
+    "question": "What should be enabled in the browser to decode hidden email addresses?",
+    "answer": "Javascript should be enabled in the browser to decode hidden email addresses."
+  },
+  {
+    "question": "Why is my IP revealed on this page?",
+    "answer": "Your IP is revealed because it is necessary for Cloudflare's security and performance services."
+  },
+  {
+    "question": "What does Ray ID represent in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, helping with troubleshooting and debugging."
+  },
+  {
+    "question": "How can I access hidden email addresses on this page?",
+    "answer": "Hidden email addresses cannot be accessed directly. They are hidden for security reasons to prevent spamming and other malicious activities."
+  },
+  {
+    "question": "What is the significance of '8.46.37.141' in this context?",
+    "answer": "The number '8.46.37.141' represents your IP address, which is revealed because it is necessary for Cloudflare's security and performance services."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is using Cloudflare to provide enhanced performance and security features."
+  }
+]

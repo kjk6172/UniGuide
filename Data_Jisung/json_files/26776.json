@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the probability density function of a Uniform(0, 2) random variable?",
+    "answer": "The probability density function of a Uniform(0, 2) random variable X is: f(x) = 1/2 for 0 < x < 2."
+  },
+  {
+    "question": "How do we test if the data were sampled from a Uniform(0, 2) distribution?",
+    "answer": "We test the null hypothesis H0 : F(x) = F0(x) against the alternative hypothesis HA : F(x) != F0(x), where F(x) is the (unknown) cdf from which our data were sampled. The KS test statistic dn is calculated, and if it is larger than the critical value for a given significance level, we reject the claim that the data were sampled from Uniform(0,2)."
+  },
+  {
+    "question": "What are the data points provided in Example 22-2?",
+    "answer": "The data points provided in Example 22-2 are: 1.41, 0.26, 1.97, 0.33, 0.55, 0.77, 1.46, and 1.18."
+  },
+  {
+    "question": "What is the conclusion about the data in Example 22-2?",
+    "answer": "The conclusion about the data in Example 22-2 is that we cannot reject the claim that the data were sampled from Uniform(0,2)."
+  },
+  {
+    "question": "What is the null hypothesis in Example 22-3?",
+    "answer": "The null hypothesis in Example 22-3 is: X is normally distributed with mean 120 and standard deviation 10."
+  },
+  {
+    "question": "What is the alternative hypothesis in Example 22-3?",
+    "answer": "The alternative hypothesis in Example 22-3 is: X is not normally distributed with mean 120 and standard deviation 10."
+  },
+  {
+    "question": "What are the data points provided in Example 22-3?",
+    "answer": "The data points provided in Example 22-3 are: 108, 112, 117, 130, 111, 131, 113 (twice), 105, and 128."
+  },
+  {
+    "question": "What is the conclusion about the data in Example 22-3?",
+    "answer": "The conclusion about the data in Example 22-3 is that there is not enough evidence at the 0.10 level to reject the assumption that the data were randomly sampled from a normal distribution with mean 120 and standard deviation 10."
+  },
+  {
+    "question": "Why is the KS test useful?",
+    "answer": "The Kolmogorov-Smirnov (KS) test is useful for testing if a set of data follows a specific distribution, such as a Uniform or normal distribution. It can help determine if the data were randomly sampled from the assumed distribution."
+  },
+  {
+    "question": "What is the significance level in the KS test?",
+    "answer": "The significance level in the KS test is a value (usually denoted as α) that represents the probability of rejecting the null hypothesis when it is actually true. Common values for α are 0.05 and 0.10."
+  }
+]

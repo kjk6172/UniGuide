@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is iStart?",
+    "answer": "iStart is the immigration management system for International Student and Scholar Advising (ISSA)."
+  },
+  {
+    "question": "Where is iStart housed?",
+    "answer": "iStart is housed on a secure server."
+  },
+  {
+    "question": "What services does iStart offer?",
+    "answer": "iStart offers advising and immigration support to international students, scholars, and faculty."
+  },
+  {
+    "question": "Where can I find more information about iStart?",
+    "answer": "Visit us at https://global.psu.edu/international."
+  },
+  {
+    "question": "Who needs to log in to iStart?",
+    "answer": "Students, Faculty, and Staff with active PSU email."
+  },
+  {
+    "question": "What are the login requirements for iStart?",
+    "answer": "Active PSU user ID and password are required."
+  },
+  {
+    "question": "What should I do if I don't have an active PSU email?",
+    "answer": "Log in with your 9-digit PSU ID number, PIN, and date of birth here:"
+  },
+  {
+    "question": "What services are available with limited access on iStart?",
+    "answer": "Limited Services Access is provided."
+  },
+  {
+    "question": "Is there any specific website to log in with a 9-digit PSU ID number, PIN, and date of birth?",
+    "answer": "Yes, you can log in here:"
+  },
+  {
+    "question": "What is the purpose of iStart's secure server?",
+    "answer": "Your documents can be safely uploaded on the secure server."
+  }
+]

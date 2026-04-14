@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is TalkingSick?",
+    "answer": "TalkingSick is a startup that uses AI-driven pattern recognition to analyze short voice recordings and detect potential respiratory illnesses before physical symptoms appear."
+  },
+  {
+    "question": "How did the idea for TalkingSick come about?",
+    "answer": "The idea for TalkingSick was born when Andrés Valdez, an assistant research professor in biomedical engineering at Penn State College of Engineering, noticed changes in his own vocal patterns during a COVID-19 infection."
+  },
+  {
+    "question": "What is the core machine learning pipeline used in TalkingSick's technology?",
+    "answer": "The core machine learning pipeline used in TalkingSick's technology classifies voice recordings using acoustic biomarkers that are well-established in both speech science and health analytics."
+  },
+  {
+    "question": "What was the foundational dataset for TalkingSick?",
+    "answer": "The foundational dataset for TalkingSick includes 100 voice samples: 50 from individuals who self-reported a positive COVID-19 test at the time of recording but were asymptomatic, and 50 from individuals who tested negative and had no symptoms."
+  },
+  {
+    "question": "What did TalkingSick learn from their customer interviews?",
+    "answer": "From their customer interviews, TalkingSick learned that older adults are less likely to present symptoms such as a fever but are more vulnerable to common illnesses. They also found potential applications in detecting early warning signs that thermometers miss."
+  },
+  {
+    "question": "What programs did TalkingSick participate in?",
+    "answer": "TalkingSick participated in the Invent Penn State NSF I-Corps regional short course program and the NSF I-Corps National Teams program, which required them to complete at least 100 customer interviews in just seven weeks."
+  },
+  {
+    "question": "Who are some key members of the TalkingSick team?",
+    "answer": "Key members of the TalkingSick team include Andrés Valdez, Anna Borisova De Valdez, and Andy Atkins. Anna brings a background in marketing and management to the formerly STEM-focused team."
+  },
+  {
+    "question": "What is the goal of TalkingSick's technology?",
+    "answer": "TalkingSick aims to lower costs for providers and patients, extend the intervention window for respiratory illnesses, address 'silent' cases, such as false negatives from other testing methodologies, and increase patient compliance through its non-invasive approach."
+  },
+  {
+    "question": "What organizations is Penn State part of in relation to NSF I-Corps?",
+    "answer": "Penn State is part of the NSF I-Corps Mid-Atlantic Hub, a network of universities, NSF-funded researchers, established entrepreneurs, local and regional entrepreneurial communities, and other federal agencies."
+  },
+  {
+    "question": "What does the NSF I-Corps program aim to achieve?",
+    "answer": "The NSF I-Corps program aims to help researchers gain valuable insight into entrepreneurship, starting a business or industry requirements and challenges. Its goal is to reduce the time to translate a promising idea from the laboratory to the marketplace."
+  }
+]

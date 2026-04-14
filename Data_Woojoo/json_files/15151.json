@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is BIOL 436: Population Ecology and Global Climate Change, offering 3 credits."
+  },
+  {
+    "question": "What are the main topics covered in this course?",
+    "answer": "The course covers factors shaping population dynamics, responses of populations to climatic fluctuation and global climate change, single-species population dynamics, multi-species dynamics, inter-specific competition, predation, parasite-host dynamics, and the implications of global climate change for widespread population decline and extinction risk."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in this course?",
+    "answer": "The enforced prerequisite at enrollment is BIOL 220W."
+  },
+  {
+    "question": "What are the basic concepts introduced in the first section of the course?",
+    "answer": "The first section introduces students to the science of climate change, temperature trends estimation, data used by the Intergovernmental Panel on Climate Change, large-scale climate systems, population densities estimation, types of population data used in studies of population responses to climate change, natural selection, adaptation, and vulnerability."
+  },
+  {
+    "question": "What are the different types of population growth discussed in the course?",
+    "answer": "The course discusses unlimited growth, density-dependent population dynamics, and density-independent population dynamics."
+  },
+  {
+    "question": "What is spatial synchrony in population dynamics?",
+    "answer": "Spatial synchrony in population dynamics refers to the phenomenon where changes in population dynamics occur simultaneously across large geographic areas."
+  },
+  {
+    "question": "What are some examples of case studies examined in this course?",
+    "answer": "Case studies documenting population responses to large-scale climatic fluctuation, interactions between density dependence and climate on population dynamics, desert rodents and ants competition, wolf predation, predator-prey cycles, cascading effects of predators on population dynamics at lower trophic levels including herbivores and plants, and parasite-host dynamics."
+  },
+  {
+    "question": "What is the role of parasites in host population dynamics as discussed in this course?",
+    "answer": "Parasites are discussed as specialized predators in host population dynamics."
+  },
+  {
+    "question": "What is the focus of the final section of the course?",
+    "answer": "The final section focuses on multi-species dynamics, including inter-specific competition, predation, parasite-host dynamics, and the implications of global climate change for widespread population decline and extinction risk."
+  }
+]

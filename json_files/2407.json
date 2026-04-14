@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I get help with technology issues at Penn State?",
+    "answer": "Use the 'Get Help' section on the right-hand side of the IT Help Portal to report issues, request services, or get urgent help. You can submit a ticket through a form or start a live chat with IT support."
+  },
+  {
+    "question": "Where can I track the status of my IT tickets at Penn State?",
+    "answer": "The 'My Tickets' section of the IT Help Portal allows you to easily track the status of any IT tickets you've made. Keep the ticket number handy for following up."
+  },
+  {
+    "question": "What is the 'Service Status' page on the Penn State IT Help Portal?",
+    "answer": "The 'Service Status' page provides real-time updates on important Penn State services such as Canvas, Wi-Fi, Zoom, Microsoft, and LionPATH. It's a quick way to confirm whether an issue is system-wide or related to an individual's device."
+  },
+  {
+    "question": "How can I subscribe to IT Alerts at Penn State?",
+    "answer": "Subscribe to IT Alerts by selecting the + icon next to the service you want to follow on the 'Service Status' page. This will help you receive notifications about scheduled maintenance or outages that affect specific services."
+  },
+  {
+    "question": "Where can I find step-by-step guides and tutorials for common IT issues at Penn State?",
+    "answer": "The 'Knowledge Base' provides step-by-step guides and tutorials to help users resolve common IT issues without submitting a ticket. Access these articles by selecting 'Knowledge Articles' and using the search bar."
+  },
+  {
+    "question": "What should I do if I have specific needs such as software installation or access to a service at Penn State?",
+    "answer": "For specific needs, use the 'Forms' section on the IT Help Portal. Select 'Forms' at the top of the page then use the search bar to find the needed form."
+  },
+  {
+    "question": "What is the recommended approach for searching the Knowledge Base at Penn State?",
+    "answer": "It is recommended to search the Knowledge Base first for any technology-related questions. Users may be able to resolve their issue immediately without submitting a ticket."
+  },
+  {
+    "question": "How can I browse available forms in the 'Forms' section at Penn State?",
+    "answer": "In addition to using the search bar, try 'Browse by Categories' to explore available forms and locate the one that best fits the request."
+  },
+  {
+    "question": "What is the recommended approach for detailed technical issues at Penn State?",
+    "answer": "It is recommended to use the form for detailed technical issues, and the chat for quick questions or troubleshooting."
+  }
+]

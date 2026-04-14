@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "HCDD 264: Design Practice in Human-Centered Design and Development"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of this course?",
+    "answer": "The course focuses on concepts, methods, techniques, and tools for designing effective technology-enabled experiences."
+  },
+  {
+    "question": "What will students learn in this course?",
+    "answer": "Students will learn all the elements for a toolbox they can use to design and create both prototypes and working applications. They will also learn analytic methods for basic evaluations."
+  },
+  {
+    "question": "What is the emphasis of this course?",
+    "answer": "The course emphasizes iterative design and the benefits of employing a cycle of analyze - design - build - evaluate in close cooperation with prospective technology users and other product stakeholders."
+  },
+  {
+    "question": "What persistent design challenges will students appreciate after completing this course?",
+    "answer": "Students who successfully complete the course will leave equipped to engage with practicing design teams in industry, government, and academia. They will also have an appreciation for some persistent design challenges including managing design trade-offs, ensuring universal and international access, working with others on co-design, and receiving and delivering design critiques."
+  },
+  {
+    "question": "What are the enforced prerequisites at enrollment for this course?",
+    "answer": "HCDD 113 or HCDD 113S"
+  },
+  {
+    "question": "What skills and knowledge will students gain from this course besides practice-oriented ones?",
+    "answer": "Besides more practice-oriented skills and knowledge, the course will provide students with an appreciation for some persistent design challenges."
+  },
+  {
+    "question": "What is the main objective of this course?",
+    "answer": "The main objective of this course is to equip students to engage with practicing design teams in industry, government, and academia."
+  },
+  {
+    "question": "What will students be able to do after completing this course?",
+    "answer": "Students who successfully complete the course will leave equipped to engage with practicing design teams in industry, government, and academia."
+  }
+]

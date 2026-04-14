@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can a Non-U.S. Resident access SprinTax Calculus?",
+    "answer": "Contact the Foreign National Payroll email with the subject line stating 'Requesting Access to SprinTax Calculus'. You will then receive an email from a noreplysprintax.com email address with an activation link."
+  },
+  {
+    "question": "What is IRS Form 8233 used for?",
+    "answer": "It is used to request Federal Tax exemption based on a tax treaty between the U.S. and another country."
+  },
+  {
+    "question": "Who should complete IRS Form W-9?",
+    "answer": "Individuals who are not U.S. Citizens and are a Non-Resident for U.S. tax purposes."
+  },
+  {
+    "question": "How is Federal Income Tax withheld according to the Pennsylvania State University?",
+    "answer": "Federal Income Tax is withheld according to the Federal graduated tax tables located in IRS Publication 15-T. PSU uses the Percentage Method for federal income tax Withholding, using the Annual calculation, in conjunction with the information provided by the employee on their IRS W-4."
+  },
+  {
+    "question": "Are OASDI & Medicare Taxes withheld for F-1 and J-1 Students during their first five years in the U.S.?",
+    "answer": "No, OASDI & Medicare Taxes are not withheld for five calendar years or any part of five calendar years beginning with their very first date of arrival on a F or J visa into the USA."
+  },
+  {
+    "question": "What is the '6 year look-back-period' for J-1 Non-Student visa holders?",
+    "answer": "J-1 Non-Student visa holders have a '6 year look-back-period' to determine if the person has been in the U.S. with an exempt year status. Begin with the year prior to the current year and determine the 6 years to look-back."
+  },
+  {
+    "question": "What is the purpose of the SprinTax Calculus guide?",
+    "answer": "It provides further assistance and general questions for using SprinTax Calculus."
+  },
+  {
+    "question": "Where can I find a short list of Non-Resident Payroll forms and their descriptions?",
+    "answer": "You can find it in the 'Non- U.S. Residents: Students/ Employees/ Fellows Payroll Forms' section."
+  },
+  {
+    "question": "What is the disclaimer for the information provided on this website?",
+    "answer": "The information contained within this website is provided for informational purposes only and it not intended to provide, and should not be relied upon for, tax, legal, or accounting advice. All information in this website is provided 'as-is', with no guarantee of completeness, accuracy, timeliness, or of the results obtained from the use of this information, and without warranty of any kind, express or implied, including but not limited to warranties of performance and fitness for a particular purpose."
+  }
+]

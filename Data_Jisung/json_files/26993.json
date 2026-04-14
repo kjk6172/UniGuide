@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the main topic covered in Topic 3 on the academic website?",
+    "answer": "The main topic covered in Topic 3 is Poisson & Nonlinear Regression."
+  },
+  {
+    "question": "What are generalized linear models and how do they relate to multiple linear regression, logistic regression, and Poisson regression?",
+    "answer": "Generalized linear models are a type of statistical model that can be used when the response variable is not normally distributed. They include multiple linear regression, logistic regression, and Poisson regression as examples. These models generalize multiple linear regression to handle categorical or count response variables."
+  },
+  {
+    "question": "What are the objectives of completing Topic 3 on the academic website?",
+    "answer": "The objectives of completing Topic 3 include being able to apply logistic regression techniques to datasets with a binary response variable, apply Poisson regression techniques to datasets with a count response variable, and understand the basics of fitting and inference for nonlinear regression methods when the regression function acting on the predictors is not linear in the parameters."
+  },
+  {
+    "question": "What data sets are provided in the Topic 3 Code Files?",
+    "answer": "The Topic 3 Code Files provide STAT501_Topic 3.zip, leukemia_remission.txt, poisson_simulated.txt, toxicity.txt, and us_census.txt."
+  },
+  {
+    "question": "What is the focus of T.3.1 - Poisson Regression in Topic 3?",
+    "answer": "T.3.1 - Poisson Regression focuses on applying Poisson regression techniques to datasets with a count response variable."
+  },
+  {
+    "question": "What is the purpose of logistic regression and how does it differ from multiple linear regression?",
+    "answer": "Logistic regression is used when the response variable is categorical, such as binary (0 or 1). It differs from multiple linear regression in that it models the probability of a certain category occurring instead of the relationship between variables."
+  },
+  {
+    "question": "What is the purpose of Poisson regression and how does it differ from logistic regression?",
+    "answer": "Poisson regression is used when the response variable is count data, such as the number of times an event occurs. It differs from logistic regression in that it models the expected value of a count variable rather than a probability."
+  },
+  {
+    "question": "What are some examples of nonlinear regression covered in Topic 3?",
+    "answer": "Examples of nonlinear regression covered in Topic 3 include exponential regression and population growth models."
+  },
+  {
+    "question": "What is the purpose of fitting and inference for nonlinear regression methods in Topic 3?",
+    "answer": "The purpose of fitting and inference for nonlinear regression methods in Topic 3 is to understand how to fit these models to data and make statistical inferences based on the results."
+  }
+]

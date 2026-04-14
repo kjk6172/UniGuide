@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is cost sharing (or matching) in the context of academic funding?",
+    "answer": "Cost sharing (or matching) refers to a situation where sponsors identify certain requirements in their solicitations or proposal guidelines, which means that Penn State (or some third party) must provide some level of support for a project as a condition of receiving additional support from the sponsor."
+  },
+  {
+    "question": "Why is it important to begin the process of securing cost-sharing commitments early?",
+    "answer": "It is important to begin the process of securing cost-sharing commitments long before a proposal is due, as failure to demonstrate that cost sharing obligations have been met may result in sponsors asking for some or all of their funding to be returned."
+  },
+  {
+    "question": "How should funds be requested for assistantships, equipment, and other central match support?",
+    "answer": "The Research Administration Office of the administering unit needs to create an IO in their business unit for funds to be collected. A request is then emailed to centralmatch@psu.edu, including necessary details such as Lead PI Name, OSP #, Fiscal year, Amount of transfer, Business Area of the unit receiving funding, and IO."
+  },
+  {
+    "question": "What are the GL codes for funds sent to a unit for central match support?",
+    "answer": "GL: 59000601 / 47000600"
+  },
+  {
+    "question": "Do funds sent for central match support need to be used by a specific date?",
+    "answer": "Yes, funds sent to your unit must be used by the end of the fiscal year, as there are no resources to send them twice."
+  },
+  {
+    "question": "Where can I find cost sharing policies and guidelines at Penn State?",
+    "answer": "Cost Sharing FAQ, Cost Share (RA50), Documentation of Cost Sharing (RAG50), Cost Share Guide for Research Offices (SIMBA), Third Party Cost Share Commitment Letter, Third Party Cost Share Commitment Confirmation, Coordination Process for Matching Funds and Other University Contributions to Multi-Unit Proposals (RAG53) can be found on the Penn State Office of Sponsored Programs website."
+  },
+  {
+    "question": "How can I request central matching funds for research assistantships/traineeships?",
+    "answer": "You can submit a Matching Funds Request – Assistantship through the Central Matching Funds Program for Research Assistantships/Traineeships (RAG52)."
+  },
+  {
+    "question": "How can I request central matching funds for research equipment?",
+    "answer": "You can submit a Matching Funds Request – Equipment through the Central Matching Funds Program for Research Equipment (RAG51)."
+  },
+  {
+    "question": "Where is the Office of Sponsored Programs located at Penn State?",
+    "answer": "The Office of Sponsored Programs is located at 200 Innovation Blvd., Suite 110, University Park, PA 16802."
+  }
+]

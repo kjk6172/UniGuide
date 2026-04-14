@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the section following T.2.4 - Examples of Applying Cochrane-Orcutt Procedure?",
+    "answer": "T.2.5.1 - ARIMA Models"
+  },
+  {
+    "question": "What does the material in Sections 14.5.1-14.5.4 cover that is more technical than preceding lessons?",
+    "answer": "Advanced techniques used in time series analysis"
+  },
+  {
+    "question": "Why is the material in Sections 14.5.1-14.5.4 considered optional in this course?",
+    "answer": "Given its technical nature, it could be considered optional in the context of this course."
+  },
+  {
+    "question": "What is the purpose of providing exposure to some of the more commonly studied time series techniques in this section?",
+    "answer": "A course in regression is generally a prerequisite for any time series course, so it is helpful to at least provide exposure to some of the more commonly studied time series techniques."
+  },
+  {
+    "question": "What kind of models are constructed in the regression framework that are discussed in this section?",
+    "answer": "Time series models"
+  },
+  {
+    "question": "How does the material in this section relate to autoregressive error structures that have been previously discussed?",
+    "answer": "These models are constructed in a regression framework."
+  },
+  {
+    "question": "What is the significance of the material in this section in the context of time series analysis?",
+    "answer": "They are germane to this lesson since these models are constructed in a regression framework."
+  },
+  {
+    "question": "Why might someone choose to skip the material in Sections 14.5.1-14.5.4?",
+    "answer": "Given its technical nature, it could be considered optional in the context of this course."
+  },
+  {
+    "question": "What is the title of the section preceding T.2.5 - Advanced Methods?",
+    "answer": "T.2.4 - Examples of Applying Cochrane-Orcutt Procedure"
+  },
+  {
+    "question": "What is the title of the section following T.2.5.1 - ARIMA Models?",
+    "answer": "Not provided in the context given."
+  }
+]

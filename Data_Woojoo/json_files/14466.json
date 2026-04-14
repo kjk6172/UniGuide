@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is SRA 433: Deception and Counterdeception."
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What does SRA 433 cover?",
+    "answer": "SRA 433 introduces deception and counterdeception and their role in support of security risk analyses in competitive environments. It covers fundamental theories of deception, human cognition and its vulnerabilities to deception, and the vulnerabilities of technical collection systems and sensors to deception."
+  },
+  {
+    "question": "What are some deceptive practices discussed in the course?",
+    "answer": "The course discusses deceptive practices in use by attackers and defenders, including both non-technical and technical means."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for SRA 433?",
+    "answer": "The enforced prerequisites at enrollment for SRA 433 are SRA 211, and either SRA 221 or CYBER 221, and SRA 231, and SRA 311."
+  },
+  {
+    "question": "What techniques does the course provide experience applying?",
+    "answer": "The course provides experience applying technical and non-technical counterdeception techniques to security risk analysis problems."
+  },
+  {
+    "question": "What is the purpose of SRA 433 in a competitive environment?",
+    "answer": "In a competitive environment, SRA 433 aims to support security risk analyses by introducing deception and counterdeception tactics, technologies, and procedures."
+  },
+  {
+    "question": "What other courses are required as prerequisites for SRA 433?",
+    "answer": "SRA 211, SRA 221 or CYBER 221, SRA 231, and SRA 311 are required as prerequisites for SRA 433."
+  },
+  {
+    "question": "What is the focus of the course in terms of deception?",
+    "answer": "The focus of the course in terms of deception is to understand both the tactics, technologies, and procedures used for deception as well as approaches to counterdeception analysis."
+  },
+  {
+    "question": "What does the course aim to provide students with experience in?",
+    "answer": "The course aims to provide students with experience applying technical and non-technical counterdeception techniques to security risk analysis problems."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for protection against malicious bots and spammers."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is protected by Cloudflare, which provides both performance optimization and security services."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues."
+  },
+  {
+    "question": "How can I find my IP address while on the website protected by Cloudflare?",
+    "answer": "While on a website protected by Cloudflare, you can click to reveal your IP address as it's displayed on the page."
+  },
+  {
+    "question": "What does 'Click to reveal' mean in this context?",
+    "answer": "In this context, 'Click to reveal' means that you can click on a button or link to display your IP address, which is hidden by default for privacy reasons."
+  },
+  {
+    "question": "What does it mean if my IP is protected by Cloudflare?",
+    "answer": "If your IP is protected by Cloudflare, it means that your internet traffic is being routed through Cloudflare's network, providing you with additional security and performance benefits."
+  },
+  {
+    "question": "What services does Cloudflare offer for website owners?",
+    "answer": "Cloudflare offers various services for website owners, including content delivery network (CDN), DDoS protection, SSL/TLS encryption, and website security features to protect against malicious bots and spammers."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that has been hidden by Cloudflare's email protection feature."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including hiding email addresses to protect them from spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (9837f9212cf7aeda) appears to be a unique identifier for a specific request or response handled by Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown in the context?",
+    "answer": "The IP address shown in the context is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website mentioned in the context?",
+    "answer": "Performance & security for the website mentioned in the context is provided by Cloudflare."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser on the given website?",
+    "answer": "If you don't enable JavaScript in your browser on the given website, you won't be able to decode the hidden email address."
+  },
+  {
+    "question": "Why are email addresses on some websites hidden behind a decoding mechanism?",
+    "answer": "Email addresses on some websites are hidden behind a decoding mechanism like Cloudflare's email protection feature to prevent them from being accessed by malicious bots and spammers."
+  }
+]

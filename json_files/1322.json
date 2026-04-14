@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of a baccalaureate degree program offered at Penn State?",
+    "answer": "2yr Biomedical Engineering Technology (AENGT)"
+  },
+  {
+    "question": "What is the major code for the Associate in Engineering Technology (AENGT) degree?",
+    "answer": "2BET_AENGT"
+  },
+  {
+    "question": "In which college is the 2yr Business Administration (AS) program offered at Penn State?",
+    "answer": "Abington College"
+  },
+  {
+    "question": "What is the CIP code for the Associate in Science (AS) degree?",
+    "answer": "52.0101"
+  },
+  {
+    "question": "Which campus offers the 2yr Criminal Justice (AS) program at Penn State?",
+    "answer": "Altoona College"
+  },
+  {
+    "question": "What is a program option for the 2yr Human Development and Family Studies (AS) degree?",
+    "answer": "Adult Development and Aging Services (ADA)"
+  },
+  {
+    "question": "In which college is the 2yr Information Sciences and Technology (AS) program with the option of Application Development (APDV) offered at Penn State?",
+    "answer": "University Park"
+  },
+  {
+    "question": "What is a campus where the 2yr Forest Technology (AS) program can be completed at Penn State?",
+    "answer": "Mont Alto"
+  },
+  {
+    "question": "Which program offers the degree of Associate in Science (AS) and requires 2.0 years to complete?",
+    "answer": "2yr Business Administration (AS)"
+  },
+  {
+    "question": "What is the name of a baccalaureate degree program offered at Penn State with no specified campus or college?",
+    "answer": "2yr Generalized Business (GBUS)"
+  }
+]

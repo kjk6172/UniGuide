@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is CHEM 301: Environmental Chemistry and Analysis."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the objective of CHEM 301?",
+    "answer": "The objective of CHEM 301 is to introduce students to water quality chemistry and the associated laboratory analytical techniques commonly used in groundwater, water supply, wastewater treatment, stream pollution control."
+  },
+  {
+    "question": "What are some topics covered in CHEM 301?",
+    "answer": "Topics covered in CHEM 301 include pH, solids, turbidity, alkalinity, acidity, dissolved oxygen, biochemical oxygen demand, chemical oxygen demand, total organic carbon, chlorine residual, chlorine demand, nitrogen, phosphorus, nitrate, sulfate, chloride, hardness, and metals."
+  },
+  {
+    "question": "How is CHEM 301 taught?",
+    "answer": "CHEM 301 is instructed with classroom lectures, laboratory exercises, and a project."
+  },
+  {
+    "question": "What are the evaluation methods for CHEM 301?",
+    "answer": "Students will be evaluated with quizzes, midterm examination, final examination, laboratory reports, and a project report."
+  },
+  {
+    "question": "What are the prerequisites for enrolling in CHEM 301?",
+    "answer": "The prerequisites for enrolling in CHEM 301 are a two-semester General Chemistry course and the associated laboratory courses, specifically CHEM 112 or CHEM 112H, and CHEM 113."
+  },
+  {
+    "question": "What is a core course for Environmental Engineering Program that requires CHEM 301 as a prerequisite?",
+    "answer": "Water Supply and Pollution Control is one of the core courses for the Environmental Engineering Program, which requires CHEM 301 as a prerequisite."
+  },
+  {
+    "question": "How often does CHEM 301 meet per week?",
+    "answer": "CHEM 301 involves two lecture periods and one laboratory period each week."
+  }
+]

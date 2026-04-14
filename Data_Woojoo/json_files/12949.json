@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the course NANO 521 about?",
+    "answer": "NANO 521 is a course on Pattern Transfer at the Nano-scale, which explores the basic processes of pattern design and techniques used to transfer a nano-scale pattern to a surface or structure. The course covers pattern transfer techniques that employ particles, photons, chemical and physical means, deep UV and X-ray pattern transfer, ion and neutral particle approaches, nano-imprinting lithography, scanning probe lithography, molecular self-assembly lithography, block co-polymer lithography, and emerging pattern transfer techniques like magneto-lithography."
+  },
+  {
+    "question": "What is the prerequisite for NANO 521?",
+    "answer": "The prerequisite for NANO 521 is ESC 520."
+  },
+  {
+    "question": "What does NANO 523 focus on?",
+    "answer": "NANO 523 focuses on Fabrication and Characterization for Bottom-up Nano-manufacturing. It covers material synthesis, structure fabrication, and material and structure characterization using bottom-up approaches like block co-polymer manipulation, vapor-liquid-solid growth, the Langmuir-Blodgett technique, surface functionalization, molecular self-assembly, DNA Origami, bacterial and viral assembly, tip-enhanced Raman scanning microscopy, scanning helium ion microscopy, and magnetic resonance sub-nanometer imaging."
+  },
+  {
+    "question": "What are the prerequisites for NANO 523?",
+    "answer": "The prerequisites for NANO 523 are E SC 412 and E SC 520."
+  },
+  {
+    "question": "What is bottom-up nanofabrication?",
+    "answer": "Bottom-up nanofabrication is an approach to fabrication and manufacturing at the nano-scale that mimics nature in harnessing fundamental chemical or physical forces operating at the nano-scale to assemble basic units into larger structures."
+  },
+  {
+    "question": "What are some examples of 0-D, 1-D, 2-D, and 3-D materials discussed in NANO 523?",
+    "answer": "Examples of 0-D, 1-D, 2-D, and 3-D materials discussed in NANO 523 include block co-polymer manipulation, vapor-liquid-solid growth, the Langmuir-Blodgett technique, surface functionalization, molecular self-assembly, DNA Origami, bacterial and viral assembly."
+  },
+  {
+    "question": "What are some characterization techniques covered in NANO 523?",
+    "answer": "Some characterization techniques covered in NANO 523 include tip-enhanced Raman scanning microscopy, scanning helium ion microscopy, and magnetic resonance sub-nanometer imaging."
+  },
+  {
+    "question": "What is the difference between bottom-up and top-down nanofabrication?",
+    "answer": "Bottom-up nanofabrication has strong ties to biology and mimics nature in harnessing fundamental chemical or physical forces operating at the nano-scale to assemble basic units into larger structures. Top-down nanofabrication, on the other hand, has strong ties to traditional semiconductor processing and involves the precise removal of material to create desired nano-scale structures."
+  },
+  {
+    "question": "What is molecular self-assembly lithography?",
+    "answer": "Molecular self-assembly lithography is a pattern transfer technique that uses chemical processes to create patterns by assembling molecules into desired configurations."
+  }
+]

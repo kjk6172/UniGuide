@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I search for messages about John Kennedy on LISTSERV?",
+    "answer": "Type 'John Kennedy' in the search box. This will show all the messages that contain the words 'John' and 'Kennedy' close to one another."
+  },
+  {
+    "question": "How can I limit my search to exact phrases on LISTSERV?",
+    "answer": "Surround the phrase in single quotation marks like 'John Kennedy'."
+  },
+  {
+    "question": "How can I broaden my search results on LISTSERV?",
+    "answer": "Use (John Kennedy) OR JFK so that you also get the messages that say either 'John Kennedy' or 'JFK'."
+  },
+  {
+    "question": "How do I search for words that are not necessarily close to each other on LISTSERV?",
+    "answer": "Use 'AND'. For instance, Mozart AND Beethoven would show all the messages that mention both composers."
+  },
+  {
+    "question": "How can I make a search case sensitive on LISTSERV?",
+    "answer": "Enclose it in double quotation marks."
+  },
+  {
+    "question": "How can I restrict my search to messages whose subject line contains specific words on LISTSERV?",
+    "answer": "Use the 'Subject Line Contains' search box and type the words you are interested in."
+  },
+  {
+    "question": "How can I restrict my search to messages posted by a particular person on LISTSERV?",
+    "answer": "Enter the email address of the person in the search box. For example, john xyz.com."
+  },
+  {
+    "question": "What happens if I use wildcards in the author search box on LISTSERV?",
+    "answer": "Do not try to use wildcards because this is not the correct syntax. The author search box uses the same syntax as the 'Subject Line Contains' and 'Search' boxes."
+  },
+  {
+    "question": "What are some challenges with non-English searches on LISTSERV?",
+    "answer": "Messages are archived in the format they were originally sent, which includes a mix of native 8-bit text, MIME quoted-printable text, MIME base64 text, and other proprietary encoding methods. Each of these messages presents its own challenges."
+  },
+  {
+    "question": "What is LISTSERV and who developed it?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  }
+]

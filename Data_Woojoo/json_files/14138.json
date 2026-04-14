@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a protected website?",
+    "answer": "Cloudflare's purpose on a protected website is to provide performance and security enhancements. It hides email addresses, decodes them when JavaScript is enabled, and protects the site from malicious bots."
+  },
+  {
+    "question": "What happens if I try to access an email address on a Cloudflare-protected website?",
+    "answer": "When you try to access an email address on a Cloudflare-protected website, the email address will be hidden due to protection against malicious bots."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript plays a crucial role in decoding email addresses on Cloudflare-protected websites. When JavaScript is enabled, it allows the hidden email address to be displayed."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that a website is protected and enhanced for better performance by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites but not others?",
+    "answer": "Email addresses may be hidden on some websites due to protection provided by services like Cloudflare, which aims to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the function of the IP address displayed on the website?",
+    "answer": "The IP address displayed on the website represents the user's Internet Protocol address, which can be used to identify the user's network or computer."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned by Cloudflare to each request that passes through its network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does it mean if I see 'Cloudflare' on a website?",
+    "answer": "If you see 'Cloudflare' on a website, it means that the site is protected by Cloudflare, which provides performance and security enhancements."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are germs?",
+    "answer": "Germs are small organisms that can enter our bodies without us knowing. They can live on surfaces for a short period of time and cause illnesses when they invade a human body."
+  },
+  {
+    "question": "What are bacteria?",
+    "answer": "Bacteria are tiny cells that obtain nutrients from their environment, which in some cases may be the human body. They can reproduce either inside or outside of a human body and cause illnesses like ear infections, strep throat, and pneumonia."
+  },
+  {
+    "question": "What are viruses?",
+    "answer": "Viruses need to be inside living cells to reproduce. They cannot survive long outside of a host and can cause diseases such as the common cold, flu, sinusitis, bronchitis, or COVID-19."
+  },
+  {
+    "question": "How can we prevent the spread of germs?",
+    "answer": "The easiest way to prevent the spread of germs is through handwashing. This involves washing hands with soap and water for at least 20 seconds, especially after blowing noses, coughing, sneezing, going to the bathroom, and before eating or preparing food."
+  },
+  {
+    "question": "What should parents do to help children practice good hygiene?",
+    "answer": "Parents can remind children to stay away from sick people, cough or sneeze into their elbow or a tissue, wash hands frequently, and use hand sanitizers when soap and water are not available."
+  },
+  {
+    "question": "What is the CDC's advice on talking to children about COVID-19?",
+    "answer": "The CDC advises remaining calm and reassuring, making oneself available to listen and talk, avoiding language that might blame others, paying attention to what children see or hear on television or media outlets, providing honest and accurate information, and teaching children everyday actions to reduce the spread of germs."
+  },
+  {
+    "question": "What is the role of antibiotics in dealing with germs?",
+    "answer": "Antibiotics can be used to help kill unwanted bacteria inside the body. However, not all bacteria are bad, and some bacteria are good and help keep our bodies functioning normally."
+  },
+  {
+    "question": "Can antiviral medications or vaccines help fight viruses?",
+    "answer": "Yes, antiviral medications and vaccines can help to fight viruses or even prevent viruses from making a person sick."
+  },
+  {
+    "question": "How long can germs live on surfaces?",
+    "answer": "Germs can live on surfaces for a short period of time, but the exact length depends on the type of germ and the surface it is on."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of a $1.5M grant led by Robert Leicht from the National Science Foundation?",
+    "answer": "The focus of the grant is to investigate the use of robots on construction sites to provide relief for the waning workforce."
+  },
+  {
+    "question": "What are some risks associated with using robots in construction sites?",
+    "answer": "Risks include working in a dynamic environment with weather conditions and people living and working near construction sites, as well as potential miscommunication between humans and robots leading to safety issues."
+  },
+  {
+    "question": "Who are the other co-principal investigators for the grant?",
+    "answer": "Alan Wagner (assistant professor of aerospace engineering) and Susan Mohammed (professor of psychology)."
+  },
+  {
+    "question": "What will be done in the first phase of the project led by Leicht and Wagner?",
+    "answer": "They will assemble a catalog of structured, clearly defined tasks that robots can perform on a jobsite and develop an algorithm to relay detailed, step-by-step directions for the robots."
+  },
+  {
+    "question": "What is the goal of phase two of the project led by Mohammed and Shuffler?",
+    "answer": "The goal is to develop a plan to facilitate efficient human-robot interaction on construction sites, with the aim of fully integrating robots into complex team structures."
+  },
+  {
+    "question": "What will Franz investigate in phase three of the project?",
+    "answer": "Franz will investigate how robots are perceived among trade workers and determine what special accommodations might be needed to integrate robots on construction sites."
+  },
+  {
+    "question": "Why is this research important according to Sez Atamturktur?",
+    "answer": "Construction has remained remarkably slow in responding to automation that is standard in other industries, and robotics has the potential to push the U.S. construction scene forward."
+  },
+  {
+    "question": "What are some common challenges or construction delays that Franz's simulation will consider?",
+    "answer": "Common challenges include late material deliveries, crew turnovers, and routine equipment maintenance."
+  },
+  {
+    "question": "What is the timeline for the three-year project?",
+    "answer": "The project spans over a period of three years."
+  },
+  {
+    "question": "Which departments at Penn State are involved in the research project?",
+    "answer": "The Department of Architectural Engineering, the Department of Aerospace Engineering, and the Department of Psychology."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the process by which students enroll in courses for a given semester?",
+    "answer": "Registration is the process by which students enroll in courses for a given semester. Students are encouraged to consult with their academic adviser before completing any registration activity."
+  },
+  {
+    "question": "Where can students view the course selection for each semester?",
+    "answer": "Penn State offers a large selection of courses each semester which can be viewed in the LionPATH Schedule of Classes."
+  },
+  {
+    "question": "When is the registration timetable available for upcoming semesters?",
+    "answer": "View the course registration schedule for the upcoming semesters by visiting the registration timetable."
+  },
+  {
+    "question": "Can students still make changes to their course enrollment after the semester begins?",
+    "answer": "Once registration is complete, students can still add, drop, or audit courses for a limited time after the semester begins."
+  },
+  {
+    "question": "What delivery methods are classes offered in each semester?",
+    "answer": "Each semester, classes are offered in a variety of delivery methods, which can be viewed in the 'Class Details' section of a given class in the LionPATH Schedule of Classes."
+  },
+  {
+    "question": "Are prerequisite requirements enforced during the course registration process?",
+    "answer": "Prerequisite requirements are enforced during the course registration process. Students who do not meet the prerequisites for a course will not be able to register for that course."
+  },
+  {
+    "question": "Who should students contact to request enrollment in a course that has a course control?",
+    "answer": "Contact the appropriate department to request enrollment in a course that has a course control."
+  },
+  {
+    "question": "What are the conditions for registrations that occur after the regular add period?",
+    "answer": "Registrations that occur after the regular add period are classified as late registrations and apply certain conditions to students who register late."
+  },
+  {
+    "question": "Can students enroll in courses at both their assigned home-campus and additional campuses during the same semester?",
+    "answer": "Students can enroll in courses at both their assigned home-campus and additional campuses during the same semester with permission from the non-home campuses."
+  },
+  {
+    "question": "What is retroactive registration available for?",
+    "answer": "Retroactive registration is only available for semesters prior to Fall 2016. A Faculty Senate petition is now required."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the transpose of a matrix?",
+    "answer": "The transpose of a matrix can be obtained by switching its rows and columns. The transpose of matrix A is denoted as A' or A^T."
+  },
+  {
+    "question": "How do you identify a symmetric matrix?",
+    "answer": "A square matrix is said to be symmetric if it is equal to its own transpose, i.e., A = A' or A = A^T."
+  },
+  {
+    "question": "What are the conditions for performing matrix addition?",
+    "answer": "Two matrices can be added only if they have the same dimensions (same number of rows and columns)."
+  },
+  {
+    "question": "What is the result of adding two matrices A and B?",
+    "answer": "The sum of two matrices A and B, denoted as A + B, is obtained by adding each individual components."
+  },
+  {
+    "question": "Do the properties of matrix addition follow those of 'normal' addition?",
+    "answer": "Yes, many properties of matrix addition are similar to those of 'normal' addition, such as commutativity (A + B = B + A) and associativity (A + (B + C) = (A + B) + C)."
+  },
+  {
+    "question": "What is scalar multiplication in matrices?",
+    "answer": "Scalar multiplication, also known as multiplying a matrix by a scalar, involves multiplying every element in the matrix by the scalar."
+  },
+  {
+    "question": "How do you calculate the dot product of two vectors?",
+    "answer": "The dot product (or inner product) of two vectors is calculated by multiplying each entry in the two vectors together and then adding all the products up."
+  },
+  {
+    "question": "What are the conditions for matrix multiplication?",
+    "answer": "For matrix multiplication, the first matrix must have the same number of columns as the second matrix has rows. The resulting matrix will have the number of rows from the first matrix and the number of columns from the second matrix."
+  },
+  {
+    "question": "What are some properties of matrix multiplication?",
+    "answer": "Matrix multiplication follows some properties similar to 'normal' multiplication, such as associativity (A(BC) = (AB)C), distributivity (A(B + C) = AB + AC), and (A + B)C = AC + BC. However, matrix multiplication is not commutative (A*B does not necessarily equal B*A)."
+  },
+  {
+    "question": "What happens when you take the transpose of a matrix product?",
+    "answer": "The transpose of a matrix product can be obtained by taking the transpose of each individual matrix and then rearranging the order (A * B)^T = B^T * A^T."
+  }
+]

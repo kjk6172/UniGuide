@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of a residuals vs. order plot in linear regression?",
+    "answer": "A residuals vs. order plot is a scatter plot with residuals on the y-axis and the order in which the data were collected on the x-axis. It helps detect serial correlation, a particular form of non-independence of error terms, especially when data are obtained in time or space sequence."
+  },
+  {
+    "question": "What does a well-behaved residuals vs. order plot look like?",
+    "answer": "A well-behaved residuals vs. order plot exhibits normal random noise around the residual = 0 line, suggesting that there is no serial correlation."
+  },
+  {
+    "question": "What does a residuals vs. order plot with a positive trend suggest?",
+    "answer": "A residuals vs. order plot with a positive trend suggests that some of the variations in the response are due to time, and it might be a good idea to add 'time' as a predictor to the model."
+  },
+  {
+    "question": "What does positive serial correlation among error terms indicate?",
+    "answer": "Positive serial correlation exists when residuals tend to be followed, in time, by residuals of the same sign and about the same magnitude. This suggests that the assumption of independent error terms is violated."
+  },
+  {
+    "question": "What does negative serial correlation among error terms indicate?",
+    "answer": "Negative serial correlation exists when residuals of one sign tend to be followed, in time, by residuals of opposite sign. This also suggests that the assumption of independent error terms is violated."
+  },
+  {
+    "question": "What should you do if you obtain a residuals vs. order plot with positive or negative serial correlation?",
+    "answer": "If you obtain a residuals vs. order plot with positive or negative serial correlation, you would be advised to move out of the realm of regression analysis and into that of 'time series modeling'."
+  },
+  {
+    "question": "Why is it important to know the order in which data were collected for a residuals vs. order plot?",
+    "answer": "It is important to know the order in which data were collected for a residuals vs. order plot because the plot helps see if there is any correlation between error terms that are near each other in the sequence."
+  },
+  {
+    "question": "What does a time trend residuals vs. order plot suggest?",
+    "answer": "A time trend residuals vs. order plot suggests that some of the variations in the response are due to time, and it might be a good idea to add 'time' as a predictor to the model."
+  },
+  {
+    "question": "Why is it important to check for serial correlation in linear regression?",
+    "answer": "Checking for serial correlation in linear regression is important because if the error terms are not independent, it can lead to biased and inconsistent estimates of the model parameters."
+  }
+]

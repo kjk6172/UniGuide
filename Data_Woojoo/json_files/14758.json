@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is AGBM 302: Food Product Marketing"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does this course belong to?",
+    "answer": "This course belongs to the AGBM department."
+  },
+  {
+    "question": "What is the course about?",
+    "answer": "The course is about Analysis of economic and psychological determinants of the demand for food; marketing decisions in an increasingly consumer-driven food system."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisites for this course at enrollment are AGBM 101 or ECON 102, AGBM 102, and AGBM 106."
+  },
+  {
+    "question": "What is the first prerequisite for this course?",
+    "answer": "The first prerequisite for this course is either AGBM 101 or ECON 102."
+  },
+  {
+    "question": "What is the second prerequisite for this course?",
+    "answer": "The second prerequisite for this course is AGBM 102."
+  },
+  {
+    "question": "What is the third prerequisite for this course?",
+    "answer": "The third prerequisite for this course is AGBM 106."
+  },
+  {
+    "question": "How many prerequisites does this course have in total?",
+    "answer": "This course has a total of three prerequisites."
+  },
+  {
+    "question": "What is the purpose of these prerequisites for this course?",
+    "answer": "The prerequisites ensure that students have the necessary foundational knowledge to succeed in AGBM 302: Food Product Marketing."
+  }
+]

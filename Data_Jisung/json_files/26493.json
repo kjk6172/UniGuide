@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the graduate level course?",
+    "answer": "The name of the graduate level course is STAT 500: Applied Statistics."
+  },
+  {
+    "question": "Who are the primary and most recent authors of these course materials?",
+    "answer": "Dr. Mosuk Chow is the primary author, with the most recent revision by Dr. Tracey Hammel."
+  },
+  {
+    "question": "What is the intended audience for this course?",
+    "answer": "This course is intended for graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "What role does Minitab play in this course?",
+    "answer": "Minitab is the statistical software program used in this course for performing appropriate statistical techniques and interpreting results."
+  },
+  {
+    "question": "What are some key topics covered in this course?",
+    "answer": "Key topics include an overview of statistics, data description, summary statistics, probability, confidence intervals, hypothesis testing, p-values, statistical inference, linear regression models, analysis of variance methods, and multiple regression methods."
+  },
+  {
+    "question": "What textbook is recommended for this course?",
+    "answer": "The recommended textbook is Ott, R. L., and Longnecker, M. (2016). An Introduction to Statistical Methods and Data Analysis, 7th Edition, Cengage Learning."
+  },
+  {
+    "question": "What kind of collaboration is allowed on homework assignments?",
+    "answer": "A reasonable amount of collaboration is allowed and encouraged on homework assignments. However, each student must turn in his or her own written work which reflects his or her own understanding of the material."
+  },
+  {
+    "question": "What kind of proctored exams will be used in this course?",
+    "answer": "This course uses Honorlock for proctored exams. A graphing calculator is recommended, but using a calculator on a device with internet capabilities during the final exam is not permitted."
+  },
+  {
+    "question": "How many assessments/quizzes and midterm exams are there in this course?",
+    "answer": "There are 2 assessments/quizzes (short exams) and 2 midterm exams in this course."
+  },
+  {
+    "question": "What is the final exam like in this course?",
+    "answer": "The final exam will be comprehensive."
+  }
+]

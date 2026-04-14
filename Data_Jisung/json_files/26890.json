@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How do you perform a linear regression analysis of Infarc on Area, X2 (early cooling), and X3 (late cooling) in Minitab?",
+    "answer": "Click 'Stat' > 'Regression' > 'Regression...', select 'Infarc' as the response variable, 'Area', 'X2', and 'X3' as predictors, click 'Storage' in the regression dialog and check 'Fits' to store the fitted values."
+  },
+  {
+    "question": "How do you create a scatterplot of the data with points marked by group and three lines representing the fitted regression equation for each group in Minitab?",
+    "answer": "Select 'Calc' > 'Calculator', type 'FITS_1' in the 'Store result in variable' box, and type 'IF('Group'=1,'FITS')' in the 'Expression' box. Repeat for FITS_2 (Group 2) and FITS_3 (Group 3). Create a basic scatter plot but select 'With Groups' instead of 'Simple.' Select Infarc as the 'Y variable', Area as the 'X variable', and Group as the 'Categorical variable for grouping'. Select Editor > Add > Calculated Line and select 'FITS_1' to go into the 'Y column' and 'Area' to go into the 'X column'. Repeat for FITS_2 (Group 2) and FITS_3 (Group 3)."
+  },
+  {
+    "question": "How do you perform a linear regression analysis of GPA on height in Minitab?",
+    "answer": "Click 'Stat' > 'Regression' > 'Regression...', select 'GPA' as the response variable, and 'height' as predictor."
+  },
+  {
+    "question": "How do you create a fitted line plot in Minitab?",
+    "answer": "Select Editor > Add > Reference Lines to add a horizontal line at the mean of GPA."
+  },
+  {
+    "question": "Where can you find SSE for the full model in the Anova table in Minitab?",
+    "answer": "SSE for the full model is in the SSE row of the Anova table."
+  },
+  {
+    "question": "Where can you find SSE for the reduced model in the Anova table in Minitab?",
+    "answer": "SSE for the reduced model is in the Total row of the Anova table."
+  },
+  {
+    "question": "How do you find the overall F statistic and p-value in the Anova table in Minitab?",
+    "answer": "The overall F statistic and p-value are in the Regression row of the Anova table."
+  },
+  {
+    "question": "How do you perform a linear regression analysis of Mort on Lat in Minitab?",
+    "answer": "Click 'Stat' > 'Regression' > 'Regression...', select 'Mort' as the response variable, and 'Lat' as predictor."
+  },
+  {
+    "question": "How do you create a fitted line plot in Minitab for Mort on Lat with a horizontal line at the mean of Mort?",
+    "answer": "Create a fitted line plot and select Editor > Add > Reference Lines to add a horizontal line at the mean of Mort."
+  },
+  {
+    "question": "How do you perform a linear regression analysis of the strength of alcohol in Minitab?",
+    "answer": "Click 'Stat' > 'Regression' > 'Regression...', select the strength of alcohol as response variable."
+  }
+]

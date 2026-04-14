@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the web interface for LISTSERV?",
+    "answer": "The web interface for LISTSERV is accessible through LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can I access the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface by logging in. If you are not logged in, you will be prompted to do so."
+  },
+  {
+    "question": "What is required to log in to the LISTSERV web interface?",
+    "answer": "To log in to the LISTSERV web interface, you need an email address and password. If you haven't registered yet, you can do so on the same page."
+  },
+  {
+    "question": "Where can I find the option to register for LISTSERV?",
+    "answer": "The option to register for LISTSERV is available on the same page where you log in. It's usually located next to the login fields."
+  },
+  {
+    "question": "What should I do if I forget my password for LISTSERV?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option available on the login page. Clicking on it will guide you through the process of resetting your password."
+  },
+  {
+    "question": "Where can I find archives for LISTSERV?",
+    "answer": "Archives for LISTSERV can be found on the same webpage where you log in. There is a dedicated section for searching through the archives."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV system?",
+    "answer": "The LISTSERV system is maintained by Information Technology at Penn State. They also test the systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What happens during the testing period for LISTSERV?",
+    "answer": "During the testing period (5:00 a.m. to 7:00 a.m.), one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about LISTSERV?",
+    "answer": "Comments and questions about LISTSERV should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  }
+]

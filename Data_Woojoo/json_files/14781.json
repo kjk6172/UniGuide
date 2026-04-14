@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Penn State Altoona's compressed class schedule for standard 50-minute classes on Mondays, Wednesdays, and Fridays?",
+    "answer": "Compressed 35-minute Classes: 8:00–8:50 a.m., 9:05–9:55 a.m., 10:10–11:00 a.m., 11:40 a.m.–12:15 p.m., 11:15 a.m.–12:05 p.m., 12:30–1:05 p.m., 12:20–1:10 p.m., 1:20–1:55 p.m., 1:25–2:15 p.m., 2:10–2:45 p.m., 2:30–3:20 p.m., 3:00–3:35 p.m., 3:35–4:25 p.m., and 3:50–4:25 p.m."
+  },
+  {
+    "question": "What happens to classes that are longer than the listed standard 50- and 75-minute classes during a two-hour delay schedule?",
+    "answer": "Students should follow the compressed schedule for the class start time closest to their actual class start time."
+  },
+  {
+    "question": "What is Penn State Altoona's compressed class schedule for standard Class Time on Tuesdays and Thursdays?",
+    "answer": "Compressed Class Time: 9:05–10:20 a.m., 10:35–11:50 a.m., Noon–12:55 p.m., 12:05 p.m.–1:20 p.m., 1:10–2:05 p.m., 1:35–2:50 p.m., 2:20–3:15 p.m., 3:05–4:20 p.m., and 3:30–4:25 p.m."
+  },
+  {
+    "question": "What should students do if they have a course that meets at a time not reflected in the standard schedule?",
+    "answer": "Refer to your syllabus or consult with the course instructor for the appropriate class meeting time."
+  },
+  {
+    "question": "How does Penn State Altoona handle labs during a two-hour delay schedule?",
+    "answer": "It is within the discretion of the faculty member to determine if the lab will be held pursuant to the two-hour delay schedule or if it will be canceled. Students should check with their individual faculty members or the course syllabus."
+  },
+  {
+    "question": "What happens to classes beginning after 4:25 p.m. on Mondays, Wednesdays, and Fridays during a two-hour delay schedule?",
+    "answer": "Classes will meet at their regularly scheduled times."
+  },
+  {
+    "question": "What happens to classes beginning after 4:20 p.m. on Tuesdays and Thursdays during a two-hour delay schedule?",
+    "answer": "Classes will meet at their regularly scheduled times."
+  },
+  {
+    "question": "What is the compressed class schedule for standard 75-minute classes on Mondays, Wednesdays, and Fridays?",
+    "answer": "Not provided in the context. Please consult with the course instructor or syllabus for the appropriate class meeting time."
+  },
+  {
+    "question": "What is the compressed class schedule for standard Class Time on Mondays, Wednesdays, and Fridays?",
+    "answer": "Not provided in the context. Please consult with the course instructor or syllabus for the appropriate class meeting time."
+  },
+  {
+    "question": "What is the compressed class schedule for standard Class Time on Tuesdays and Thursdays?",
+    "answer": "Not provided in the context. Please consult with the course instructor or syllabus for the appropriate class meeting time."
+  }
+]

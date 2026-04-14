@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is giving the public lecture in March 2024?",
+    "answer": "Bharath Sriperumbudur"
+  },
+  {
+    "question": "What is the title of Bharath Sriperumbudur's public lecture in March 2024?",
+    "answer": "A Kernel Hike Through the Machine Learning Forest"
+  },
+  {
+    "question": "Who presented at the Keystone State Statistics Symposium in October 2023?",
+    "answer": "Yanyuan Ma"
+  },
+  {
+    "question": "What was the topic of Yanyuan Ma's presentation at the Keystone State Statistics Symposium in October 2023?",
+    "answer": "Causal Inference and Missingness"
+  },
+  {
+    "question": "Who gave the lecture titled 'What Can Shapes Teach Us? Leveraging Functional Data in Biomedical Applications' in September 2023?",
+    "answer": "Francesca Chiaromonte"
+  },
+  {
+    "question": "Who presented the lecture titled 'Sufficiency | A Brief History of Data Reduction' in March 2023?",
+    "answer": "Bing Li"
+  },
+  {
+    "question": "What was the topic of Dave Hunter's lecture in October 2022?",
+    "answer": "My Statistical Consulting Project was Declared Unconstitutional– And I'm Partly Glad"
+  },
+  {
+    "question": "Who delivered the Clogg Lecture in 2022?",
+    "answer": "Dr. Jerry Reiter"
+  },
+  {
+    "question": "What was the title of Dr. Kathryn Roeder's Distinguished Lecture in 2023?",
+    "answer": "Inference and modeling for single-cell CRISPR screens"
+  },
+  {
+    "question": "Who is the speaker for the Marker Lecture in 2024?",
+    "answer": "Dr. Xiao-Li Meng"
+  }
+]

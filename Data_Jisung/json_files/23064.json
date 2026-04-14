@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the section on the academic website?",
+    "answer": "8.0 Overview"
+  },
+  {
+    "question": "What are some topics covered under this overview?",
+    "answer": "Renewable Energy Basics, Building Integrated Solar Energy Technologies, Solar Thermal Electric Power Generation, Utility Scale Geothermal Energy Systems, Wind Energy Applications and Technologies, Bio-mass Fueled Combined Heat and Power Systems, and Environmental Impact of Renewable Energy"
+  },
+  {
+    "question": "What is the first topic covered under '8.0 Overview'?",
+    "answer": "Renewable Energy Basics"
+  },
+  {
+    "question": "Which technology is discussed under '8.2'?",
+    "answer": "Building Integrated Solar Energy Technologies"
+  },
+  {
+    "question": "What type of power generation is covered under '8.3'?",
+    "answer": "Solar Thermal Electric Power Generation"
+  },
+  {
+    "question": "What kind of geothermal energy systems are discussed under '8.4'?",
+    "answer": "Utility Scale Geothermal Energy Systems"
+  },
+  {
+    "question": "What is the topic of discussion under '8.5'?",
+    "answer": "Wind Energy Applications and Technologies"
+  },
+  {
+    "question": "What type of systems are discussed under '8.6'?",
+    "answer": "Bio-mass Fueled Combined Heat and Power Systems"
+  },
+  {
+    "question": "What is the final topic covered under '8.0 Overview'?",
+    "answer": "Environmental Impact of Renewable Energy"
+  }
+]

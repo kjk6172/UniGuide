@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who won the best paper award at ACM SIGMOD in 2025?",
+    "answer": "Dong Xie, assistant professor of computer science and engineering at Penn State"
+  },
+  {
+    "question": "Where did the ACM SIGMOD conference take place in 2025?",
+    "answer": "Berlin, Germany"
+  },
+  {
+    "question": "What is the title of the paper that won the best paper award at ACM SIGMOD in 2025?",
+    "answer": "Userspace Interrupts: Why Wait or Yield When You Can Preempt?"
+  },
+  {
+    "question": "What does Dong Xie's winning paper propose?",
+    "answer": "A novel approach to reduce latency in transaction scheduling systems"
+  },
+  {
+    "question": "How does the team's method outperform traditional wait or yield strategies?",
+    "answer": "By enabling lightweight preemption mechanisms"
+  },
+  {
+    "question": "What is Dong Xie's broader research focus?",
+    "answer": "Building high-performance and dependable data management systems to support modern applications"
+  },
+  {
+    "question": "Where did Dong Xie earn his doctorate in computer science?",
+    "answer": "The University of Utah in 2020"
+  },
+  {
+    "question": "When did Dong Xie receive a Google Research Scholar Award?",
+    "answer": "In 2020"
+  },
+  {
+    "question": "What is one of the recognitions Dong Xie received for his research?",
+    "answer": "ACM Symposium on Cloud Computing Best Paper Runner-Up Award in 2019"
+  },
+  {
+    "question": "Where did Dong Xie earn his bachelor's degree in computer science?",
+    "answer": "Shanghai Jiao Tong University, China, in 2015"
+  }
+]

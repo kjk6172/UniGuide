@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the prerequisite course for STAT 414 that requires a working knowledge of Matrix Algebra?",
+    "answer": "STAT 414 requires Matrix Algebra as a prerequisite."
+  },
+  {
+    "question": "Which courses require a working knowledge of Matrix Arithmetic as a prerequisite?",
+    "answer": "STAT 414, STAT 501, STAT 504, and STAT 505 require Matrix Arithmetic as a prerequisite."
+  },
+  {
+    "question": "What is the recommended course for students who score below 70% on the Self-Assessment Exam in Matrix Algebra?",
+    "answer": "Students who score below 70% are strongly encouraged to take a course like MATH 220 or an equivalent course at a local college or community college."
+  },
+  {
+    "question": "What is the purpose of the Self-Assessment Exam in Matrix Algebra?",
+    "answer": "The Self-Assessment Exam is intended to help students assess whether their current knowledge and skills meet the expectations of instructors in courses that use Matrix Algebra as a foundation."
+  },
+  {
+    "question": "What are the recommended advanced topics in Matrix Algebra for students who have already reviewed the basics?",
+    "answer": "The recommended advanced topics in Matrix Algebra for students who have already reviewed the basics include 5.1, 5.4 (required), and 5.2, 5.3 (recommended)."
+  },
+  {
+    "question": "What is the purpose of the review materials provided for Matrix Algebra?",
+    "answer": "The review materials for Matrix Algebra are intended to help students assess whether they still have the necessary background for courses that use Matrix Algebra as a foundation."
+  },
+  {
+    "question": "Why should students who have not reviewed Matrix Algebra within the past couple of years be concerned?",
+    "answer": "Students who have not reviewed Matrix Algebra within the past couple of years may struggle with the concepts and methods that build on this foundation in courses like STAT 414, STAT 501, STAT 504, and STAT 505."
+  },
+  {
+    "question": "What is the purpose of the Prerequisites Checklist on the Department of Statistics website?",
+    "answer": "The Prerequisites Checklist on the Department of Statistics website lists a number of courses that require a working knowledge of Matrix Algebra as a prerequisite."
+  },
+  {
+    "question": "What is the purpose of the 'early warning signal' provided by these materials and the self-assessment?",
+    "answer": "The 'early warning signal' provided by these materials and the self-assessment is intended to alert students who may struggle with courses that use Matrix Algebra as a foundation."
+  },
+  {
+    "question": "What does completing the Self-Assessment Exam successfully not guarantee?",
+    "answer": "Completing the Self-Assessment Exam successfully does not automatically ensure success in any of the courses that use these foundation materials."
+  }
+]

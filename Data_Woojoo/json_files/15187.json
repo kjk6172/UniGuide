@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is WFS 422: Ecology of Fishes"
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the WFS department."
+  },
+  {
+    "question": "What is the focus of the course?",
+    "answer": "The course focuses on the role of fishes in aquatic communities and general ecosystems."
+  },
+  {
+    "question": "What are some environmental factors that influence fish as individuals, populations, and communities?",
+    "answer": "Environmental factors influencing fish as individuals, populations, and communities include but may not be limited to temperature, food availability, water quality, and habitat."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in this course?",
+    "answer": "The enforced prerequisite for enrolling in this course is BIOL 110."
+  },
+  {
+    "question": "Is there a specific topic that the course delves into regarding fishes?",
+    "answer": "Yes, the course delves into the ecology of fishes."
+  },
+  {
+    "question": "How many objects are in this JSON array?",
+    "answer": "There are 8 objects in this JSON array."
+  },
+  {
+    "question": "What is not included in the JSON array?",
+    "answer": "The JSON array does not include any content before or after itself."
+  },
+  {
+    "question": "Why is it important to have prerequisites for a course like WFS 422?",
+    "answer": "Prerequisites ensure that students have the necessary foundational knowledge to succeed in more advanced courses, such as WFS 422."
+  }
+]

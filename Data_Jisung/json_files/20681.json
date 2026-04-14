@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the LionSafe Risk Assessment (LRA)?",
+    "answer": "The LionSafe Risk Assessment is an online tool that captures information about the types of hazards in each work area across the university and provides a customized compliance report outlining safety requirements for the work area based on the hazards identified. It is currently under development with plans to launch in 2025."
+  },
+  {
+    "question": "Where can I find the LRA Definitions Report?",
+    "answer": "The LRA Definitions Report can be found in Penn State's Knowledge Portal."
+  },
+  {
+    "question": "How do I complete a LionSafe Risk Assessment?",
+    "answer": "Detailed instructions for completing a LionSafe Risk Assessment can be found in the 'Completing a LionSafe Risk Assessment' Quick Reference Guide and Guidance Document."
+  },
+  {
+    "question": "What is the purpose of the LionSafe Waste Request?",
+    "answer": "The LionSafe Waste Request is used to submit Chemical or Radioactive waste pickups. It provides an overview of how to navigate the Waste Request module and submit requests."
+  },
+  {
+    "question": "How do I create a Chemical Waste Request?",
+    "answer": "Instructions for creating a Chemical Waste Request can be found in the 'Creating a Chemical Waste Request' Quick reference guide."
+  },
+  {
+    "question": "What are LionSafe Assessments and Findings used for?",
+    "answer": "LionSafe Assessments and Findings are used to access inspection and audit forms, records, and specific safety items requiring corrective action and resolution."
+  },
+  {
+    "question": "What are some examples of EHS-led Assessments currently being conducted across the University?",
+    "answer": "Examples include the Laboratory Assessment (replaces previous Campus Lab Audit), BSL-2 Audit, Machine Shop Safety Inspection, and Building Fire Safety Assessment. Detailed definitions can be found in the linked documents."
+  },
+  {
+    "question": "How do I create a new Self-Led Assessment?",
+    "answer": "You can create a new Self-Led Assessment from the list of available Assessment forms in the LionSafe Assessment Dashboard."
+  },
+  {
+    "question": "What is the purpose of the LionSafe Chemical Safety Dashboard?",
+    "answer": "The LionSafe Chemical Safety Dashboard is used to navigate and maintain chemical inventories for the Penn State Community."
+  },
+  {
+    "question": "How do I report a general safety concern to EHS?",
+    "answer": "General safety concerns can be reported to EHS through the LionSafe General Requests."
+  }
+]

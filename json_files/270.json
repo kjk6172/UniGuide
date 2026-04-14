@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the homepage of the academic website?",
+    "answer": "Home"
+  },
+  {
+    "question": "Where can I find information about research on the academic website?",
+    "answer": "Research"
+  },
+  {
+    "question": "What is the Research Overview section about on the academic website?",
+    "answer": "It provides an overview of the research resources and services offered by the library."
+  },
+  {
+    "question": "Where can I find information about borrowing, renewing, and returning books on the academic website?",
+    "answer": "Borrowing, Renewing & Returning"
+  },
+  {
+    "question": "What is Interlibrary Loan about on the academic website?",
+    "answer": "It provides information about borrowing materials from other libraries."
+  },
+  {
+    "question": "Where can I find databases for law studies on the academic website?",
+    "answer": "Databases (Law)"
+  },
+  {
+    "question": "Where can I find databases for university libraries on the academic website?",
+    "answer": "Databases (University Libraries)"
+  },
+  {
+    "question": "What is the Research Support section about on the academic website?",
+    "answer": "It provides information and resources to support research activities."
+  },
+  {
+    "question": "Where can I find information about study aids on the academic website?",
+    "answer": "Study Aids"
+  },
+  {
+    "question": "What is the Summer Database Access about on the academic website?",
+    "answer": "It provides access to databases during the summer months."
+  }
+]

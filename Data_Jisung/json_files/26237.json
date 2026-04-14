@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I add symbols to a document in Office 2016 for Windows?",
+    "answer": "Select the document, go to the 'Insert' tab on the ribbon, select 'Symbols', find the symbol you want and choose 'Insert'. If the desired symbol is not available, click on 'More Symbols'."
+  },
+  {
+    "question": "How can I add symbols to a document in Office 2016 for Mac or Office 365?",
+    "answer": "Select the document, go to the 'Insert' tab on the ribbon, select 'Advanced Symbols', find the symbol you want and choose 'Insert'."
+  },
+  {
+    "question": "How can I add subscript text in Office 2016 for Windows, Mac, or Office 365?",
+    "answer": "On the 'Home' tab, select 'Subscript'."
+  },
+  {
+    "question": "How can I add superscript text in Office 2016 for Windows, Mac, or Office 365?",
+    "answer": "On the 'Home' tab, select 'Superscript'."
+  },
+  {
+    "question": "How can I insert equations in Office 2016 for Windows, Mac, or Office 365?",
+    "answer": "Select the 'Insert' tab on the ribbon, select 'Equation'."
+  },
+  {
+    "question": "Where can I find common mathematical characters and operators in Office 2016 for Windows, Mac, or Office 365?",
+    "answer": "Use the 'Math Symbols' section to browse common mathematical characters and operators."
+  },
+  {
+    "question": "How can I browse the available equation objects in Office 2016 for Windows, Mac, or Office 365?",
+    "answer": "Use the 'Structures' section to browse the available equation objects. Select a category (i.e., 'Accent') to view the drop-down menu of objects in that group."
+  },
+  {
+    "question": "Where can I find resources on using the Math Editor in Canvas?",
+    "answer": "View 'How do I use the Math Editor in the Rich Content Editor' in the Canvas guides."
+  },
+  {
+    "question": "Where can I find a video demonstration of using the Canvas equation editor?",
+    "answer": "Watch the video by Instructional Production Specialist, Kerri Weitzel, on the Canvas website."
+  }
+]

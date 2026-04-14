@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who were the faculty members awarded funding for establishing an AI and machine learning research lab at Penn State Harrisburg?",
+    "answer": "Md Faisal Kabir, assistant professor of computer science, and Sara Imanpour, assistant professor of health administration."
+  },
+  {
+    "question": "What is the name of the program that provided funding for the AI and machine learning research lab?",
+    "answer": "The AIM-AHEAD Program for Artificial Intelligence Readiness (PAIR) program, funded by the National Institutes of Health (NIH)."
+  },
+  {
+    "question": "What is the aim of the PAIR program?",
+    "answer": "The PAIR program aims to enhance AI readiness among institutions across the nation, providing training to effectively leverage resources to initiate AI projects, advance health research through improved grant writing skills and foster collaboration by establishing institutional connections with AI/ML health research labs."
+  },
+  {
+    "question": "What is the focus of the first phase of the researchers' planned program?",
+    "answer": "The first phase focuses on foundational training in AI/ML and grant writing, establishment of a team structure and early-stage research concept development."
+  },
+  {
+    "question": "How will the project integrate the expertise of Md Faisal Kabir and Sara Imanpour?",
+    "answer": "They will integrate their expertise by developing data-driven tools to analyze clinical and administrative health data, improving predictive modeling and supporting equitable health interventions."
+  },
+  {
+    "question": "What is the ultimate goal of the project?",
+    "answer": "The ultimate goal is to harness the power of AI and large-scale data to improve health care delivery and accessibility."
+  },
+  {
+    "question": "What clinical applications does the team seek to support with their AI systems?",
+    "answer": "They seek to support a range of clinical applications such as disease classification, health care decision support and diagnostic insights."
+  },
+  {
+    "question": "What is the aim of the collaboration between Md Faisal Kabir and Sara Imanpour?",
+    "answer": "Together, they aim to create solutions that improve access to care and overall health outcomes, particularly for underserved populations."
+  },
+  {
+    "question": "What did previous grants help lay a foundation for in the new project?",
+    "answer": "Previous grants helped lay a foundation by researching the application of machine learning algorithms in predicting outcomes associated with hip fractures among older adults, identifying probable neurologic disease using interpretable machine learning technique and examining the effectiveness of AI algorithms on common insect bite detection across skin types."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is MATH 140E: Calculus with Engineering Applications I, offering 4 credits."
+  },
+  {
+    "question": "What is the purpose of this calculus course?",
+    "answer": "This course aims to develop mathematical skills required for analyzing change and creating mathematical models that replicate real-life phenomena. It also focuses on developing critical thinking and problem-solving skills."
+  },
+  {
+    "question": "What is the central concept of calculus studied in MATH 140E?",
+    "answer": "The concept of limit is central to calculus, as studied in MATH 140E."
+  },
+  {
+    "question": "Which topics are covered under differential calculus in MATH 140E?",
+    "answer": "Differential calculus topics include derivatives and their applications to rates of change, related rates, linearization, optimization, graphing techniques."
+  },
+  {
+    "question": "What is the Fundamental Theorem of Calculus studied in MATH 140E?",
+    "answer": "The Fundamental Theorem of Calculus, relating differential and integral calculus, begins the study of Integral Calculus in MATH 140E."
+  },
+  {
+    "question": "What techniques are used for integration applications in MATH 140E?",
+    "answer": "Antidifferentiation and the technique of substitution are used for integration applications, including finding areas of plane figures and volumes of solids of revolution."
+  },
+  {
+    "question": "Which mathematical functions are included in every topic of MATH 140E?",
+    "answer": "Trigonometric functions are included in every topic of MATH 140E."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for MATH 140E?",
+    "answer": "The enforced prerequisite at enrollment for MATH 140E is Math 22 and Math 26 or Math 26 and satisfactory performance on the mathematics placement examination, or Math 40 or Math 41 or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "What are the GenEd learning objectives for this course?",
+    "answer": "The GenEd learning objectives for this course include Critical and Analytical Thinking, and Key Literacies."
+  }
+]

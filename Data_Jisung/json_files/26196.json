@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the mathematical operation represented by exclamation points?",
+    "answer": "The mathematical operation represented by exclamation points is factorial."
+  },
+  {
+    "question": "How do you calculate a factorial for a given number?",
+    "answer": "To calculate a factorial for a given number, you multiply the number by all positive whole numbers less than it. For example, 4! = 4*3*2*1 = 24."
+  },
+  {
+    "question": "What is the formula for n factorial?",
+    "answer": "The formula for n factorial is n! = n*(n-1)*(n-2)*...*2*1."
+  },
+  {
+    "question": "What is the result of 'Four factorial'?",
+    "answer": "'Four factorial' (4!) equals 24, calculated as 4*3*2*1."
+  },
+  {
+    "question": "What is the result of 'Six factorial'?",
+    "answer": "'Six factorial' (6!) equals 720, calculated as 6*5*4*3*2*1."
+  },
+  {
+    "question": "What is the value of 0! according to factorials?",
+    "answer": "According to factorials, 0! equals 1."
+  },
+  {
+    "question": "How does the formula involving factorials look like in STAT 200?",
+    "answer": "In STAT 200, the formula that involves dividing factorials looks like this: n!/(n-k)! or (n-k)!/(n!) where n and k are positive integers."
+  },
+  {
+    "question": "What is an example of a formula involving factorials in STAT 200?",
+    "answer": "An example of a formula involving factorials in STAT 200 is: 3!/2! = (3*2*1)/(2*1) = 3."
+  },
+  {
+    "question": "What is another example of a formula involving factorials in STAT 200?",
+    "answer": "Another example of a formula involving factorials in STAT 200 is: 6!/2!(6-2)! = (6*5)/2 = 15."
+  }
+]

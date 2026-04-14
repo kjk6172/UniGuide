@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is hate mail in the context of electronic communication?",
+    "answer": "Hate mail refers to hostile messages sent through electronic mail that contain threats, epithets, disparaging comments, and other abusive language."
+  },
+  {
+    "question": "Who should be contacted if one receives a threatening email at Penn State?",
+    "answer": "University Police and Public Safety should be contacted if one receives a threatening email at Penn State."
+  },
+  {
+    "question": "What steps should be taken when reporting a hate email incident at Penn State?",
+    "answer": "Save the email as evidence, do not click on links or view videos, and report it to University Police and Public Safety. The university may also contact their Information Security department for further investigation."
+  },
+  {
+    "question": "How can one block a sender in Penn State's Office 365 Outlook application?",
+    "answer": "Log into office365.psu.edu, click on the Outlook app icon, right-click on the email from the sender you want to block, select 'Block > Block sender', and click 'OK'."
+  },
+  {
+    "question": "Where can one find detailed instructions for blocking a sender in Outlook?",
+    "answer": "Detailed instructions can be found on the University's Information Security website."
+  },
+  {
+    "question": "What should be done if one is experiencing feelings of isolation and fear due to hate mail?",
+    "answer": "One can talk to a Health Advocate available through the Employee Assistance Program (for staff) or Counseling and Psychological Services (for students)."
+  },
+  {
+    "question": "Where can one find information about reporting potential issues or concerns inconsistent with Penn State Values?",
+    "answer": "Information can be found on the Office of Ethics and Compliance website."
+  },
+  {
+    "question": "What is the purpose of Penn State's Cybersecurity Team regarding email messages?",
+    "answer": "Penn State's Cybersecurity Team works to keep University data and systems secure from threats and intrusions, but they do not read or view the text of email messages, scan emails for 'hate' words, or censor the body of email messages."
+  },
+  {
+    "question": "What is the role of Penn State's Information Security department in investigating hate email incidents?",
+    "answer": "The Information Security department may be contacted by University Police to recover log data derived from the email message in their attempt to track down the sender."
+  },
+  {
+    "question": "What is the purpose of Penn State's spam filter for emails?",
+    "answer": "Penn State's email system has a built-in spam filter that automatically moves suspected junk emails to the Junk email folder."
+  }
+]

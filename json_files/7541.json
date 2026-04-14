@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are thermogels and what makes them special?",
+    "answer": "Thermogels are biomedical materials that can be injected as a liquid and turn into a solid inside our bodies. They transform from liquid to gel when triggered by heat, like going from room temperature to body temperature."
+  },
+  {
+    "question": "What is the potential use of thermogels in biomedicine?",
+    "answer": "Thermogels could provide a less-invasive way to deliver drugs or treat wounds. They show promise for tissue regeneration, according to researchers."
+  },
+  {
+    "question": "Who developed the new design for thermogel materials and where were their findings published?",
+    "answer": "Urara Hasegawa, assistant professor of materials science and engineering at Penn State, led a team that developed a new design for thermogels. Their findings were published in the March issue of Advanced Functional Materials."
+  },
+  {
+    "question": "What are 'patchy' nanoparticle-based thermogel materials?",
+    "answer": "Patchy nanoparticle-based thermogel materials have sticky areas that encourage the nanoparticles to assemble in a more controlled way when heated. This improves mechanical properties and potentially allows scientists to fine-tune the materials for different biomedical applications."
+  },
+  {
+    "question": "How do patchy micelles help in forming thermogels?",
+    "answer": "Patchy micelles have sticky spots, essentially like arms reaching out that give the materials places to connect. The patches can help the micelles to form a structure without defects."
+  },
+  {
+    "question": "What is the potential impact of this new approach on biomaterial development?",
+    "answer": "Urara Hasegawa said, 'This new approach addresses the challenge of controlling how thermogel materials form inside the body. We think it can have a great impact on biomaterial development.'"
+  },
+  {
+    "question": "What is an example of where the new materials could be particularly useful?",
+    "answer": "The method may be especially appealing for soft tissue reconstruction, like following a cancer removal surgery."
+  },
+  {
+    "question": "Why might injecting a solution in liquid form that becomes gel be beneficial?",
+    "answer": "If we can inject a solution in liquid form that becomes gel, we can avoid surgical procedures. This could be particularly helpful for people dealing with an illness or the elderly who may have a harder time recovering."
+  },
+  {
+    "question": "Who else contributed to this research and what organizations supported it?",
+    "answer": "Also contributing from Penn State were several faculty members, postdoctoral scholars, and a doctoral candidate. Shota Fujii, assistant research professor at the University of Massachusetts Amherst, also contributed. The U.S. National Science Foundation, the U.S. Department of Energy, and a Penn State Wilson Research Initiation Grant supported this work."
+  }
+]

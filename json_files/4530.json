@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the goal of the Penn State Strategic Plan seed grant?",
+    "answer": "The goal of the Penn State Strategic Plan seed grant is to advance immersive learning experiences at Penn State."
+  },
+  {
+    "question": "What are some examples of virtual field trips that students are taking advantage of?",
+    "answer": "Students are traveling to Iceland to investigate the inner workings of a volcano and studying its environment more than 425 million years ago, all without setting foot outside the classroom."
+  },
+  {
+    "question": "What benefits do virtual field trips offer over traditional learning experiences?",
+    "answer": "Virtual field trips can be shared across the Commonwealth, they provide accessibility to critical field sites across the globe, they are immune to bad weather, will be available for online learners, are cheaper, and have a very small carbon footprint. Additionally, they are safe, allow for temporal flexibility, and offer experiences not possible in the real world."
+  },
+  {
+    "question": "Who are Peter La Femina and Alexander Klippel, and what role are they playing in creating these virtual field trips?",
+    "answer": "Peter La Femina is an associate professor of geosciences, and Alexander Klippel is a professor of geography and Gosnell Senior Faculty Scholar. They are using the seed grant to lay a foundation for creating these trips and provide empirical evaluations to understand how immersive experiences enhance education."
+  },
+  {
+    "question": "How do researchers create virtual experiences?",
+    "answer": "Researchers use a combination of 360-degree images, high-resolution photography and photo-based measurements, or photogrammetry, to develop virtual representations of the real regions. In addition, they use high-resolution, 3D-imaging equipment to capture the terrain and drones for photogrammetry."
+  },
+  {
+    "question": "What tools are used to create these immersive experiences?",
+    "answer": "The materials are then stitched together using Unity, a game engine, while augmented features, like measuring tools in the case of the volcano experience, narrations, and supplementary information such as charts, are added to the experience."
+  },
+  {
+    "question": "Where can these virtual field trips be accessed?",
+    "answer": "These virtual field trips are accessible using HTC Vive and Oculus Go at a growing number of locations at University Park, including ChoroPhronesis, the Pulse of the Earth lab, The Dreamery, and the Fletcher L. Byrom Earth and Mineral Sciences (EMS) and Pattee libraries."
+  },
+  {
+    "question": "What is the potential impact of immersive learning at Penn State?",
+    "answer": "Penn State has the potential to lead immersive learning efforts internationally."
+  },
+  {
+    "question": "Who is Kyle Bowen, and what role does he play in immersive learning at Penn State?",
+    "answer": "Kyle Bowen is the director of innovation at Teaching and Learning with Technology. He collaborates with Klippel and La Femina and sees immersive learning as a way of adding context to learning and research."
+  },
+  {
+    "question": "What is the potential of immersive learning technologies as a learning tool?",
+    "answer": "Immersive experience technologies have tremendous potential as a learning tool because they offer a safe place to experiment, fail, and work through ideas or concepts at one's own pace, coupled with high levels of engagement."
+  }
+]

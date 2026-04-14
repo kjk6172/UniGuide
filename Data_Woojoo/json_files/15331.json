@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "ETI 461: Database Management and Administration"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the objective of ETI 461?",
+    "answer": "The objective of the course is to enable a student to comprehend a range of issues in modern database management and administration."
+  },
+  {
+    "question": "What topics will students learn in this course?",
+    "answer": "Advanced SQL, database system development lifecycle topics like database planning, requirements and design, database selection and application design, prototyping, implementation, testing operational and maintenance; database performance tuning concepts, monitoring the system for improved performance, and DBMS performance tuning; database transaction management covering transactions and the ACID properties, concurrency control techniques, and database recovery management; query processing and optimization techniques via query decomposition and optimization options; introduction to distributed processing and distributed database concepts; web connectivity technologies and XML; introduction to Business intelligence and data warehouses; introduction to Big data, NOSQL and cloud databases; and database security and database administration."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for ETI 461?",
+    "answer": "ETI 300W"
+  },
+  {
+    "question": "What advanced SQL concepts will students learn in this course?",
+    "answer": "Not specified, but it is part of the database system development lifecycle topics."
+  },
+  {
+    "question": "What is covered under database transaction management in ETI 461?",
+    "answer": "Transactions and the ACID properties, concurrency control techniques, and database recovery management."
+  },
+  {
+    "question": "What will students learn about distributed processing and databases in ETI 461?",
+    "answer": "Introduction to distributed processing and distributed database concepts, components and characteristics of DDBMS, and distributed database design."
+  },
+  {
+    "question": "What is the focus on web connectivity technologies and XML in ETI 461?",
+    "answer": "Not specified, but it is part of the topics covered in the course."
+  },
+  {
+    "question": "What will students learn about Business intelligence and data warehouses in ETI 461?",
+    "answer": "Introduction to Business intelligence and data warehouses."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spamming."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spamming and potential cyber threats."
+  },
+  {
+    "question": "What does the 'Ray ID' in Cloudflare represent?",
+    "answer": "The Ray ID is a unique identifier assigned by Cloudflare to each request that passes through its network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What IP address was used in the example provided?",
+    "answer": "The IP address used in the example is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website mentioned?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What happens if JavaScript is not enabled in a browser when accessing a Cloudflare-protected website?",
+    "answer": "If JavaScript is not enabled, you may be unable to decode and view email addresses on the protected website."
+  },
+  {
+    "question": "Why do some email addresses appear hidden or obfuscated on certain websites?",
+    "answer": "Email addresses may appear hidden or obfuscated on websites protected by Cloudflare as a security measure to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' message in the context provided?",
+    "answer": "The 'Click to reveal' message indicates that the IP address associated with the request was hidden for privacy reasons, but can be revealed upon user interaction."
+  }
+]

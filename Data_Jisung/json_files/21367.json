@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website belongs to?",
+    "answer": "The department is named Department of Geosciences."
+  },
+  {
+    "question": "Where can I find information about the department head?",
+    "answer": "You can find information about the department head under 'Meet the Department Head'."
+  },
+  {
+    "question": "What is the mission and strategic plan of the department?",
+    "answer": "The mission and strategic plan can be found under 'Mission and Strategic Plan'."
+  },
+  {
+    "question": "Where can I find a directory of faculty members in the department?",
+    "answer": "You can find a faculty directory under 'Faculty Directory'."
+  },
+  {
+    "question": "What are the undergraduate majors offered by the department?",
+    "answer": "The undergraduate majors are listed under 'Undergraduate Majors'."
+  },
+  {
+    "question": "Where can I find information about graduate degree programs in the department?",
+    "answer": "Information about graduate degree programs can be found under 'Graduate Degree Programs'."
+  },
+  {
+    "question": "What are some research focus areas in the department?",
+    "answer": "Some research focus areas include Critical Minerals Science, Geobiology, Astrobiology, and Biogeochemistry, Geochemistry, Geodynamics and Geophysics, and more. You can find detailed information under 'Research Focus Areas'."
+  },
+  {
+    "question": "What are some research centers associated with the department?",
+    "answer": "Some research centers include Africa Array Initiative, Astrobiology Research Center (ARC), Center for Geomechanics, Geofluids, and Geohazards (G3), Earth and Environmental Systems Institute (EESI), and more. You can find detailed information under 'Research Centers'."
+  },
+  {
+    "question": "Where can I find news and events related to the department?",
+    "answer": "You can find news and events under 'News / Events Main Menu'."
+  },
+  {
+    "question": "How can alumni get involved with the department?",
+    "answer": "Alumni can get involved through volunteering, mentoring programs, making a gift, and more. You can find detailed information under 'Alumni Main Menu'."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access the FAQ section on the website?",
+    "answer": "You can find the FAQ section under the 'About' tab on the website."
+  },
+  {
+    "question": "What is the process for creating a new account on the website?",
+    "answer": "To create a new account, you need to click on the 'Sign up' button. It's fast and free."
+  },
+  {
+    "question": "Where can I update my contact information or customize my password?",
+    "answer": "You can update your contact information or customize your password by logging into your account and choosing 'Edit Profile' on the 'My Account' page."
+  },
+  {
+    "question": "What is the purpose of the 'Search' feature on the website?",
+    "answer": "The 'Search' feature allows you to search for content within specific collections, repositories, or across all repositories."
+  },
+  {
+    "question": "What are the available options when using the 'Advanced Search' feature?",
+    "answer": "When using the 'Advanced Search' feature, you can choose to search by terms, context (in this collection, in this repository, or across all repositories), and receive notifications via email or RSS."
+  },
+  {
+    "question": "What is the 'Collections' section on the website?",
+    "answer": "The 'Collections' section provides a browsable list of collections available on the website."
+  },
+  {
+    "question": "What is the 'Disciplines', 'Authors', and 'Dickinson Law Authors' sections about?",
+    "answer": "These sections allow you to browse content by discipline, author, or specifically Dickinson Law authors."
+  },
+  {
+    "question": "What are the 'Author Corner' and 'Author FAQ' sections on the website?",
+    "answer": "The 'Author Corner' and 'Author FAQ' sections provide resources and information for authors who wish to publish their work on the Digital Commons Network™."
+  },
+  {
+    "question": "What is the 'Penn State Dickinson Law', 'Law Faculty', and 'Montague Law Library' sections about?",
+    "answer": "These sections provide information about Penn State Dickinson Law, its law faculty, and the Montague Law Library."
+  },
+  {
+    "question": "What is the 'Pennsylvania Research Commons' and 'Elsevier - Digital Commons'?",
+    "answer": "The 'Pennsylvania Research Commons' and 'Elsevier - Digital Commons' are likely affiliations or partnerships of Penn State Dickinson Law, providing additional resources for research and publication."
+  }
+]

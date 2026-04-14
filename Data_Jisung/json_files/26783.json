@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of Lesson 24 in statistics?",
+    "answer": "Lesson 24 focuses on sufficient statistics, which are used to summarize all the information in a sample about a desired parameter."
+  },
+  {
+    "question": "What does the process of reducing data points to a single number retain or lose?",
+    "answer": "The process of reducing data points to a single number (like the sample mean) retains all the information about the parameter that was contained in the original data points, but it may also lose some information if the chosen statistic is not sufficient."
+  },
+  {
+    "question": "What are sufficient statistics?",
+    "answer": "Sufficient statistics are statistics that summarize all the information in a sample about the desired parameter."
+  },
+  {
+    "question": "How can we identify a sufficient statistic using the Factorization Theorem?",
+    "answer": "We can apply the Factorization Theorem to identify a sufficient statistic by checking if the joint probability density function (pdf) of the sample can be factored as a product of the marginal pdf and a function of the sufficient statistic."
+  },
+  {
+    "question": "How can we identify a sufficient statistic using the Exponential Criterion?",
+    "answer": "We can apply the Exponential Criterion to identify a sufficient statistic by checking if the likelihood function is a function of the parameter and the sufficient statistic only."
+  },
+  {
+    "question": "What is the objective of extending the definition of sufficiency for one parameter to two (or more) parameters?",
+    "answer": "The objective of extending the definition of sufficiency for multiple parameters is to find statistics that summarize all the information in a sample about multiple parameters simultaneously."
+  },
+  {
+    "question": "What are some examples of intuitive estimators mentioned in the lesson?",
+    "answer": "Some examples of intuitive estimators mentioned in the lesson are the sample mean and sample variance."
+  },
+  {
+    "question": "Why is it important to use sufficient statistics instead of the original data values when estimating parameters?",
+    "answer": "Using sufficient statistics instead of the original data values simplifies the analysis by reducing the number of variables, making it easier to make inferences about the population parameters."
+  },
+  {
+    "question": "What is the significance of the sample mean and sample variance as estimators for the population mean and variance?",
+    "answer": "The sample mean and sample variance are typically used as intuitive estimators for the population mean and variance because they make sense in terms of summarizing the data and are easy to compute."
+  },
+  {
+    "question": "What is the purpose of Lesson 24's Section 5?",
+    "answer": "Section 5 of Lesson 24 provides more theory and practice related to sufficient statistics, including formal definitions, methods for identifying sufficient statistics, and extensions to multiple parameters."
+  }
+]

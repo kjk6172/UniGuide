@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is iTwo (Institutional Insight)?",
+    "answer": "iTwo is a web-based and metadata-driven data access, analysis, and distribution environment available to Penn State information users."
+  },
+  {
+    "question": "What are the two interdependent components of iTwo?",
+    "answer": "The two interdependent components of iTwo are Analysis and Dashboards."
+  },
+  {
+    "question": "What does the Analysis component of iTwo do?",
+    "answer": "The Analysis component of iTwo is an ad-hoc query and analysis tool that works over the web."
+  },
+  {
+    "question": "What does the Dashboards component of iTwo deliver?",
+    "answer": "The Dashboards component delivers interactive web-based reports, charts, tables, pivot tables, and graphs where the user has the capability for drilling, navigating, modifying, and interacting with these results."
+  },
+  {
+    "question": "How can I get help or support regarding iTwo?",
+    "answer": "For questions about iTwo or assistance with the program, send an email to iTwo@psu.edu."
+  },
+  {
+    "question": "Where can I find resources for iTwo training and support?",
+    "answer": "Multiple resources are available to users, including information on obtaining access, training articles, and an interactive data dictionary."
+  },
+  {
+    "question": "How can I obtain access to iTwo?",
+    "answer": "Information on how to obtain access to iTwo is one of the resources available."
+  },
+  {
+    "question": "Where can I find knowledge base articles for iTwo?",
+    "answer": "iTwo Knowledge Base Articles are among the resources available for users."
+  },
+  {
+    "question": "What is an interactive data dictionary in the context of iTwo?",
+    "answer": "An interactive data dictionary is one of the resources available to users, providing detailed information about the data available through iTwo."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is BIOL 222: Genetics"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What major is this course associated with?",
+    "answer": "This course is for students in life sciences majors."
+  },
+  {
+    "question": "Who should take this course?",
+    "answer": "Students who have at least 3 credits of biological sciences before scheduling this course."
+  },
+  {
+    "question": "What topics will be covered in this course?",
+    "answer": "Topics include chromosome structure; mitosis and meiosis, in particular their application of the transmission of DNA; principles of Mendelian inheritance; structure and function of DNA, RNA, and proteins; gene expression; DNA mutations and chromosome changes; genomics; population genetics and the intersection of genetics and society."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course?",
+    "answer": "The enforced prerequisites for this course are BIOL 110, BIOL 110H, MICRB 201, MICRB 201H, BIOL 141, BIOL 133, BIOL 133H, BMB 251, or BMB 251H."
+  },
+  {
+    "question": "What teaching methods will be used in this course?",
+    "answer": "The course will include multimedia presentations, textbook readings, problem-solving and homework, in-class activities, and discussions of science and society."
+  },
+  {
+    "question": "Is there a lab component to this course?",
+    "answer": "There is no explicit mention of a lab component in the provided context."
+  },
+  {
+    "question": "What are some examples of organisms that will be studied in this course?",
+    "answer": "The course will discuss variation and heredity in bacteria, plants, and animals."
+  },
+  {
+    "question": "What is the purpose of this course for students majoring in Biology, Genetics and Development, and Biochemistry and Molecular Biology?",
+    "answer": "This course is not specifically designed for students majoring in Biology, Genetics and Development, and Biochemistry and Molecular Biology."
+  }
+]

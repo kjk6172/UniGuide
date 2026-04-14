@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The Department of Geosciences"
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "Under 'About', you can find it under 'Mission and Strategic Plan'"
+  },
+  {
+    "question": "How can I apply for an undergraduate program in Geosciences?",
+    "answer": "You can find the information on 'How to Apply' under 'Admissions and Aid' in the Undergraduate Main Menu"
+  },
+  {
+    "question": "Where can I find a list of faculty members in the Department of Geosciences?",
+    "answer": "You can find the Faculty Directory under 'Our People' in the About Main Menu or under 'About Our Faculty' in the Research Main Menu"
+  },
+  {
+    "question": "What are some research focus areas in the Department of Geosciences?",
+    "answer": "Some research focus areas include Critical Minerals Science, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, among others. You can find more details under 'Research Focus Areas' in the Research Main Menu."
+  },
+  {
+    "question": "Where can I find information about graduate degree programs in Geosciences?",
+    "answer": "You can find information about graduate degree programs under 'Graduate Degree Programs' in the Graduate Main Menu"
+  },
+  {
+    "question": "How can I contact the department for any queries or visits?",
+    "answer": "You can find the Contact Us section under 'Visit / Contact Us' in the About Main Menu"
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions for industry partners?",
+    "answer": "Under 'News & Events', you can find 'Upcoming Recruitment Sessions' in the Recruiting Main Menu"
+  },
+  {
+    "question": "How can alumni get involved with the department or stay connected?",
+    "answer": "You can find options to get involved, make a gift, and stay connected under 'Get Involved', 'Make a Gift', and 'Stay Connected' in the Alumni Main Menu"
+  },
+  {
+    "question": "Where can I find information about the department's diversity, equity, inclusion, and belonging initiatives?",
+    "answer": "Under 'About', you can find it under 'Diversity, Equity, Inclusion, and Belonging'"
+  }
+]

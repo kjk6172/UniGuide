@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the formula for the prediction interval for a new response y_new?",
+    "answer": "'αy_h + t_(1-μ/2, n-p) × σ·λ + (σ(αy_h))^2'"
+  },
+  {
+    "question": "What does αy_h represent in the prediction interval formula?",
+    "answer": "'fitted value' or 'predicted value' of the response when the predictor values are X_h"
+  },
+  {
+    "question": "What is t_(1-μ/2, n-p) in the prediction interval formula?",
+    "answer": "'t-multiplier'. It has (n-p) degrees of freedom because the prediction interval uses the mean square error (MSE) whose denominator is (n-p)"
+  },
+  {
+    "question": "What does σ·λ represent in the prediction interval formula?",
+    "answer": "'standard error of the prediction'. It is very similar to the 'standard error of the fit' when estimating μ_Y. The standard error of the prediction just has an extra MSE term added that the standard error of the fit does not"
+  },
+  {
+    "question": "What are the conditions for using the prediction interval formula?",
+    "answer": "'X_h' is within the 'scope of the model'. The 'LINE' conditions — linearity, independent errors, normal errors, equal error variances — are met. Unlike the case for the confidence interval formula, the prediction interval formula depends strongly on the condition that the error terms are normally distributed"
+  },
+  {
+    "question": "What is the difference between the formulas for the confidence interval and the prediction interval?",
+    "answer": "The only difference in the formulas is that the standard error of the prediction for y_new has an extra MSE term in it that the standard error of the fit for μ_Y does not"
+  },
+  {
+    "question": "Why is a (1-μ)100% confidence interval for μ_Y always narrower than the corresponding (1-α)100% prediction interval for y_new?",
+    "answer": "Because the prediction interval has the extra MSE term, a (1-μ)100% confidence interval for μ_Y at X_h will always be narrower than the corresponding (1-α)100% prediction interval for y_new at X_h"
+  },
+  {
+    "question": "Why can't the standard error of the prediction approach 0?",
+    "answer": "Because the prediction interval has the extra MSE term, the prediction interval's standard error cannot get close to 0"
+  },
+  {
+    "question": "How can the confidence interval's standard error be made closer to 0?",
+    "answer": "By calculating the interval at the sample means of the predictor values and increasing the sample size n, the confidence interval's standard error can approach 0"
+  }
+]

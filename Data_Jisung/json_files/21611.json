@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare to enjoy performance and security benefits."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript is required to decode the hidden email addresses on Cloudflare-protected websites."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It refers to the combined benefits of improved website performance and enhanced security that Cloudflare offers."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, helping with troubleshooting and performance analysis."
+  },
+  {
+    "question": "How can I find my IP address on the website?",
+    "answer": "By clicking on 'Your IP', you can reveal your IP address as displayed on the website."
+  },
+  {
+    "question": "What does it mean when the website says 'Email Protection'?",
+    "answer": "Email Protection indicates that the email addresses on the website are hidden to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why is JavaScript necessary for accessing email addresses on this specific website?",
+    "answer": "JavaScript is required on this particular website because it enables the decoding of hidden email addresses protected by Cloudflare."
+  },
+  {
+    "question": "What does 'You must enable Javascript in your browser in order to decode the e-mail address' mean?",
+    "answer": "This message means that you need to enable JavaScript in your web browser to view and access the decoded email addresses on Cloudflare-protected websites."
+  }
+]

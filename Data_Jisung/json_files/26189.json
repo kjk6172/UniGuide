@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I capture my entire screen on Windows using the keyboard?",
+    "answer": "Press the 'PrtScn' key. This will copy your entire screen."
+  },
+  {
+    "question": "What is an alternative method to capture my entire screen on Windows using the keyboard?",
+    "answer": "Another option is to use the print screen ('PrtScn') function, then paste it into Word and crop down to only the necessary part of the screen."
+  },
+  {
+    "question": "How can I capture a specific portion of my screen on Windows using the keyboard?",
+    "answer": "Press SHIFT + S (Windows 10 only) to open a snipping tool that allows you to select a portion of your screen."
+  },
+  {
+    "question": "What is the built-in screen capture tool for computers with Windows Vista and later?",
+    "answer": "The built-in screen capture tool for computers with Windows Vista and later is the Snipping Tool, which allows you to select a portion of your screen."
+  },
+  {
+    "question": "How can I capture my entire screen on macOS using the keyboard?",
+    "answer": "Press ⌘ + shift + 4. This will allow you to select a portion of your screen by default, saving your screenshot as a graphic."
+  },
+  {
+    "question": "What tool can I use on macOS to capture the entire screen or just a selection?",
+    "answer": "Grab is a tool that allows you to capture the entire screen or just a selection."
+  },
+  {
+    "question": "How can I upload an image to Canvas as a student?",
+    "answer": "Upload directly from their rich content editor. Refer to the Canvas documentation for step-by-step procedures."
+  },
+  {
+    "question": "How do I embed images from Canvas into the rich content editor as a student?",
+    "answer": "Refer to the Canvas documentation for step-by-step procedures."
+  },
+  {
+    "question": "What should I do if I need to crop my screenshot to only show certain parts of the image in Word?",
+    "answer": "Refer to 'How to Crop an Image in Word (Microsoft Support Site)' for instructions on cropping images in Word."
+  }
+]

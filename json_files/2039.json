@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the minimum cumulative GPA required to be in good standing at this University?",
+    "answer": "2.00 or higher"
+  },
+  {
+    "question": "What happens when a student's semester grade-point average drops below a 2.00?",
+    "answer": "The student will receive a notification."
+  },
+  {
+    "question": "What is academic warning and what does it mean for a student placed on this status?",
+    "answer": "Academic warning serves as official notification that the student has not earned a 2.00 cumulative grade-point average. A student placed on academic warning will have a hold placed on registration and will be required to meet with an academic adviser."
+  },
+  {
+    "question": "Can a student in academic warning continue to enroll for classes?",
+    "answer": "Yes, as long as the semester grade-point average continues at a 2.00 or higher."
+  },
+  {
+    "question": "What is required to remove academic warning?",
+    "answer": "The cumulative grade-point average must be 2.00 or higher."
+  },
+  {
+    "question": "What happens if a student in academic warning does not maintain a semester grade-point average of 2.00 or higher?",
+    "answer": "The student will be academically suspended (54-40)."
+  },
+  {
+    "question": "How many consecutive semesters can a student who has been academically suspended not enroll at the University?",
+    "answer": "Two consecutive semesters."
+  },
+  {
+    "question": "What happens if a student returns from academic suspension and does not achieve at least a 2.00 semester GPA?",
+    "answer": "The student is subject to academic dismissal (54-50)."
+  },
+  {
+    "question": "After how many years can a student who has been academically dismissed from the University seek re-enrollment?",
+    "answer": "Four calendar years."
+  }
+]

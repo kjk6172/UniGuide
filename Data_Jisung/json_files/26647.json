@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course 'Applied Statistics' about?",
+    "answer": "The course 'Applied Statistics' is a graduate-level introduction to basic concepts of probability, common distributions, statistical methods, and data analysis. It is designed for students who have one undergraduate statistics course and aims to review fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "What is the format of the 'Applied Statistics' course?",
+    "answer": "The 'Applied Statistics' course is cohort-based, meaning it has an established start and end date, and students interact with each other throughout the course."
+  },
+  {
+    "question": "What skills will students acquire upon completion of 'Applied Statistics'?",
+    "answer": "Upon completion of 'Applied Statistics', students will appreciate and understand the role of statistics in their field of study, develop an ability to apply appropriate statistical methods, make sense of data, report results, perform statistical techniques using Minitab, and interpret the results/outputs."
+  },
+  {
+    "question": "Who are the primary users of statistics?",
+    "answer": "Primary users of statistics include researchers, government agencies like the Census Bureau and the Bureau of Labor Statistics, companies like the automakers and drug industry, etc."
+  },
+  {
+    "question": "What is the role of computers in applying statistical methods?",
+    "answer": "Computers play an extensive role in applying statistical methods as they are used by users of statistics to analyze data from a variety of areas and solve problems involving statistics."
+  },
+  {
+    "question": "What topics does 'Introductory Statistics' cover?",
+    "answer": "Topics covered in 'Introductory Statistics' include collecting data, summarizing data, sample estimates, statistical inference, probability, confidence intervals, hypothesis testing, p-values, and users of statistics."
+  },
+  {
+    "question": "What is the purpose of the 'Applied Statistics' course for students?",
+    "answer": "The purpose of the 'Applied Statistics' course for students is to provide them with plenty of practice in analyzing data from a variety of areas and prepare them for problem-solving involving statistics in the rest of their college courses, as well as gaining an understanding of the role of statistics in their daily life."
+  },
+  {
+    "question": "What skills will students gain by taking 'Applied Statistics'?",
+    "answer": "Students who take 'Applied Statistics' will gain skills in appreciating and understanding the role of statistics, applying appropriate statistical methods, making sense of data, reporting results, performing statistical techniques using Minitab, and interpreting the results/outputs."
+  },
+  {
+    "question": "What is the focus of 'Data Analysis' in 'Applied Statistics'?",
+    "answer": "The focus of 'Data Analysis' in 'Applied Statistics' is on providing an introduction to the basic concepts, methods, and techniques used for analyzing data."
+  },
+  {
+    "question": "What is the purpose of 'Data Description' in 'Applied Statistics'?",
+    "answer": "The purpose of 'Data Description' in 'Applied Statistics' is to help students understand how to describe and summarize data effectively, which is a crucial step in statistical analysis."
+  }
+]

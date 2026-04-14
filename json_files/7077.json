@@ -1,0 +1,38 @@
+[
+  {
+    "question": "When does student enrollment in Microsoft Authenticator start?",
+    "answer": "Student enrollment in Microsoft Authenticator starts on March 23."
+  },
+  {
+    "question": "What is replacing Duo as Penn State's identity verification method?",
+    "answer": "Microsoft Authenticator is replacing Duo as Penn State's identity verification method."
+  },
+  {
+    "question": "When will most students be required to enroll in Microsoft MFA?",
+    "answer": "Most students will be required to enroll in Microsoft MFA by May 8."
+  },
+  {
+    "question": "What is multifactor authentication (MFA)?",
+    "answer": "Multifactor authentication (MFA) is an additional layer of security that requires verifying your identity on a secondary device."
+  },
+  {
+    "question": "How can students enroll in Microsoft MFA?",
+    "answer": "Students can self-enroll in Microsoft MFA by adding and registering their smartphone or another personal device used to confirm their identity."
+  },
+  {
+    "question": "What happens if a student is not enrolled in Microsoft MFA by the May 8 deadline?",
+    "answer": "Students not enrolled by the May 8 deadline will not be able to register for classes, retrieve their grades, or access any secure sites and services such as Outlook email, Canvas and LionPATH until they enroll in Microsoft MFA."
+  },
+  {
+    "question": "Which students have an extended deadline to enroll in Microsoft MFA?",
+    "answer": "Students at Dickinson Law, Penn State Law, and the School of International Affairs have an extended deadline to May 17. Students traveling abroad this summer should enroll by May 5."
+  },
+  {
+    "question": "Why is Microsoft MFA different from Duo?",
+    "answer": "Although Microsoft MFA will be the University's primary authentication method moving forward, do not uninstall Duo now, as there may be some systems and services within the University that still require it. You also may be using Duo for other non-Penn State instances outside the University."
+  },
+  {
+    "question": "What benefits does transitioning to Microsoft MFA provide?",
+    "answer": "Transitioning to Microsoft MFA enables the University to reduce costs by aligning with other Microsoft tools it's already using, streamline service management, and enhance Penn State's security posture."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What was the original name of the Nittany AI Challenge in 2017?",
+    "answer": "The Nittany AI Challenge was originally known as the Nittany Watson Challenge in 2017."
+  },
+  {
+    "question": "How much grant money was available for teams competing in the 2017 Nittany AI Challenge?",
+    "answer": "Teams competing in the 2017 Nittany AI Challenge were eligible for awards totaling $100,000 in grant money."
+  },
+  {
+    "question": "What were the phases of the 2017 Nittany AI Challenge?",
+    "answer": "The 2017 Nittany AI Challenge progressed through idea generation, prototype development, and the creation of Minimum Viable Products (MVPs)."
+  },
+  {
+    "question": "What is Collanote and what does it offer?",
+    "answer": "Collanote is a Minimum Viable Product that provides a central hub for note-taking in each class, offering collaborative notes, full search capabilities, dynamic Q&A, and lecture transcription for students in real time on one shared document."
+  },
+  {
+    "question": "What does the Intelligent Academic Advisor offer?",
+    "answer": "The Intelligent Academic Advisor provides a question answering system able to help students with all their advising needs, using corpus-based knowledge dynamically collected and curated from the public data and documents of Penn State."
+  },
+  {
+    "question": "What is the purpose of Penn State Student Connection?",
+    "answer": "Penn State Student Connection will help new and existing students more fully engage in their campus and relevant activities by tailoring news and events to their preferences."
+  },
+  {
+    "question": "What does TransferMatch do?",
+    "answer": "TransferMatch provides intelligent pre-evaluation of transfer credits to prospective students, improving their experience and helping recruitment and retention efforts."
+  },
+  {
+    "question": "What is the Virtual Advisor's focus?",
+    "answer": "The Virtual Advisor offers an AI–powered assistant focused on alleviating student frustrations by providing timely advisement and augmenting Penn State's human advisors so they can focus on students facing unique challenges."
+  },
+  {
+    "question": "Where can one find additional information about the 2017 MVPs?",
+    "answer": "Additional information on the 2017 MVPs can be obtained by emailing the organizers."
+  }
+]

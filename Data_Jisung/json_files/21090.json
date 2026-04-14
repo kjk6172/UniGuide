@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the minimum GPA requirement for University Park?",
+    "answer": "The minimum GPA requirement for University Park is 2.5."
+  },
+  {
+    "question": "What is the minimum GPA requirement for other Penn State campuses?",
+    "answer": "The minimum GPA requirement for other Penn State campuses is 2.0."
+  },
+  {
+    "question": "How many semesters of full-time college coursework must a student complete to be eligible for transfer to University Park?",
+    "answer": "A student must have completed two years (4 semesters) of full-time college coursework at another institution and/or another Penn State campus by the time of transfer to be eligible for admission to University Park."
+  },
+  {
+    "question": "Can students with less than 4 semesters of work transfer to Penn State?",
+    "answer": "Yes, students with less than the 4 semesters of work are eligible to transfer to Penn State, but they must transfer to a campus other than University Park (and then work with their adviser and program on transitioning to University Park as a Penn State student)."
+  },
+  {
+    "question": "What is the preferred application filing date for transfer students?",
+    "answer": "Please review the provided link for preferred application filing dates."
+  },
+  {
+    "question": "Do academic colleges offering degree programs at Penn State have specific course requirements for transfer admission?",
+    "answer": "Yes, criteria for transfer admission may include specific course requirements."
+  },
+  {
+    "question": "Is successful completion of required coursework a guarantee of admission?",
+    "answer": "No, successful completion of the required coursework is not a guarantee of admission."
+  },
+  {
+    "question": "Do prerequisite coursework requirements apply regardless of campus choice?",
+    "answer": "Yes, unless specified otherwise, prerequisite coursework requirements apply regardless of campus choice."
+  },
+  {
+    "question": "What is the grade requirement for prerequisite coursework?",
+    "answer": "Prerequisite coursework must be completed with a grade of C (2.0) or better."
+  },
+  {
+    "question": "Are all majors open to transfer students at Penn State?",
+    "answer": "Not all majors are open to transfer students, and this information is outlined when applicable."
+  }
+]

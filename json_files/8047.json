@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can new Penn State users register in LEO?",
+    "answer": "Go to leo.psu.edu, click on the PSU Microsoft Login button, and follow the sign-in process. Then click on the 'LEO Registration' button to be directed to the LEO Registration site and complete the brief form."
+  },
+  {
+    "question": "What should established LEO users do to request new/additional billing accounts?",
+    "answer": "Established LEO users can continue to access LEO Registration anytime to request new/additional billing accounts."
+  },
+  {
+    "question": "How can external (non-Penn State) customers become a customer of Penn State Core Facilities?",
+    "answer": "It is always best to contact the core facility you intend to do business with directly. For example, visit mri.psu.edu/mcl for MRI Materials Characterization Laboratory."
+  },
+  {
+    "question": "What payment methods are available for external (non-Penn State) customers?",
+    "answer": "Payment methods include check, credit card, ACH/Bank Transfer. Details can be found after receiving your monthly invoice."
+  },
+  {
+    "question": "Where should payments from external (non-Penn State) customers be sent?",
+    "answer": "Checks should be made payable to: The Pennsylvania State University, Research Accounting, 227 W. Beaver Avenue, Suite 401, State College, PA 16801-4819."
+  },
+  {
+    "question": "What email address should external (non-Penn State) customers contact for credit card payments?",
+    "answer": "Send an email to res-acct@psu.edu to request a link to convergepay.com Hosted Payments."
+  },
+  {
+    "question": "What is the process for ACH/Bank Transfer payments for external (non-Penn State) customers?",
+    "answer": "Contact res-acct@psu.edu to request confidential bank transfer information and follow up with a second email to confirm the payment."
+  },
+  {
+    "question": "What is the transaction validation policy for onsite operators at Penn State facilities?",
+    "answer": "Onsite operators are required to review and validate each transaction within 5 calendar days of usage. Failure to do so may cause administrative burden."
+  },
+  {
+    "question": "Where can users find assistance with registration, transaction corrections, or invoice discrepancies at Penn State facilities?",
+    "answer": "Contact LEOHelp@psu.edu for assistance."
+  }
+]

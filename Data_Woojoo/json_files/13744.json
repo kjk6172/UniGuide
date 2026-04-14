@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is BA 821: Foundation in Managerial Accounting, offering 2 credits."
+  },
+  {
+    "question": "What are the two broad aims of this course?",
+    "answer": "The course aims to help students grasp the technical aspects of accounting and emphasizes the context of managerial accounting."
+  },
+  {
+    "question": "What technical aspects of accounting will students study in this course?",
+    "answer": "Students will study methods of cost classification & estimation, cost measurement & allocation, profit planning, and evaluation and control of behavior."
+  },
+  {
+    "question": "How does the firm's non-market setting affect economic arrangements in management accounting?",
+    "answer": "In a non-market setting, the firm suspends market prices that regulate behavior impersonally. Students will study how economic arrangements are organized in such settings."
+  },
+  {
+    "question": "What fields does management accounting integrate notions from?",
+    "answer": "Management accounting integrates notions from diverse fields including economics and sociology."
+  },
+  {
+    "question": "Why is management accounting considered situational?",
+    "answer": "Management accounting is situational because it requires and hones students' facility in both quantitative analyses and qualitative judgments."
+  },
+  {
+    "question": "What role does the course play in helping students understand market prices?",
+    "answer": "Unlike financial accounting, this course does not focus on regulating behavior impersonally through market prices."
+  },
+  {
+    "question": "How does the course help students grasp the technical aspects of cost measurement and allocation?",
+    "answer": "Students will study methods of cost measurement & allocation as part of understanding the technical aspects of accounting."
+  },
+  {
+    "question": "What is the purpose of studying profit planning in this course?",
+    "answer": "Students will study profit planning to help them understand how to plan for profits within firms."
+  },
+  {
+    "question": "Why is the evaluation and control of behavior an important aspect of management accounting?",
+    "answer": "Evaluation and control of behavior helps students understand how to monitor and improve performance within firms."
+  }
+]

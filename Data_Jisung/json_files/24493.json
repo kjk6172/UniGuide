@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on websites protected by Cloudflare?",
+    "answer": "JavaScript must be enabled in your browser to decode the email addresses on websites protected by Cloudflare."
+  },
+  {
+    "question": "How does Cloudflare help with website performance and security?",
+    "answer": "Cloudflare provides performance and security for websites through its services."
+  },
+  {
+    "question": "What is the significance of the 'Ray ID' displayed on the website?",
+    "answer": "The 'Ray ID' is a unique identifier assigned to each request that Cloudflare processes. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What is the IP address shown when accessing websites protected by Cloudflare?",
+    "answer": "The IP address shown when accessing websites protected by Cloudflare is 8.46.37.141, which represents the IP address of Cloudflare's network."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is protected and optimized for performance by Cloudflare's services."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does 'You are unable to access this email address psu.edu' mean?",
+    "answer": "This message indicates that the email address on the website psu.edu is hidden due to Cloudflare's email protection feature."
+  },
+  {
+    "question": "What is Cloudflare Ray ID and what does it represent?",
+    "answer": "Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. It helps in troubleshooting issues related to the request."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "Your IP address, as shown by the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What does 'The website from which you got to this page is protected by Cloudflare' mean?",
+    "answer": "This message indicates that the website you visited is protected by Cloudflare, which hides email addresses and provides security for the site."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser on a website protected by Cloudflare?",
+    "answer": "If you don't enable JavaScript in your browser on a website protected by Cloudflare, you won't be able to decode the hidden email addresses."
+  }
+]

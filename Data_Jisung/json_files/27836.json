@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the pre-approved supporting courses for Forensic Science majors who began at Penn State in Fall 2023 or later in the Forensic Chemistry Option?",
+    "answer": "The Forensic Chemistry Option requires selecting 9 credits from BMB 428 – Physical Chemistry with Biological Applications, CHEM 410 – Inorganic Chemistry, CHEM 412 – Transition Metal Chemistry, CHEM 423W – Chemical Spectroscopy, CHEM 430 – Structural Analysis of Organic Compounds, CHEM 431W – Organic and Inorganic Preparations, CHEM 450 – Physical Chemistry: Thermodynamics, CHEM 452 – Physical Chemistry: Quantum Chemistry, FRNSC 419 - Firearm and Toolmark Examination, FRNSC 460 - Medicolegal Death Investigation, or FRNSC 490 - Traceology and Event Reconstruction."
+  },
+  {
+    "question": "What are the pre-approved supporting courses for Forensic Science majors who began at Penn State in Fall 2023 or later in the Forensic Biology Option?",
+    "answer": "The Forensic Biology Option requires selecting courses from ANTH 410 (Osteology), ANTH 411 (Skeletal Forensic Anthropology), ANTH 413 (Molecular Forensic Anthropology), ANTH 466 (The Skull), BBH/HPA 440 (Principles of Epidemiology), BIOL 222* (Genetics), BIOL 414 (Taxonomy of Seed Plants), BIOL 437 (Histology), BIOL 472 (Mammalian Physiology), CHEM 227* (Analytical Chemistry), CRIM/WMNST 423 (Sexual and Domestic Violence), CRIM/CRIMJ 424 (Drugs and Crime), CRIM 425 (Organized Crime), CRIM 467 (Law and Society), CRIM 469 (Seminar in the Law), CRIM 482 (Seminar, Criminal Justice Agency Administration), ENT 313 (Introduction to Entomology), ENT 410 (Insect Structure and Function), ENT 450 (Medical Entomology), FRNSC 427W* (Forensic Chemistry), FRNSC 496 (Independent Research), PSYCH 445 (Forensic Psychology), PSYCH 462 (Physiological Psychology), or PSYCH 470 (Abnormal Psychology)."
+  },
+  {
+    "question": "What is the requirement for double counting if required in an option at Penn State?",
+    "answer": "Cannot double count if required in an option."
+  },
+  {
+    "question": "What are the prerequisites for CHEM 412 – Transition Metal Chemistry at Penn State?",
+    "answer": "CHEM 412 requires CHEM 202 or CHEM 210 and CHEM 310; Prerequisite or concurrent: CHEM 450 or CHEM 452."
+  },
+  {
+    "question": "What are the prerequisites for FRNSC 427W – Forensic Chemistry at Penn State?",
+    "answer": "FRNSC 427W requires a prerequisite of CHEM 227."
+  },
+  {
+    "question": "What are the prerequisites for BIOL 222* (Genetics) at Penn State?",
+    "answer": "BIOL 222 requires 3 credits in biological sciences."
+  },
+  {
+    "question": "What is the prerequisite for CRIM/WMNST 423 – Sexual and Domestic Violence at Penn State?",
+    "answer": "CRIM 100 or WMNST 001"
+  },
+  {
+    "question": "What is the prerequisite for ENT 410 (Insect Structure and Function) at Penn State?",
+    "answer": "Prerequisite of BIOL 220W and 240W"
+  },
+  {
+    "question": "What is the prerequisite for FRNSC 496 (Independent Research) at Penn State?",
+    "answer": "Not specified."
+  }
+]

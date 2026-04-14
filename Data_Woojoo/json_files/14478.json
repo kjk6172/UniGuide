@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is CAS 100S: Effective Speech"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to CAS (College of Arts and Sciences)."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to teach principles of communication, implemented through presentation of speeches, analysis, group discussion, and message evaluation."
+  },
+  {
+    "question": "Is CAS 100S a first-year seminar?",
+    "answer": "Yes, CAS 100S is a first-year seminar."
+  },
+  {
+    "question": "What are the General Education categories that this course falls under?",
+    "answer": "This course falls under Writing/Speaking (GWS) and General Education."
+  },
+  {
+    "question": "What is one of the GenEd Learning Objectives for this course?",
+    "answer": "One of the GenEd Learning Objectives for this course is Effective Communication."
+  },
+  {
+    "question": "What other GenEd Learning Objective does this course focus on?",
+    "answer": "This course also focuses on Critical and Analytical Thinking."
+  },
+  {
+    "question": "In what category does the 'Effective Communication' GenEd Learning Objective fall under?",
+    "answer": "The 'Effective Communication' GenEd Learning Objective falls under Writing/Speaking (GWS)."
+  },
+  {
+    "question": "What is the GenEd Learning Objective 'Crit and Analytical Think' related to?",
+    "answer": "The GenEd Learning Objective 'Crit and Analytical Think' is related to critical thinking skills."
+  }
+]

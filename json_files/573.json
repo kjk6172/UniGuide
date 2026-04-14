@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "EE 456: Introduction to Neural Networks"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "Artificial Neural Networks as a solving tool for difficult problems for which conventional methods are not applicable."
+  },
+  {
+    "question": "Who can enroll in this course?",
+    "answer": "Students who have completed (CMPSC 201 or CMPSC 121 or CMPSC 131) and MATH 220."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "(CMPSC 201 or CMPSC 121 or CMPSC 131) and MATH 220"
+  },
+  {
+    "question": "What is the objective of this course?",
+    "answer": "To give students hands-on experiences in identifying the best types of ANN, plus developing and applying ANN to solve difficult problems."
+  },
+  {
+    "question": "What will students be introduced to during this course?",
+    "answer": "A variety of Artificial Neural Networks (ANN)"
+  },
+  {
+    "question": "What is the final project for this course?",
+    "answer": "Students will develop a final project, in which they will apply ANN to widely varied problems."
+  },
+  {
+    "question": "What are some examples of applications where students may use ANN from this course?",
+    "answer": "I) students from EE may be interested in applying ANN to solve control problems; II) students from Material Sciences may be interested in applying ANN to predict the pitting corrosion of components; III) students from Petroleum Engineering may be interested in applying ANN to characterize the life of a reservoir; IV) students from Agricultural Engineering may be interested in applying ANN to sort apples automatically, etc."
+  },
+  {
+    "question": "What are the cross-listed courses for EE 456?",
+    "answer": "EGEE 456 , ESC 456"
+  }
+]

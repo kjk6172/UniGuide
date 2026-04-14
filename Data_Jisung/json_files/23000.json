@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "Geography 483 - Problem Solving with GIS"
+  },
+  {
+    "question": "What are the objectives of this course?",
+    "answer": "At the successful completion of this course, students should be able to perform basic spatial analysis, utilize geocoding, create presentation-quality maps, differentiate between vector and raster data, formulate a workflow that solves a problem by utilizing appropriate GIS skills and concepts."
+  },
+  {
+    "question": "What materials are required for this course?",
+    "answer": "The required materials include the textbook 'GIS Fundamentals: A first text on Geographic Information Systems' by Bolstad, ArcGIS Pro, ArcGIS Desktop (ArcMap) and extensions, QGIS, and access to Canvas."
+  },
+  {
+    "question": "What is the expected time commitment for this course?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "The major assignments include four class projects, four quizzes, four graded discussion forums, a final project, a final quiz, and peer review."
+  },
+  {
+    "question": "Which software is required for active Penn State students?",
+    "answer": "Active Penn State students have free access to ArcGIS Pro, ArcGIS Desktop (ArcMap) and extensions, and QGIS."
+  },
+  {
+    "question": "What is the prerequisite for this course?",
+    "answer": "The prerequisite for this course is GEOG 482: Making Maps that Matter with GIS."
+  },
+  {
+    "question": "What are the expectations for students in this course?",
+    "answer": "Students are expected to keep up with the class schedule, communicate with instructors and fellow students, and maintain a positive attitude and diligence."
+  },
+  {
+    "question": "How is the course structured?",
+    "answer": "The course consists of readings, hands-on projects, quizzes, and discussions. It is a 'paced' course with an established start and end date, and students will interact with other students throughout the course."
+  },
+  {
+    "question": "What is the final project in this course?",
+    "answer": "The final project involves solving a problem by utilizing appropriate GIS skills and concepts. It accounts for 30% of the total course grade, along with the final quiz and peer review."
+  }
+]

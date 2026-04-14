@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the role of the Office of Student Aid at Penn State?",
+    "answer": "The Office of Student Aid administers all federal, state, institutional, and private funds throughout Penn State for undergraduate, graduate, law, and medical students."
+  },
+  {
+    "question": "How do students receive their financial aid notification at Penn State?",
+    "answer": "Students who submit the Free Application for Federal Student Aid (FAFSA) and meet Federal and Penn State Student Financial Aid Eligibility Requirements will receive a financial aid notification via email from Penn State's Office of Student Aid."
+  },
+  {
+    "question": "What is calculated through a formula established by federal law after completing the FAFSA?",
+    "answer": "The Student Aid Index (SAI) is calculated, which takes into account many variables including income and assets, number of people living in your household, state of residence, and cost of attendance."
+  },
+  {
+    "question": "What determines a student's financial need?",
+    "answer": "Your financial need equals your cost of attendance minus your SAI."
+  },
+  {
+    "question": "What are the application requirements for financial aid at Penn State?",
+    "answer": "Requirements include having a high school diploma, being a citizen or eligible non-citizen with a valid Social Security Number, submitting the FAFSA yearly, complying with any and all requests for information, remaining in good standing on educational loans and grants per the National Student Loan Database System (NSLDS), and being enrolled in an eligible degree or certificate program."
+  },
+  {
+    "question": "What is the Federal requirement for financial aid at Penn State?",
+    "answer": "The Office of Student Aid will monitor your Financial Aid Offer throughout each semester to ensure your student aid does not exceed your financial need or your costs. If this occurs, a hold will temporarily appear on the homepage of your LionPATH account indicating that you have an ‘Overaward of Financial Aid'."
+  },
+  {
+    "question": "What happens if a student's aid package exceeds their total costs or need?",
+    "answer": "An overaward exists when a student's aid package exceeds their total costs or their need. If this occurs, the Office of Student Aid may have to adjust your aid package in order to eliminate the overaward."
+  },
+  {
+    "question": "How can students determine their financial aid need?",
+    "answer": "Completing the Free Application for Federal Student Aid (FAFSA) is the first step in determining the types of aid for which you are eligible. Once you have completed your FAFSA, your Student Aid Index (SAI) is calculated through a formula established by federal law."
+  },
+  {
+    "question": "What happens when a student's loan goes into collections?",
+    "answer": "The Department of Education has resumed collections on May 5, 2025 on its defaulted federal student loan portfolio. If you fail to make (and comply with) other arrangements to repay the debt, which could include entering into a loan rehabilitation agreement, ED can use a variety of methods to collect your defaulted federal student loan such as withholding money from income tax refunds and wages."
+  }
+]

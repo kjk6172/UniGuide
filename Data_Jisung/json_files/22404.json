@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What page provides information on Penn State's sustainability performance?",
+    "answer": "The View our Progress page"
+  },
+  {
+    "question": "Who are the Sustainability Data Interns at Penn State who have updated the latest dashboard?",
+    "answer": "Seungjae Lee and Linh Tran"
+  },
+  {
+    "question": "What does the Source Energy dashboard detail about Penn State's energy usage?",
+    "answer": "The total source energy usage per campus, including energy use per weighted campus user. It also allows you to view energy commodities by year and filter by campus."
+  },
+  {
+    "question": "What does the Building-level Energy Use Intensity (EUI) dashboard detail?",
+    "answer": "Energy use intensity (EUI) per building function and year. It also provides data tables and charts that showcase building level energy usage."
+  },
+  {
+    "question": "What categories does the Procurement dashboard focus on in terms of sustainability standards?",
+    "answer": "Categories include Electronics, Office Paper, and Janitorial Supplies"
+  },
+  {
+    "question": "What information is contained in the Transportation dashboard regarding Penn State's fleet vehicles?",
+    "answer": "Total fleet vehicles by fuel type and a breakdown of commute modes for faculty, staff, and students."
+  },
+  {
+    "question": "What does the Waste dashboard detail about the University Park campus waste generation?",
+    "answer": "Total waste generation for the University Park campus. It also allows you to see data tables, filter by traditional waste streams, and learn more about Penn State's efforts to effectively manage their waste."
+  },
+  {
+    "question": "What does the Water dashboard showcase in terms of Penn State's water consumption?",
+    "answer": "Total water consumption by campus. It also provides campus-level data and information about Penn State's ongoing water conservation efforts."
+  },
+  {
+    "question": "What does the Greenhouse Gas Emissions Inventory dashboard detail about Penn State's emissions?",
+    "answer": "Penn State's greenhouse gas emissions by sector and scope. It also provides totals, a breakdown by campus, and emissions per weighted campus users."
+  },
+  {
+    "question": "How can one get more information on the dashboard or sustainability efforts at Penn State?",
+    "answer": "By contacting sustainability@psu.edu"
+  }
+]

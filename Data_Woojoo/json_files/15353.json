@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is CMPSC 221: Object Oriented Programming with Web-Based Applications"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the main focus of CMPSC 221?",
+    "answer": "The main focus of CMPSC 221 is advanced object-oriented principles and their application to web-based, net-centric computing."
+  },
+  {
+    "question": "What are some major topics covered in this course?",
+    "answer": "Major topics include virtual machines, intermediate code generation (Java-specific), graphical user interfaces (GUI) design, event handling, server-side programming with database queries, and security, permissions, and file management concepts for client/server systems."
+  },
+  {
+    "question": "What do extensive programming assignments in this course provide an understanding of?",
+    "answer": "Extensive programming assignments provide an understanding of the entire process of client/server development including interface prototyping, program design, implementation of both client and server programs, unit testing, and documentation."
+  },
+  {
+    "question": "What does this course prepare students for?",
+    "answer": "This course prepares students to meet immediate demands in solving complex computational problems."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for CMPSC 221?",
+    "answer": "The enforced prerequisite at enrollment for CMPSC 221 is either CMPSC 122 or CMPSC 132."
+  },
+  {
+    "question": "What are the topics that are not covered in this course?",
+    "answer": "The topics that are not explicitly mentioned as being covered in this course include but are not limited to network protocols, distributed systems, cloud computing, and mobile app development."
+  },
+  {
+    "question": "What programming languages might be used in this course?",
+    "answer": "Given the context of the course description, it is likely that Java will be one of the programming languages used in this course."
+  },
+  {
+    "question": "Is database management a part of this course?",
+    "answer": "Yes, server-side programming with database queries is mentioned as a major topic in this course."
+  }
+]

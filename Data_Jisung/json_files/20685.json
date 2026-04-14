@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of the website?",
+    "answer": "The main topic of the website is Accident Reporting and Investigation."
+  },
+  {
+    "question": "What are the subtopics related to employee accidents on the website?",
+    "answer": "The subtopics related to employee accidents on the website include Creating an Electronic First Report of Injury (FROI) and Supervisor's Accident Investigation Report, which can be found under SY04 - Employee Accidents - Reporting and Investigation."
+  },
+  {
+    "question": "What is SY03 about on the website?",
+    "answer": "SY03 on the website pertains to Emergencies Involving Students."
+  },
+  {
+    "question": "What are some quick links available on the website?",
+    "answer": "Some quick links available on the website include In Case of Emergency, Report a Safety Issue, and Training Satisfaction Survey."
+  },
+  {
+    "question": "Where can one find information about reporting an accident involving a student on the website?",
+    "answer": "Information about reporting an accident involving a student can be found under SY03 - Emergencies Involving Students."
+  },
+  {
+    "question": "What are Program Snapshots and Safety Data Sheets on the website?",
+    "answer": "Program Snapshots and Safety Data Sheets are not explicitly defined in the provided context, but they can be found as quick links on the website."
+  },
+  {
+    "question": "Is there a section for reporting a safety issue on the website?",
+    "answer": "Yes, Report a Safety Issue is one of the quick links available on the website."
+  },
+  {
+    "question": "What is not explicitly defined in the provided context?",
+    "answer": "Program Snapshots and Safety Data Sheets are not explicitly defined in the provided context."
+  },
+  {
+    "question": "What is the purpose of the Training Satisfaction Survey on the website?",
+    "answer": "The purpose of the Training Satisfaction Survey on the website is not explicitly stated, but it can be found as a quick link."
+  },
+  {
+    "question": "What does the Breadcrumb section indicate on the website?",
+    "answer": "The Breadcrumb section on the website indicates the path taken through the site's hierarchy. For example, Accident Reporting and Investigation is the current page, which can be traced back to Home."
+  }
+]

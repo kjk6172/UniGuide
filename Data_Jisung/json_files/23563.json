@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security services for websites, including protecting them from malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on a website?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the function of Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does IP: Click to reveal mean in this context?",
+    "answer": "IP: Click to reveal refers to the IP address of the user accessing the website, which is hidden for privacy reasons."
+  },
+  {
+    "question": "What does Performance & security by Cloudflare mean?",
+    "answer": "Performance & security by Cloudflare means that the website is protected and optimized for performance by Cloudflare's services."
+  }
+]

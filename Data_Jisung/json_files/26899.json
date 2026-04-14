@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are data transformations in the context of regression analysis?",
+    "answer": "Data transformations in the context of regression analysis are techniques used to describe curvature. They can be employed to correct for violations of assumptions in a multiple linear regression model, particularly the 'L' and 'E' assumptions."
+  },
+  {
+    "question": "Why are data transformations useful in regression analysis?",
+    "answer": "Data transformations can be usefully employed to correct for violations of assumptions in a multiple linear regression model, particularly the 'L' and 'E' assumptions."
+  },
+  {
+    "question": "What are the 'L' and 'E' assumptions in multiple linear regression?",
+    "answer": "The 'L' assumption refers to the linearity of the relationship between the independent variables and the dependent variable. The 'E' assumption refers to the equal variance of error terms across all levels of the independent variables."
+  },
+  {
+    "question": "When is it necessary to use data transformations in multiple linear regression?",
+    "answer": "It is necessary to use data transformations in multiple linear regression when there are violations of the 'L' and 'E' assumptions."
+  },
+  {
+    "question": "What happens if the 'L' assumption is violated in multiple linear regression?",
+    "answer": "If the 'L' assumption is violated, the relationship between the independent variables and the dependent variable may not be correctly modeled by a straight line."
+  },
+  {
+    "question": "What happens if the 'E' assumption is violated in multiple linear regression?",
+    "answer": "If the 'E' assumption is violated, the error terms may not have equal variance across all levels of the independent variables, which can lead to biased and inconsistent estimates."
+  },
+  {
+    "question": "Where will the topic of data transformations be covered in more detail?",
+    "answer": "The topic of data transformations will be covered in more detail in Lesson 9."
+  },
+  {
+    "question": "What is the purpose of the 'Previous' and 'Next' links on the website?",
+    "answer": "The 'Previous' and 'Next' links on the website allow users to navigate through the lessons, moving backwards or forwards as needed."
+  },
+  {
+    "question": "What is the purpose of the 'Software Help 7' link on the website?",
+    "answer": "The 'Software Help 7' link on the website likely provides assistance with using software for regression analysis in Lesson 7."
+  }
+]

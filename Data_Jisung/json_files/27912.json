@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is PHYS 250: Introductory Physics I, offering 4 credits."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Topics covered include one- and two-dimensional motion, vectors, relative and circular motion, force and dynamics, Newton's laws of motion, work and kinetic energy, potential energy and energy conservation, momentum, rotational motion and angular velocity, static equilibrium and properties of materials, static and moving fluids, vibrations, simple harmonic motion, general properties of waves, sound and human hearing, temperature and kinetic theory, heat and calorimetry, and the basic laws of thermodynamics."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The course aims to provide students with a working knowledge of elementary physics principles, their applications to everyday phenomena and to the life sciences, to enhance their conceptual understanding of physical laws, and to increase their problem-solving abilities."
+  },
+  {
+    "question": "What are the mathematical prerequisites for this course?",
+    "answer": "The mathematical prerequisites for this course (and PHYS 251) are mathematics at the level of algebra and trigonometry, demonstrated by suitable coursework or satisfactory performance on the mathematical proficiency exam."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "The enforced prerequisite at enrollment includes MATH 22 and MATH 26, or other specified math courses, or satisfactory performance on the mathematics proficiency examination."
+  },
+  {
+    "question": "Is this course a part of the Bachelor of Arts degree requirements?",
+    "answer": "Yes, PHYS 250 meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What is the GenEd Learning Objective: Effective Communication for this course?",
+    "answer": "The GenEd Learning Objective: Effective Communication for this course is to enhance students' communication skills."
+  },
+  {
+    "question": "What is the GenEd Learning Objective: Crit and Analytical Think for this course?",
+    "answer": "The GenEd Learning Objective: Crit and Analytical Think for this course is to develop students' critical thinking and analytical skills."
+  },
+  {
+    "question": "What is the GenEd Learning Objective: Key Literacies for this course?",
+    "answer": "The GenEd Learning Objective: Key Literacies for this course is to improve students' key literacy skills."
+  },
+  {
+    "question": "Is PHYS 251 a prerequisite for this course?",
+    "answer": "No, PHYS 251 is the second semester continuation of this course, which is a prerequisite for PHYS 251."
+  }
+]

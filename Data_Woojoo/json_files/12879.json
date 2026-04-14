@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Geodesign History, Theory, Principles (GEODZ 511) about?",
+    "answer": "Geodesign History, Theory, Principles is a course that studies the theory and principles of geospatially-based design by investigating the methods and collaborative nature of the geodesign process. The course provides a comprehensive overview of the geodesign process, including designing in geographic space, issue identification, process evaluation, fast iteration and alternative scenario generation, multidisciplinary collaboration, and the role of science- and value-based decision making."
+  },
+  {
+    "question": "What are the components of GEODZ 511?",
+    "answer": "GEODZ 511 consists of lectures, readings in course literature, small group discussion forums, and individual topic investigation. In this course students will explore the questions, challenges, and the values of the geodesign framework."
+  },
+  {
+    "question": "What is the final project in GEODZ 511?",
+    "answer": "The final project in GEODZ 511 requires students to research the physical and social characteristics, data, and teaming-expertise required to deploy a study for their topic, and report on how their proposed geodesign framework enables creative change for that location."
+  },
+  {
+    "question": "What is GEODZ 596A about?",
+    "answer": "GEODZ 596A is a course where students prepare and peer-review presentation of proposal for an individual capstone geodesign project. Prerequisite: GEODZ852"
+  },
+  {
+    "question": "What is the prerequisite for GEODZ 596B?",
+    "answer": "The prerequisite for GEODZ 596B is GEODZ596A"
+  },
+  {
+    "question": "What does GEODZ 822 teach?",
+    "answer": "GEODZ 822 teaches the principles, inherent values and practical applications of Evaluation and Decision models as implemented within the Geodesign Framework. Prerequisite: GEODZ511"
+  },
+  {
+    "question": "What is the prerequisite for GEODZ 824?",
+    "answer": "The prerequisite for GEODZ 824 is GEODZ822"
+  },
+  {
+    "question": "What does GEODZ 826 teach?",
+    "answer": "GEODZ 826 teaches the principles, inherent values and practical applications of Representation and Change models as implemented within the Geodesign Framework. Prerequisite: GEODZ822"
+  },
+  {
+    "question": "What are the prerequisites for GEODZ 842?",
+    "answer": "The prerequisites for GEODZ 842 are either GEODZ824 or GEODZ826"
+  },
+  {
+    "question": "What does GEODZ 852 teach?",
+    "answer": "GEODZ 852 is a problems-based workshop where students apply geodesign process, in a collaborative setting, to urban-scale landscape change and land planning topics. Prerequisite: GEODZ842"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the center that awarded seed funding to seven interdisciplinary research projects?",
+    "answer": "The Penn State Center for Socially Responsible Artificial Intelligence (CSRAI)"
+  },
+  {
+    "question": "Who is the director of CSRAI and what is his position?",
+    "answer": "S. Shyam Sundar, who is the James P. Jimirro Professor of Media Effects in the Donald P. Bellisario College of Communications"
+  },
+  {
+    "question": "How much funding was awarded to the seven interdisciplinary research projects?",
+    "answer": "More than $159,000"
+  },
+  {
+    "question": "What is the primary purpose of these seed grants?",
+    "answer": "To support the formation of interdisciplinary research teams and early-stage projects that demonstrate strong potential to obtain external funding"
+  },
+  {
+    "question": "Which field dominated the pool of proposals for a second year in a row?",
+    "answer": "Generative AI, or large language models"
+  },
+  {
+    "question": "What is the aim of the project 'A Future Where Assessing Placentas is Possible for All Births'?",
+    "answer": "To develop an AI-based software tool called PlacentaVision, which aims to assess and triage placentas via digital photographs, ensuring timely and equitable clinical care across all birth settings"
+  },
+  {
+    "question": "What is the objective of the project 'Artificial Intelligence Driven Workflows for Assisting in Synthesizing Climate Change Assessment for Water Adaptation Progress'?",
+    "answer": "To develop the Water Adaptation Synthesis Portal (WASP), an AI-powered system that automates evidence extraction to streamline adaptation tracking in California's water sector"
+  },
+  {
+    "question": "What is the goal of the project 'Communities in the Loop: Developing AI for Black Digital Archives'?",
+    "answer": "To advance socially responsible AI in Black archives through an interdisciplinary initiative involving scholars and students from diverse fields at Penn State"
+  },
+  {
+    "question": "What does the project 'Comparative Analysis of AI Models and Human Judgments for Evaluation of Student Writing With and Without Non-Normative Use of English Language' aim to achieve?",
+    "answer": "To develop natural language processing tools for formative assessments that account for linguistic diversity by prioritizing students' understanding over non-normative language use, such as unconventional grammar or idiomatic expressions"
+  },
+  {
+    "question": "What is the aim of the project 'Understanding Rural Health Care Attitudes Toward AI'?",
+    "answer": "To explore perceptions of AI-mediated health care among rural populations, focusing on factors like socioeconomic status, population density and technology exposure that influence trust and compliance with AI-generated medical recommendations"
+  }
+]

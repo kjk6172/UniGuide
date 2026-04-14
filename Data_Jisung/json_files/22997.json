@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "GEOG 480 - Exploring Remote Sensing in Spatial Data Science"
+  },
+  {
+    "question": "Who should enroll in Geog 480?",
+    "answer": "Students who have a solid conceptual foundation in geospatial information science and technology (equivalent to Geog 482 and Geog 483). It is appropriate for those who are already working in the geospatial profession and wish to use imagery data in visualization and spatial analysis."
+  },
+  {
+    "question": "What are the objectives of this course?",
+    "answer": "Students who excel in this course will be able to show understanding of the basic principles of Earth observations using remote sensing, communicate the results and process of using remote sensing, and apply remote sensing to practical spatial data science problems."
+  },
+  {
+    "question": "What is the required textbook for this course?",
+    "answer": "Campbell, James B. 2011. Introduction to Remote Sensing, 6th edition. New York. The Guilford Press. ISBN 978-1462549405."
+  },
+  {
+    "question": "What is an optional textbook for this course?",
+    "answer": "Parece, Tammy, McGee, John, Campbell, Jim 2019. Workbook: Remote Sensing with ArcGIS Pro. Virginia Tech. ISBN: 1797570986."
+  },
+  {
+    "question": "What software is required for this course?",
+    "answer": "Administrator-level password for your computer, ArcGIS Pro (free of charge for active students), 7-Zip (or similar) (free download), Screen Capture Utility (free versions available)."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "GEOG 482 and GEOG 483 (or equivalent professional experience). It is expected that students are conversant in fundamental concepts of GIS and have hands-on experience with ArcGIS Pro."
+  },
+  {
+    "question": "What are some examples of knowledge and skills required before starting this course?",
+    "answer": "Explain the concept of map scale, explain the concept of a map projection, describe the difference between a vector and a raster data set, explain the difference between an Esri SHP file and a feature class, explain the difference between a 2D and 3D SHP file or feature class, manage GIS data files in the Esri interface, access data management, data conversion, and data analysis tools in the Esri interface, add a vector data layer to a project file, add a raster data layer to a project file, create a new SHP file or feature class, edit a SHP file or feature class using the Editor toolbar, change symbols for a SHP file or feature dataset using Symbology Properties, view and edit the attribute table for a SHP file, feature class, or raster layer."
+  },
+  {
+    "question": "What is the average time students can expect to spend on course work per week?",
+    "answer": "An average of 12 – 15 hours per week"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is considered as one serving of fruits and vegetables?",
+    "answer": "One serving of fruits and vegetables is equivalent to 1 medium fruit, ½ cup of chopped, canned or cooked fruit, ¼ cup of dried fruit, 1 cup of raw leafy greens, ½ cup of raw or cooked vegetables, or ½ cup of 100% fruit or vegetable juice."
+  },
+  {
+    "question": "What are the recommendations provided by Dietary Guidelines for Americans 2010 regarding fruit and vegetable intake?",
+    "answer": "The guidelines recommend increasing fruit and vegetable intake and eating a variety of vegetables, especially dark-green, red, and orange vegetables, and beans and peas."
+  },
+  {
+    "question": "What are the recommendations for consuming fruit juice by the American Academy of Pediatrics?",
+    "answer": "The AAP recommends not giving juice to infants younger than 12 months, limiting juice to 4 oz per day in children under 4 years old, 4-6 oz per day in children 4-6 years old, and 8 oz per day in children and adolescents 7 years and older. They also advise that fruit juice offers no nutritional benefits over whole fruits."
+  },
+  {
+    "question": "What percentage of a person's plate should be filled with fruits and vegetables according to the United States Department of Agriculture?",
+    "answer": "The USDA recommends that half of a person's plate should be filled with fruits and vegetables."
+  },
+  {
+    "question": "What is considered as screen time according to the American Academy of Pediatrics?",
+    "answer": "Screen time refers to free time spent sitting or reclining in front of televisions, computers, tablets, and similar screens."
+  },
+  {
+    "question": "What are the recommendations for screen time by the American Academy of Pediatrics?",
+    "answer": "The AAP recommends no screen time for children under 2 years of age, less than 2 hours per day of screen time for children and adolescents 2 years of age and older."
+  },
+  {
+    "question": "What is physical activity according to the context provided?",
+    "answer": "Physical activity is any movement of the body that raises one's heart rate above resting. It includes structured physical activities (planned) and unstructured physical activities (free-play). Aerobic, muscle-strengthening, and bone-strengthening activities are types of physical activities."
+  },
+  {
+    "question": "What are the recommendations for physical activity by the National Association for Sport and Physical Education?",
+    "answer": "Infants under 12 months should engage in structured and unstructured physical activities each day that are devoted to exploring movement and developing motor skills. Toddlers ages 12 to 36 months should engage in structured physical activities for at least 30 minutes per day plus unstructured physical activities for at least 60 minutes (and up to several hours) per day. Preschoolers ages 3 to 5 years should engage in structured physical activities for at least 60 minutes per day plus unstructured physical activities for at least 60 minutes (and up to several hours) per day. Children and adolescents ages 6 to 17 years should engage in 1 hour of physical activity per day, most of which should be moderate- or vigorous-intensity aerobic physical activities, with muscle-strengthening and bone-strengthening activities included at least 3 days per week."
+  },
+  {
+    "question": "What are sweetened beverages according to the context provided?",
+    "answer": "Sweetened beverages are fruit drinks, sodas, sports drinks, and other beverages with caloric sweeteners like sugars and syrups."
+  },
+  {
+    "question": "What is the conclusion made by researchers from the Robert Wood Johnson Foundation Healthy Eating Research program regarding sweetened beverage intake?",
+    "answer": "The researchers concluded that reducing sweetened beverage intake would have no negative effect on children's health and would reduce the risk of childhood obesity and many other health problems, including type 2 diabetes, poor nutrition, excess caffeine consumption, and dental decay."
+  }
+]

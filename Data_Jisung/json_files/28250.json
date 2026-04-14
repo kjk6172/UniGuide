@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MATH 32: Math for Allied Health Professions."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to build the quantitative reasoning skills needed by workers in Allied Health Professions, such as nurses or therapists."
+  },
+  {
+    "question": "What specific contexts will students become fluent in proportional reasoning?",
+    "answer": "Students will become fluent in proportional reasoning in a variety of contexts, including unit conversion, drug dosage calculations, probability, and logarithmic scales."
+  },
+  {
+    "question": "What tools will students gain from this course?",
+    "answer": "Students gain the tools to communicate and reason about covariation in scenarios such as exponential growth and decay. They also apply tools of probability and descriptive statistics to gain literacy in risk and uncertainty in health settings."
+  },
+  {
+    "question": "What is a prerequisite for enrolling in this course?",
+    "answer": "The enforced prerequisite at enrollment is MATH 4 or satisfactory performance on the math placement exam."
+  },
+  {
+    "question": "Does this course fall under any specific General Education category?",
+    "answer": "Yes, this course falls under the General Education: Quantification (GQ) category."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for this course?",
+    "answer": "The GenEd Learning Objectives for this course are Effective Communication and Key Literacies."
+  },
+  {
+    "question": "In what kind of scenarios will students apply probability and descriptive statistics?",
+    "answer": "Students will apply tools of probability and descriptive statistics to gain literacy in risk and uncertainty in health settings, such as making sense of effect sizes in research literature."
+  },
+  {
+    "question": "What kind of professionals would benefit from this course?",
+    "answer": "Workers in Allied Health Professions, such as nurses or therapists, would benefit from this course."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing decoded email addresses on websites protected by Cloudflare?",
+    "answer": "JavaScript must be enabled in your browser to decode the email addresses on websites protected by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's protection for email addresses?",
+    "answer": "Cloudflare's protection for email addresses aims to prevent spamming and other malicious activities."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It refers to the services provided by Cloudflare that enhance website performance and provide security features."
+  },
+  {
+    "question": "What is the significance of the IP address displayed on the page?",
+    "answer": "The IP address displayed on the page represents the user's Internet Protocol address, which can be used to identify the user's location or device."
+  },
+  {
+    "question": "What does 'Click to reveal' refer to in the context of the IP address?",
+    "answer": "It indicates that the IP address is initially hidden and can be revealed by clicking on it."
+  },
+  {
+    "question": "What is Cloudflare Ray ID and what is its purpose?",
+    "answer": "Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. Its purpose is to help with troubleshooting and identifying the specific request in Cloudflare's logs."
+  },
+  {
+    "question": "What does it mean if I am unable to access an email address on a website protected by Cloudflare?",
+    "answer": "If you are unable to access an email address on a website protected by Cloudflare, it means that the email address has been hidden to prevent it from being accessed by malicious bots."
+  }
+]

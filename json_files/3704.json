@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the principal investigator for the DARPA-funded project on optimizing the qualification process for 3D-printed parts?",
+    "answer": "Guha Manogharan, associate professor of mechanical engineering and co-director of the Center for Innovative Materials Processing through Direct Digital Deposition (CIMP-3D)"
+  },
+  {
+    "question": "Where will Guha Manogharan conduct his research for the DARPA project?",
+    "answer": "Through a subcontract with Southwest Research Institute in San Antonio, Texas"
+  },
+  {
+    "question": "What is the title of the DARPA-funded project that Guha Manogharan is leading?",
+    "answer": "One Part And Life (OPAL)"
+  },
+  {
+    "question": "Which program is the DARPA-funded project a part of?",
+    "answer": "DARPA's Structures Uniquely Resolved to Guarantee Endurance (SURGE) program"
+  },
+  {
+    "question": "What is additive manufacturing, also known as 3D printing?",
+    "answer": "Additive manufacturing (AM) is a process that incrementally adds materials like metals, polymers or ceramics to print a 3D structure"
+  },
+  {
+    "question": "What industries can benefit from additive manufacturing?",
+    "answer": "A wide range of industries including aerospace, defense, and biomedical, among others"
+  },
+  {
+    "question": "Why is the current qualification and certification approach for printed parts expensive and inefficient?",
+    "answer": "Current approaches require researchers to qualify printed parts on a machine-by-machine basis which significantly slows broader adoption of metal AM for large-scale production"
+  },
+  {
+    "question": "What is the goal of DARPA's SURGE program?",
+    "answer": "The goal of SURGE is to improve the process by developing a new approach of assessing individual 3D-printed parts' fatigue performance during printing"
+  },
+  {
+    "question": "What will be the impact of this research on the metal AM supply chain?",
+    "answer": "This funding will help researchers advance the robustness and efficiency of the metal AM supply chain across the United States"
+  },
+  {
+    "question": "What potential impact could this technology have on various engineering applications?",
+    "answer": "The technology could revolutionize the production process for metal parts in defense, aerospace, and a variety of other engineering applications, making it faster and more efficient than ever before"
+  }
+]

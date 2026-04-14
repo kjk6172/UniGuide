@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's name?",
+    "answer": "The website's name is LISTSERV at Penn State."
+  },
+  {
+    "question": "Where can I access the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to log in to the LISTSERV web interface?",
+    "answer": "To log in, you need an email address and password."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the website."
+  },
+  {
+    "question": "How do I register for the service?",
+    "answer": "You can register by providing an email address and password on the Register page."
+  },
+  {
+    "question": "What should I do if I forget my password?",
+    "answer": "If you forget your password, click on 'Forgot Password?' on the Register page."
+  },
+  {
+    "question": "Who maintains the service?",
+    "answer": "The service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What happens during Penn State IT's system tests?",
+    "answer": "During Penn State IT's system tests between 5:00 a.m. and 7:00 a.m., one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about the service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Who owns the copyright for the website?",
+    "answer": "The Pennsylvania State University owns the copyright for the website."
+  }
+]

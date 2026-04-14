@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the discount offered for groups of ten or more at the Center for the Performing Arts?",
+    "answer": "Groups of ten or more receive a 15% off regular prices."
+  },
+  {
+    "question": "Where can one find group ticket pricing information and seating availability for the Center for the Performing Arts?",
+    "answer": "Call, email, or stop by the Arts Ticket Center."
+  },
+  {
+    "question": "What is the location of the Arts Ticket Center?",
+    "answer": "Eisenhower Auditorium, 367 Shortlidge Road, University Park, PA 16802"
+  },
+  {
+    "question": "What are the operating hours for the Arts Ticket Center?",
+    "answer": "10 a.m.–4:00 p.m., Monday–Friday."
+  },
+  {
+    "question": "How can I contact the Arts Ticket Center?",
+    "answer": "Phone: 814-863-0255, Email: artstix@psu.edu"
+  },
+  {
+    "question": "What is a traditional group for ticket reservations at the Center for the Performing Arts?",
+    "answer": "A traditional group has one group leader who reserves all tickets, collects payment from group members, and pays off the tickets no later than two weeks prior to the event."
+  },
+  {
+    "question": "What is an online group for ticket reservations at the Center for the Performing Arts?",
+    "answer": "The Arts Ticket Center can provide a promo code that allows each member to select and pay for their seats online. There is a $2.00 per ticket fee associated with this option."
+  },
+  {
+    "question": "Can group patrons select from all available seats when using the online group option?",
+    "answer": "Yes, group patrons can select from all of the available seats."
+  },
+  {
+    "question": "What happens if a group hasn't reached the minimum of 10 group tickets two weeks prior to their event with the online group option?",
+    "answer": "They will be charged the regular ticket price."
+  },
+  {
+    "question": "Is there a difference in seating arrangements between traditional and online groups at the Center for the Performing Arts?",
+    "answer": "The Arts Ticket Center can hold seats for your group so you are all seated in the same area with the traditional group option. With the online group option, group patrons can select from all of the available seats."
+  }
+]

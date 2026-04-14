@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the process for signing in to LinkedIn?",
+    "answer": "To sign in to LinkedIn, you can use your email or phone number and password. If you have signed up with Apple, you can also use 'Sign in with Apple'. For new users, there's an option to 'Join now'."
+  },
+  {
+    "question": "What happens after I click on the 'Sign in' button?",
+    "answer": "After clicking 'Sign in', LinkedIn will attempt to log you into your account. If you have provided a valid email or phone number and password, you will be granted access."
+  },
+  {
+    "question": "How does 'Sign in with Apple' work?",
+    "answer": "By choosing 'Sign in with Apple', you can sign in to LinkedIn using your Apple account. This option provides a secure and easy way to log in without needing to remember separate credentials."
+  },
+  {
+    "question": "What should I do if I forget my password?",
+    "answer": "If you forget your password, click on 'Forgot password?' and follow the instructions to reset it. LinkedIn will send a link to your primary email address to help you regain access."
+  },
+  {
+    "question": "What is 'Keep me logged in' option?",
+    "answer": "The 'Keep me logged in' option allows LinkedIn to remember your login credentials, so you don't have to sign in every time you visit the platform."
+  },
+  {
+    "question": "How can I recover my account if I haven't received the email for password reset?",
+    "answer": "If you haven't received the email for password reset, check your spam folder. If the issue persists, consider reaching out to LinkedIn Support for assistance."
+  },
+  {
+    "question": "What are the policies I agree to when joining LinkedIn?",
+    "answer": "By clicking 'Agree & Join LinkedIn', you agree to the User Agreement, Privacy Policy, and Cookie Policy. These documents outline the terms of use, data handling practices, and cookie usage on LinkedIn."
+  },
+  {
+    "question": "What is a one-time link for signing in?",
+    "answer": "A one-time link is an email sent to your primary email address when you forget your password. By clicking on the link, you can sign in instantly to your LinkedIn account."
+  },
+  {
+    "question": "What happens if I'm new to LinkedIn?",
+    "answer": "If you're new to LinkedIn, there's an option to 'Join now'. By clicking this button, you can create a new account and start using the platform."
+  },
+  {
+    "question": "What is the purpose of the 'Resend email' option?",
+    "answer": "The 'Resend email' option allows you to request another one-time link for password reset if you didn't receive the initial email or need a new one."
+  }
+]

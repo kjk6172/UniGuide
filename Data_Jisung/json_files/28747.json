@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the calculus course designed for students in earth and mineral sciences?",
+    "answer": "MATH 141G: Calculus with Earth and Mineral Sciences Applications II"
+  },
+  {
+    "question": "How many credits does MATH 141G have?",
+    "answer": "The course is worth 4 credits."
+  },
+  {
+    "question": "What are the topics covered in MATH 141G?",
+    "answer": "Topics include inverse functions of exponential, logarithmic, and trigonometric functions; indeterminate forms and L'Hopital's rule; various techniques of integration, including integration by parts, trigonometric integrals, trigonometric substitution, and partial fractions; improper integration; infinite sequences and series, tests for convergence and divergence of infinite series, including the integral test, comparison tests, ratio test, root test; power series, Taylor and MacLaurin Series."
+  },
+  {
+    "question": "What is a prerequisite for enrolling in MATH 141G?",
+    "answer": "Students must have completed MATH 140, MATH 140A, MATH 140B, MATH 140E, MATH 140G, or MATH 140H."
+  },
+  {
+    "question": "Which degree program is MATH 141G a part of?",
+    "answer": "MATH 141G is a part of the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What is the General Education category that MATH 141G falls under?",
+    "answer": "MATH 141G falls under the General Education: Quantification (GQ) category."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for MATH 141G?",
+    "answer": "The GenEd Learning Objectives for MATH 141G are Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What is the sequence of calculus courses that MATH 141G is a part of?",
+    "answer": "MATH 141G is the second course in a sequence of three calculus courses designed for students in the earth and mineral sciences and related fields."
+  },
+  {
+    "question": "What are some techniques of integration covered in MATH 141G?",
+    "answer": "Some techniques of integration covered in MATH 141G include integration by parts, trigonometric integrals, trigonometric substitution, and partial fractions."
+  },
+  {
+    "question": "What are some topics related to series that are covered in MATH 141G?",
+    "answer": "Topics related to series that are covered in MATH 141G include infinite sequences and series, tests for convergence and divergence of infinite series, including the integral test, comparison tests, ratio test, root test; power series, Taylor and MacLaurin Series."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the correlation coefficient, r?",
+    "answer": "The correlation coefficient, r, is a statistical measure that determines the strength and direction of the linear relationship between two variables."
+  },
+  {
+    "question": "How is r related to the coefficient of determination R^2?",
+    "answer": "If R^2 is represented in decimal form, obtaining r is achieved by taking the square root of R^2. The sign of r depends on the sign of the estimated slope coefficient b_1."
+  },
+  {
+    "question": "What determines the sign of r?",
+    "answer": "The sign of r depends on the sign of the estimated slope coefficient b_1. If b_1 is negative, then r takes a negative sign. If b_1 is positive, then r takes a positive sign."
+  },
+  {
+    "question": "What is the range of r?",
+    "answer": "The correlation coefficient r always falls within the range of -1 to 1."
+  },
+  {
+    "question": "Why is r unitless?",
+    "answer": "r is a unitless measure because it cancels out the units in the numerator and denominator when calculating the correlation coefficient."
+  },
+  {
+    "question": "What does the formula for r illustrate about b_1 and r?",
+    "answer": "The formula shows that the estimated slope b_1 of the regression line and the correlation coefficient r always share the same sign."
+  },
+  {
+    "question": "What is the interpretation of the Pearson correlation coefficient r?",
+    "answer": "r can only be used to make a statement about the strength of the linear relationship between x and y. If r = -1, there is a perfect negative linear relationship between x and y. If r = 1, there is a perfect positive linear relationship between x and y. If r = 0, there is no linear relationship between x and y."
+  },
+  {
+    "question": "What does the correlation coefficient -0.825 between skin cancer mortality and latitude tell us?",
+    "answer": "The relationship is negative and quite strong since the value is close to -1, indicating that as the latitude increases, the skin cancer mortality rate decreases (linearly)."
+  },
+  {
+    "question": "Why does the order of variables not matter when calculating the Pearson correlation coefficient?",
+    "answer": "The output tells us that the correlation between skin cancer mortality and latitude is still -0.825 regardless of the order in which the variables are specified."
+  }
+]

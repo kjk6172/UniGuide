@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary research question in the example provided?",
+    "answer": "The primary research question is: 'Does the mean size of the infarcted area differ among the three treatment groups — no cooling, early cooling, and late cooling — when controlling for the size of the region at risk for infarction?'"
+  },
+  {
+    "question": "What are the three experimental groups in the example?",
+    "answer": "The three experimental groups are rabbits whose hearts were cooled to 6º C within 5 minutes of the blocked artery ('early cooling'), rabbits whose hearts were cooled to 6º C within 25 minutes of the blocked artery ('late cooling'), and rabbits whose hearts were not cooled at all ('no cooling')."
+  },
+  {
+    "question": "What is the regression model used in the example?",
+    "answer": "The regression model used in the example is: '\ty_i=(\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3})+ε_i', where \ty_i is the size of the infarcted area (in grams) of rabbit i, \tx_{i1} is the size of the region at risk (in grams) of rabbit i, \tx_{i2} = 1 if early cooling of rabbit i, 0 if not, \tx_{i3} = 1 if late cooling of rabbit i, 0 if not, and the independent error terms ε_i follow a normal distribution with mean 0 and equal variance σ^2."
+  },
+  {
+    "question": "What do the predictors x2 and x3 represent in the regression model?",
+    "answer": "The predictors \tx_{2} and \tx_{3} are 'indicator variables' that translate the categorical information on the experimental group to which a rabbit belongs into a usable form. For 'early cooling' rabbits, \tx_{2} = 1 and \tx_{3} = 0, for 'late cooling' rabbits, \tx_{2} = 0 and \tx_{3} = 1, and for 'no cooling' rabbits, \tx_{2} = 0 and \tx_{3} = 0."
+  },
+  {
+    "question": "What does the regression model simplify to for each of the three experimental groups?",
+    "answer": "The model simplifies for each of the three experimental groups as follows: Early Cooling: '\ty_i=(\beta_0+\beta_1x_{i1}+\beta_2)+ε_i', Late Cooling: '\ty_i=(\beta_0+\beta_1x_{i1}+\beta_3)+ε_i', No Cooling: '\ty_i=(\beta_0+\beta_1x_{i1})+ε_i'."
+  },
+  {
+    "question": "What does the coefficient \b2 represent in the regression model?",
+    "answer": "\b2 represents the difference in the mean size of the infarcted area — controlling for the size of the region at risk — between 'early cooling' and 'no cooling' rabbits."
+  },
+  {
+    "question": "What does the coefficient \b3 represent in the regression model?",
+    "answer": "\b3 represents the difference in the mean size of the infarcted area — controlling for the size of the region at risk — between 'late cooling' and 'no cooling' rabbits."
+  },
+  {
+    "question": "How could the researchers use the regression model to answer their research question?",
+    "answer": "The researchers could use the regression model to answer their research question by testing the hypothesis '\b2 = \b3 = 0'."
+  },
+  {
+    "question": "What is the null hypothesis for the first research question provided?",
+    "answer": "The null hypothesis for the first research question is: '\b1 = \b2 = \b3 = 0'."
+  },
+  {
+    "question": "What is the alternative hypothesis for the first research question provided?",
+    "answer": "The alternative hypothesis for the first research question is: 'At least one \bi \ne 0 (for i = 1, 2, 3)'."
+  }
+]

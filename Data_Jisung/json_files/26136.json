@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a confidence interval?",
+    "answer": "A range of values that we can be really confident contains the population mean. It is used to estimate an actual population mean when only a sample from the population of interest is obtained."
+  },
+  {
+    "question": "How is the lower limit of a confidence interval calculated?",
+    "answer": "The lower limit L of the interval is obtained by subtracting the margin of error from the estimate."
+  },
+  {
+    "question": "How is the upper limit of a confidence interval calculated?",
+    "answer": "The upper limit U of the interval is obtained by adding the margin of error to the estimate."
+  },
+  {
+    "question": "What is the general form of most confidence intervals?",
+    "answer": "The general form of most confidence intervals is Sample estimate ± margin of error."
+  },
+  {
+    "question": "What is the formula for a t-interval for a population mean?",
+    "answer": "The formula for the confidence interval in words is: Sample mean ± (t-multiplier × standard error). The formula in notation is: $\bar{x}\textcolor[rgb]{0.8,0,0}{±}t_{\frac{\textcolor[rgb]{0.8,0,0}{\text{α}}}{\textcolor[rgb]{0.8,0,0}{2}},\textcolor[rgb]{0.8,0,0}{n}-\textcolor[rgb]{0.8,0,0}{1}}\textcolor[rgb]{0.8,0,0}{\times }\frac{\textcolor[rgb]{0.8,0,0}{s}}{\textcolor[rgb]{0.8,0,0}{\text{√}}}\textcolor[rgb]{0.8,0,0}{n}$. Note that the t-multiplier depends on the sample size through n - 1 (called the degrees of freedom) and the confidence level (1 - α) × 100% through α/2."
+  },
+  {
+    "question": "What is the standard error in a t-interval for a population mean?",
+    "answer": "The standard error is just another name for the estimated standard deviation of all the possible sample means."
+  },
+  {
+    "question": "What factors affect the width of a t-interval for the mean μ?",
+    "answer": "The width of the interval decreases as the sample standard deviation decreases, the confidence level decreases, and the sample size increases. The sample mean does not affect the length of the interval."
+  },
+  {
+    "question": "What is the role of statistical software like Minitab in calculating confidence intervals?",
+    "answer": "Statistical software such as Minitab will calculate most confidence intervals for us, making it easier to estimate population parameters."
+  },
+  {
+    "question": "Why do we want narrow confidence intervals?",
+    "answer": "Narrower confidence intervals provide more information about the value of the population parameter and are generally preferred over wider ones."
+  }
+]

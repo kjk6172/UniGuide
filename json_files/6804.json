@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Penn State University collaborating on with the Philadelphia Industrial Development Corporation and other technology providers?",
+    "answer": "Penn State University, in collaboration with the Philadelphia Industrial Development Corporation and other technology providers, is demonstrating a cost-effective technology path to increase the use of renewable-energy power generation in Pennsylvania."
+  },
+  {
+    "question": "What type of energy will be used to fuel the gas-fired turbine power generator in this project?",
+    "answer": "Pennsylvania Marcellus shale gas will be used to fuel a gas-fired turbine power generator."
+  },
+  {
+    "question": "What other energy sources are being combined with the gas-fired turbine in this project?",
+    "answer": "Solar cell and battery energy storage systems are being combined with the gas-fired turbine."
+  },
+  {
+    "question": "Where is the alpha prototype system of this project being implemented?",
+    "answer": "The alpha prototype system is being implemented on a 600-kilowatt nano-loop of The Navy Yard microgrid."
+  },
+  {
+    "question": "What buildings are currently powered by the nano-loop?",
+    "answer": "The nano-loop currently powers 8 occupied office buildings, a sewage pump station, and Penn State's GridSTAR house and Solar Energy Training Center facilities."
+  },
+  {
+    "question": "What is the goal of this project?",
+    "answer": "The goal of the project is to provide data and system operation experience for a transferable design guide to develop potential hybrid microgrid sites across the state."
+  },
+  {
+    "question": "What will the data from this project be used for?",
+    "answer": "The data will form the basis of a hybrid system design process for the sizing and operation of resilient, low-carbon footprint microgrids."
+  },
+  {
+    "question": "What is the potential impact of a successful deployment of this project?",
+    "answer": "A successful deployment has the potential to be scaled up to the entire Navy Yard electric grid and could be replicated across the state and nation."
+  },
+  {
+    "question": "Why are gas-fired turbines controversial to some?",
+    "answer": "Gas-fired turbines are controversial to some because while researchers work to improve battery storage technologies and drive prices down, they represent a demonstrably low-carbon approach to power generation."
+  },
+  {
+    "question": "What is the potential of CHP-Enabled Renewable Energy Hybrid systems applied to manufacturing?",
+    "answer": "CHP-Enabled Renewable Energy Hybrid systems applied to manufacturing promises to realize even higher primary energy efficiencies and carbon-footprint reductions, while simultaneously providing a plausible, economically rational path to zero-net carbon-footprint manufacturing."
+  }
+]

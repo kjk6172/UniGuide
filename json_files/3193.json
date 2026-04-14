@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security for websites."
+  },
+  {
+    "question": "Why are email addresses hidden on certain websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What do I need to enable in my browser to access the hidden email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address."
+  },
+  {
+    "question": "Why is my IP revealed on this page?",
+    "answer": "Your IP is revealed for debugging and security purposes."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier for a request that Cloudflare uses for debugging and troubleshooting."
+  },
+  {
+    "question": "What is the purpose of the 'Click to reveal' button next to my IP?",
+    "answer": "The 'Click to reveal' button allows you to see your full IP address, which is usually hidden for privacy reasons."
+  },
+  {
+    "question": "How can I protect my own website with Cloudflare?",
+    "answer": "You can sign up for Cloudflare if you have a website and are interested in protecting it."
+  },
+  {
+    "question": "What is the significance of '8.46.37.141' in this context?",
+    "answer": "It represents your IP address as seen by Cloudflare."
+  }
+]

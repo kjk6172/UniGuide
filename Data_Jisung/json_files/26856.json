@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 3"
+  },
+  {
+    "question": "What does this page cover?",
+    "answer": "It covers Minitab and R commands for the procedures in this lesson."
+  },
+  {
+    "question": "Is there a zip file containing all the data sets used in this lesson?",
+    "answer": "Yes, STAT501_Lesson03.zip"
+  },
+  {
+    "question": "What are some examples of data sets included in the zip file?",
+    "answer": "skincancer.txt and student_height_weight.txt"
+  },
+  {
+    "question": "What is the purpose of the next page?",
+    "answer": "The next page provides Minitab help for SLR estimation & prediction."
+  },
+  {
+    "question": "Can you provide a link to the Minitab Help 3 page?",
+    "answer": "Unfortunately, I cannot create links. However, it is the 'Next' page from this one."
+  },
+  {
+    "question": "What does SLR stand for in the context of this lesson?",
+    "answer": "SLR stands for Simple Linear Regression, a statistical model for understanding the relationship between two continuous variables."
+  },
+  {
+    "question": "Does this page provide any help or instructions for R?",
+    "answer": "Yes, it covers R commands for the procedures in this lesson along with Minitab."
+  },
+  {
+    "question": "What is the title of the previous page?",
+    "answer": "Unfortunately, I cannot determine the exact title as the context provided does not include information about the previous page."
+  },
+  {
+    "question": "Can you provide a brief description of what this lesson covers?",
+    "answer": "This lesson covers procedures using Minitab and R software. The specifics are not detailed in the provided context, but it is likely that it involves statistical analysis based on the data sets mentioned."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses on its protected websites."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that Cloudflare provides both performance optimization and security services for websites."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "Cloudflare Ray ID appears to be a unique identifier assigned to a request, which can help with troubleshooting and understanding the routing of the request."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141."
+  },
+  {
+    "question": "What service does Cloudflare offer to protect websites?",
+    "answer": "Cloudflare offers a service that provides both performance optimization and security for websites, including hiding email addresses from malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on the website protected by Cloudflare?",
+    "answer": "Email addresses are hidden on the website protected by Cloudflare to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the purpose of the 'Click to reveal' button in the context provided?",
+    "answer": "The 'Click to reveal' button allows users to view the hidden email address on the website protected by Cloudflare, once they have enabled JavaScript in their browser."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is Yunfeng Shi and what is his academic position?",
+    "answer": "Yunfeng Shi is an Associate Professor in Health Policy and Administration."
+  },
+  {
+    "question": "What is the h-index of Yunfeng Shi?",
+    "answer": "The h-index of Yunfeng Shi is 620, calculated based on number of publications stored in Pure and citations from Scopus."
+  },
+  {
+    "question": "How many citations does Yunfeng Shi have?",
+    "answer": "Yunfeng Shi has 13 citations."
+  },
+  {
+    "question": "What is the range of research activity years for Yunfeng Shi?",
+    "answer": "The research activity years for Yunfeng Shi are from 2012 to 2025."
+  },
+  {
+    "question": "How many research outputs does Yunfeng Shi have?",
+    "answer": "Yunfeng Shi has 48 research outputs."
+  },
+  {
+    "question": "Who are the six similar profiles to Yunfeng Shi?",
+    "answer": "The names of the six similar profiles to Yunfeng Shi are not provided in the context."
+  },
+  {
+    "question": "What is the minimum collaboration level for lines in the network visualization diagram?",
+    "answer": "The minimum collaboration level for lines in the network visualization diagram is 1."
+  },
+  {
+    "question": "What are the options to filter the number of collaborators in the network visualization diagram?",
+    "answer": "The options to filter the number of collaborators in the network visualization diagram range from 1 to 500, with increments of 1."
+  },
+  {
+    "question": "What are the different types of nodes in the network visualization diagram?",
+    "answer": "The different types of nodes in the network visualization diagram are Force, Circle, In, Out, and Play."
+  },
+  {
+    "question": "What does clicking on a line in the diagram do in the network visualization?",
+    "answer": "Clicking on a line in the diagram shows collaboration details."
+  }
+]

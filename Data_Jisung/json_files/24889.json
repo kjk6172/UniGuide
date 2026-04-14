@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements for websites by hiding email addresses, blocking threats, optimizing content delivery, and improving load times."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses may be hidden to prevent them from being accessed by malicious bots, such as spammers or hackers."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing hidden email addresses on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode and reveal the hidden email addresses on websites protected by Cloudflare."
+  },
+  {
+    "question": "How does Cloudflare protect websites from threats?",
+    "answer": "Cloudflare blocks various types of threats, including malicious traffic, DDoS attacks, and harmful bots, to ensure the security of protected websites."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for debugging and troubleshooting purposes."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' message indicate?",
+    "answer": "The message indicates that the website is protected and optimized by Cloudflare, which provides performance and security enhancements for websites."
+  },
+  {
+    "question": "How can I find my IP address on a Cloudflare-protected website?",
+    "answer": "By clicking on 'Your IP' on a Cloudflare-protected website, you can reveal your IP address."
+  }
+]

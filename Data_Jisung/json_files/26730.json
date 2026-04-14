@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of Lesson 11 in hypothesis testing?",
+    "answer": "Lesson 11 focuses on a hypothesis test for the difference in two population means (\\mu_1 - \\mu_2) using both the pooled two-sample t-test and Welch's t-test."
+  },
+  {
+    "question": "When can the pooled two-sample t-test be used?",
+    "answer": "The pooled two-sample t-test is used when it is assumed that the (unknown) population variances (\\sigma^2_X and \\sigma^2_Y) are equal."
+  },
+  {
+    "question": "What is Welch's t-test?",
+    "answer": "Welch's t-test is another hypothesis test for the difference in two population means (\\mu_1 - \\mu_2), used when it is not assumed that the (unknown) population variances (\\sigma^2_X and \\sigma^2_Y) are equal."
+  },
+  {
+    "question": "Why can't we be 100% sure about the equality of population variances?",
+    "answer": "Because population variances are generally not known, it is impossible to be 100% sure that they are either equal or not equal. Assumptions must be made based on previous knowledge of the populations being studied."
+  },
+  {
+    "question": "How can we determine which hypothesis test to use?",
+    "answer": "To determine which hypothesis test to use, assumptions about the equality of variances must be made based on our previous knowledge of the populations being studied."
+  },
+  {
+    "question": "What is discussed in Section 10.4 of the lesson?",
+    "answer": "Section 10.4 discusses using Minitab for hypothesis testing."
+  },
+  {
+    "question": "What is covered in the Next section after Section 10.4?",
+    "answer": "The next section, 11.1, covers the case when population variances are equal."
+  },
+  {
+    "question": "What is the title of the section following 11.1?",
+    "answer": "The title of the section following 11.1 is not provided in the context."
+  },
+  {
+    "question": "What assumptions are needed for using the pooled two-sample t-test?",
+    "answer": "Assumptions needed for using the pooled two-sample t-test include assuming that the (unknown) population variances (\\sigma^2_X and \\sigma^2_Y) are equal."
+  },
+  {
+    "question": "What assumptions are needed for using Welch's t-test?",
+    "answer": "Assumptions needed for using Welch's t-test do not require the assumption that the (unknown) population variances (\\sigma^2_X and \\sigma^2_Y) are equal."
+  }
+]

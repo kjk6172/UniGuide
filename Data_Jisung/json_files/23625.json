@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spamming."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare to enjoy its performance and security benefits."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spamming and enhancing security."
+  },
+  {
+    "question": "What is the role of Cloudflare in decoding email addresses?",
+    "answer": "Cloudflare enables JavaScript in browsers to decode email addresses that have been hidden on protected websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on certain websites to protect them from being accessed by malicious bots, which could potentially lead to spamming or other security threats."
+  },
+  {
+    "question": "What service does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers a comprehensive service that provides performance and security enhancements for websites, including email protection and bot defense."
+  },
+  {
+    "question": "How can I access the IP address shown on this page?",
+    "answer": "The IP address displayed on this page is 8.46.37.141, which you can click to reveal if it's interactive or copy and paste into a text editor for viewing."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "This phrase indicates that the website is protected and optimized for performance by Cloudflare, a leading service provider in web security and performance enhancement."
+  },
+  {
+    "question": "What is the significance of the 'Cloudflare Ray ID' shown on this page?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a specific request that helps Cloudflare track and manage traffic more efficiently."
+  },
+  {
+    "question": "What does it mean when a website is protected by Cloudflare?",
+    "answer": "When a website is protected by Cloudflare, it benefits from enhanced security measures, including protection against malicious bots, DDoS attacks, and other threats. Additionally, the site may experience improved performance due to content delivery network (CDN) optimization."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the graduate certificate program?",
+    "answer": "Graduate Certificate in IT Analytics"
+  },
+  {
+    "question": "Where can the course work for this program be completed?",
+    "answer": "100% Online"
+  },
+  {
+    "question": "When is the application deadline to start the program in January 2023?",
+    "answer": "Apply by November 20"
+  },
+  {
+    "question": "How many credits are required for this certificate program?",
+    "answer": "9 Credits"
+  },
+  {
+    "question": "What is the cost per credit for this program?",
+    "answer": "$1,037 per credit"
+  },
+  {
+    "question": "Can the credits earned in this certificate program be applied to a Master's degree?",
+    "answer": "Yes, as part of the stackable pathway, the courses required for this 9-credit certificate can also be applied to a Master of Science in Information Science if you apply and are accepted into the program."
+  },
+  {
+    "question": "What programming languages will students learn during the program?",
+    "answer": "R statistical system and Python"
+  },
+  {
+    "question": "Which courses cover predictive analytics skills and programming in Python?",
+    "answer": "DAAN 862: Analytics Programming in Python (3 credits) and Predictive and IT Analytics Courses"
+  },
+  {
+    "question": "What is the name of the course that surveys key topics in predictive analytics using R?",
+    "answer": "IE 575: Foundations of Predictive Analytics (3 credits)"
+  },
+  {
+    "question": "Is financial aid available for students pursuing a certificate?",
+    "answer": "Students pursuing a certificate are considered 'nondegree,' a status that is not eligible for federal student aid. A private alternative loan may be an option to consider."
+  }
+]

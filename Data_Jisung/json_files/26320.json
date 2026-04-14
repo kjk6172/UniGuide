@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the Biostatistics and Bioinformatics research group at Penn State's Department of Statistics?",
+    "answer": "The Biostatistics and Bioinformatics research group at Penn State develops cutting-edge statistical and computational methods to address complex challenges across the life sciences, public health, and biomedical research. Their work spans bioinformatics, molecular biology, epidemiology, global health, and precision medicine."
+  },
+  {
+    "question": "What are some applications of the research conducted by the Biostatistics and Bioinformatics group?",
+    "answer": "Applications range from understanding the spread of infectious diseases to analyzing large-scale genomic and population health data. The group's work drives impactful discoveries in population health, medicine, and evolution."
+  },
+  {
+    "question": "What are some areas of expertise among the faculty members?",
+    "answer": "Faculty expertise includes Bayesian Models, Statistical Computing, Small Area Estimation, Diagnostics for Complicated Statistical Models, High-dimensional & Undersampled data, Regression & Multivariate Methods, Bioinformatics, 'Omics' & Biomedical applications, Spatio-Temporal Statistics, Survival Analysis, Causal Inference, Machine Learning, Artificial Intelligence, Image Analysis, Probabilistic Graph Models, Bioinformatics, Latent Variable Models, Genomics, Statistical Learning, High-dimensional Statistics, Statistical Computing, Multi-omic data integration, Statistical genetics, Biomedical informatics, High-Dimensional Data, Statistical Learning, Graphical Models, Network Analysis, Nonparametric Statistics, Large-Scale Optimization."
+  },
+  {
+    "question": "What organizations support the research conducted by the faculty?",
+    "answer": "Research is supported by the National Institutes of Health, the National Science Foundation, the Huck Institutes for the Life Sciences, U.S. Centers for Disease Control and Prevention, World Health Organization, Joint United Nations Programme on HIV/AIDS, and many faculty are active members of interdisciplinary centers such as the Center for Medical Genomics (CMG), the Center for Computational Biology and Bioinformatics (CCBB), and the Center for Infectious Disease Dynamics (CIDD)."
+  },
+  {
+    "question": "Who is Le Bao and what are his areas of interest?",
+    "answer": "Le Bao is a Professor and Associate Department Head at Penn State. His interests include Bayesian Models, Statistical Computing, Small Area Estimation, Diagnostics for Complicated Statistical Models, and applications in Public Health and Social Sciences."
+  },
+  {
+    "question": "Who is Francesca Chiaromonte and what are her areas of interest?",
+    "answer": "Francesca Chiaromonte is a Professor of Statistics and the Dorothy Foehr Huck and J. Lloyd Huck Chair in Statistics for the Life Sciences at Penn State. Her interests include High-dimensional & Undersampled data, Dimension Reduction & Feature Selection Methods, Regression & Multivariate Methods, Bioinformatics, 'Omics' & Biomedical applications, Meteorology, Climate, Economics applications."
+  },
+  {
+    "question": "Who is Mosuk Chow and what are his areas of interest?",
+    "answer": "Mosuk Chow is a Research Professor of Statistics and the Director of M.A.S. Program at Penn State. His interests include Biostatistics, Statistical Decision Theory."
+  },
+  {
+    "question": "Who is Ephraim Hanks and what are his areas of interest?",
+    "answer": "Ephraim Hanks is a Professor at Penn State and the Chair of Graduate Admissions. His interests include Spatio-Temporal Statistics, Applications to Ecology and Epidemiology."
+  },
+  {
+    "question": "Who is Jung In Kim and what are his areas of interest?",
+    "answer": "Jung In Kim is an Associate Research Professor at Penn State. His interests include Survival Analysis, Causal Inference."
+  },
+  {
+    "question": "What is the focus of the research paper 'Unusual DNA folding increases the rates of mutations'?",
+    "answer": "The research paper explores how unusual DNA folding plays a major role in determining regional variation in mutation rates across the human genome. Deciphering these patterns and causes is important for understanding evolution and predicting sites of new mutations that could lead to disease."
+  }
+]

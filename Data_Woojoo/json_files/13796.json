@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the undergraduate bulletin being viewed?",
+    "answer": "2025-2026 edition of the Undergraduate Bulletin"
+  },
+  {
+    "question": "Which Penn State campus offers the Computer Science, B.S. program?",
+    "answer": "Penn State Erie, The Behrend College"
+  },
+  {
+    "question": "What are the goals of the Computer Science major at Behrend?",
+    "answer": "To provide strong fundamentals in both theoretical and applied computer science, train students to solve real-world problems, prepare graduates for employment as a practicing computing professional, assume positions of leadership and responsibility within an organization, and progress through advanced degree or certificate programs."
+  },
+  {
+    "question": "What is Computer Science?",
+    "answer": "The study of computational methods, including their principles and foundations, their efficient implementation, their analyses, and their practical application in wide-ranging areas. It includes the mathematical foundations that support analyzing, evaluating, and proving the correctness of computational solutions."
+  },
+  {
+    "question": "What are the prerequisites for entrance to the Computer Science (CMPBC) major?",
+    "answer": "MATH 140, MATH 141, CMPSC 121, CMPSC 122, and one of BIOL 110, CHEM 110 and CHEM 111, or PHYS 211."
+  },
+  {
+    "question": "What is the total credit requirement for a Bachelor of Science degree in Computer Science?",
+    "answer": "A minimum of 122-123 credits is required."
+  },
+  {
+    "question": "Which courses are prescribed for the Computer Science major at Behrend?",
+    "answer": "CMPSC 221, Object Oriented Programming with Web-Based Applications; MATH 220, Matrices; CAS 100A, Effective Speech; CMPSC 121, Introduction to Programming Techniques; CMPSC 122, Intermediate Programming; CMPSC 312, Computer Organization and Architecture; CMPSC 335, Fundamentals of Communication Networks; CMPSC 360, Discrete Mathematics for Computer Science; CMPSC 421, Net-centric Computing; CMPSC 431W, Database Management Systems; CMPSC 461, Programming Language Concepts; CMPSC 465, Data Structures and Algorithms; CMPSC 474, Operating System & Systems Programming; CMPSC 484, Computer Science Senior Project I; CMPSC 485W, Computer Science Senior Project II; ENGL 202C, Effective Writing: Technical Writing; MATH 140, Calculus With Analytic Geometry I; MATH 141, Calculus with Analytic Geometry II; STAT/MATH 318, Elementary Probability."
+  },
+  {
+    "question": "What are the additional courses that students can select for the Computer Science major at Behrend?",
+    "answer": "Students can select one of the following sequences: CHEM 110 & BIOL 110 & BIOL 220W, CHEM 110 & BIOL 110 & BIOL 230W, CHEM 110 & BIOL 110 & BIOL 230M, CHEM 110 & BIOL 110 & BIOL 240W, CHEM 110 & BIOL 110 & BIOL 240M, CHEM 110 & CHEM 111 & CHEM 112 & CHEM 113 & CHEM 210, PHYS 211 & PHYS 212 & PHYS 213, PHYS 211 & PHYS 212 & PHYS 214. Students can also select at least 15 additional science credits from department approved list, 6 credits from the school approved list, and 9 additional credits from department approved courses in CMPSC, CMPEN, or SWENG."
+  },
+  {
+    "question": "What is the purpose of the General Education curriculum at Penn State?",
+    "answer": "To acquire transferable skills necessary to be successful in the future and to thrive while living in interconnected contexts. It aids students in developing intellectual curiosity, a strengthened ability to think, and a deeper sense of aesthetic appreciation."
+  }
+]

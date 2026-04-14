@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title and credit value of IST 452?",
+    "answer": "IST 452: Legal and Regulatory Environment of Privacy and Security (3)"
+  },
+  {
+    "question": "What is the focus of traditional security protection in terms of physical property?",
+    "answer": "Traditional security protection focused on managing legal and regulatory risks based on commonly-held understandings of burglary, theft, conversion, and the protection of physical property."
+  },
+  {
+    "question": "How has the proliferation of networked computers affected data security?",
+    "answer": "The proliferation of networked computers has made access and storage ubiquitous, vastly increasing the vulnerability of confidential data, private information, and critical national security infrastructure."
+  },
+  {
+    "question": "Who bears the responsibility for compliance with security and privacy regulation now?",
+    "answer": "Security and privacy regulation compliance responsibility now falls much more harshly on both organizations and most of their individual personnel."
+  },
+  {
+    "question": "What industries are affected by these complex new duties in data management?",
+    "answer": "These complex new duties constrain organizations in the data management industry as well as suppliers and users of data and all participants in the information supply chain, including consultants, software suppliers, applications service providers, maintenance, outsourcing and communications providers."
+  },
+  {
+    "question": "What are some factors that exacerbate liability risk management difficulties?",
+    "answer": "Advances in network computer storage and use, the broadening perception of heightened value of information, and the pervasive availability of rich data warehousing increase the vulnerability of data management."
+  },
+  {
+    "question": "What are some examples of information-related wrongs that can lead to civil litigation, regulatory oversight/compliance, and criminal prosecution?",
+    "answer": "Information suppliers, handlers, owners, and network service providers are increasingly exposed to civil litigation, regulatory oversight/compliance, and criminal prosecution for various information-related wrongs such as confidentiality breaches, privacy violations, and matters of national security."
+  },
+  {
+    "question": "What legal duties are created by the requirement of confidentiality, privacy, and secrecy over certain types of information?",
+    "answer": "Confidentiality is compulsory for corporate trade secrets, privacy is required for personally identifiable information about individuals, and secrecy is mandatory over matters of national security; all of which create complex legal duties that are fundamentally driving the design of information handling processes."
+  },
+  {
+    "question": "What does IST 452 survey?",
+    "answer": "IST 452 surveys legal and regulatory constraints on information security and privacy practices."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for IST 452?",
+    "answer": "The enforced prerequisite at enrollment for IST 452 is IST 432"
+  }
+]

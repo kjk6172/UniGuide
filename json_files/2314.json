@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I subscribe to Penn State Today?",
+    "answer": "/ Subscribe"
+  },
+  {
+    "question": "How can I unsubscribe from Penn State Today?",
+    "answer": "/ Unsubscribe"
+  },
+  {
+    "question": "How can I subscribe to Agricultural Sciences news updates?",
+    "answer": "/ Subscribe"
+  },
+  {
+    "question": "How can I unsubscribe from Agricultural Sciences news updates?",
+    "answer": "/ Unsubscribe"
+  },
+  {
+    "question": "How can I subscribe to Arts and Architecture news updates?",
+    "answer": "/ Subscribe / Unsubscribe"
+  },
+  {
+    "question": "How can I unsubscribe from Arts and Architecture news updates?",
+    "answer": "/ Unsubscribe"
+  },
+  {
+    "question": "How can I subscribe to Dickinson Law news updates?",
+    "answer": "/ Subscribe / Unsubscribe"
+  },
+  {
+    "question": "How can I unsubscribe from Dickinson Law news updates?",
+    "answer": "/ Unsubscribe"
+  },
+  {
+    "question": "How can I subscribe to Engineering news updates?",
+    "answer": "/ Subscribe / Unsubscribe"
+  },
+  {
+    "question": "How can I unsubscribe from Engineering news updates?",
+    "answer": "/ Unsubscribe"
+  }
+]

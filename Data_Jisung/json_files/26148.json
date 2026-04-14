@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Multivariable Calculus and why is it important in STAT 414?",
+    "answer": "Multivariable Calculus involves functions of several variables, particularly focusing on two variables. It's essential in STAT 414 as it is used mainly for Exam 4 and the Final Exam."
+  },
+  {
+    "question": "How are partial derivatives defined for a function f(x,y)?",
+    "answer": "The partial derivative of f(x,y) with respect to x is defined as: f_x(x,y) = lim(h->0) [f(x-h, y)] / (x-h), and the partial derivative with respect to y is defined as: f_y(x,y) = lim(h->0) [f(x, y-h)] / (y-h)."
+  },
+  {
+    "question": "What are some common notations for partial derivatives?",
+    "answer": "The notation for the partial derivative of f(x,y), with respect to x, could be denoted as: f_x(x,y) = ∂/∂x f(x, y) = ∂f/∂x."
+  },
+  {
+    "question": "How do we find the partial derivatives of a multivariable function?",
+    "answer": "To find the partial derivative with respect to x, consider y as a constant. To find the partial derivative with respect to y, consider x as a constant."
+  },
+  {
+    "question": "What is a double integral and why is it important in STAT 414?",
+    "answer": "A double integral involves integrating over regions, which is crucial in STAT 414. It allows us to calculate the total amount of a quantity within a given region."
+  },
+  {
+    "question": "How do we evaluate a double integral for a rectangular region?",
+    "answer": "For a rectangular region defined by a ≤ x ≤ b and c ≤ y ≤ d, or R=[a,b]×[c, d], the iterated integral would be: ∫c^d [∫a^b f(x,y) dx] dy = ∫a^b [∫c^d f(x,y) dy] dx."
+  },
+  {
+    "question": "How do we evaluate a double integral for a non-rectangular region?",
+    "answer": "When the region is not rectangular, things can get complicated. It's important to draw out the support space and consider the region when building these double integrals."
+  },
+  {
+    "question": "How do we integrate f(x,y) = 24xy over a specific space?",
+    "answer": "To integrate f(x,y) = 24xy over the space where x + y < 1/2 and 0 < x < 1, 0 < y < 1, we would first perform the double integral as follows: ∫0^(1/2) ∫0^(1/2-y) 24xy dx dy = 3y^4 - 4y^3 + (3/2)y^2 |_0^(1/2), resulting in 1/16."
+  },
+  {
+    "question": "What is the purpose of the example C.4.1 and C.4.2 in the Multivariable Calculus review?",
+    "answer": "Examples C.4.1 and C.4.2 serve to demonstrate how to find partial derivatives and evaluate double integrals, respectively, which are essential concepts in Multivariable Calculus."
+  }
+]

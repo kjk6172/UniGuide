@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Where should students enroll in Microsoft Multifactor Authentication (MFA) by May 8?",
+    "answer": "accounts.psu.edu/mfa"
+  },
+  {
+    "question": "What is replacing Duo as Penn State's identity verification system?",
+    "answer": "Microsoft MFA"
+  },
+  {
+    "question": "Who is the enrollment in Microsoft MFA mandatory for?",
+    "answer": "Most students"
+  },
+  {
+    "question": "What will happen to students not enrolled in Microsoft MFA by their deadline?",
+    "answer": "They will not be able to register for classes, retrieve grades or access any secure University-affiliated sites and services."
+  },
+  {
+    "question": "By when should students in Penn State Dickinson Law, Penn State Law and Penn State School of International Affairs enroll in Microsoft MFA?",
+    "answer": "May 17"
+  },
+  {
+    "question": "When will students in the College of Medicine transition to Microsoft MFA?",
+    "answer": "Later this year"
+  },
+  {
+    "question": "What should students and other Penn State Account holders traveling abroad this summer do before their planned trip?",
+    "answer": "Enroll in Microsoft MFA or by May 5, whichever comes first."
+  },
+  {
+    "question": "Are students graduating in May required to enroll in Microsoft MFA?",
+    "answer": "No"
+  },
+  {
+    "question": "What is the preferred MFA method for Microsoft's Authenticator app available on?",
+    "answer": "iOS devices or Play Store for Android devices."
+  }
+]

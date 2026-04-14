@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the institute offering trainings?",
+    "answer": "The name of the institute is not provided in the context."
+  },
+  {
+    "question": "How many events are currently available for trainings?",
+    "answer": "There are 0 events found for trainings at the moment."
+  },
+  {
+    "question": "What kind of navigation options are available for event views?",
+    "answer": "The context shows 'List', 'Today', 'Upcoming', 'Previous', and 'Next' as navigation options for event views."
+  },
+  {
+    "question": "Is it possible to view all the training institute offerings?",
+    "answer": "Yes, there is a link provided to 'View All Training Institute Offerings'."
+  },
+  {
+    "question": "What notice appears when no results are found for events?",
+    "answer": "The notice that appears when no results are found is 'Notice: There were no results found.'"
+  },
+  {
+    "question": "What calendar options are available to export event data?",
+    "answer": "The context shows Google Calendar, iCalendar, Outlook 365, and Outlook Live as calendar options for exporting event data."
+  },
+  {
+    "question": "How can I export the .ics file for Outlook?",
+    "answer": "There is a link provided to 'Export Outlook .ics file' for exporting the .ics file for Outlook."
+  },
+  {
+    "question": "What are the available date selection options in the context?",
+    "answer": "The context shows 'Select date', 'Today', and 'Upcoming' as the available date selection options."
+  },
+  {
+    "question": "Is it possible to subscribe to the calendar for events?",
+    "answer": "Yes, there is a link provided to 'Subscribe to calendar' for subscribing to the calendar for events."
+  },
+  {
+    "question": "What does the 'List' navigation option display in event views?",
+    "answer": "The context does not provide specific details about what the 'List' navigation option displays in event views."
+  }
+]

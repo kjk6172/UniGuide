@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name given to the matrix that puts the hat 'ˆ' on the observed response vector y to get the predicted response vector ̊y?",
+    "answer": "The hat matrix"
+  },
+  {
+    "question": "How can we identify extreme x values in certain situations where they may highly influence the estimated regression function?",
+    "answer": "By using leverages"
+  },
+  {
+    "question": "What is the predicted response for observation i written as a linear combination of the n observed responses y1, y2, ... yn?",
+    "answer": "̊yi = hiiy1 + hi2y2 + ... + hinnyn \t for i=1, ..., n"
+  },
+  {
+    "question": "What does the leverage hii quantify in terms of the observed response yi and its predicted value ̊yi?",
+    "answer": "The influence that the observed response yi has on its predicted value ̊yi. If hii is small, then yi plays only a small role in the value of ̊yi. On the other hand, if hii is large, then yi plays a large role in the value of ̊yi."
+  },
+  {
+    "question": "What are some important properties of the leverages?",
+    "answer": "The leverage hii is a measure of the distance between the x value for the ith data point and the mean of the x values for all n data points. The leverage hii is a number between 0 and 1, inclusive. The sum of the hii equals p, the number of parameters (regression coefficients including the intercept)."
+  },
+  {
+    "question": "Why do statisticians call the n x p matrix H the hat matrix?",
+    "answer": "Because it is used to estimate the population mean vector μ by finding the vector of least squares estimates β."
+  },
+  {
+    "question": "What is the rule for flagging an observation as having high leverage in a regression analysis?",
+    "answer": "An observation should be flagged as having high leverage if its leverage value, hii, is more than 3 times larger than the mean leverage value: αh = (1/n) × (p/n)"
+  },
+  {
+    "question": "What does it mean for a data point to have high influence in a regression analysis?",
+    "answer": "A data point has high influence if it affects the estimated regression function."
+  },
+  {
+    "question": "What is the distinction between a data point that has high leverage and one that has high influence?",
+    "answer": "The leverage merely quantifies the potential for a data point to exert a strong influence on the regression analysis. Whether the data point is influential or not also depends on the observed value of the response yi."
+  }
+]

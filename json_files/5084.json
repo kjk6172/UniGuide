@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the deadline for applications for the 2022 SAFES-RISE Seed Grant Program?",
+    "answer": "May 10"
+  },
+  {
+    "question": "Who can apply for the 2022 SAFES-RISE Seed Grant Program?",
+    "answer": "Tenured, tenure track and fixed-term faculty who hold an appointment of half-time or greater at University Park or any Penn State Commonwealth Campus"
+  },
+  {
+    "question": "What is the purpose of the SAFES-RISE Seed Grant Program?",
+    "answer": "To support new or existing research programs that seek to increase research impact, grow faculty expertise in data and computing, or overcome hurdles in implementing such programs"
+  },
+  {
+    "question": "What kind of projects can be funded by the SAFES-RISE Seed Grant Program?",
+    "answer": "Projects may utilize the expertise in RISE in data management platform creation, computing, programming, data visualization, and data exploration"
+  },
+  {
+    "question": "What is the Institute for Computational and Data Sciences (ICDS) involved in with regard to the SAFES-RISE Seed Grant Program?",
+    "answer": "The ICDS Research Innovations with Scientists and Engineers (RISE) team collaborates with Penn State investigators to enhance or build research programs that need computing, programming, data management, data visualization and exploration or workflow support"
+  },
+  {
+    "question": "What is the Pennsylvania Pollen Library project?",
+    "answer": "A free digital reference showcasing matched plant and pollen accessions in an online, sortable database. The project was supported by seed funding from the Institute for Sustainable Agricultural, Food, and Environmental Science"
+  },
+  {
+    "question": "What is Light detection and ranging (LIDAR) data used for?",
+    "answer": "To update Pennsylvania's stream maps. LIDAR technology uses laser-based mapping that captures ground surfaces, building structures and vegetation features"
+  },
+  {
+    "question": "What is the Thriving Agricultural Systems in Urbanized Landscapes project?",
+    "answer": "A five-year, $9 million project funded by USDA's National Institute of Food and Agriculture (NIFA), working to understand and create economically thriving and environmentally beneficial agricultural systems in urbanized landscapes"
+  },
+  {
+    "question": "What is PestWatch?",
+    "answer": "A project that monitors and maps the observations of pests on crops since the 1990s. Through PestWatch, growers can access high-quality visualizations of pest data on the project's web platform"
+  }
+]

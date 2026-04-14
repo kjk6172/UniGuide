@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the technical difficulties with a multiple linear regression model due to excessive nonconstant variance?",
+    "answer": "Excessive nonconstant variance can create technical difficulties in a multiple linear regression model. For example, if the residual variance increases with the fitted values, then prediction intervals will tend to be wider at low fitted values and narrower at high fitted values."
+  },
+  {
+    "question": "What are some remedies for refining a model exhibiting excessive nonconstant variance?",
+    "answer": "Some remedies for refining a model exhibiting excessive nonconstant variance include applying a variance-stabilizing transformation to the response variable, weighting the variances so that they can be different for each set of predictor values (leading to weighted least squares), and using generalized least squares which allows the regression errors to be correlated with one another in addition to having different variances."
+  },
+  {
+    "question": "What is autocorrelation in the context of a multiple linear regression model?",
+    "answer": "Autocorrelation, or serial correlation, occurs when the random errors in a multiple linear regression model are positively correlated over time. This can happen when the sample data have been collected over time and the regression model fails to effectively capture any time trends."
+  },
+  {
+    "question": "What is overfitting in the context of a regression model?",
+    "answer": "Overfitting occurs when a regression model includes unimportant or irrelevant predictors whose presence can overcomplicate the model and increase uncertainty about the magnitudes of the effects for important predictors. This can occur as the model becomes more complicated and more predictor variables, transformations, and interactions are added."
+  },
+  {
+    "question": "What is an example of a situation where excluding important predictor variables can lead to incorrect decisions?",
+    "answer": "Excluding important predictor variables can lead to incorrect decisions and poor decision-making in situations where the linear association between two variables ignoring other relevant variables differs both in magnitude and direction from the association that controls for those relevant variables. This phenomenon is known as Simpson's Paradox."
+  },
+  {
+    "question": "What are some challenges with dealing with missing data in a regression analysis?",
+    "answer": "Dealing with missing data in a regression analysis can be challenging because missing data has the potential to adversely affect the analysis by reducing the total usable sample size. Solutions include replacing missing values with plausible estimates (imputation) or considering only models that contain predictors with no (or few) missing values."
+  },
+  {
+    "question": "What is power and sample size in the context of a regression analysis?",
+    "answer": "Power and sample size refer to the ability of a regression model to detect significant associations between the response and predictors. A lack of observations can lead to poorly estimated models with large standard errors, which are said to lack statistical power. The number of data observations needed for a successful regression analysis depends on various factors, including the LINE conditions and the complexity of the model."
+  },
+  {
+    "question": "What is an example of a situation where more data might be needed to adequately model interaction compared to a similar model without the interaction?",
+    "answer": "In datasets with only weak interaction effects and relatively large statistical errors, it might take a much larger number of observations to have a satisfactory model that adequately models interaction. However, in datasets with pronounced interaction effects and little statistical error, it is possible to adequately model interaction with a relatively small number of observations."
+  },
+  {
+    "question": "What methods are available for assessing the LINE conditions in a regression model?",
+    "answer": "There are methods for assessing the LINE conditions in a regression model, such as checking for linearity, independence, normality of errors, homoscedasticity, and absence of multicollinearity."
+  },
+  {
+    "question": "What is recommended when designing a large, expensive study and needing to know how much data to collect?",
+    "answer": "When designing a large, expensive study and needing to know how much data to collect, it is recommended that sample size and power calculations be used or to get advice from a statistician with sample size expertise."
+  }
+]

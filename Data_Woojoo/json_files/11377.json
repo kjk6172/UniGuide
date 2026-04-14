@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the forum provided by Penn State IT?",
+    "answer": "The Collegian forum"
+  },
+  {
+    "question": "What is the purpose of The Collegian forum?",
+    "answer": "It was established as a means to route generic incoming messages to the staff."
+  },
+  {
+    "question": "How can one access The Collegian forum?",
+    "answer": "By sending emails to COLLEGIAN-L@LISTS.PSU.EDU"
+  },
+  {
+    "question": "Is there a requirement for logging in to use The Collegian forum?",
+    "answer": "Yes, login is required."
+  },
+  {
+    "question": "Where can one find the LISTSERV archives for The Collegian forum?",
+    "answer": "On the LISTSERV Archives page at LISTS.PSU.EDU"
+  },
+  {
+    "question": "What should be done if an email client has an 'Auto Signature' feature?",
+    "answer": "Turn off this feature when using The Collegian forum."
+  },
+  {
+    "question": "Who should be contacted for questions or concerns about The Collegian forum?",
+    "answer": "The Systems Manager at Local Ring 201"
+  },
+  {
+    "question": "What is the email address to contact for comments and questions about LISTSERV?",
+    "answer": "lsvmaint@psu.edu"
+  },
+  {
+    "question": "When do Penn State IT test systems every day?",
+    "answer": "Between 5:00 a.m. and 7:00 a.m."
+  }
+]

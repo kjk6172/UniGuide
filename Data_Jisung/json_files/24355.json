@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including protecting them from malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (983946f2e8010613) is a unique identifier for a specific request that Cloudflare processes."
+  },
+  {
+    "question": "What can we infer about the IP address 8.46.37.141 in the context provided?",
+    "answer": "The IP address 8.46.37.141 is the user's IP address from which they accessed the website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean in the context provided?",
+    "answer": "It means that the website is benefiting from both performance and security improvements provided by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to protect them from being accessed by malicious bots and spammers, as is the case with the website worldcampus.psu.edu."
+  },
+  {
+    "question": "What happens if I try to access an email address on a Cloudflare-protected website without JavaScript enabled?",
+    "answer": "Without JavaScript enabled, you will not be able to decode and view the hidden email addresses on a Cloudflare-protected website."
+  }
+]

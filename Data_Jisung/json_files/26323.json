@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are some researchers at Penn State making pioneering developments in Functional Data Analysis?",
+    "answer": "Drs. Francesca Chiaromonte, Bing Li, and Matthew Reimherr."
+  },
+  {
+    "question": "What areas of Functional Data have the contributions of these researchers covered?",
+    "answer": "Predictive modelling, dimension reduction, data privacy, alignment, clustering, motif discovery, independent component analysis, and statistical graphical modelling."
+  },
+  {
+    "question": "What biomedical applications are they involved in utilizing functional data analysis techniques?",
+    "answer": "Their biomedical collaborations include studies on childhood obesity, unusual DNA folding, and COVID-19."
+  },
+  {
+    "question": "Which recent articles capture the impacts of their biomedical collaborations?",
+    "answer": "Young children's oral bacteria may predict obesity, Unusual DNA folding increases the rates mutations, Staying home, primary care, and limiting contagion hubs may curb COVID-19 deaths, Using curves to analyze multifaceted data may hold the key to understanding childhood obesity."
+  },
+  {
+    "question": "What book has Dr. Li authored on Sufficient Dimension Reduction?",
+    "answer": "A book on Sufficient Dimension Reduction, which includes sections on functional data."
+  },
+  {
+    "question": "Who co-authored an introductory book on Functional Data with Dr. Reimherr?",
+    "answer": "Not specified in the provided context."
+  },
+  {
+    "question": "What is the email address of Professor Francesca Chiaromonte?",
+    "answer": "fxc11@psu.edu"
+  },
+  {
+    "question": "What is the phone number of Professor Matthew Reimherr?",
+    "answer": "(814) 865-2544"
+  },
+  {
+    "question": "What are some interests of Professor Yanyuan Ma?",
+    "answer": "Semiparametrics, Dimension Reduction, Measurement Error Models, Latent and Missing Variables, Survival Analysis."
+  },
+  {
+    "question": "What are the research interests of Matthew Reimherr?",
+    "answer": "Functional Data Analysis, Longitudinal Data Analysis, Statistical Genetics."
+  }
+]

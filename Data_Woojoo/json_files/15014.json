@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to websites by hiding email addresses, decoding e-mail addresses when JavaScript is enabled, and protecting websites from malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to keep them from being accessed by malicious bots, thus preventing spamming and other cyber threats."
+  },
+  {
+    "question": "What should I do to access a hidden email address on a website protected by Cloudflare?",
+    "answer": "You need to enable JavaScript in your browser to decode the e-mail address and access it."
+  },
+  {
+    "question": "How can I find out my IP address while using Cloudflare?",
+    "answer": "While using a website protected by Cloudflare, you can click on the 'Your IP' link to reveal your IP address."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (983a7df07fd1bdbc) is a unique identifier for a specific request that helps in troubleshooting and understanding the routing of network traffic."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting has performance and security enhancements provided by Cloudflare."
+  },
+  {
+    "question": "Why is JavaScript necessary to access email addresses on websites protected by Cloudflare?",
+    "answer": "JavaScript is necessary to decode the hidden email addresses on websites protected by Cloudflare, making them accessible for users."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer for website owners?",
+    "answer": "Signing up for Cloudflare offers website owners performance and security enhancements, including hiding email addresses to prevent spamming and other cyber threats."
+  }
+]

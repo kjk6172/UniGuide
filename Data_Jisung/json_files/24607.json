@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I contact the Website Administrator for assistance with a technical issue on one of your websites?",
+    "answer": "You can contact the Website Administrator by using the provided form, which requires you to provide your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I need program or research support instead of website assistance?",
+    "answer": "In that case, you should contact the Technical Assistance team instead."
+  },
+  {
+    "question": "Is it necessary to provide a description of the issue when reporting a website problem?",
+    "answer": "While not mandatory, providing an optional description of the issue can help the Website Administrator understand and address the problem more effectively."
+  },
+  {
+    "question": "What information is required to report a technical issue with one of your websites?",
+    "answer": "To report a website issue, you need to provide your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for help with website issues as well?",
+    "answer": "No, the Technical Assistance team is for program or research support, not website assistance."
+  },
+  {
+    "question": "What happens if I don't provide a description of the issue when reporting a website problem?",
+    "answer": "The Website Administrator may still be able to assist you without a detailed description, but having one can help them understand and address the problem more efficiently."
+  },
+  {
+    "question": "What is the purpose of the form for contacting the Website Administrator?",
+    "answer": "The form is used to report technical issues with one of the websites, allowing users to provide necessary information so that the issue can be addressed appropriately."
+  },
+  {
+    "question": "Can I contact both the Technical Assistance team and the Website Administrator for the same issue?",
+    "answer": "It is not recommended to do so, as it may cause confusion and delay resolution of your issue. Contact the appropriate team based on your needs."
+  },
+  {
+    "question": "Is there a specific format for reporting website issues through the provided form?",
+    "answer": "The form requires you to provide your Name, Email, Website Issue, Website Name, and Website Address. An optional description of the issue can also be included."
+  },
+  {
+    "question": "What should I do if I'm unsure about which team to contact for my issue?",
+    "answer": "If you are unsure whether to contact the Technical Assistance team or the Website Administrator, it is best to start by contacting the Website Administrator through the provided form."
+  }
+]

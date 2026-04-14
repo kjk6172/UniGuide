@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is CMPSC 360: Discrete Mathematics for Computer Science."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the subject of CMPSC 360?",
+    "answer": "The subject of CMPSC 360 is Discrete Mathematics and Foundations for Modern Computer Science."
+  },
+  {
+    "question": "What are some topics covered in this course?",
+    "answer": "Some topics covered in this course include sets, relations, logic, algorithms, graphs, finite state machines, and regular expressions."
+  },
+  {
+    "question": "Is there a prerequisite for enrolling in CMPSC 360?",
+    "answer": "Yes, there is an enforced concurrent at enrollment: either CMPSC 122 or CMPSC 132."
+  },
+  {
+    "question": "What are the prerequisites for CMPSC 360?",
+    "answer": "The prerequisite for enrolling in CMPSC 360 is either CMPSC 122 or CMPSC 132."
+  },
+  {
+    "question": "How many semesters does CMPSC 360 span?",
+    "answer": "The number of semesters for this course is not specified in the provided context."
+  },
+  {
+    "question": "What level of computer science knowledge is required for CMPSC 360?",
+    "answer": "Based on the prerequisites, a basic understanding of computer science concepts would be expected for CMPSC 360."
+  },
+  {
+    "question": "Is there a lab component in CMPSC 360?",
+    "answer": "The provided context does not specify whether CMPSC 360 has a lab component."
+  },
+  {
+    "question": "What is the expected workload for CMPSC 360?",
+    "answer": "The expected workload for CMPSC 360, including assignments, lectures, and exams, is not specified in the provided context."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What study suggests prioritizing coal plant closures based on health and equity benefits could improve air quality and public health outcomes?",
+    "answer": "A multi-institutional study published in Environmental Science & Technology"
+  },
+  {
+    "question": "Which institution did Carla Campos, a co-lead author of the study, attend for her doctoral studies in civil and environmental engineering?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "What percentage of electricity generation in the U.S. was accounted for by coal in 2023?",
+    "answer": "16%"
+  },
+  {
+    "question": "According to the study, among scenarios targeting capacity, prioritizing climate resulted in the largest decrease in coal usage and emissions in Pennsylvania. What was the percentage reduction in CO2 and fine particulate matter pollution (PM2.5) for this modeled scenario?",
+    "answer": "18% reduction in CO2 and 75% decrease in PM2.5"
+  },
+  {
+    "question": "What is the Environmental Benefits Mapping and Analysis Program used by the researchers to estimate the impacts on deaths attributable to PM2.5 for each scenario?",
+    "answer": "The national Environmental Protection Agency's BenMAP"
+  },
+  {
+    "question": "Among scenarios targeting generation, prioritizing closures near EJ communities resulted in the largest estimated returns to health. What was the predicted percentage reduction in PM2.5-attributable deaths in Pennsylvania for this retirement scenario?",
+    "answer": "13% reduction in PM2.5-attributable deaths in Pennsylvania"
+  },
+  {
+    "question": "What is the Regional Greenhouse Gas Initiative, a program aimed at capping carbon dioxide emissions?",
+    "answer": "A multi-state program"
+  },
+  {
+    "question": "According to Emily Pakhtigian, an assistant professor of public policy at Penn State and a co-lead author on the study, how many PM2.5-attributable deaths could be prevented annually across the PJM service area, depending on the scenario?",
+    "answer": "Up to 136 PM2.5-attributable deaths annually"
+  },
+  {
+    "question": "What is the Institute of Energy and the Environment that initially funded this project?",
+    "answer": "An Institute of Energy and the Environment seed grant"
+  }
+]

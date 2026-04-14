@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that covers elements of acoustics and vibration?",
+    "answer": "ACS 501: Elements of Acoustics and Vibration"
+  },
+  {
+    "question": "How many credits does ACS 501 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What topics are covered in ACS 501?",
+    "answer": "Vibrational acoustics including mechanical oscillation, forced and damped response, vibration of strings, membranes, rods, bars, and plates."
+  },
+  {
+    "question": "What is the purpose of ACS 502?",
+    "answer": "The purpose of ACS 502 is to provide the foundation for understanding the behavior of waves in fluids in the 'linear acoustic' limit for first-year graduate students entering the Graduate Program in Acoustics."
+  },
+  {
+    "question": "What are some applications covered in ACS 502?",
+    "answer": "Applications include lumped-elements, reflection, refraction, radiation, attenuation, enclosures, and waveguides."
+  },
+  {
+    "question": "What is the common ground built upon in ACS 502 for students from varying undergraduate programs?",
+    "answer": "The common ground is a self-consistent foundation built upon an understanding of thermodynamics and hydrodynamics."
+  },
+  {
+    "question": "What perspective is used to develop techniques for understanding oscillations in ACS 502?",
+    "answer": "The Eulerian perspective"
+  },
+  {
+    "question": "What are the equations applied to in ACS 502 for extended media?",
+    "answer": "The same equations are applied to waves propagating, being reflected and transmitted through interfaces between media with different acoustical properties, and being refracted through media with continuously-varying acoustical properties."
+  },
+  {
+    "question": "What is the fourth-order differential equation of motion for in ACS 502?",
+    "answer": "The fourth-order differential equation of motion for flexural bending vibrations of thin beams"
+  },
+  {
+    "question": "What mode shapes are described using rectangular and cylindrical coordinates in ACS 502?",
+    "answer": "Membranes serve as a two-dimensional extension of transverse waves on an elastic string, and provide mode shapes which may be described using rectangular and cylindrical coordinates (with Bessel function solutions)"
+  }
+]

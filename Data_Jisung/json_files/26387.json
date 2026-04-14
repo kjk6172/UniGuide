@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (Request Identifier) is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What IP was used to access the website?",
+    "answer": "The IP address used to access the website was 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What does enabling JavaScript in a browser have to do with decoding email addresses on this specific website?",
+    "answer": "Enabling JavaScript in a browser is necessary to decode the hidden email addresses on this specific website, as it's protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses and providing various security measures, such as DDoS protection, firewall rules, and threat intelligence."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on a website hidden from malicious bots, thereby reducing spam and protecting the privacy of the email address owner."
+  },
+  {
+    "question": "What happens when you try to access an email address on a Cloudflare-protected website?",
+    "answer": "When you try to access an email address on a Cloudflare-protected website, it will appear as hidden or unreadable. You'll need to enable JavaScript in your browser and possibly sign up for Cloudflare if you want to decode the email address."
+  }
+]

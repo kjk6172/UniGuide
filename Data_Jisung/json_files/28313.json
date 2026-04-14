@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is GEOG 260: Geographic Information in a Changing World: Introduction to GIScience, offering 3 credits."
+  },
+  {
+    "question": "What are the domains where detailed, up-to-date geographic data are indispensable?",
+    "answer": "Detailed, up-to-date geographic data are essential in governance, commerce, security, public health, research, and many other domains."
+  },
+  {
+    "question": "What methods produce formal geographic data?",
+    "answer": "Formal geographic data are produced by land surveying, aerial photography and photogrammetry, satellite remote sensing and positioning systems, and social surveys such as those conducted by the U.S. Census Bureau."
+  },
+  {
+    "question": "What informal methods contribute to geographic data production?",
+    "answer": "Informal methods that contribute to geographic data production include location-enabled devices like cell phones, smart watches, credit card transaction records, RFID tags on packages, and volunteers compiling input for projects such as the Open Street Map."
+  },
+  {
+    "question": "What is the purpose of Geographic Information Systems (GIS) and related technologies?",
+    "answer": "Geographic Information Systems (GIS) and related technologies are used to turn geographic data into useful information for informed decision-making, and make that information more accessible through maps and related graphics."
+  },
+  {
+    "question": "What is the focus of Geographic Information Science (GIScience)?",
+    "answer": "Geographic Information Science (GIScience) focuses on the design, development, and use of geographic information and technologies to help institutions and individuals respond to, and ideally predict, environmental and social change."
+  },
+  {
+    "question": "What are the overall objectives of GEOG 260?",
+    "answer": "The overall objectives of GEOG 260 are that students will gain a broad perspective on geographic information science, be prepared for more advanced study, demonstrate professional competencies, effective communication skills, lifelong learning skills, and the ability to use maps and geospatial technology as a story-telling medium."
+  },
+  {
+    "question": "What are the recommended preparations for GEOG 260?",
+    "answer": "The recommended preparation for GEOG 260 includes courses in English or ESL, or EMSC 100S, and meets General Education learning objectives in Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "How does Geographic Information Science matter in a changing world?",
+    "answer": "Geographic Information Science matters in a changing world as it helps institutions and individuals respond to, and ideally predict, environmental and social change."
+  }
+]

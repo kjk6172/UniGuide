@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is MATH 140: Calculus With Analytic Geometry I, offering 4 credits."
+  },
+  {
+    "question": "Why is calculus important in a professional's education?",
+    "answer": "Calculus is an essential building block in the education of any professional who uses quantitative analysis as it develops mathematical skills required for analyzing change and creating mathematical models that replicate real-life phenomena."
+  },
+  {
+    "question": "What are the goals of calculus courses, including MATH 140?",
+    "answer": "The goals of calculus courses include developing students' knowledge of calculus techniques and using the calculus environment to develop critical thinking and problem-solving skills."
+  },
+  {
+    "question": "What is the central concept of MATH 140?",
+    "answer": "The concept of limit is central to MATH 140."
+  },
+  {
+    "question": "What topics are covered in differential calculus in MATH 140?",
+    "answer": "Differential calculus topics in MATH 140 include derivatives, their applications to rates of change, related rates, linearization, optimization, graphing techniques, and trigonometric functions."
+  },
+  {
+    "question": "What begins the study of Integral Calculus in MATH 140?",
+    "answer": "The Fundamental Theorem of Calculus begins the study of Integral Calculus in MATH 140."
+  },
+  {
+    "question": "Which techniques are used in integration applications in MATH 140?",
+    "answer": "Antidifferentiation and the technique of substitution are used in integration applications in MATH 140 for finding areas of plane figures and volumes of solids of revolution."
+  },
+  {
+    "question": "Which courses can students only take one for credit from?",
+    "answer": "Students may only take one course for credit from MATH 110, MATH 140, MATH 140A, MATH 140B, and MATH 140H."
+  },
+  {
+    "question": "What are the enforced prerequisites at enrollment for MATH 140?",
+    "answer": "The enforced prerequisite at enrollment for MATH 140 is Math 22 and Math 26 or Math 26 and satisfactory performance on the mathematics placement examination, or Math 40 or Math 41 or satisfactory performance on the mathematics placement examination."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of Lesson 8 in the given context?",
+    "answer": "Lesson 8 focuses on investigating the use of indicator variables for coding qualitative or categorical predictors in multiple linear regression, including interaction effects and piecewise linear regression models."
+  },
+  {
+    "question": "What is meant by an 'interaction effect' in the context of a categorical predictor on the response y?",
+    "answer": "An interaction effect occurs when the effect of a categorical predictor on the response y depends on another quantitative predictor."
+  },
+  {
+    "question": "What are the objectives of completing Lesson 8?",
+    "answer": "The objectives include formulating a multiple regression model with one qualitative (categorical) and one quantitative predictor, understanding interaction effects, properly coding categorical variables, interpreting regression coefficients, and more."
+  },
+  {
+    "question": "How does fitting one regression function instead of separate functions for each level of a qualitative (categorical) predictor offer an advantage?",
+    "answer": "Fitting one regression function instead of separate functions allows for the comparison and combination of data from different levels, which can provide more accurate and comprehensive results."
+  },
+  {
+    "question": "How should a qualitative variable be coded so that it can be incorporated into a multiple regression model?",
+    "answer": "A qualitative variable should be properly coded using indicator variables or dummy variables to represent each level of the categorical predictor."
+  },
+  {
+    "question": "What is the difference between additive effects and interaction effects in a regression model containing a qualitative (categorical) predictor variable?",
+    "answer": "Additive effects assume that the effect of each level of the categorical predictor on the response y is independent, while interaction effects consider situations where the effect depends on another quantitative predictor."
+  },
+  {
+    "question": "What happens when an interaction term is included in a regression model?",
+    "answer": "Including an interaction term allows for the investigation of how the relationship between the categorical and quantitative predictors affects the response y."
+  },
+  {
+    "question": "How can you test whether there is an interaction between a qualitative (categorical) predictor and a quantitative predictor using a regression model?",
+    "answer": "You can test for interaction by including the interaction term in the regression model and performing statistical tests on the coefficients."
+  },
+  {
+    "question": "What is a piecewise linear regression model, and how does it use an interaction term?",
+    "answer": "A piecewise linear regression model uses an interaction term to create a model with two or more different linear pieces, allowing for the analysis of data that follows non-linear patterns."
+  }
+]

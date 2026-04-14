@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the lab discussed on this website?",
+    "answer": "The lab discussed on this website is called the Applied Cognitive Science lab."
+  },
+  {
+    "question": "Where is the Applied Cognitive Science lab located?",
+    "answer": "The Applied Cognitive Science lab is located at the College of Information Sciences and Technology."
+  },
+  {
+    "question": "How can one access the LISTSERV archives for the Applied Cognitive Science lab?",
+    "answer": "One can access the LISTSERV archives for the Applied Cognitive Science lab by visiting L-ACS-LAB@LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains this service?",
+    "answer": "This service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems every day?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "During the testing hours, are one or more services unavailable?",
+    "answer": "Yes, during the testing hours (5:00 a.m. to 7:00 a.m.), one or more services may not be available."
+  },
+  {
+    "question": "Where can comments and questions about this service be directed?",
+    "answer": "Comments and questions about this service can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright year for the website?",
+    "answer": "The copyright year for the website is 2020."
+  },
+  {
+    "question": "Is there any information about adding or deleting owners on this website?",
+    "answer": "Yes, instructions for adding or deleting owners are provided on this website. One owner per line, begin with the Owner keyword, then their email address, a space, and their name in parenthesis."
+  },
+  {
+    "question": "Where can one find the back to the LISTSERV home page?",
+    "answer": "One can find the back to the LISTSERV home page at LISTS.PSU.EDU."
+  }
+]

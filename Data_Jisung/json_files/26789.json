@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Type I error in the context of hypothesis testing?",
+    "answer": "Type I error occurs if we reject the null hypothesis when it is true. The probability of committing a Type I error is denoted as P(Type I error) or α."
+  },
+  {
+    "question": "What is Type II error in the context of hypothesis testing?",
+    "answer": "Type II error occurs if we fail to reject the null hypothesis when it is false. The probability of committing a Type II error is denoted as P(Type II error) or β."
+  },
+  {
+    "question": "What does the engineer's probability of committing a Type I error represent in Example 25-1?",
+    "answer": "The engineer's probability of committing a Type I error represents the probability that he rejects the null hypothesis when it is indeed true, with a value of 0.1587."
+  },
+  {
+    "question": "What does the engineer's probability of committing a Type II error represent in Example 25-1?",
+    "answer": "The engineer's probability of committing a Type II error represents the probability that he fails to reject the null hypothesis when it is indeed false, with a value of 0.3085."
+  },
+  {
+    "question": "What is the power of a hypothesis test?",
+    "answer": "The power of a hypothesis test is the probability of making the correct decision if the alternative hypothesis is true. It is the probability of rejecting the null hypothesis when it is false."
+  },
+  {
+    "question": "What is the goal in minimizing the probability of committing a Type I error?",
+    "answer": "The goal in minimizing the probability of committing a Type I error is to ensure that we do not reject the null hypothesis when it is indeed true. Typically, a significance level of α ≤ 0.10 is desired."
+  },
+  {
+    "question": "What is the goal in maximizing the power of a hypothesis test?",
+    "answer": "The goal in maximizing the power of a hypothesis test is to ensure that we can reject the null hypothesis when it is false, at a value of the parameter under the alternative hypothesis that is scientifically meaningful. Typically, we desire power to be 0.80 or greater."
+  },
+  {
+    "question": "What does 'at a value of the parameter under the alternative hypothesis that is scientifically meaningful' mean?",
+    "answer": "This phrase refers to values of the parameter under the alternative hypothesis that are significant and meaningful in the context of the study or research."
+  },
+  {
+    "question": "Why is it important to plan our scientific studies so that our hypothesis tests have enough power?",
+    "answer": "It is important to plan our scientific studies so that our hypothesis tests have enough power to reject the null hypothesis in favor of values of the parameter under the alternative hypothesis that are scientifically meaningful."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I create an AWS Educate account?",
+    "answer": "To create your AWS Educate account, go to <https://www.awseducate.com/> and follow the 'Register Now' prompts."
+  },
+  {
+    "question": "Where can I find the primary developer tools for Amazon Web Services (AWS)?",
+    "answer": "The Tools section on the AWS website provides an index of the primary developer tools, SDKs, IDE Toolkits, and Command Line Tools for developing and managing AWS applications."
+  },
+  {
+    "question": "What is Amazon Comprehend?",
+    "answer": "Amazon Comprehend is a natural language processing (NLP) service that uses machine learning to find insights and relationships in text."
+  },
+  {
+    "question": "How can I build conversational bots using AWS?",
+    "answer": "With Amazon Lex, you can quickly and easily build sophisticated, natural language, conversational bots ('chatbots')."
+  },
+  {
+    "question": "What is Amazon Polly used for?",
+    "answer": "Amazon Polly is a Text-to-Speech service that uses advanced deep learning technologies to synthesize speech that sounds like a human voice."
+  },
+  {
+    "question": "What does Amazon Rekognition do?",
+    "answer": "Amazon Rekognition makes it easy to add image and video analysis to your applications. It is based on the same proven, highly scalable, deep learning technology developed by Amazon's computer vision scientists."
+  },
+  {
+    "question": "What is Amazon Transcribe?",
+    "answer": "Amazon Transcribe is an automatic speech recognition (ASR) service that makes it easy for developers to add speech-to-text capability to their applications."
+  },
+  {
+    "question": "What is Amazon Translate used for?",
+    "answer": "Amazon Translate is a neural machine translation service that delivers fast, high-quality, and affordable language translation."
+  },
+  {
+    "question": "What is Amazon SageMaker?",
+    "answer": "Amazon SageMaker is a fully-managed platform that enables developers and data scientists to quickly and easily build, train, and deploy machine learning models at any scale."
+  },
+  {
+    "question": "Where can I find resources for getting started with AI and Machine Learning on AWS?",
+    "answer": "The Getting Started Resource Center on the AWS website provides information from core concepts to beginner tutorials to help you start building on AWS."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the current guidance from the CDC regarding COVID-19?",
+    "answer": "The CDC has shifted from an emergency public health posture to recommending personal health precautions."
+  },
+  {
+    "question": "Has Penn State discontinued operations of the COVID-19 Operations Control Center (COCC)?",
+    "answer": "Yes, the COCC discontinued operations after June 30."
+  },
+  {
+    "question": "What should individuals do if they feel sick or test positive for COVID-19?",
+    "answer": "They should stay home and away from others. Those who test positive should stay home and away from others for a minimum of five days and may leave isolation on day 6 if they have been asymptomatic or if their symptoms have improved and they don't have a fever for at least 24 hours."
+  },
+  {
+    "question": "What should individuals do if they have been exposed to COVID-19?",
+    "answer": "They should follow CDC guidance for masking, testing, and isolation, as needed."
+  },
+  {
+    "question": "How can students report their positive COVID-19 results at Penn State?",
+    "answer": "Students should report their results via email to contacttracing@psu.edu"
+  },
+  {
+    "question": "Is it mandatory for students to share their most recent COVID-19 vaccine information with University Health Services (UHS)?",
+    "answer": "Yes, Penn State strongly encourages all members of the community to stay up to date with their COVID-19 vaccinations and students at University Park, Commonwealth Campuses, and Dickinson Law can upload their vaccination records through myUHS."
+  },
+  {
+    "question": "Where can students schedule a COVID-19 test at University Park?",
+    "answer": "Students can schedule a COVID-19 test by making an appointment with a healthcare provider via myUHS."
+  },
+  {
+    "question": "Are masks required in most areas on campus?",
+    "answer": "Masking is no longer required in most areas on campus, but masking when sick or after testing positive for COVID-19 is still recommended."
+  },
+  {
+    "question": "Where can individuals find the latest information on the pandemic and prevention?",
+    "answer": "Individuals should refer to the CDC website for the latest information on the pandemic and prevention."
+  },
+  {
+    "question": "What happened to the primary website offering information on the pandemic at Penn State?",
+    "answer": "The university has disabled its primary website offering information on the pandemic, virusinfo.psu.edu."
+  }
+]

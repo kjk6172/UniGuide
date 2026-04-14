@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's name?",
+    "answer": "The website's name is LISTSERV Archives, which is part of PSH-NETWORK Home."
+  },
+  {
+    "question": "Where can I access the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface by logging in at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What do I need to log in to the LISTSERV web interface?",
+    "answer": "To log in, you'll need an email address and password."
+  },
+  {
+    "question": "Is there a way to recover my forgotten password?",
+    "answer": "Yes, there is a 'Forgot Password?' option available for recovery."
+  },
+  {
+    "question": "Who maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems daily?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "During the testing period, are one or more services unavailable?",
+    "answer": "Yes, during this time, one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about the service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements for the website?",
+    "answer": "The privacy and legal statements for the website can be found on the site."
+  },
+  {
+    "question": "Who owns the copyright for the website?",
+    "answer": "The Pennsylvania State University holds the copyright for the website."
+  }
+]

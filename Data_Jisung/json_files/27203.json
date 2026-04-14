@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was synthesized and measured in the epitaxial thin-film topological insulator/superconductor heterostructure?",
+    "answer": "The synthesis and measurement of a epitaxial thin-film topological insulator/superconductor heterostructure leading to evidence for proximity-induced superconductivity in the surface states of the topological insulator. This includes graphene/Ga superconducting films, (Bi,Sb)2Te3 films, and a clean, lithography-free tunnel junction."
+  },
+  {
+    "question": "What technique was used to obtain evidence for proximity-induced superconducting gap opening?",
+    "answer": "Transport tunneling spectroscopy was used to obtain evidence for proximity-induced superconducting gap opening in the surface states of the (Bi,Sb)2Te3 film."
+  },
+  {
+    "question": "What evidence of motion was observed in these measurements?",
+    "answer": "Evidence of single vortex motion was observed."
+  },
+  {
+    "question": "What is the significance of this achievement?",
+    "answer": "This achievement lays a foundation for the future exploration of topological superconductivity in a novel, large-area heterostructure that could potentially serve as a quantum computing platform."
+  },
+  {
+    "question": "Which organization is pursuing topological superconductivity in scalable material platforms?",
+    "answer": "The IRG (Institute for Research in Graphene and related materials)"
+  },
+  {
+    "question": "What are the key expertise that contributed to the success of this project?",
+    "answer": "Key expertise from different team members including confinement heteroepitaxy, MBE (Molecular Beam Epitaxy) and van der Waals transport techniques."
+  },
+  {
+    "question": "What are the two Nature Materials articles related to this work?",
+    "answer": "[Nature Materials (2023). <https://doi.org/10.1038/s41563-023-01478-4], [Nature Materials (2023). <https://doi.org/10.1038/s41563-023-01533-0]"
+  },
+  {
+    "question": "What is the central objective of this IRG?",
+    "answer": "The central objective of this IRG is the pursuit of topological superconductivity in scalable material platforms."
+  },
+  {
+    "question": "How does this work contribute to achieving the goals of the IRG?",
+    "answer": "Results demonstrated in this work is a significant step towards the central objective of this IRG, which is the pursuit of topological superconductivity in scalable material platforms."
+  },
+  {
+    "question": "What growth technique was pioneered by members of the IRG for this project?",
+    "answer": "Confinement heteroepitaxy"
+  }
+]

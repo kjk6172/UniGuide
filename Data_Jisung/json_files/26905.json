@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a binary predictor variable?",
+    "answer": "A binary predictor variable is a variable that takes on only two possible values."
+  },
+  {
+    "question": "Can you provide examples of binary predictor variables?",
+    "answer": "Examples include Gender (male, female), Smoking status (smoker, nonsmoker), Treatment (yes, no), Health status (diseased, healthy), and Company status (private, public)."
+  },
+  {
+    "question": "How do you code a binary predictor variable for regression analysis?",
+    "answer": "A common coding scheme is to use a zero-one-indicator variable. In this method, the binary predictor is coded as 1 if the characteristic of interest is present and 0 if it is not."
+  },
+  {
+    "question": "What does a scatter plot suggest about the data in the birthweight study?",
+    "answer": "The scatter plot suggests that there might be two distinct linear trends in the data — one for smoking mothers and one for non-smoking mothers, indicating a first-order model with one binary and one quantitative predictor could be suitable."
+  },
+  {
+    "question": "What is the regression equation for the birthweight study?",
+    "answer": "The regression equation is Wgt = - 2390 + 143.10 Gest - 244.5 Smoke, where Wgt represents birth weight in grams, Gest represents length of gestation in weeks, and Smoke is a binary indicator variable for smoking status."
+  },
+  {
+    "question": "How does the model help answer the research question about mean birth weights for two groups?",
+    "answer": "By testing the null hypothesis H0 : β2 = 0 against the alternative HA : β2 ≠ 0, we can determine if there is a statistically significant difference in the mean birth weight of smoking and non-smoking mothers, after taking into account the length of gestation."
+  },
+  {
+    "question": "What is the 95% confidence interval for β2?",
+    "answer": "The 95% confidence interval for β2 is -330.4 to -158.7, indicating that the mean birth weight of smoking mothers is between 158.7 and 330.4 grams less than the mean birth weight of non-smoking mothers, regardless of the length of gestation."
+  },
+  {
+    "question": "What does β1 represent in the context of the birthweight study?",
+    "answer": "For both smoking and non-smoking mothers, β1 represents the change in the mean response for each additional unit increase in the quantitative predictor."
+  },
+  {
+    "question": "How does the meaning of β1 differ between smoking and non-smoking mothers?",
+    "answer": "The meaning of β1 is the same for both smoking and non-smoking mothers; it represents the change in the mean response for each additional unit increase in the quantitative predictor."
+  }
+]

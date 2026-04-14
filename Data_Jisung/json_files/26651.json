@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course title?",
+    "answer": "The course title is 'Probability'."
+  },
+  {
+    "question": "Who is this course intended for?",
+    "answer": "This course is intended for graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "Is this a cohort-based course?",
+    "answer": "Yes, this course is cohort-based, which means that there is an established start and end date, and that you will interact with other students throughout the course."
+  },
+  {
+    "question": "What are the objectives of completing this course?",
+    "answer": "Upon completion of this course students will appreciate and understand the role of statistics in their own field of study, develop an ability to apply appropriate statistical methods to summarize and analyze data for some routine experimental settings, make sense of data and report results appropriately, perform appropriate statistical techniques using Minitab and interpret the results/outputs."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "This course covers basic concepts of probability, common distributions, statistical methods, data analysis, confidence intervals, hypothesis testing, p-values, and statistical inference."
+  },
+  {
+    "question": "Which other courses might students take after completing this one?",
+    "answer": "Students might take additional 500 level statistics courses after completing this course."
+  },
+  {
+    "question": "What software is used in this course for statistical techniques?",
+    "answer": "Minitab is the software used in this course for statistical techniques."
+  },
+  {
+    "question": "Can students expect to use their skills from this course in their thesis or paper?",
+    "answer": "Yes, students can make sense of data and report results appropriately for inclusion in their thesis or paper after completing this course."
+  },
+  {
+    "question": "What is the focus of the 'Probability' course?",
+    "answer": "The 'Probability' course provides an introduction to the basic concepts of probability, common distributions, statistical methods, and data analysis."
+  },
+  {
+    "question": "What prerequisite is required for this course?",
+    "answer": "Students are required to have one undergraduate statistics course as a prerequisite for this course."
+  }
+]

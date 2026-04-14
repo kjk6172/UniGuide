@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What does Office 365 offer?",
+    "answer": "Office 365 empowers users to create, collaborate, and innovate through a host of email, calendaring, and premier applications that can be accessed from anywhere, at any time, on any device."
+  },
+  {
+    "question": "How can I log in to Office 365?",
+    "answer": "You can log in to Office 365 by visiting the login page on the website."
+  },
+  {
+    "question": "What is the Service Status page for Office 365?",
+    "answer": "The Service Status page provides information on outages, disruptions, degradations, and planned maintenance for Office 365 services."
+  },
+  {
+    "question": "What happened to Microsoft Project for the web?",
+    "answer": "As of August, Microsoft has retired Microsoft Project for the web and folded its functionality into Microsoft Planner. Project in Teams and Roadmap in Teams are affected similarly."
+  },
+  {
+    "question": "What changes have been made to Grammarly?",
+    "answer": "The Grammarly Add-In for Word has been deployed to only Mac users, while Grammarly has released a new standalone application. The specific changes can be found on the announcement page."
+  },
+  {
+    "question": "What is AI Notes in Microsoft Teams?",
+    "answer": "AI Notes generates real-time summaries of meetings and conversations as they are being had, automatically updating to reflect key decisions and updates."
+  },
+  {
+    "question": "How can I get IT Alerts for Office 365?",
+    "answer": "You can subscribe to IT Alerts by visiting the subscription page."
+  },
+  {
+    "question": "Where can I find help or support for Office 365?",
+    "answer": "You can contact an IT Service Desk by submitting an online help request."
+  },
+  {
+    "question": "How can I access the latest updates for Office 365?",
+    "answer": "You can view more news and updates on the website's announcement page."
+  }
+]

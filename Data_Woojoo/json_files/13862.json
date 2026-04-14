@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is MATH 110: Techniques of Calculus I, offering 4 credits."
+  },
+  {
+    "question": "What is the primary goal of the business calculus courses in this program?",
+    "answer": "The primary goal is to develop students' knowledge of calculus techniques and use a calculus framework to develop critical thinking and problem-solving skills."
+  },
+  {
+    "question": "What concept is central to differential calculus in MATH 110?",
+    "answer": "The limit of a function/model is central to differential calculus in MATH 110."
+  },
+  {
+    "question": "What topics are covered under differential calculus in MATH 110?",
+    "answer": "Differential calculus topics include derivatives, their applications to rates of change, related rates, optimization, and graphing techniques."
+  },
+  {
+    "question": "What kind of applications does the course focus on mainly?",
+    "answer": "The primary target applications focus mainly on business applications, such as supply/demand models, elasticity, logistical growth, and marginal analysis within Cost, Revenue, and Profit models."
+  },
+  {
+    "question": "What is the Fundamental Theorem of Calculus introduced in MATH 110?",
+    "answer": "The Fundamental Theorem of Calculus is introduced in MATH 110, integrating the fields of differential and integral calculus."
+  },
+  {
+    "question": "What are antidifferentiation techniques used for in MATH 110?",
+    "answer": "Antidifferentiation techniques are used in applications focused on finding areas enclosed by functions, consumer and producer surplus, present and future values of income streams, annuities, and perpetuities."
+  },
+  {
+    "question": "What courses can students not take for credit more than once from the given list?",
+    "answer": "Students may only take one course for credit from MATH 110, 140, 140A, 140B, and 140H."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for MATH 110?",
+    "answer": "The enforced prerequisite at enrollment for MATH 110 is MATH 22, MATH 40, MATH 41, or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for this course?",
+    "answer": "The GenEd Learning Objectives for this course are Critical and Analytical Thinking, and Key Literacies."
+  }
+]

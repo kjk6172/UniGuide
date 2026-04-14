@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that covers conceptual models and underlying physics for weather phenomena on scales from global to micro?",
+    "answer": "METEO 511: The Weather From Global to Micro Scales"
+  },
+  {
+    "question": "How many credits are awarded for METEO 511: The Weather From Global to Micro Scales?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of METEO 511: The Weather From Global to Micro Scales?",
+    "answer": "The course explores linkages and dynamics of weather phenomena on various scales, from global general circulation to turbulence."
+  },
+  {
+    "question": "What are the prerequisites for METEO 511: The Weather From Global to Micro Scales?",
+    "answer": "METEO520 , METEO521 , METEO531"
+  },
+  {
+    "question": "What is the primary objective of METEO 512: Topics in Synoptic Meteorology?",
+    "answer": "The primary objective of the course is to investigate midlatitude synoptic-scale weather systems from a quasigeostropic perspective."
+  },
+  {
+    "question": "What topics are covered in METEO 512: Topics in Synoptic Meteorology?",
+    "answer": "Topics include Sutcliffe's development theorem, quasigeostrophic height tendency and omega equations, midlatitude extratropical cyclones, fronts and frontogenesis, semigeostropic theory, and the potential vorticity perspective of synoptic-scale analysis."
+  },
+  {
+    "question": "What is the prerequisite for METEO 512: Topics in Synoptic Meteorology?",
+    "answer": "METEO 411"
+  },
+  {
+    "question": "What is the aim of METEO 515: PRACTICAL STATISTICS FOR ATMOSPHERIC SCIENCES?",
+    "answer": "The aim of this course is to build practical statistical tools for data analysis in the atmospheric sciences."
+  },
+  {
+    "question": "What are some advanced topics covered in METEO 515: PRACTICAL STATISTICS FOR ATMOSPHERIC SCIENCES?",
+    "answer": "Advanced topics include regression analysis, nonparametric tests and resampling techniques, data reduction such as eigendecompositions and principal component analysis, time series analysis, spatial statistics, and Bayesian modeling."
+  },
+  {
+    "question": "What is a recommended preparation for METEO 515: PRACTICAL STATISTICS FOR ATMOSPHERIC SCIENCES?",
+    "answer": "The course assumes familiarity with calculus and linear algebra, including basic matrix manipulations and eigendecomposition."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of reviewing the concepts and methods on the pages in this section of the website?",
+    "answer": "The purpose is to master the statistical concepts and methods covered in STAT 500."
+  },
+  {
+    "question": "How can one access the Self-Assessment Exam?",
+    "answer": "One can download and complete the Self-Assessment Exam."
+  },
+  {
+    "question": "What is the significance of determining one's score on the Self-Assessment Exam?",
+    "answer": "A score below 70% indicates that the concepts and procedures covered in STAT 500 have not been mastered adequately."
+  },
+  {
+    "question": "What advice is given to students who score below 70% on the Self-Assessment Exam?",
+    "answer": "Students are strongly encouraged to take STAT 500, thoroughly review the materials covered in the sections above, or take additional coursework that focuses on these foundations."
+  },
+  {
+    "question": "What is the implication of struggling with the concepts and methods presented here for graduate-level courses in the Master of Applied Statistics program?",
+    "answer": "Struggling with these concepts and methods will likely lead to struggles in any graduate-level courses that expect and build on this foundation."
+  },
+  {
+    "question": "What is the intended purpose of the self-assessment materials and exam?",
+    "answer": "The materials and self-assessment are intended as an 'early warning signal' for students."
+  },
+  {
+    "question": "Does successfully completing the self-assessment ensure success in any courses that use this foundation?",
+    "answer": "No, completing the self-assessment successfully does not automatically ensure success in any of the courses that use this foundation."
+  },
+  {
+    "question": "Are these materials a complete treatment of the ideas and methods used in basic statistics?",
+    "answer": "No, these materials are NOT intended to be a complete treatment of the ideas and methods used in basic statistics."
+  },
+  {
+    "question": "What is the recommended action for students who find the concepts and methods presented here challenging?",
+    "answer": "Students are encouraged to take additional coursework that focuses on these foundations."
+  },
+  {
+    "question": "What is the significance of the Calculus Review link provided in the context?",
+    "answer": "The Calculus Review link likely provides resources for reviewing calculus, which is a prerequisite or closely related subject to the statistical concepts covered in this section."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the main topic of Lesson 13?",
+    "answer": "Lesson 13 discusses Weighted Least Squares & Logistic Regressions."
+  },
+  {
+    "question": "What are the two important extensions to the standard linear regression model discussed in Lesson 13?",
+    "answer": "The two extensions are weighted least squares and logistic regression."
+  },
+  {
+    "question": "In what situation is the weighted least squares approach useful?",
+    "answer": "Weighted least squares is useful for estimating regression parameters when heteroscedasticity is present."
+  },
+  {
+    "question": "What is heteroscedasticity?",
+    "answer": "Heteroscedasticity refers to a situation where the variance of the error terms in a linear regression model is not constant across all levels of the independent variables."
+  },
+  {
+    "question": "What is covered in the first part of Lesson 13?",
+    "answer": "The first part of Lesson 13 discusses the weighted least squares approach."
+  },
+  {
+    "question": "What is covered in the second part of Lesson 13?",
+    "answer": "The second part of Lesson 13 covers logistic regression techniques."
+  },
+  {
+    "question": "When would we use logistic regression techniques?",
+    "answer": "Logistic regression techniques are used when our response variable is binary."
+  },
+  {
+    "question": "What are the objectives of completing Lesson 13?",
+    "answer": "Upon completion of this lesson, you should be able to explain the idea behind weighted least squares, apply weighted least squares to regression examples with nonconstant variance, and apply logistic regression techniques to datasets with a binary response variable."
+  },
+  {
+    "question": "What is the next section after Lesson 13?",
+    "answer": "The 'Next' button leads to the next lesson or content, but the provided context does not specify what it is."
+  }
+]

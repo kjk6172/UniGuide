@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the FAQ page about at Penn State?",
+    "answer": "The FAQ page at Penn State provides information about Export Compliance, including its impact on education and work, international travel, and invitations to international visitors."
+  },
+  {
+    "question": "Which US Export Control Laws are covered in the information?",
+    "answer": "The information covers International Traffic in Arms Regulations (ITAR), Export Administration Regulations (EAR), and Office of Foreign Asset Control (OFAC)."
+  },
+  {
+    "question": "What forms can be accessed through the website?",
+    "answer": "Review Request Forms, BAG and TMP License forms can be accessed through the website."
+  },
+  {
+    "question": "What information is available about Foreign Transactions?",
+    "answer": "Information about current processes and procedures related to required or recommended export reviews for certain Foreign Transactions is available."
+  },
+  {
+    "question": "Which academic website provides this information?",
+    "answer": "The information is provided by the International Travel section on Penn State's academic website."
+  },
+  {
+    "question": "What is ITAR in the context of US Export Control Laws?",
+    "answer": "ITAR stands for International Traffic in Arms Regulations, a set of US regulations that control the export and transfer of defense-related articles and services."
+  },
+  {
+    "question": "What does EAR represent in US Export Control Laws?",
+    "answer": "EAR represents Export Administration Regulations, a set of US regulations that control the export and reexport of commercial goods and technology."
+  },
+  {
+    "question": "What is OFAC in the context of US Export Control Laws?",
+    "answer": "OFAC stands for Office of Foreign Assets Control, a department of the U.S. Treasury that administers and enforces economic sanctions programs."
+  },
+  {
+    "question": "What is the purpose of the export reviews for foreign transactions?",
+    "answer": "The export reviews for foreign transactions are to ensure compliance with US Export Control Laws."
+  },
+  {
+    "question": "Why might international travel require an export review at Penn State?",
+    "answer": "International travel may require an export review at Penn State if the travel involves certain controlled items, destinations, or activities regulated by US Export Control Laws."
+  }
+]

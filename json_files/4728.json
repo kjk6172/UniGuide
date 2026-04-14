@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What department can I contact for academic affairs?",
+    "answer": "Academic Affairs"
+  },
+  {
+    "question": "Where is the advising center located?",
+    "answer": "Advising Center"
+  },
+  {
+    "question": "Who should I contact for alumni-related matters?",
+    "answer": "Alumni"
+  },
+  {
+    "question": "Where can I find information about athletics?",
+    "answer": "Athletics"
+  },
+  {
+    "question": "Who handles the bursar's office responsibilities?",
+    "answer": "Bursar"
+  },
+  {
+    "question": "Where can I find resources for career development?",
+    "answer": "Center for Career and Professional Development"
+  },
+  {
+    "question": "What department offers continuing education programs?",
+    "answer": "Continuing Education"
+  },
+  {
+    "question": "Where can I find information about emergency procedures?",
+    "answer": "Emergency Procedures"
+  },
+  {
+    "question": "Who is responsible for managing the institution's finance and budget?",
+    "answer": "Finance/Budget"
+  },
+  {
+    "question": "Where can I find information about financial aid?",
+    "answer": "Financial Aid"
+  }
+]

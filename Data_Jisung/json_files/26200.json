@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the general idea of hypothesis testing?",
+    "answer": "The general idea of hypothesis testing involves making an initial assumption, collecting evidence (data), and based on the available evidence, deciding whether to reject or not reject the initial assumption."
+  },
+  {
+    "question": "What is an example of a research question that can be answered using hypothesis testing?",
+    "answer": "Is the average adult body temperature 98.6 degrees F? Or is it lower?"
+  },
+  {
+    "question": "In hypothesis testing, what does the researcher initially assume about the population parameter?",
+    "answer": "The researcher initially assumes that the population parameter is as stated in the null hypothesis."
+  },
+  {
+    "question": "What happens if the evidence collected by the researcher is likely given his initial assumption?",
+    "answer": "If the evidence is likely, the researcher does not reject his initial assumption."
+  },
+  {
+    "question": "What happens if the evidence collected by the researcher is unlikely given his initial assumption?",
+    "answer": "If the evidence is unlikely, the researcher rejects his initial assumption."
+  },
+  {
+    "question": "In statistics, what does it mean to 'behave as if' a certain hypothesis is true or false?",
+    "answer": "To 'behave as if' a certain hypothesis is true or false means that we make decisions based on the evidence collected, but we do not prove that the hypothesis is definitely true or false."
+  },
+  {
+    "question": "What are the two types of errors that can be made in hypothesis testing?",
+    "answer": "The two types of errors are Type I Error (rejecting the null hypothesis when it is true) and Type II Error (not rejecting the null hypothesis when it is false)."
+  },
+  {
+    "question": "What is the difference between the critical value approach and the P-value approach in hypothesis testing?",
+    "answer": "The critical value approach determines whether the evidence is likely or unlikely given the initial assumption, while the P-value approach calculates the probability of observing data as extreme or more extreme than the observed data under the null hypothesis."
+  },
+  {
+    "question": "What is the role of the jury in a criminal trial analogy for hypothesis testing?",
+    "answer": "The jury plays the role of the decision-maker, making a decision based on the available evidence (data) to either reject or not reject the null hypothesis."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services to websites, including hiding email addresses to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to keep them from being accessed by malicious bots and protected from spammers."
+  },
+  {
+    "question": "What should I do to access an email address hidden behind Cloudflare protection?",
+    "answer": "You must enable JavaScript in your browser to decode the email address hidden behind Cloudflare protection."
+  },
+  {
+    "question": "How can I reveal my IP on this website?",
+    "answer": "Your IP is revealed as 8.46.37.141 on this website."
+  },
+  {
+    "question": "Who provides the performance and security services on this website?",
+    "answer": "Performance & security services on this website are provided by Cloudflare."
+  },
+  {
+    "question": "What does Ray ID represent in the context of this website?",
+    "answer": "Ray ID (9838d45059f99bd3) is a unique identifier for a request that Cloudflare uses to help with debugging and troubleshooting."
+  },
+  {
+    "question": "What does it mean if I'm unable to access an email address on a website?",
+    "answer": "If you're unable to access an email address on a website, it likely means that the email address is hidden behind Cloudflare protection."
+  },
+  {
+    "question": "What happens when I enable JavaScript in my browser?",
+    "answer": "Enabling JavaScript in your browser allows you to decode the email address hidden behind Cloudflare protection."
+  }
+]

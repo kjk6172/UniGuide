@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in this context?",
+    "answer": "Cloudflare Ray ID is a unique identifier for each request that helps in debugging and identifying issues with the service."
+  },
+  {
+    "question": "What can we infer about my IP address from the message?",
+    "answer": "The message shows your current IP address as 8.46.37.141, which is being used to access the website."
+  },
+  {
+    "question": "Is Cloudflare only for websites or can it be used for other purposes too?",
+    "answer": "While primarily designed for websites, Cloudflare offers various services that can potentially be applied to other areas as well."
+  },
+  {
+    "question": "What is the significance of 'worldcampus.psu.edu' in this context?",
+    "answer": "The website 'worldcampus.psu.edu' is the source from which you were redirected to the page displaying the message about Cloudflare protection."
+  },
+  {
+    "question": "What does it mean when a website is protected by Cloudflare?",
+    "answer": "When a website is protected by Cloudflare, its performance and security are improved, and email addresses on the site are hidden to prevent them from being accessed by malicious bots."
+  }
+]

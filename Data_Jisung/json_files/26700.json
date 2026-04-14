@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the probability distribution of the ML estimator of alpha in a simple linear regression model?",
+    "answer": "α \that{α} follows a normal distribution with mean α and standard deviation σ/√ι, where σ is the standard deviation of the errors and ι is the square root of the sum of squared deviations of the x-values from their mean."
+  },
+  {
+    "question": "What is the formula for a 100(1-ω)% confidence interval for the slope parameter β in a simple linear regression model?",
+    "answer": "β \that{β} \tpm t_{ω/2,n-2} \times − σ/√ι ∗ − σ/√(n-2) ∗ − σ/√ι ∗ − σ/√(n-2), where t_{ω/2,n-2} is the critical value of a Student's t-distribution with n-2 degrees of freedom and σ is the standard deviation of the errors."
+  },
+  {
+    "question": "What is the formula for a 100(1-ω)% confidence interval for the intercept parameter α in a simple linear regression model?",
+    "answer": "α \that{α} \tpm t_{ω/2,n-2} \times − σ/√ι ∗ − σ/√(n-2), where t_{ω/2,n-2} is the critical value of a Student's t-distribution with n-2 degrees of freedom and σ is the standard deviation of the errors."
+  },
+  {
+    "question": "What is the formula for the mean squared error (MSE) in a simple linear regression model?",
+    "answer": "MSE = −1/n \tSum[(y_i - α - β(x_i-\bar{x}))^2], where y_i is the i-th observed value of y, x_i is the corresponding observed value of x, n is the number of observations, and \tbar{x} is the mean of the x-values."
+  },
+  {
+    "question": "What is the formula for the sum of squared deviations of the x-values from their mean in a simple linear regression model?",
+    "answer": "∑ι=1 (x_i-\bar{x})^2, where x_i is the i-th observed value of x and \tbar{x} is the mean of the x-values."
+  },
+  {
+    "question": "What is the formula for the standard deviation of the y-values in a simple linear regression model?",
+    "answer": "σ = −1/n \tSum[(y_i - α - β(x_i-\bar{x}))^2]^ω, where y_i is the i-th observed value of y, x_i is the corresponding observed value of x, n is the number of observations, and \tbar{x} is the mean of the x-values."
+  },
+  {
+    "question": "What is the formula for the coefficient of determination (R^2) in a simple linear regression model?",
+    "answer": "R^2 = 1 - MSE/S^2, where MSE is the mean squared error and S^2 is the sample variance of the y-values."
+  },
+  {
+    "question": "What is the formula for the adjusted coefficient of determination (R^2²) in a simple linear regression model?",
+    "answer": "R^2² = 1 - (1-R^2)(n-1)/(n-k-1), where R^2 is the coefficient of determination, n is the number of observations, and k is the number of parameters in the model."
+  },
+  {
+    "question": "What is the formula for the standard error of the estimate (SE) in a simple linear regression model?",
+    "answer": "SE = −1/n \tSum[(y_i - α - β(x_i-\bar{x}))^2]^ω, where y_i is the i-th observed value of y, x_i is the corresponding observed value of x, n is the number of observations, and \tbar{x} is the mean of the x-values."
+  }
+]

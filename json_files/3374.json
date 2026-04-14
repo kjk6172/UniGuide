@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is drug repurposing?",
+    "answer": "Drug repurposing is when we find a new use for a medication that's already on the market."
+  },
+  {
+    "question": "Who is Dajiang Liu and what is his role at Penn State College of Medicine?",
+    "answer": "Dajiang Liu is a distinguished professor, vice chair for research and director of artificial intelligence and biomedical informatics at the Penn State College of Medicine."
+  },
+  {
+    "question": "What are the benefits of drug repurposing?",
+    "answer": "The benefits include using safe drugs that are already on the market, potentially lowering the cost of prescription drugs, and accelerating the drug discovery process."
+  },
+  {
+    "question": "What is an example of a drug that has been repurposed?",
+    "answer": "Hydroxychloroquine, originally developed as an anti-malarial drug, has been found to be effective at slowing down the progression of lupus."
+  },
+  {
+    "question": "What's the process for screening potential candidates for drug repurposing?",
+    "answer": "The process involves identifying therapeutics based on how they influence disease mechanisms, and validating the mechanism of the candidate drug using electronic health records."
+  },
+  {
+    "question": "Why is drug repurposing potentially meaningful for people with autoimmune diseases?",
+    "answer": "Drug repurposing could provide new treatment options with fewer side effects for people with autoimmune diseases."
+  },
+  {
+    "question": "What are the next steps after identifying potential drugs for repurposing for autoimmune diseases?",
+    "answer": "The identified drugs would be taken to clinical trials and the framework used to study other diseases would be refined."
+  },
+  {
+    "question": "How does the novel approach to drug repurposing work?",
+    "answer": "The approach involves identifying therapeutics based on how they influence disease mechanisms, and validating the mechanism of the candidate drug using electronic health records."
+  },
+  {
+    "question": "What is the significance of the drug repurposing pipeline developed by Liu and his colleagues?",
+    "answer": "The pipeline could potentially transform healthcare for many Americans, making it more affordable and effective."
+  },
+  {
+    "question": "Why are off-patent drugs cheaper than new drugs?",
+    "answer": "Off-patent drugs are generic drugs, which are much cheaper because the patent has expired and multiple manufacturers can produce them."
+  }
+]

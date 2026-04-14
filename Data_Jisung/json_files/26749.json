@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is an approximate /(1-\\alpha)100%\\/ confidence interval for the population correlation coefficient rho?",
+    "answer": "An approximate /(1-\\alpha)100%\\/ confidence interval for \\rho\\/ is L ≤ \\rho ≤ U, where: \nL = \\dfrac{1+R-(1-R)\\text{exp}(2z_{\\alpha/2}/\\sqrt{n-3})}{1+R+(1-R)\\text{exp}(2z_{\\alpha/2}/\\sqrt{n-3})}\nand \nU = \\dfrac{1+R-(1-R)\\text{exp}(-2z_{\\alpha/2}/\\sqrt{n-3})}{1+R+(1-R)\\text{exp}(-2z_{\\alpha/2}/\\sqrt{n-3})}"
+  },
+  {
+    "question": "How do we find the formula for a /(1-\\alpha)100%\\/ confidence interval for rho?",
+    "answer": "We start with a probability statement: \nP\\left(-z_{\\alpha/2} ≤ \\dfrac{\\dfrac{1}{2}ln\\dfrac{1+R}{1-R}-\\dfrac{1}{2}ln\\dfrac{1+\\rho}{1-\\rho}}{\\sqrt{\\dfrac{1}{n-3}}} ≤ z_{\\alpha/2} \\right)≈ 1-\\alpha \nand manipulate the quantity inside the parentheses to get the formula for a /(1-\\alpha)100%\\/ confidence interval for \\rho: \nL ≤ \\rho ≤ U, where: \nL = \\dfrac{1+R-(1-R)\\text{exp}(2z_{\\alpha/2}/\\sqrt{n-3})}{1+R+(1-R)\\text{exp}(2z_{\\alpha/2}/\\sqrt{n-3})}\nand \nU = \\dfrac{1+R-(1-R)\\text{exp}(-2z_{\\alpha/2}/\\sqrt{n-3})}{1+R+(1-R)\\text{exp}(-2z_{\\alpha/2}/\\sqrt{n-3})}"
+  },
+  {
+    "question": "What is the lower limit of an approximate 95% confidence interval for rho if the sample correlation coefficient between two variables is 0.84 and n = 10?",
+    "answer": "The lower limit of an approximate 95% confidence interval for \\rho\\/ is: \nL = \\dfrac{1+0.84-(1-0.84)\\text{exp}(2(1.96)/\\sqrt{10-3})}{1+0.84+(1-0.84)\\text{exp}(2(1.96)/\\sqrt{10-3})} = 0.447"
+  },
+  {
+    "question": "What is the upper limit of an approximate 95% confidence interval for rho if the sample correlation coefficient between two variables is 0.84 and n = 10?",
+    "answer": "The upper limit of an approximate 95% confidence interval for \\rho\\/ is: \nU = \\dfrac{1+0.84-(1-0.84)\\text{exp}(-2(1.96)/\\sqrt{10-3})}{1+0.84+(1-0.84)\\text{exp}(-2(1.96)/\\sqrt{10-3})} = 0.961"
+  },
+  {
+    "question": "What does the approximate 95% confidence interval for rho tell us about the correlation between two variables?",
+    "answer": "An approximate 95% confidence interval for \\rho\\/ tells us that we can be (approximately) 95% confident that the correlation between the population of the two variables is between the lower and upper limits of the interval. In this case, we can be approximately 95% confident that the correlation between the population of high school mathematics achievement test scores and freshmen calculus grades is between 0.447 and 0.961."
+  },
+  {
+    "question": "Why might it be useful to collect data on a larger sample for rho confidence interval estimation?",
+    "answer": "Collecting data on a larger sample can help obtain a narrower confidence interval for \\rho\\/. A narrower confidence interval provides a more precise estimate of the population correlation coefficient and allows for more accurate conclusions about the relationship between the two variables."
+  },
+  {
+    "question": "What is the assumption made in deriving the approximate confidence interval for rho?",
+    "answer": "The assumption made in deriving the approximate confidence interval for \\rho\\/ is that the sample correlation coefficient follows at least approximately a standard normal distribution."
+  },
+  {
+    "question": "What is the role of z-score in the derivation of the approximate confidence interval for rho?",
+    "answer": "The z-score, denoted by \\(z_{\\alpha/2}\\), plays a crucial role in deriving the approximate confidence interval for \\rho\\/. It represents the critical value that defines the boundaries of the confidence interval."
+  },
+  {
+    "question": "What is the relationship between the sample correlation coefficient R and the population correlation coefficient rho in the formula for the approximate confidence interval?",
+    "answer": "The sample correlation coefficient R appears in the formulas for the lower (L) and upper (U) limits of the approximate confidence interval for \\rho\\/. It is used to calculate the values of L and U, which provide an estimate of the population correlation coefficient."
+  },
+  {
+    "question": "What is the significance of n-3 in the formula for the approximate confidence interval for rho?",
+    "answer": "The value n-3 appears in the formulas for the lower (L) and upper (U) limits of the approximate confidence interval for \\rho\\/. It represents the degrees of freedom, which is used to calculate the values of L and U."
+  }
+]

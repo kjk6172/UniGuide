@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was fabricated using all-MBE methods?",
+    "answer": "Superconducting Bi2Se3 on monolayer NbSe2 heterostructures"
+  },
+  {
+    "question": "Why is the achievement significant?",
+    "answer": "It may advance the exploration of the robust topological superconductivity phase in TI/Ising-type superconductor heterostructures."
+  },
+  {
+    "question": "How does this achievement relate to the IRG?",
+    "answer": "The research team benefits from close collaboration within the IRG team, and the achievement serves as a potential topological superconductor for quantum computing applications."
+  },
+  {
+    "question": "What journal was the research published in?",
+    "answer": "Nature Materials"
+  },
+  {
+    "question": "What is the publication year of the research paper?",
+    "answer": "2022"
+  },
+  {
+    "question": "Who are the authors of the research paper?",
+    "answer": "Yi et al."
+  },
+  {
+    "question": "What is the DOI of the research paper?",
+    "answer": "10.1038/s41563-022-01386-z"
+  },
+  {
+    "question": "Which crystalline materials were hybridized to create the heterostructure?",
+    "answer": "Bi2Se3 and NbSe2"
+  },
+  {
+    "question": "What type of superconductivity was observed in the heterostructure?",
+    "answer": "The crossover from Ising-type to bulk Rashba-type superconductivity"
+  },
+  {
+    "question": "What potential application does the heterostructure have?",
+    "answer": "Topological superconductor for quantum computing applications"
+  }
+]

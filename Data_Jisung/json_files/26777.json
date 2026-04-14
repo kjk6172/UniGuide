@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the application of the Kolmogorov-Smirnov statistic in forming a confidence band for an unknown distribution function?",
+    "answer": "The Kolmogorov-Smirnov statistic is used to form a confidence band for an unknown distribution function by finding a confidence interval for each value of x. A 100(1−α)% confidence band for the unknown distribution function F(x) is given by F_L(x) and F_U(x), where d is selected so that P(D_n ≥ d) = α."
+  },
+  {
+    "question": "What does the theorem give us for forming a confidence band for the unknown distribution function F(x)?",
+    "answer": "The theorem gives us a recipe for forming a 100(1−α)% confidence band for the unknown distribution function F(x). The lower and upper limits, F_L(x) and F_U(x), are determined by selecting d so that P(D_n ≥ d) = α."
+  },
+  {
+    "question": "How is d selected in forming a confidence band for the unknown distribution function F(x)?",
+    "answer": "d is selected so that P(D_n ≥ d) = α, where D_n is defined as the maximum of the absolute values of F_n (x) - F(x)."
+  },
+  {
+    "question": "What does the proof for forming a confidence band for the unknown distribution function F(x) show?",
+    "answer": "The proof shows that if the largest of the absolute values of F_n (x) - F(x) is less than or equal to d, then all of the absolute values of F_n (x) - F(x) must be less than or equal to d. This leads to the result that P(F_n(x)-d ≤ F(x) ≤ F_n(x)+d for all x) = 1−α, which is a 100(1−α)% confidence band for the unknown distribution function F(x)."
+  },
+  {
+    "question": "What are the potential issues with the initial result of the confidence band for the unknown distribution function F(x)?",
+    "answer": "The initial result of the confidence band may have a lower limit less than 0 and an upper limit greater than 1, which is not acceptable given that a distribution function must be sandwiched between 0 and 1, inclusive. To address this issue, the lower limit is rewritten to prevent it from being negative and the upper limit is rewritten to prevent it from being greater than 1."
+  },
+  {
+    "question": "What are the steps for finding a 95% confidence band for the unknown cumulative distribution function F(x) in an example?",
+    "answer": "To find a 95% confidence band for the unknown cumulative distribution function F(x), first order the x values. Then, calculate the lower and upper limits using the formulas F_L(x) = F_n (x) − d and F_U (x) = F_n (x) + d, where d is determined from a table of Kolmogorv-Smirnov Acceptance Limits for the given α-level and sample size n."
+  },
+  {
+    "question": "What happens when the lower limit is negative or the upper limit is greater than 1 in finding a confidence band for the unknown cumulative distribution function F(x)?",
+    "answer": "When the lower limit is negative, it is assigned a value of 0. When the upper limit is greater than 1, it is assigned a value of 1."
+  },
+  {
+    "question": "What does the final result give us for the 95% confidence band for the unknown cumulative distribution function F(x) in an example?",
+    "answer": "The final result gives us the lower and upper limits for each data point, which together form the 95% confidence band for the unknown cumulative distribution function F(x)."
+  },
+  {
+    "question": "What is the significance of the last two columns in the final result for the 95% confidence band for the unknown cumulative distribution function F(x) in an example?",
+    "answer": "The last two columns together give us the 95% confidence band for the unknown cumulative distribution function F(x). The first column contains the data points, and the second and third columns contain the lower and upper limits, respectively."
+  }
+]

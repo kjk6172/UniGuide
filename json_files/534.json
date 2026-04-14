@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the undergraduate bulletin being viewed?",
+    "answer": "2025-2026 edition of the Undergraduate Bulletin"
+  },
+  {
+    "question": "Which campus can students study Electrical Engineering, B.S. (Engineering)?",
+    "answer": "Any Penn State Campus, with University Park as the end campus"
+  },
+  {
+    "question": "What is the mission of the undergraduate program for Electrical Engineering?",
+    "answer": "To provide a high-quality education in electrical engineering and instill attitudes, values, and vision that will prepare students for lifetimes of success."
+  },
+  {
+    "question": "What are some applications of electronics and electrical systems studied in Electrical Engineering?",
+    "answer": "Mobile phones, wireless communications, consumer electronics, computers, computer networks, power generation, machine learning, robotics, nanoelectronics, nanophotonics, bioelectronics, autonomous transportation, wearable electronics, and metamaterials."
+  },
+  {
+    "question": "What are the requirements for entrance to the Electrical Engineering major?",
+    "answer": "29-55 cumulative credits (excluding transfer and AP credits), a minimum cumulative GPA of 2.60, and completion of specific courses with a grade of C or better."
+  },
+  {
+    "question": "How many credits are required for the Bachelor of Science degree in Electrical Engineering?",
+    "answer": "A minimum of 127 credits"
+  },
+  {
+    "question": "What is the name of the course that introduces students to design tools in Electrical Engineering?",
+    "answer": "EE 200 - Design Tools"
+  },
+  {
+    "question": "Which courses are required for Calculus With Analytic Geometry I and II in Electrical Engineering?",
+    "answer": "MATH 140 and MATH 141"
+  },
+  {
+    "question": "What is the name of the course that covers General Physics: Wave Motion and Quantum Physics in Electrical Engineering?",
+    "answer": "PHYS 214"
+  },
+  {
+    "question": "Which courses are required for Intermediate Programming and Computation II: Data Structures in Electrical Engineering?",
+    "answer": "CMPSC 132"
+  }
+]

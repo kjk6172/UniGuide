@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What applications does Office 365 offer?",
+    "answer": "Office 365 offers a variety of applications, including Microsoft Office applications such as Word, Excel, and PowerPoint."
+  },
+  {
+    "question": "How can students access Office 365 applications?",
+    "answer": "Students can access Office 365 applications by visiting office365.psu.edu."
+  },
+  {
+    "question": "Can Office 365 applications be used in a browser or as desktop applications?",
+    "answer": "Yes, you can use the applications in your browser as web applications or install them on your computer as desktop applications."
+  },
+  {
+    "question": "How can students access their Penn State email in Outlook?",
+    "answer": "All students can access their Penn State email in Outlook. The first time you access your email using Outlook, you will need to add your email account to the Outlook application."
+  },
+  {
+    "question": "Where can I find instructions for adding my email account to Outlook?",
+    "answer": "View instructions for adding your email account to Outlook on the Penn State Office 365 website."
+  },
+  {
+    "question": "What is softwarerequest.psu.edu used for?",
+    "answer": "Download essential Penn State IT–supported software, including productivity programs, virus protection, and web browsers at softwarerequest.psu.edu."
+  },
+  {
+    "question": "Where can I find a variety of software at low prices?",
+    "answer": "A variety of software at low prices is available to you at software.psu.edu."
+  },
+  {
+    "question": "What is Penn State WebLabs and what does it provide?",
+    "answer": "Penn State WebLabs provides access on personal devices to several applications through a web browser. If you are remote or on a non-PSU network, you must connect to the GlobalProtect VPN first."
+  },
+  {
+    "question": "Where can I find additional information about Office 365 and help resources?",
+    "answer": "Visit the Penn State Office 365 website for additional information about Office 365, training guides, and help and support resources."
+  },
+  {
+    "question": "Who can I contact for individual assistance with Office 365?",
+    "answer": "You can contact the Penn State IT Service Desk for individual assistance."
+  }
+]

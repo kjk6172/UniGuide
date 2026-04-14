@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements for websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden to protect them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to access an email address that is hidden behind Cloudflare protection?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address."
+  },
+  {
+    "question": "Why does the website require Javascript to be enabled?",
+    "answer": "The website requires Javascript to be enabled so that it can decode and display the hidden email addresses."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does IP stand for in the context of this website?",
+    "answer": "IP stands for Internet Protocol address, which is a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication."
+  },
+  {
+    "question": "Why is my IP displayed on this page?",
+    "answer": "Your IP is displayed on this page as part of the information provided by Cloudflare about the request that led you to this page."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are currently on is using Cloudflare for performance and security enhancements."
+  }
+]

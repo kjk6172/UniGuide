@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is one of the top 10 global public health threats humanity faces according to the World Health Organization?",
+    "answer": "Antimicrobial resistance, including bacteria that have evolved to defy antibiotics."
+  },
+  {
+    "question": "Which drug, already approved by the U.S. Food and Drug Administration, may help prevent the development of antibiotic resistance?",
+    "answer": "Cholestyramine"
+  },
+  {
+    "question": "What journal did the researchers report their findings in?",
+    "answer": "ACS Applied Materials & Interfaces, a journal of the American Chemical Society."
+  },
+  {
+    "question": "Why is cholestyramine effective in preventing antibiotic resistance?",
+    "answer": "Cholestyramine electrostatically attracts the negatively charged antibiotic to its surface and removes it from the gastrointestinal tract."
+  },
+  {
+    "question": "Which antibiotic does cholestyramine help neutralize off-target?",
+    "answer": "Daptomycin (DAP)"
+  },
+  {
+    "question": "What is the mechanism by which cholestyramine removes DAP from the gastrointestinal tract?",
+    "answer": "Cholestyramine attracts DAP to its surface, adsorbs it, de-assembles it, and diffuses it into the IXB within hours."
+  },
+  {
+    "question": "What is the maximum capacity of cholestyramine to remove DAP?",
+    "answer": "Cholestyramine can remove nearly 100% of DAP."
+  },
+  {
+    "question": "Why is understanding the mechanism important for cholestyramine's use as an adjuvant therapy?",
+    "answer": "Understanding the mechanism allows for optimizing the use of IXBs, such as cholestyramine, to prevent DAP resistance and designing next-generation biomaterials."
+  },
+  {
+    "question": "What is the goal of the researchers' future work?",
+    "answer": "The researchers plan to continue their work, with sights set on eventually clinically testing the effectiveness of IXBs for DAP removal in humans."
+  }
+]

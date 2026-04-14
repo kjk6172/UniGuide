@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is PHI in this context?",
+    "answer": "PHI refers to information in your health record that could identify you."
+  },
+  {
+    "question": "What are the three purposes for which we may use or disclose your protected health information (PHI)?",
+    "answer": "Treatment, Payment, and Health Care Operations."
+  },
+  {
+    "question": "Who is included in 'We' in this context?",
+    "answer": "The professional staff at CAPS, including psychologists, psychiatric providers, social workers, counselors, graduate trainees, and administrative staff assistants."
+  },
+  {
+    "question": "What is an example of payment in this context?",
+    "answer": "When we disclose PHI to Pennsylvania State Aetna Student Health Insurance to obtain reimbursement for your health care or to determine eligibility or coverage."
+  },
+  {
+    "question": "What are 'Health Care Operations' in this context?",
+    "answer": "Activities that relate to the performance and operation of our practice, such as quality assessment and improvement activities, business-related matters such as audits and administrative services, and case management and care coordination."
+  },
+  {
+    "question": "What is an 'authorization' in this context?",
+    "answer": "Written permission above and beyond the general consent that permits only specific disclosures."
+  },
+  {
+    "question": "What types of child abuse does CAPS have to report under Pennsylvania law (Act 31, 2014)?",
+    "answer": "If a child (a person who is currently less than 18 years of age) has been the victim of child abuse, if you disclose that an identifiable child has been the victim of child abuse, or if you disclose that you abused a child when you were 14 years of age or older."
+  },
+  {
+    "question": "What is the privilege for in 'Judicial or Administrative Proceedings'?",
+    "answer": "The information is privileged under state law, and we will not release the information without your written consent, or a court order. The privilege does not apply when you are being evaluated for a third party or where the evaluation is court ordered."
+  },
+  {
+    "question": "What happens if you express a serious threat or intent to kill or seriously injure yourself?",
+    "answer": "If you express a serious threat or intent to kill or seriously injure yourself, and we determine that you are likely to carry out the threat, we must take reasonable measures to prevent harm. Reasonable measures may include notifying the individual(s) or authorities who are in a position to help prevent harm."
+  }
+]

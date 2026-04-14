@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and what are its credits?",
+    "answer": "The course is PHYS 214: General Physics: Wave Motion and Quantum Physics, and it offers 2 credits."
+  },
+  {
+    "question": "What topics does this course cover?",
+    "answer": "This course covers wave motion, geometrical optics, interference phenomena, photons, wave mechanics, the structure of matter, electromagnetic waves, polarization and reflection, mirrors, refraction, lenses, optical instruments, interference and diffraction, photons and matter waves, energy quantization, hydrogen atom, conduction of electrons in solids, nuclear physics, and nuclear energy."
+  },
+  {
+    "question": "Does this course meet the Bachelor of Arts degree requirements?",
+    "answer": "Yes, PHYS 214 meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in PHYS 214?",
+    "answer": "The enforced prerequisites for enrolling in PHYS 214 are MATH 141, PHYS 211, and PHYS 212."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to provide students with a working knowledge of the elementary physics principles mentioned above, as well as their applications, and to enhance their conceptual understanding of physical laws."
+  },
+  {
+    "question": "What kind of instruction model does this course follow?",
+    "answer": "The exact model of course instruction varies at different campuses due to different resources and class sizes."
+  },
+  {
+    "question": "What are the GenEd learning objectives for this course?",
+    "answer": "The GenEd learning objectives for this course include Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What kind of lab exercises can students expect in this course?",
+    "answer": "Students can expect a combination of computer-based and traditional lab exercises, as well as collaborative learning exercises in small class settings."
+  },
+  {
+    "question": "Why is the introduction of data acquisition and analysis methods stressed in the laboratory/activity period?",
+    "answer": "The introduction of data acquisition and analysis methods is stressed in the laboratory/activity period to enhance students' understanding and practical application of the course material."
+  },
+  {
+    "question": "What later work in science and engineering disciplines does PHYS 214 serve as an important prerequisite for?",
+    "answer": "PHYS 214 is an important prerequisite for later work in many science and engineering disciplines."
+  }
+]

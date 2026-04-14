@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Chi-square test of independence used for?",
+    "answer": "The Chi-square test of independence is used to determine if there is a significant relationship between two categorical variables."
+  },
+  {
+    "question": "How can we summarize two categorical variables within a contingency table?",
+    "answer": "Two categorical variables can be summarized within a contingency table, also known as an r x c table, where r is the number of rows and c is the number of columns. The table shows the observed frequencies for each combination of the two variables."
+  },
+  {
+    "question": "What are the null and alternative hypotheses for the Chi-square test of independence?",
+    "answer": "The null hypothesis states that the two categorical variables are independent, while the alternative hypothesis states that they are dependent."
+  },
+  {
+    "question": "How is the Chi-square test statistic calculated?",
+    "answer": "χ^2 = −>(O - E)^2/E, where O represents the observed frequency and E is the expected frequency under the null hypothesis."
+  },
+  {
+    "question": "How is the expected frequency calculated?",
+    "answer": "The expected frequency (E) is computed by: E = (row total × column total) / sample size"
+  },
+  {
+    "question": "What do we compare the test statistic to in order to make a decision about the null hypothesis?",
+    "answer": "We compare the value of the test statistic to the critical value of χ^2 with the degree of freedom = (r - 1) (c - 1), and reject the null hypothesis if χ^2 > χ^2><sub>α<sup>2</sub>."
+  },
+  {
+    "question": "What is the example given for testing the independence of gender and education level?",
+    "answer": "A random sample of 395 people was surveyed, and each person was asked to report their highest education level. The data were summarized in a contingency table with rows representing gender (Female and Male) and columns representing education levels (High School, Bachelors, Masters, Ph.D.)."
+  },
+  {
+    "question": "What is the value of the test statistic for testing the independence of gender and education level?",
+    "answer": "χ^2 = −(60 - 50.886)^2/50.886 + −(40 - 49.114)^2/49.114 + −(54 - 49.868)^2/49.868 + −(46 - 48.623)^2/48.623 + −(57 - 48.132)^2/48.132 = 8.006"
+  },
+  {
+    "question": "What is the critical value of χ^2 with 3 degrees of freedom?",
+    "answer": "The critical value of χ^2 with 3 degrees of freedom is 7.815."
+  },
+  {
+    "question": "What conclusion can be drawn from the test statistic and the critical value for testing the independence of gender and education level?",
+    "answer": "Since 8.006 > 7.815, we reject the null hypothesis and conclude that the education level depends on gender at a 5% level of significance."
+  }
+]

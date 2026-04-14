@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that continues from CHEM 210?",
+    "answer": "The course that continues from CHEM 210 is Organic Chemistry II, also known as CHEM 212."
+  },
+  {
+    "question": "How many credits does Organic Chemistry II have?",
+    "answer": "Organic Chemistry II has 3 credits."
+  },
+  {
+    "question": "What is the emphasis of Organic Chemistry II?",
+    "answer": "The emphasis of Organic Chemistry II is on the role of organic reactions in biological chemistry."
+  },
+  {
+    "question": "Which course is a prerequisite for enrollment in Organic Chemistry II?",
+    "answer": "CHEM 210 or CHEM 210H are the enforced prerequisites for enrollment in Organic Chemistry II."
+  },
+  {
+    "question": "What new material will be covered in Organic Chemistry II?",
+    "answer": "The new material that will be covered in Organic Chemistry II includes the elucidation of the structures of organic compounds using mass spectrometry, infrared spectroscopy and nuclear magnetic resonance spectroscopy. The majority of the new material is concerned with the chemistry of carbonyl compounds."
+  },
+  {
+    "question": "What are some specific topics covered under carbonyl compounds in Organic Chemistry II?",
+    "answer": "Some specific topics covered under carbonyl compounds in Organic Chemistry II include nucleophilic addition reactions of ketones and aldehydes, nucleophilic acyl substitution reactions of acid chlorides, anhydrides, esters and amides, carbonyl alpha-substitution reactions, and carbonyl condensation reactions."
+  },
+  {
+    "question": "What will be the focus of the latter part of Organic Chemistry II?",
+    "answer": "The latter part of Organic Chemistry II will be concerned with biologically relevant compounds such as amines, amino acids/peptides/proteins and carbohydrates."
+  },
+  {
+    "question": "Is there a laboratory course associated with Organic Chemistry II?",
+    "answer": "Yes, the concepts learned in Organic Chemistry II will be applied in a laboratory course."
+  },
+  {
+    "question": "What techniques will be used to elucidate the structures of organic compounds in the laboratory course?",
+    "answer": "The techniques that will be used to elucidate the structures of organic compounds in the laboratory course include mass spectrometry, infrared spectroscopy and nuclear magnetic resonance spectroscopy."
+  },
+  {
+    "question": "What is the purpose of the emphasis on reactions mechanisms and organic synthesis in Organic Chemistry II?",
+    "answer": "The emphasis on reactions mechanisms and organic synthesis in Organic Chemistry II aims to provide a deeper understanding of the chemical processes involved in biological systems."
+  }
+]

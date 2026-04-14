@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the formula for a Z-interval for a population mean?",
+    "answer": "The formula for a /(1-β)100% confidence interval for the mean μ is: \\\bar{x}\\pm z_{\\frac{\\alpha}{2}}\\left(\\frac{\\sigma}{\\sqrt{n}}\\right)"
+  },
+  {
+    "question": "What does the value zα/2 represent in the context of a Z-interval for a population mean?",
+    "answer": "zα/2 is the Z-value (obtained from a standard normal table) such that the area to the right of it under the standard normal curve is α/2."
+  },
+  {
+    "question": "What does the value -zα/2 represent in the context of a Z-interval for a population mean?",
+    "answer": "-zα/2 is the Z-value (obtained from a standard normal table) such that the area to the left of it under the standard normal curve is α/2."
+  },
+  {
+    "question": "What does the notation P(Z≥ zα/2) represent in the context of a Z-interval for a population mean?",
+    "answer": "P(Z≥ zα/2) represents the probability that a standard normal random variable Z is greater than or equal to zα/2."
+  },
+  {
+    "question": "What does the notation P(Z≤ -zα/2) represent in the context of a Z-interval for a population mean?",
+    "answer": "P(Z≤ -zα/2) represents the probability that a standard normal random variable Z is less than or equal to -zα/2."
+  },
+  {
+    "question": "What does the formula P[-zα/2 ≤ Z ≤ zα/2] = 1-α represent in the context of a Z-interval for a population mean?",
+    "answer": "The formula P[-zα/2 ≤ Z ≤ zα/2] = 1-α represents that the probability that a standard normal random variable Z falls within the interval [-zα/2, zα/2] is 1 - α."
+  },
+  {
+    "question": "What does the formula P[\\bar{X}-z_{\\frac{\\alpha}{2}}\\left(\\frac{\\sigma}{\\sqrt{n}}\\right) \\leq \\mu \\leq \\bar{X}+z_{\\frac{\\alpha}{2}}\\left(\\frac{\\sigma}{\\sqrt{n}}\\right)] = 1-α represent in the context of a Z-interval for a population mean?",
+    "answer": "The formula P[\\bar{X}-z_{\\frac{\\alpha}{2}}\\left(\\frac{\\sigma}{\\sqrt{n}}\\right) \\leq \\mu \\leq \\bar{X}+z_{\\frac{\\alpha}{2}}\\left(\\frac{\\sigma}{\\sqrt{n}}\\right)] = 1-α represents that the probability that the population mean \\mu falls within the interval [\\bar{x}-z_{\\frac{\\alpha}{2}}\\left(\\frac{\\sigma}{\\sqrt{n}}\\right), \\bar{x}+z_{\\frac{\\alpha}{2}}\\left(\\frac{\\sigma}{\\sqrt{n}}\\right)] is 1 - α."
+  },
+  {
+    "question": "What does it mean if the confidence interval for a population mean contains a value outside of the known average blood lead level concentration of humans with no exposure to automobile exhaust?",
+    "answer": "If the confidence interval for a population mean contains a value outside of the known average blood lead level concentration of humans with no exposure to automobile exhaust, it suggests that there is evidence that the population being studied has a different mean blood lead level concentration than the general population."
+  },
+  {
+    "question": "How can Minitab be used to calculate a confidence interval for a population mean?",
+    "answer": "Minitab can be used to calculate a confidence interval for a population mean by selecting Stat > Basic Statistics > 1-Sample Z..., entering the sample size, mean, and standard deviation, and then clicking OK."
+  }
+]

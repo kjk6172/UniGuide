@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What year was R released?",
+    "answer": "R was released in 1997."
+  },
+  {
+    "question": "Why is R a popular tool for statistical analysis and research?",
+    "answer": "R's popularity is due to its flexibility, extensibility, and the command line interface (CLI) form it is used."
+  },
+  {
+    "question": "What is the goal of the course 'Intro to Base R'?",
+    "answer": "The goal of this course is to build familiarity with the basic R toolkit for statistical analysis and graphics, including managing and manipulating data, using common statistical procedures, exploring simple programming in R, developing good analytical practices, and collaborating with others in the R user/learner community."
+  },
+  {
+    "question": "What is the focus of the course 'Intro to Base R' after STAT 484?",
+    "answer": "After STAT 484, the focus of the course 'Intro to Base R' is to become familiar with using R for common statistical analyses and learning how to use R graphics to develop sophisticated figures."
+  },
+  {
+    "question": "What is data mining and statistical learning about?",
+    "answer": "Data mining and statistical learning methods are used to understand large, complex datasets. The focus can be on building models to predict a quantitative or qualitative output based on a collection of inputs or finding relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What is the nature of time series data?",
+    "answer": "Time series data are intriguing yet complicated information that provides a basic understanding of trends within a set of data, often found in financial, medical, or weather-related fields."
+  },
+  {
+    "question": "Which methods does the course 'Statistical Modeling' cover?",
+    "answer": "The course 'Statistical Modeling' covers Univariate Linear Modeling, Multivariate Methods, and Machine Learning."
+  },
+  {
+    "question": "What are Time Series Methods in the context of 'Statistical Modeling'?",
+    "answer": "Time Series Methods in 'Statistical Modeling' provide a basic understanding of the nature and processes used to analyze time series data."
+  },
+  {
+    "question": "What is the main focus of the course 'Modeling with R' within 'Statistical Modeling'?",
+    "answer": "The main focus of the course 'Modeling with R' within 'Statistical Modeling' is to understand the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in data mining and statistical learning."
+  },
+  {
+    "question": "What type of data does time series analysis often involve?",
+    "answer": "Time series data often involves financial, medical, or weather-related data."
+  }
+]

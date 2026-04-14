@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the assumption made when deriving the t-interval for the population mean and Z-interval for that matter?",
+    "answer": "The data are normally distributed."
+  },
+  {
+    "question": "What happens if our data are skewed and not normally distributed?",
+    "answer": "As the sample size increases, the T ratio approaches an approximate normal distribution. Therefore, the t-interval for μ and Z-interval for μ yield similar results for large samples."
+  },
+  {
+    "question": "What guidelines should be followed in practice when the data are not normally distributed?",
+    "answer": "Use \n\t\\bar{x}\\pm t_{\\alpha/2,n-1}\\left(\\frac{s}{\\sqrt{n}}\\right)\n\tor\n\\bar{x}\\pm z_{\\alpha/2}\\left(\\frac{s}{\\sqrt{n}}\\right)\nwith a large enough sample (n >= 30 generally suffices). If the data are not normally distributed and you have a small sample, use \n\\bar{x}\\pm t_{\\alpha/2,n-1}\\left(\\frac{s}{\\sqrt{n}}\\right)\nwith extreme caution or use a nonparametric confidence interval for the median."
+  },
+  {
+    "question": "What is the t-interval for the mean when the data are normally distributed?",
+    "answer": "\\bar{x}\\pm t_{\\alpha/2,n-1}\\left(\\frac{s}{\\sqrt{n}}\\right)"
+  },
+  {
+    "question": "What is the Z-interval for the mean when the data are not normally distributed and you have a large enough sample?",
+    "answer": "\\bar{x}\\pm z_{\\alpha/2}\\left(\\frac{s}{\\sqrt{n}}\\right)"
+  },
+  {
+    "question": "What should be done if the data are not normally distributed and you have a small sample?",
+    "answer": "Use \n\\bar{x}\\pm t_{\\alpha/2,n-1}\\left(\\frac{s}{\\sqrt{n}}\\right)\nwith extreme caution or use a nonparametric confidence interval for the median."
+  },
+  {
+    "question": "What is the mean survival time (in days) of the population of guinea pigs if the data points on the normal probability plot do not adhere well to a straight line and we have a large sample?",
+    "answer": "We can be 95% confident that the mean survival time for the population of guinea pigs is between 289.7 and 400.7 days."
+  },
+  {
+    "question": "What is the difference between the t-interval and Z-interval for the mean?",
+    "answer": "The main difference lies in the distribution they are derived from. The t-interval is derived assuming a normal distribution, while the Z-interval can be used regardless of the distribution. However, for large samples, both yield similar results."
+  },
+  {
+    "question": "What is the significance of the sample standard deviation (s) in the t-interval and Z-interval for the mean?",
+    "answer": "The sample standard deviation (s) replaces the unknown population standard deviation (σ) when it's not known."
+  }
+]

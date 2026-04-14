@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the course GEOG 861?",
+    "answer": "The Earth is Round and Maps are Flat: Working with Spatial Reference Systems in GIS"
+  },
+  {
+    "question": "What does this course aim to achieve for students?",
+    "answer": "This course aims to cultivate a working knowledge of geodetic datums, map projections, and grid systems that professionals need to process geospatial data effectively for mapping and analysis."
+  },
+  {
+    "question": "What are the objectives of GEOG 861?",
+    "answer": "GEOG 861 will provide students with an understanding of the concepts, terminology, and processes that will be useful in manipulating and handling datums, map projections, and coordinate systems. At the successful completion of this course, students should be able to learn complex terminology associated with geodetic datums, map projections, and grid systems, contrast differences between geometric and geopotential datum, explain why a specific geodetic datum, map projection, and grid system was adopted for various mapping situations in the GIS environment, understand how to weave through the complex GIS environment's interface when specifying geodetic datum, map projection, and grid system parameters, understand what impacts will occur as map projection parameters and geodetic datum definitions are modified for a specific coordinate system, transform datasets from one geodetic datum to another geodetic datum, perform a coordinate conversion from one map projection into a different map projection, integrate disparate geodetic datums, map projections, and grid systems into a GIS environment, explain the mathematical processes involved in coordinate conversions and geodetic datum transformations."
+  },
+  {
+    "question": "What materials are required for this course?",
+    "answer": "The required materials for this course include the textbook 'Basic GIS Coordinates' by Jan Van Sickle, ArcGIS Pro (available for free to current Penn State students), and Geocart (free version). Other recommended texts and journals are also listed."
+  },
+  {
+    "question": "What is the prerequisite for this course?",
+    "answer": "The prerequisite for this course is GEOG 484 or permission of the instructor."
+  },
+  {
+    "question": "What percentage of the course grade is composed of weekly projects?",
+    "answer": "Weekly Projects comprise approximately 70% of the course grade."
+  },
+  {
+    "question": "What percentage of the course grade is composed of weekly quizzes?",
+    "answer": "Weekly Quizzes comprise approximately 20% of the course grade."
+  },
+  {
+    "question": "What percentage of the course grade is composed of class participation?",
+    "answer": "Class participation comprises approximately 10% of the course grade."
+  },
+  {
+    "question": "What is the expected time commitment for this course per week?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  }
+]

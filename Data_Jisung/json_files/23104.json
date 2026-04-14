@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary function of the website?",
+    "answer": "The primary function of the website is to provide content related to various topics, such as easy dinners and fashion."
+  },
+  {
+    "question": "How can users search for specific content on the website?",
+    "answer": "Users can search for specific content by typing their query into the search bar."
+  },
+  {
+    "question": "What is the purpose of the autocomplete feature on the website?",
+    "answer": "The autocomplete feature suggests possible searches as users type, to help them find relevant content more quickly."
+  },
+  {
+    "question": "How can users navigate through the suggested search results?",
+    "answer": "Users can navigate through the suggested search results using the up and down arrows or swipe gestures on touch devices."
+  },
+  {
+    "question": "What are the options available for logged-in users on the website?",
+    "answer": "The options available for logged-in users include access to personalized content, saved items, and other features."
+  },
+  {
+    "question": "How can a user log in or sign up on the website?",
+    "answer": "Users can log in or sign up by clicking on the respective buttons located at the top right corner of the website."
+  },
+  {
+    "question": "What is the 'Pin Builder' feature on the website?",
+    "answer": "The 'Pin Builder' feature allows users to create and save collections of their favorite content from the website."
+  },
+  {
+    "question": "Is there a mobile version of the website?",
+    "answer": "Yes, the website is optimized for both desktop and mobile devices, allowing touch device users to explore and interact with the content using swipe gestures."
+  },
+  {
+    "question": "What kind of content can be found on the website?",
+    "answer": "The website provides a wide variety of content, including recipes for easy dinners, fashion tips, DIY projects, and more."
+  },
+  {
+    "question": "How does the search function work on the website?",
+    "answer": "The search function works by matching user queries with relevant content on the website. Users can then navigate through the results using the autocomplete feature or the up and down arrows."
+  }
+]

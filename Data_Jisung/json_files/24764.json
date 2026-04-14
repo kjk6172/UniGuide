@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who won the MVP phase of the 2025 Nittany AI Challenge and what is their project?",
+    "answer": "PooPal, a team led by Jared Daniel and Alysse Deterville, won the MVP phase. Their project provides an automated, privacy-focused solution for stool monitoring and analysis."
+  },
+  {
+    "question": "Who are the team members of PooPal?",
+    "answer": "Jared Daniel from the College of Engineering, Penn State World Campus and Alysse Deterville from the College of Engineering, Penn State World Campus."
+  },
+  {
+    "question": "What is SlideSmart and who are its team members?",
+    "answer": "SlideSmart is a software tool that allows users to upload PowerPoint presentations and PDFs to automatically generate study guides. The team members are Jace Anderson, Brayden Pettigrew, and Will Wunsch from the College of Engineering, Penn State University Park, and one member from the College of Agricultural Sciences."
+  },
+  {
+    "question": "What does Prognosis do and who are its team members?",
+    "answer": "Prognosis is a platform designed to predict dengue outbreaks using satellite imagery, weather data, and cloud patterns. The team members are Imisha Juneja, Aryan Mehta, Suhani Nimje, Abhimanyu Sareen from the College of Engineering, Penn State University Park."
+  },
+  {
+    "question": "Who are the team members of EDUAI?",
+    "answer": "Divyam Arora from the College of Information Sciences and Technology, Penn State University Park, Stephanie Bowles from the College of Education, Penn State University Park, Keshav Khandelwal from the College of Engineering, Penn State University Park, Julia Lenge from the College of Engineering, Penn State University Park, and Mantavya Mahajan from the College of Engineering, Eberly College of Science, Penn State University Park."
+  },
+  {
+    "question": "What is the purpose of EDUAI?",
+    "answer": "EDUAI is a hyper-personalized interactive educative assistant designed to optimize how students learn, connect, and achieve their goals."
+  },
+  {
+    "question": "Who won the second prize in the MVP phase of the 2025 Nittany AI Challenge?",
+    "answer": "SlideSmart is the team that won the second prize."
+  },
+  {
+    "question": "What is Academic Compass and who are its team members?",
+    "answer": "Academic Compass aims to support undecided undergraduate students in discovering potential majors. The team members are Xiaozheng Dai and Zimeng Shao from the College of the Liberal Arts, Penn State University Park."
+  },
+  {
+    "question": "Who won the third prize in the MVP phase of the 2025 Nittany AI Challenge?",
+    "answer": "EDUAI and Academic Compass both won the third prize."
+  }
+]

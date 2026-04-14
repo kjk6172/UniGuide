@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of GEOG 591 - GIS for Health?",
+    "answer": "The course focuses on the growing role of geospatial science and analysis in understanding human health and well-being. It combines several related and established geospatial approaches while incorporating emerging perspectives and tools from data science and machine learning."
+  },
+  {
+    "question": "What are some examples of adverse health risks and impacts of climate change mentioned in the course?",
+    "answer": "Examples include more intense heat waves, other extreme weather events, changing distributions of mosquito-borne disease, longer and more intense hurricane seasons, and general effects on well-being and quality of life."
+  },
+  {
+    "question": "What topics does the course cover regarding geospatial analysis of health phenomena?",
+    "answer": "The course covers techniques for detecting areas of higher risk of disease, cartographic techniques for visualizing geospatial health data, and concepts from public health, epidemiology, and social medicine, with a focus on their geographic dimensions and diverse types of study design."
+  },
+  {
+    "question": "What are the four main learning objectives of this course?",
+    "answer": "The four main learning objectives are Subject Matter Objective: Public Health, Subject Matter Objective: Geospatial Analysis, Research Design and Critical Thinking Objective, and Communication Objective."
+  },
+  {
+    "question": "What skills will students be able to demonstrate by the end of this class?",
+    "answer": "By the end of this class, students will be able to critically evaluate contemporary developments in health from a spatial analysis perspective both in research and applied contexts, explain issues involved in representing people, their health, and potential explanatory factors, and select and apply analytical methods for mapping, modeling, and analyzing health and disease."
+  },
+  {
+    "question": "What required reading materials must students purchase for this course?",
+    "answer": "Students must purchase Quammen, D. (2012). Spillover: Animal infections and the next human pandemic and Quammen, D. (2023). Breathless: The scientific race to defeat a deadly virus."
+  },
+  {
+    "question": "What geographic information system is required for this course?",
+    "answer": "Students will need ArcGIS Online (AGOL) and ArcGIS Pro."
+  },
+  {
+    "question": "Are there any prerequisites or concurrent courses for GEOG 591 - GIS for Health?",
+    "answer": "There are no prerequisites or concurrent courses."
+  },
+  {
+    "question": "What is the role of discussion forums, chat rooms, and email in this course?",
+    "answer": "During the term, students are encouraged to use class discussion forums, chat rooms, or email to help each other find materials related to the course content."
+  },
+  {
+    "question": "What percentage of the total course grade is assigned to lesson quizzes?",
+    "answer": "Lesson Quizzes account for 20% of the total course grade."
+  }
+]

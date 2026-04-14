@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "CMPSC 132: Programming and Computation II: Data Structures"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What department does this course belong to?",
+    "answer": "CMPSC"
+  },
+  {
+    "question": "What is the title of the course?",
+    "answer": "Programming and Computation II: Data Structures"
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "The course covers object-oriented programming, data structures, efficient algorithms, reusable and modular program components, higher-order functions, and more."
+  },
+  {
+    "question": "Which prerequisites are enforced for enrollment in this course?",
+    "answer": "CMPSC 121 or CMPSC 131"
+  },
+  {
+    "question": "What data structures are specifically covered in the course?",
+    "answer": "Stacks, queues, trees, graphs, and linked lists."
+  },
+  {
+    "question": "What is the focus of the topics from object-oriented programming?",
+    "answer": "The focus includes classes, objects, inheritance, methods, message passing, static and dynamic type checking."
+  },
+  {
+    "question": "What are some advanced language topics that can be learned after mastering this course?",
+    "answer": "Topics including higher-order functional programming, data abstraction and parametric polymorphism, as well as principles from object-oriented programming."
+  },
+  {
+    "question": "What is the purpose of studying computing with an understanding of problem complexity and efficient solutions?",
+    "answer": "Understanding the complexity of a problem and the availability of efficient solutions are essential skills for the study of computing."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named IST 242: Intermediate & Object-Oriented Application Development."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What is the focus of IST 242?",
+    "answer": "IST 242 focuses on intermediate knowledge needed to create applications using high level programming languages, combining original code with existing code libraries and APIs. The perspective is of application development that takes place within a human and organizational context."
+  },
+  {
+    "question": "What will students learn in IST 242?",
+    "answer": "Students will learn about data structures as representations of organizational entities and information, algorithms as a reflection of human and organizational processes and activity, common application architectures, and design patterns."
+  },
+  {
+    "question": "Is IST 242 a hands-on course?",
+    "answer": "Yes, IST 242 is a hands-on, practical course designed for IST design and development option undergraduate students and others as an elective."
+  },
+  {
+    "question": "What are the prerequisites for enrolling in IST 242?",
+    "answer": "The prerequisite for enrolling in IST 242 is a grade of C or better in IST 140, IST 240, CMPSC 121, or CMPSC 131."
+  },
+  {
+    "question": "Who is this course designed for?",
+    "answer": "IST 242 is designed for IST design and development option undergraduate students and others as an elective."
+  },
+  {
+    "question": "What level of application development does IST 242 cover?",
+    "answer": "IST 242 covers intermediate application development."
+  },
+  {
+    "question": "Does IST 242 involve the use of APIs?",
+    "answer": "Yes, students will learn about using application programming interfaces (APIs) in IST 242."
+  },
+  {
+    "question": "What are design patterns covered in IST 242?",
+    "answer": "Students will learn about common application architectures and design patterns in IST 242."
+  }
+]

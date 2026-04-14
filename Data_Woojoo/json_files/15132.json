@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is SOC 423: Social Demography"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers social demographic perspectives on fertility, mortality, morbidity, migration, population density, demographic transitions, social mobility, family, the aged, and minorities."
+  },
+  {
+    "question": "What is the enforced prerequisite for this course at enrollment?",
+    "answer": "The enforced prerequisite for this course at enrollment is SOC 23 or SOC 422."
+  },
+  {
+    "question": "Which degree program does this course belong to?",
+    "answer": "This course belongs to the Bachelor of Arts: Social and Behavioral Sciences."
+  },
+  {
+    "question": "What is the purpose of the prerequisite SOC 23?",
+    "answer": "The purpose of the prerequisite SOC 23 is not specified, but it is likely a required course for this program."
+  },
+  {
+    "question": "What is the purpose of the prerequisite SOC 422?",
+    "answer": "The purpose of the prerequisite SOC 422 is not specified, but it is likely a required course for this program."
+  },
+  {
+    "question": "What other courses might be related to this one?",
+    "answer": "Related courses might include SOC 23 and SOC 422, as they are prerequisites for SOC 423."
+  },
+  {
+    "question": "Is there a specific focus on any particular demographic group in this course?",
+    "answer": "The course covers perspectives on minorities, but the specific focus or emphasis on any particular demographic group is not specified."
+  },
+  {
+    "question": "What is the significance of the number 3 in 'SOC 423: Social Demography 3 Credits'?",
+    "answer": "The number 3 indicates that this course offers 3 credits."
+  }
+]

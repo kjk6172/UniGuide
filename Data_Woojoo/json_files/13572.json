@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the graduate program in Computer Science and Engineering at Penn State?",
+    "answer": "The title of the graduate program is 'Computer Science and Engineering'."
+  },
+  {
+    "question": "Where can students pursue the Ph.D., M.S., or M.Eng. degrees in Computer Science and Engineering at Penn State?",
+    "answer": "Students can pursue the Ph.D., M.S., or M.Eng. degrees at University Park."
+  },
+  {
+    "question": "What are some subfields of computer science and engineering that the department offers courses and research in?",
+    "answer": "The department offers courses and is prepared to direct research in a variety of subfields, including VLSI, computer architecture, parallel/distributed processors and processing, multiprocessors, interconnection networks, pattern recognition and image processing, performance evaluation, reliability, fault tolerance, theory of computation, computer systems, numerical analysis and optimization, programming methodology, and analysis of algorithms."
+  },
+  {
+    "question": "What are the admission requirements for the M.S. and M.Eng. programs in Computer Science and Engineering at Penn State?",
+    "answer": "Applicants must provide a statement of purpose, resume/CV, 3 letters of recommendation, official copies of transcripts, degree/study certificates and/or diplomas, and GRE scores (for M.S. and M.Eng. applications). GRE scores are no longer required for doctoral applicants."
+  },
+  {
+    "question": "What is the minimum credit requirement for the Master of Engineering (M.Eng.) program in Computer Science and Engineering at Penn State?",
+    "answer": "A minimum of 30 credits at the 400, 500, or 800 level is required, with a minimum of 18 credits at the 500 or 800 level, and at least 6 credits at the 500 level."
+  },
+  {
+    "question": "What are some courses offered in the Master of Engineering (M.Eng.) program in Computer Science and Engineering at Penn State?",
+    "answer": "Some courses include CMPSC 465 - Data Structures and Algorithms, CMPEN 431 - Introduction to Computer Architecture, and CSE 594 - Research Topics."
+  },
+  {
+    "question": "What is the culminating experience for the Master of Engineering (M.Eng.) program in Computer Science and Engineering at Penn State?",
+    "answer": "The culminating experience for the program is a master's paper completed while the student is enrolled in CSE 594."
+  },
+  {
+    "question": "What are the degree requirements for the Doctor of Philosophy (Ph.D.) program in Computer Science and Engineering at Penn State?",
+    "answer": "To qualify for a Ph.D. degree, students who do not have an M.S. degree in Computer Science or Computer Engineering must take a minimum of 33 credits."
+  },
+  {
+    "question": "What is the requirement for international students seeking a Teaching Assistantship in Computer Science and Engineering at Penn State?",
+    "answer": "International students seeking a Teaching Assistantship must pass their AECOPT exam before being appointed as a Teaching Assistant."
+  },
+  {
+    "question": "Can students take up to 12 credits online in the Master of Science (M.S.) program in Computer Science and Engineering at Penn State?",
+    "answer": "Yes, in this blended program, students may take up to 12 credits online."
+  }
+]

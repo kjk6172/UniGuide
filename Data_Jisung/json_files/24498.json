@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I contact the Website Administrator for assistance with a technical issue on one of your websites?",
+    "answer": "You can contact the Website Administrator by using the provided form, which requires you to input Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I need program or research support instead of website assistance?",
+    "answer": "In that case, you should contact the Technical Assistance team instead."
+  },
+  {
+    "question": "Is it mandatory to provide a description of the issue when contacting for website assistance?",
+    "answer": "Though not explicitly mentioned, providing an optional 'Describe the Issue' field might help in understanding and resolving your problem more efficiently."
+  },
+  {
+    "question": "What information is required to submit a request for website assistance?",
+    "answer": "To submit a request for website assistance, you need to provide Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for website-related issues?",
+    "answer": "No, the Technical Assistance team is meant for program or research support, not website assistance."
+  },
+  {
+    "question": "What happens if I forget to provide the Website Name or Address when submitting a request for website assistance?",
+    "answer": "Without the Website Name and Address, it might be challenging for the team to identify and address your issue effectively."
+  },
+  {
+    "question": "Is there a specific format for describing the issue in the 'Describe the Issue' field?",
+    "answer": "There is no specified format for describing the issue. However, providing as much detail as possible can help expedite the resolution process."
+  },
+  {
+    "question": "What should I do if I encounter a technical issue but don't know which website it is related to?",
+    "answer": "In such cases, you should still fill out the form with the information available and specify 'Unknown Website' in the Website Name field."
+  },
+  {
+    "question": "Can I contact both the Website Administrator and Technical Assistance team for the same issue?",
+    "answer": "It is recommended to contact the appropriate team based on your needs. For website issues, use the form to contact the Website Administrator; for program or research support, contact the Technical Assistance team."
+  },
+  {
+    "question": "Is there a time limit for submitting a request for website assistance?",
+    "answer": "There is no mentioned time limit for submitting a request for website assistance. However, it's best to address issues as soon as they arise to ensure a quick resolution."
+  }
+]

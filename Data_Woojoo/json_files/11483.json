@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the LISTSERV web interface?",
+    "answer": "The LISTSERV web interface is used to access various services, such as subscribing or unsubscribing to lists, searching archives, and logging in."
+  },
+  {
+    "question": "How can I log in to the LISTSERV web interface?",
+    "answer": "To log in, you need to go to the LISTSERV home page (LISTS.PSU.EDU), enter your email address and password, and click 'Log In'."
+  },
+  {
+    "question": "What happens if I forget my password?",
+    "answer": "If you forget your password, there is an option to reset it on the login page."
+  },
+  {
+    "question": "Where can I find the LISTSERV archives?",
+    "answer": "The LISTSERV archives can be accessed through the 'LISTSERV Archives' link on the LISTSERV home page."
+  },
+  {
+    "question": "What is the role of Information Technology at Penn State in regards to the LISTSERV service?",
+    "answer": "Information Technology at Penn State provides and maintains the LISTSERV service."
+  },
+  {
+    "question": "When are systems tested by Penn State IT?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "How can I contact for comments and questions about the LISTSERV service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements related to the LISTSERV service?",
+    "answer": "The privacy and legal statements for the LISTSERV service can be found on the LISTSERV home page."
+  },
+  {
+    "question": "Who holds the copyright for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  },
+  {
+    "question": "What is PSU Accessibility in relation to the LISTSERV service?",
+    "answer": "PSU Accessibility refers to accessibility-related information or services related to the LISTSERV service, but specific details are not provided on the given context."
+  }
+]

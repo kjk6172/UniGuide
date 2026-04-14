@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the article?",
+    "answer": "The effects of pesticide exposure on pollinator health may be more complicated than originally thought"
+  },
+  {
+    "question": "Which university's College of Agricultural Sciences conducted the study?",
+    "answer": "Penn State's College of Agricultural Sciences"
+  },
+  {
+    "question": "What insecticide was examined in the study?",
+    "answer": "imidacloprid"
+  },
+  {
+    "question": "What was found about exposure to imidacloprid on bumble bees?",
+    "answer": "Exposure to imidacloprid was associated with shorter lifespans and reduced reproduction, but low doses were also associated with new queens surviving longer in diapause"
+  },
+  {
+    "question": "What is hormesis and how does it relate to the study?",
+    "answer": "Hormesis is when low doses of a normally fatal toxin actually benefit an insect. In this study, hormesis was observed in bumble bees exposed to imidacloprid"
+  },
+  {
+    "question": "What are the potential dangers of unrecognized hormesis in pollinators?",
+    "answer": "If hormesis goes unrecognized, it could lead to the mistaken conclusion that certain pesticides benefit bees, which is dangerous given the well-documented negative effects of imidacloprid"
+  },
+  {
+    "question": "Why are Pennsylvania's native bumble bee queens particularly vulnerable?",
+    "answer": "Pennsylvania's native bumble bee queens are particularly vulnerable to outside pressures, such as harsh winters"
+  },
+  {
+    "question": "What is diapause and why is it significant for bumble bees?",
+    "answer": "Diapause is a dormant stage that enables an insect to withstand harsh environmental conditions. For bumble bee queens, over 75% of their life can be spent in diapause, making it a significant period when the bee faces extreme temperatures, possible infections, and starvation"
+  },
+  {
+    "question": "What are the known effects of pesticides during active seasons on pollinators?",
+    "answer": "During active seasons, pesticides are known to have detrimental effects on pollinators. Many pesticides can dissolve in water, where plants can absorb and transport them into their pollen and nectar. This pesticide exposure can cause immediate death or a decreased lifespan and inability to reproduce"
+  }
+]

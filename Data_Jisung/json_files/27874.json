@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who are some IGC members who study Dark Matter and their roles?",
+    "answer": "1. Shomik Adhicary - Graduate Student, Gravitational Waves, Dark Matter, Multimessenger Astrophysics, Black Holes\n2. Tyler Anderson - Faculty, Cosmic Rays, Dark Matter, Neutrinos, Multimessenger Astrophysics\n3. Srinikitha Bhagvati - Graduate Student, Dark Matter\n4. Joshua Black - Graduate Student, Dark Matter, Black Holes\n5. John Blakely - Undergraduate Student, Black Holes, Dark Matter\n6. Carlos Blanco - Faculty, Dark Matter, Neutrinos, Multimessenger Astrophysics, Cosmic Rays\n7. Carmen Carmona Benitez - Faculty, Dark Matter, Neutrinos\n8. Jose Carpio Dumler - Graduate Student, Neutrinos, Multimessenger Astrophysics, Dark Matter\n9. Yen-Ting Chin - Graduate Student, Dark Matter\n10. Abhishek Das - Graduate Student, Cosmic Rays, Black Holes, Neutrinos, Gravitational Waves, Multimessenger Astrophysics, Dark Matter, Quasars"
+  },
+  {
+    "question": "What is the Large Underground Xenon experiment (LUX) designed to search for?",
+    "answer": "The Large Underground Xenon experiment (LUX) is designed to search for Weakly Interacting Massive Particles (WIMPs), a leading candidate for what makes up the universe's invisible mass."
+  },
+  {
+    "question": "What is the nature of dark matter and why is it important?",
+    "answer": "Dark matter is a fundamental part of the universe, but because it does not emit, absorb, or scatter light, it cannot be observed in conventional ways. Its presence and gravitational pull are fundamental to our understanding of the universe. For example, the presence of dark matter shapes the form and movement of galaxies, and it is invoked by researchers to explain what is known about the large-scale structure and expansion of the universe."
+  },
+  {
+    "question": "What is the International LZ experiment and its recent results?",
+    "answer": "The International LZ experiment is an ongoing collaboration that includes Penn State researchers. Using the world's most sensitive dark matter detector, LUX-ZEPLIN (LZ), they have narrowed down the possible properties of one of the leading candidates for the particles that compose dark matter: weakly interacting massive particles (WIMPs)."
+  },
+  {
+    "question": "What is the High Energy Light Isotope eXperiment (HELIX) and its significance?",
+    "answer": "The High Energy Light Isotope eXperiment (HELIX) is designed to measure various isotopes of cosmic ray nuclei, which are sensitive to the history of propagation of these energetic particles through our Milky Way galaxy. It is linked to energetic interactions in the interstellar medium and yields antimatter as well as rare nuclei."
+  },
+  {
+    "question": "What is the significance of the LZ dark matter detector's first flight?",
+    "answer": "The first flight of the LZ dark matter detector marked a significant milestone in the search for dark matter. The detector, located about a mile underground to protect it from cosmic radiation at the Earth's surface, passed a check-out phase of startup operations and delivered its first results."
+  },
+  {
+    "question": "What are Weakly Interacting Massive Particles (WIMPs) and why are they a leading candidate for dark matter?",
+    "answer": "Weakly Interacting Massive Particles (WIMPs) are hypothetical particles that interact weakly with normal matter but have mass. They are a leading candidate for what makes up the universe's invisible mass because their weak interactions would make them difficult to detect directly, and their mass would account for the gravitational effects observed in galaxies."
+  },
+  {
+    "question": "What is the role of Penn State in the LZ dark matter experiment?",
+    "answer": "Penn State is a part of an international collaboration on the LZ dark matter experiment. Carmen Carmona-Benitez, assistant professor of physics and the LZ principal investigator at Penn State, leads the team responsible for modeling and monitoring background signals in the detector."
+  },
+  {
+    "question": "What is the significance of the AthenaK project receiving NASA's Open-Source Tools, Frameworks, and Libraries award?",
+    "answer": "AthenaK receiving one of NASA's Open-Source Tools, Frameworks, and Libraries awards signifies that it is one of 15 projects to receive funding from NASA's Office of the Chief Science Data Officer. This funding will support the development and improvement of AthenaK, an open-source software package for astrophysical simulations."
+  }
+]

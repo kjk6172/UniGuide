@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the difference between the test for independence and the test for homogeneity?",
+    "answer": "The main difference lies in the way data are collected. The test for homogeneity tests if the proportions of different categories are equal across two or more groups, while the test for independence tests if there is a relationship between two categorical variables."
+  },
+  {
+    "question": "What is the formula for the chi-square statistic in the test for independence?",
+    "answer": "The chi-square statistic for the test of independence is calculated as the sum of the squared differences between observed and expected frequencies, divided by the expected frequencies."
+  },
+  {
+    "question": "What are the degrees of freedom for the chi-square statistic in the test for independence?",
+    "answer": "The degrees of freedom for the chi-square statistic in the test for independence is (rows - 1) * (columns - 1)."
+  },
+  {
+    "question": "What is the null hypothesis for the test for independence?",
+    "answer": "The null hypothesis for the test of independence states that there is no relationship between the two categorical variables being tested."
+  },
+  {
+    "question": "What is the alternative hypothesis for the test for independence?",
+    "answer": "The alternative hypothesis for the test of independence states that there is a relationship between the two categorical variables being tested."
+  },
+  {
+    "question": "How do you determine the expected frequencies in the test for independence?",
+    "answer": "Expected frequencies are calculated as the product of the row and column totals, divided by the total sample size."
+  },
+  {
+    "question": "What is the significance level for the test for independence?",
+    "answer": "The significance level (usually denoted as α) is a predetermined value that represents the probability of rejecting the null hypothesis when it is actually true. Commonly used values are 0.05 and 0.01."
+  },
+  {
+    "question": "What is the critical value for the chi-square statistic in the test for independence?",
+    "answer": "The critical value is the value of the chi-square distribution that corresponds to the chosen significance level and degrees of freedom. If the calculated chi-square statistic exceeds the critical value, you reject the null hypothesis."
+  },
+  {
+    "question": "What software can be used to perform the test for independence?",
+    "answer": "Many statistical software packages, such as Minitab, SPSS, and R, can be used to perform the test for independence."
+  }
+]

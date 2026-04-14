@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is simple linear regression?",
+    "answer": "Simple linear regression is a statistical method used to summarize and study relationships between two continuous (quantitative) variables. It introduces the concept and basic procedures of simple linear regression."
+  },
+  {
+    "question": "What are the objectives of Lesson 1: Simple Linear Regression?",
+    "answer": "The objectives include distinguishing between deterministic and statistical relationships, understanding the least squares criterion, interpreting the intercept and slope of an estimated regression equation, obtaining estimates from Minitab's fitted line plot and regression analysis output, recognizing the distinction between a population regression line and the estimated regression line, summarizing the four conditions that comprise the simple linear regression model, knowing what the unknown population variance quantifies in the regression setting, obtaining the estimated MSE of the unknown population variance from Minitab's fitted line plot and regression analysis output, understanding the cautions necessary in using the R^2 value as a way of assessing the strength of the linear association, knowing how to calculate the correlation coefficient r from the R^2 value, interpreting various correlation coefficient values, and no meaningful interpretation for the correlation coefficient as there is for the R^2 value."
+  },
+  {
+    "question": "What is the least squares criterion in simple linear regression?",
+    "answer": "The least squares criterion is a method used to find the best-fitting line through a set of data points, minimizing the sum of the squared differences between the actual and predicted values."
+  },
+  {
+    "question": "What do intercept b0 and slope b1 represent in an estimated regression equation?",
+    "answer": "Intercept b0 represents the value of y when x equals 0, while slope b1 represents the change in y for each unit increase in x."
+  },
+  {
+    "question": "How can you obtain estimates b0 and b1 from Minitab's fitted line plot and regression analysis output?",
+    "answer": "You can obtain estimates b0 and b1 by reading the values of the intercept and slope directly from Minitab's fitted line plot or regression analysis output."
+  },
+  {
+    "question": "What is the distinction between a population regression line and an estimated regression line?",
+    "answer": "A population regression line represents the true relationship between two variables, while an estimated regression line is a line that best fits the observed data points."
+  },
+  {
+    "question": "What are the four conditions that comprise the simple linear regression model?",
+    "answer": "The four conditions include linearity, independence, homoscedasticity, and normality of errors."
+  },
+  {
+    "question": "What does the unknown population variance sigma^2 quantify in the regression setting?",
+    "answer": "The unknown population variance sigma^2 quantifies the variation in y values for a given x value in the population."
+  },
+  {
+    "question": "How can you obtain the estimated MSE of the unknown population variance sigma^2 from Minitab's fitted line plot and regression analysis output?",
+    "answer": "You can obtain the estimated MSE of the unknown population variance sigma^2 by reading the value directly from Minitab's fitted line plot or regression analysis output."
+  },
+  {
+    "question": "What is the coefficient of determination R^2 and what does it represent?",
+    "answer": "The coefficient of determination R^2 measures the proportion of variance in y that can be explained by the linear relationship between x and y. It represents the percentage of variation in y that is accounted for by the regression model."
+  }
+]

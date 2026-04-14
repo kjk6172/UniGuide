@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can anyone obtain an account on any LISTSERV server?",
+    "answer": "Anyone can obtain an account on any LISTSERV server. Your account identification is always your email address."
+  },
+  {
+    "question": "What confirms that the owner of an email address is the one logging in to a LISTSERV server?",
+    "answer": "The password merely confirms that you are the owner of that email address."
+  },
+  {
+    "question": "What privileges are associated with each account on a LISTSERV server?",
+    "answer": "Privileges associated with each account are tied to the email address. Site administrators can assign certain privileges, such as list ownership, to certain addresses."
+  },
+  {
+    "question": "How does logging in to a LISTSERV server define a cookie in your browser?",
+    "answer": "Logging in defines a cookie in your browser, which is removed when you log off."
+  },
+  {
+    "question": "What happens if you are working from a public computer and forget to log off after using your account on a LISTSERV server?",
+    "answer": "Someone else will be able to use your account."
+  },
+  {
+    "question": "How can you register a LISTSERV password?",
+    "answer": "To register a LISTSERV password, please enter your email address and the desired password, then click on the 'Register Password' button."
+  },
+  {
+    "question": "What is the minimum length for a LISTSERV password?",
+    "answer": "The password must be at least 6 characters long."
+  },
+  {
+    "question": "How can you change your LISTSERV password?",
+    "answer": "To change your LISTSERV password, please enter your email address, your current LISTSERV password, the password you would like to change it to, and then click on the 'Change Password' button."
+  },
+  {
+    "question": "Who developed LISTSERV®?",
+    "answer": "LISTSERV® is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  },
+  {
+    "question": "What is the trademark identification for LISTSERV®?",
+    "answer": "The trademark identifies LISTSERV® as a brand of email list management software developed by L-Soft."
+  }
+]

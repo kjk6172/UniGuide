@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the logistic model for population growth towards an asymptote?",
+    "answer": "The logistic model is νẏ̂=χ1/(1+χexp(χ2+χ3ẋ))+ϵ̇, where ẏ is the population size at time ẋ, χ1 is the asymptote towards which the population grows, χ2 reflects the size of the population at time x=0 (relative to its asymptotic size), and χ3 controls the growth rate of the population."
+  },
+  {
+    "question": "What is the starting value for χ1 in the logistic model for U.S. Census data?",
+    "answer": "The starting value for χ1 was set to 350, as the data in the plot above show that in 1990 the U.S. population stood at about 250 million and did not appear to be close to an asymptote."
+  },
+  {
+    "question": "What is the starting value for χ2 in the logistic model for U.S. Census data?",
+    "answer": "χ2 was approximately 4.5, calculated as exp(χ2) = (350 / 3.929) - 1."
+  },
+  {
+    "question": "What is the starting value for χ3 in the logistic model for U.S. Census data?",
+    "answer": "χ3 was approximately -0.3, calculated as exp(4.5 + χ3) = (350 / 5.308) - 1."
+  },
+  {
+    "question": "What is the equation for the logistic model fit to U.S. Census data?",
+    "answer": "population = 389.166/(1+exp(3.99035 - 0.22662 * (year - 1790) / 10))"
+  },
+  {
+    "question": "What is the estimated value for χ1 in the logistic model fit to U.S. Census data?",
+    "answer": "χ1 was estimated to be 389.166."
+  },
+  {
+    "question": "What is the estimated value for χ2 in the logistic model fit to U.S. Census data?",
+    "answer": "χ2 was estimated to be 3.990."
+  },
+  {
+    "question": "What is the estimated value for χ3 in the logistic model fit to U.S. Census data?",
+    "answer": "χ3 was estimated to be -0.227."
+  },
+  {
+    "question": "What is the final SSE (Sum of Squared Errors) for the logistic model fit to U.S. Census data?",
+    "answer": "The final SSE was 356.400."
+  }
+]

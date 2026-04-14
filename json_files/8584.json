@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research discussed in the article?",
+    "answer": "Nanodot control could fine-tune light for sharper displays, quantum computing"
+  },
+  {
+    "question": "Who led the international team that conducted this research?",
+    "answer": "An international team led by researchers at Penn State and Université Paris-Saclay"
+  },
+  {
+    "question": "What journal was the study published in?",
+    "answer": "ACS Photonics"
+  },
+  {
+    "question": "Which 2D material were nanodots made of in the study?",
+    "answer": "Molybdenum diselenide"
+  },
+  {
+    "question": "What was the technique used to study how individual nanodots in the material emit light?",
+    "answer": "Cathodoluminescence"
+  },
+  {
+    "question": "What is the unique behavior exhibited by extremely tiny nanodots (less than 10 nanometers wide)?",
+    "answer": "They trap energy and emit light with higher frequency, which equates to a smaller wavelength"
+  },
+  {
+    "question": "What phenomenon occurs when the dots are contained in a space so small that their energy becomes quantized?",
+    "answer": "Quantum confinement"
+  },
+  {
+    "question": "What is the role of excitons in this study?",
+    "answer": "Excitons can transport energy but do not carry a net charge, and they can influence how semiconductors behave"
+  },
+  {
+    "question": "What could be the potential applications of precisely controlling the excitons in materials according to the researchers?",
+    "answer": "Faster and more secure quantum systems, as well as other customizable, energy-saving devices like higher resolution screen displays"
+  },
+  {
+    "question": "Who are the co-corresponding authors of the study besides Nasim Alem and Saiphaneendra Bachu?",
+    "answer": "Luiz H. G. Tizei, Steffi Y. Woo, and Mathieu Kociak from Université Paris-Saclay"
+  }
+]

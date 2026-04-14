@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the prerequisite for ACCTG 305?",
+    "answer": "ACCTG 305 requires ACCTG 211 as a prerequisite."
+  },
+  {
+    "question": "What are the prerequisites for ACCTG 310?",
+    "answer": "ACCTG 310 can be taken after either ACCTG 211 or FIN 301."
+  },
+  {
+    "question": "What is the prerequisite for ACCTG 312?",
+    "answer": "ACCTG 312 requires either ACCTG 305 or ACCTG 371 as a prerequisite."
+  },
+  {
+    "question": "What is the prerequisite for ACCTG 340?",
+    "answer": "ACCTG 340 can be taken after either ACCTG 211 or ACCTG 311."
+  },
+  {
+    "question": "What are the prerequisites for ACCTG 371?",
+    "answer": "ACCTG 371 requires ACCTG 211 as a prerequisite."
+  },
+  {
+    "question": "What is the prerequisite for ACCTG 403?",
+    "answer": "ACCTG 403 requires either ACCTG 371 or ACCTG 471 as a prerequisite."
+  },
+  {
+    "question": "What are the prerequisites for ACCTG 410?",
+    "answer": "ACCTG 410 requires ACCTG 310 as a prerequisite."
+  },
+  {
+    "question": "What is the prerequisite for ACCTG 411?",
+    "answer": "ACCTG 411 also requires ACCTG 310 as a prerequisite."
+  },
+  {
+    "question": "What are the prerequisites for ACCTG 422?",
+    "answer": "ACCTG 422 requires ACCTG 312 as a prerequisite."
+  },
+  {
+    "question": "What is the prerequisite for FIN 301?",
+    "answer": "FIN 301 does not have any specific prerequisites mentioned, but it might be a third-semester course or require permission of the instructor."
+  }
+]

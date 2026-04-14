@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What statistical methods are appropriate for studying one group with a binary response?",
+    "answer": "When studying one group with a binary response, the options are performing a Z-test for one proportion, performing a chi-square test, or calculating a Z-interval for one proportion. The choice depends on the specific research question."
+  },
+  {
+    "question": "What is the purpose of a Z-test for one proportion?",
+    "answer": "A Z-test for one proportion is used to determine whether a majority (p > 0.50) of the ash trees in the eastern United States are diseased with the emerald ash borer, or if a majority of college students work during the semester."
+  },
+  {
+    "question": "What is the purpose of a chi-square test?",
+    "answer": "A chi-square test allows for two-sided alternative hypotheses and can be used when we have some previous idea about the value of the proportion, p0, say of diseased trees in mind, and don't care whether the proportion is now smaller or larger than p0."
+  },
+  {
+    "question": "What is the purpose of calculating a Z-interval for one proportion?",
+    "answer": "Calculating a 95% Z-interval for one proportion is used to estimate the unknown proportion, p, of diseased ash trees in the eastern United States."
+  },
+  {
+    "question": "What is the difference between an 'is it this' and a 'what is it' research question?",
+    "answer": "An 'is it this' research question involves conducting a hypothesis test, while a 'what is it' research question involves calculating a confidence interval."
+  },
+  {
+    "question": "What statistical methods are appropriate for studying two groups with a binary response?",
+    "answer": "For studying two groups with a binary response, the options are performing a Z-test for two proportions, performing a chi-square test, or calculating a Z-interval for two proportions. The choice depends on the specific research question."
+  },
+  {
+    "question": "What is the purpose of a Z-test for two proportions?",
+    "answer": "A Z-test for two proportions can be used to determine whether elderly males and elderly females snore at a different rate."
+  },
+  {
+    "question": "What statistical method is appropriate for determining whether preference for one of four presidential candidates is independent of a voter's affiliation with a major political party?",
+    "answer": "A chi-square test can be used to determine if preference for one of four presidential candidates is independent of a voter's affiliation with a major political party."
+  },
+  {
+    "question": "What statistical method is appropriate for assessing the independence of smoking and semester standing?",
+    "answer": "A chi-square test can be used to assess if the rate of smoking is independent of semester standing."
+  }
+]

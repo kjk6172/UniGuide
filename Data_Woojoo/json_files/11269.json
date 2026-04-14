@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the new daily parking program offered by Transportation Services at Penn State?",
+    "answer": "The new parking option is a convenient, flexible, reduced-cost daily parking program for faculty, staff, and students at select campus parking areas."
+  },
+  {
+    "question": "Which parking lots are available for $4.35 per day through the daily parking reservation program?",
+    "answer": "The following parking lots are available: Eisenhower Deck, Orange A (sections east and west of Physical Plant, Orange H (sections north of Hastings Road), Orange B (section near Procurement Services and Lion's Pantry), Orange U (in front of USB II), Orange D (behind USB II), Orange lots at Innovation Park, Red A (all sections), Red K (sections by Steam Services and 101 North Atherton Buildings), Silver B (all sections), OCR lot at the Technology Support Building, Yellow E (both sections), Yellow H (east of Shields Building), and Yellow H (north of Nittany Lion Softball Park)."
+  },
+  {
+    "question": "How can I make a daily parking reservation?",
+    "answer": "Users must log in with their Penn State user ID and password on the reservation website."
+  },
+  {
+    "question": "What is the refund policy for daily parking reservations?",
+    "answer": "Customer refund requests must be submitted at least one business day prior to the scheduled reservation. Customers will be limited to four Tempo refund requests per calendar year."
+  },
+  {
+    "question": "Where can I find more information about a specific lot after selecting it?",
+    "answer": "Click the magnifying glass icon next to your selected lot. This reveals a map link and additional details about the location."
+  },
+  {
+    "question": "What should I do if I need a receipt for my daily parking reservation?",
+    "answer": "Please fill out the contact us form on the Transportation Services website."
+  },
+  {
+    "question": "How far in advance can I reserve parking through this program?",
+    "answer": "Customers can reserve parking approximately one month in advance, subject to lot availability."
+  },
+  {
+    "question": "Why is this program available to students as well as faculty and staff members?",
+    "answer": "In an effort to help meet the needs of their customers, Transportation Services has made this program available to students as well as faculty and staff."
+  },
+  {
+    "question": "Can I change my license plate for my daily parking reservation?",
+    "answer": "Yes, customers can change their license plate prior to their reservation which begins at midnight on the day of their reservation. Customers can login to the Tempo Daily Parking Reservations website and select what license plate should be the default to make that change."
+  },
+  {
+    "question": "What happens if I arrive at the Eisenhower Deck with a vehicle that does not meet the clearance requirements?",
+    "answer": "All vehicles must follow the refund policy on the Transportation Services website. Customers must request a refund at least one business day prior to their reservation. Deck clearances can be found on the Daily Visitor Parking page."
+  }
+]

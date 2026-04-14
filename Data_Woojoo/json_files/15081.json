@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course PHIL 118?",
+    "answer": "PHIL 118 is named Environmental Philosophy."
+  },
+  {
+    "question": "How many credits does PHIL 118 have?",
+    "answer": "PHIL 118 has 3 credits."
+  },
+  {
+    "question": "What subject does PHIL 118 belong to?",
+    "answer": "PHIL 118 belongs to the Philosophy department."
+  },
+  {
+    "question": "What is the main focus of PHIL 118?",
+    "answer": "The main focus of PHIL 118 is exploring current environmental problems and human development in relation to humans and nature, examining differing conceptions of nature's value, human values, and the human condition."
+  },
+  {
+    "question": "What are some topics investigated in PHIL 118?",
+    "answer": "In PHIL 118, distinct social, economic, and political ideologies and systems affecting the human relation to nature, ethical problems arising from such systems, and potential resolutions are critically evaluated."
+  },
+  {
+    "question": "What degree program is associated with PHIL 118?",
+    "answer": "PHIL 118 is a part of the Bachelor of Arts: Humanities."
+  },
+  {
+    "question": "Which GenEd Learning Objective does PHIL 118 fulfill for critical and analytical thinking?",
+    "answer": "PHIL 118 fulfills the General Education learning objective for Critical and Analytical Thinking."
+  },
+  {
+    "question": "Which GenEd Learning Objective does PHIL 118 fulfill for social responsibility and ethical reasoning?",
+    "answer": "PHIL 118 fulfills the General Education learning objective for Societal Responsibility and Ethical Reasoning."
+  },
+  {
+    "question": "What is the GenEd course code for PHIL 118?",
+    "answer": "The GenEd course code for PHIL 118 is GH."
+  },
+  {
+    "question": "How many objects are in this JSON array?",
+    "answer": "This JSON array contains 10 objects."
+  }
+]

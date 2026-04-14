@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the new proof-of-concept design for by Penn State researchers?",
+    "answer": "The new proof-of-concept design is a sea water electrolyzer that uses an electric current to split apart hydrogen and oxygen in water molecules."
+  },
+  {
+    "question": "What could make it easier to turn wind and solar energy into a storable and portable fuel according to Bruce Logan?",
+    "answer": "Hydrogen is a great fuel, but you have to make it. The only sustainable way to do that is to use renewable energy and produce it from water. You also need to use water that people do not want to use for other things, and that would be sea water."
+  },
+  {
+    "question": "Why is the chloride in sea water a problem in electrolyzers?",
+    "answer": "Unless the water is desalinated prior to entering the electrolyzer — an expensive extra step — the chloride ions in sea water turn into toxic chlorine gas, which degrades the equipment and seeps into the environment."
+  },
+  {
+    "question": "What membrane did the researchers insert to prevent the production of chlorine gas?",
+    "answer": "The researchers inserted a thin, semipermeable membrane, originally developed for purifying water in the reverse osmosis (RO) treatment process."
+  },
+  {
+    "question": "How does an electrolyzer work with the RO membrane inserted?",
+    "answer": "In an electrolyzer, seawater is kept on the cathode side, and the chloride ions are too big to pass through the membrane and reach the anode, averting the production of chlorine gas."
+  },
+  {
+    "question": "Why did the researchers need to see if there were enough tiny protons moving through the pores to keep a high electrical current?",
+    "answer": "With the movement from the bigger ions restricted by the RO membrane, the researchers needed to see if there were enough tiny protons moving through the pores to keep a high electrical current."
+  },
+  {
+    "question": "What was the outcome of the experiments recently published in Energy & Environmental Science?",
+    "answer": "Through a series of experiments, the researchers tested two commercially available RO membranes and two cation-exchange membranes, a type of ion-exchange membrane that allows the movement of all positively charged ions in the system. The results showed that one RO membrane performed well in comparison to the cation-exchange membranes."
+  },
+  {
+    "question": "What is the goal of the research funded by the National Science Foundation (NSF)?",
+    "answer": "The researchers hope their research will play a critical role in reducing carbon dioxide emissions around the world, and they are continuing to investigate sea water electrolysis with the $300,000 grant from the NSF."
+  },
+  {
+    "question": "Which country has planned to build a $5 billion hydrogen facility that may use this method instead of desalination?",
+    "answer": "Saudi Arabia has planned to build a $5 billion hydrogen facility, and they may use this sea water electrolysis method instead of desalinating the water."
+  }
+]

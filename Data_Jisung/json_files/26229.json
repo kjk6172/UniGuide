@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I obtain a copy of Minitab?",
+    "answer": "Penn State users have access to the Minitab Web App, which needs to be ordered for coursework. See 'How do I access the Minitab Web App'."
+  },
+  {
+    "question": "What is the process of opening project files in Minitab Web App?",
+    "answer": "Go to File > Open > Project and find your Minitab project file."
+  },
+  {
+    "question": "How can I open data files (.xlsx or .csv) in the Minitab Web App?",
+    "answer": "Go to File > Open > Worksheet and find your data file."
+  },
+  {
+    "question": "Where can I find instructions on using Minitab to analyze data?",
+    "answer": "Refer to the Minitab Help and How-To documentation."
+  },
+  {
+    "question": "How do I copy output appearing in the Session window in Minitab Web App?",
+    "answer": "Select the desired output using your mouse."
+  },
+  {
+    "question": "How can I copy a graph window in Minitab Web App?",
+    "answer": "Make the graph window active by clicking anywhere in it, and then select Edit > Copy Graph."
+  },
+  {
+    "question": "What is the best way to save my work in Minitab Web App?",
+    "answer": "Save your entire work as a Minitab project (.MPJ) by selecting File > Save Project As... and providing an appropriate filename."
+  },
+  {
+    "question": "Where can I find help while using Minitab?",
+    "answer": "Look for help in the Minitab Help on-line manual, use the various sets of Minitab instructions provided throughout the course, or post a question to a discussion in Canvas."
+  },
+  {
+    "question": "What resources does Minitab offer for support?",
+    "answer": "Minitab offers a concise guide ('Minitab 20 Support - Getting Started'), a complete Help file, step-by-step tutorials, and a support team staffed by professionals."
+  },
+  {
+    "question": "How can I contact Minitab's technical support specialists?",
+    "answer": "Visit the Minitab support web site or call +1-814-231-2682."
+  }
+]

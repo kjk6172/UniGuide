@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on a website hidden from malicious bots to prevent spamming."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that has been hidden by Cloudflare's email protection feature."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for debugging and troubleshooting purposes."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal?",
+    "answer": "The 'Your IP' section reveals your Internet Protocol (IP) address, which is a unique identifier assigned to every device connected to a computer network that uses the Internet Protocol for communication."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites?",
+    "answer": "Cloudflare offers various services such as content delivery network (CDN), DDoS protection, and security features like email protection to protect websites from malicious attacks and improve their performance."
+  },
+  {
+    "question": "What is a Content Delivery Network (CDN)?",
+    "answer": "A Content Delivery Network (CDN) is a geographically distributed network of servers that deliver content, such as web pages, videos, or other media, to users based on their geographic location. CDNs help improve website performance by reducing latency and improving load times."
+  },
+  {
+    "question": "What is DDoS protection?",
+    "answer": "DDoS (Distributed Denial of Service) protection is a security measure that helps prevent websites from being overwhelmed with traffic, often malicious in nature, to make them unavailable or slow to respond. Cloudflare offers DDoS protection as part of its services."
+  }
+]

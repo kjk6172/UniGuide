@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who won the $5,000 prize in the 2024 Nittany AI Challenge's MVP Phase and what does their project offer?",
+    "answer": "AdvIsor won the $5,000 prize. AdvIsor offers an always-available AI–powered dynamic and personalized assistance to help undergraduate students complete their degrees on time, minimizing education expenses and shortening the time needed to complete a degree."
+  },
+  {
+    "question": "Who are the team members of AdvIsor?",
+    "answer": "Vishnu Venugopal, Veer Shah, and Krishna Pagrut from the College of Engineering at Penn State University Park."
+  },
+  {
+    "question": "What is bioWatch's solution for tracking invasive insect species?",
+    "answer": "bioWatch offers an AI and computer vision solution for real-time tracking of invasive insect species distribution across a region, enabling quick action to manage outbreaks. Large Language model (LLM)–powered chatbots provide tailored decision-making support to users."
+  },
+  {
+    "question": "Who are the team members of bioWatch?",
+    "answer": "Kyle Ketterer, Benjamin Oleynik, Kittiphum Pawikhum, Ldu Ren, Matthew Walter, and Yanqiu Yang from the College of Engineering and College of Agricultural Sciences at Penn State University Park."
+  },
+  {
+    "question": "What does Kinderverse revolutionize for children's interaction with screen-based content?",
+    "answer": "Kinderverse revolutionizes children's interaction with screen-based content by turning passive screen time into enriching learning adventures. Utilizing AI, Kinderverse generates interactive and adaptive stories that immerse children aged four to six years old in learning."
+  },
+  {
+    "question": "Who are the team members of Kinderverse?",
+    "answer": "Alex Floor, Ethan Flynn, Ashad Hanafi, Suraj Kumar, Bianca Puglin, Aneesh Singh, Daniel Woodford from the College of Engineering and College of Information Sciences and Technology at Penn State University Park."
+  },
+  {
+    "question": "What does TasteMate provide for personalized meals?",
+    "answer": "TasteMate generates meal recipes based on the data users provide about their diet, health concerns, medications they are taking, and preferred cuisines."
+  },
+  {
+    "question": "Who are the team members of TasteMate?",
+    "answer": "Alex Henri Piechucki, Dylan Micheal Klass, Scott Charles Theriot, Amin Justin Armet, Aaron Thomas Polansky, and Riley Costello from the College of Information Sciences and Technology and College of Engineering at Penn State University Park."
+  },
+  {
+    "question": "What is CARL's purpose in the classroom?",
+    "answer": "CARL is an AI teaching assistant designed to foster dynamic interactions between students and teachers, offering tailored support for action learning strategies. CARL enhances classroom engagement through personalized learning and promotes critical thinking."
+  },
+  {
+    "question": "Who are the team members of CARL?",
+    "answer": "Sunghee Choi, Andrew Klawa, Neha Pandit, Jared Daniel, Timothy Birmingham from the College of Engineering at Penn State World Campus."
+  }
+]

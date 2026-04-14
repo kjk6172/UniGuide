@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Forecaster's e-Wall?",
+    "answer": "The Forecaster's e-Wall is an electronic map wall that provides access to pertinent weather data."
+  },
+  {
+    "question": "What is the Keystone Mesonet?",
+    "answer": "The Keystone Mesonet is a collection of many individual weather networks across Pennsylvania, displayed together with historical data access."
+  },
+  {
+    "question": "What is the goal of the Pennsylvania State Climatologist office?",
+    "answer": "The goal of the Pennsylvania State Climatologist office is to provide the most accurate and complete climatological data available for the commonwealth of Pennsylvania, presented in several different ways."
+  },
+  {
+    "question": "Who cooperates with the Pennsylvania State Climatologist to provide detailed climatic information?",
+    "answer": "The National Weather Service's Central Pennsylvania Forecast Office and the National Climate Data Center (Asheville, NC) cooperate with the Pennsylvania State Climatologist."
+  },
+  {
+    "question": "Where can I find weather data for State College?",
+    "answer": "You can view State College weather data compiled by staff in the Joel N. Myers Weather Center."
+  },
+  {
+    "question": "What does the Keystone Mesonet consist of?",
+    "answer": "The Keystone Mesonet consists of a collection of many individual weather networks across Pennsylvania."
+  },
+  {
+    "question": "Who provides the most accurate and complete climatological data for Pennsylvania?",
+    "answer": "The Pennsylvania State Climatologist office provides the most accurate and complete climatological data available for the commonwealth of Pennsylvania."
+  },
+  {
+    "question": "What is the Joel N. Myers Weather Center?",
+    "answer": "The Joel N. Myers Weather Center is a place where State College weather data is compiled by staff."
+  },
+  {
+    "question": "Where can I find historical weather data for Pennsylvania?",
+    "answer": "Historical weather data for Pennsylvania can be found through the Keystone Mesonet and the Pennsylvania State Climatologist."
+  },
+  {
+    "question": "What is the purpose of the National Climate Data Center (Asheville, NC)?",
+    "answer": "The National Climate Data Center (Asheville, NC) cooperates with the Pennsylvania State Climatologist to provide detailed climatic information, primarily for Pennsylvania."
+  }
+]

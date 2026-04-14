@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 1"
+  },
+  {
+    "question": "What does this page cover?",
+    "answer": "The Minitab and R commands for the procedures in this lesson."
+  },
+  {
+    "question": "Is there a zip file containing all the data sets used in this lesson provided?",
+    "answer": "Yes, STAT501_Lesson01.zip"
+  },
+  {
+    "question": "What are some examples of text files that can be found in the provided zip file?",
+    "answer": "bldgstories.txt, carstopping.txt, drugdea.txt, fev_dat.txt, heightgpa.txt, husbandwife.txt, infant.txt, mccoo.txt, oldfaithful.txt, poverty.txt, practical.txt, signdist.txt, skincancer.txt, student_height_weight.txt"
+  },
+  {
+    "question": "What is the title of the Minitab help provided on this page?",
+    "answer": "Minitab Help 1: Simple Linear Regression"
+  },
+  {
+    "question": "What procedure does the Minitab help cover on this page?",
+    "answer": "Simple Linear Regression"
+  },
+  {
+    "question": "Are there any further examples provided on this page?",
+    "answer": "Yes, 1.10 - Further Examples"
+  },
+  {
+    "question": "What is the next page after 'Further Examples' on this page?",
+    "answer": "Next (Minitab Help 2: Simple Linear Regression)"
+  },
+  {
+    "question": "What is the previous page before 'Software Help 1' on this page?",
+    "answer": "Breadcrumb (Home)"
+  },
+  {
+    "question": "What is the total number of data sets provided in the zip file?",
+    "answer": "13"
+  }
+]

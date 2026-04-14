@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What information is needed for logging into the LISTSERV web interface?",
+    "answer": "For logging into the LISTSERV web interface, an email address and password are required."
+  },
+  {
+    "question": "Where can users find the L-AG-PASTO Home page on the LISTSERV website?",
+    "answer": "The L-AG-PASTO Home page can be found on the LISTSERV website by navigating to the LISTSERV Archives section."
+  },
+  {
+    "question": "Is it possible to subscribe or unsubscribe from a list through the LISTSERV web interface?",
+    "answer": "Yes, users can subscribe or unsubscribe from a list through the Subscribe or Unsubscribe option on the LISTSERV web interface."
+  },
+  {
+    "question": "What should be done if a user forgets their password for the LISTSERV web interface?",
+    "answer": "If a user forgets their password, they can click on the 'Forgot Password?' option to recover it."
+  },
+  {
+    "question": "Who maintains and tests the systems of the LISTSERV service?",
+    "answer": "The Information Technology department at Penn State maintains and tests the systems of the LISTSERV service."
+  },
+  {
+    "question": "What is the email address for comments and questions regarding the LISTSERV service?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "When do systems undergo testing at Penn State IT?",
+    "answer": "Systems at Penn State IT are tested every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What is the copyright owner of the LISTSERV website?",
+    "answer": "The Pennsylvania State University (PSU) is the copyright owner of the LISTSERV website."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who provides support for student computer issues at Penn State?",
+    "answer": "The support is provided by the Penn State IT Service Desk."
+  },
+  {
+    "question": "What are the ways to contact the Penn State IT Service Desk?",
+    "answer": "You can reach them via phone at 814-865-4357, email at ITservicedesk@psu.edu, or through their virtual agent at psu.zoom.us/my/kcservicedesk."
+  },
+  {
+    "question": "Is the support available 24/7?",
+    "answer": "Yes, the support is available 24/7 except during campus closures and holidays."
+  },
+  {
+    "question": "Who can avail of the support provided by Penn State IT Service Desk?",
+    "answer": "The support is available for authenticated Penn State students, faculty, and staff."
+  },
+  {
+    "question": "Is there a self-service option to find solutions to common problems?",
+    "answer": "Yes, you can search by topic for most common problems on the Penn State IT Service Portal at help.psu.edu."
+  },
+  {
+    "question": "What kind of online support is available for Penn State software and tools?",
+    "answer": "Online support is available for various software including Adobe Creative Cloud, Canvas, Kaltura, and more via Zoom."
+  },
+  {
+    "question": "Does the support extend to personal computing devices like tablets, laptops, and desktops?",
+    "answer": "Yes, the support includes personal computing device support for tablets, laptops, and desktops."
+  },
+  {
+    "question": "Is there any on-site support available?",
+    "answer": "No specific information about on-site support is provided in the context."
+  },
+  {
+    "question": "What should I do if Penn State's campus is closed during a holiday?",
+    "answer": "During campus closures and holidays, the IT Service Desk may not be available. Check for updates on the Penn State website or contact them directly."
+  },
+  {
+    "question": "Is there a limit to the number of issues I can report to the Penn State IT Service Desk?",
+    "answer": "No specific information about issue limits is provided in the context. It's recommended to reach out to them for clarification if needed."
+  }
+]

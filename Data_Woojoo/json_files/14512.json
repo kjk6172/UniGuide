@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's protection service."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including protecting against malicious traffic, optimizing content delivery, and improving load times."
+  },
+  {
+    "question": "What is the role of Cloudflare's Ray ID in the website's operation?",
+    "answer": "Cloudflare's Ray ID is a unique identifier assigned to each request that helps with debugging and troubleshooting issues related to the performance and security of the website."
+  },
+  {
+    "question": "What can I learn about my IP address from the information provided on the website?",
+    "answer": "The website provides your IP address in a masked format, which reveals that it is an IPv6 address starting with '2604:fa00'."
+  },
+  {
+    "question": "What does Cloudflare do to prevent malicious bots from accessing email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites, making it difficult for malicious bots to access them."
+  },
+  {
+    "question": "Why are some email addresses hidden on certain websites?",
+    "answer": "Email addresses may be hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare for a website owner?",
+    "answer": "Using Cloudflare provides website owners with improved performance, security, and protection against malicious traffic, among other benefits."
+  }
+]

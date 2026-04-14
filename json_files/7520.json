@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the novel camera system designed for?",
+    "answer": "The novel camera system is designed for machine vision systems that allow robotic devices to more clearly 'see' agricultural targets."
+  },
+  {
+    "question": "Who leads the team developing this system?",
+    "answer": "Daeun Choi, assistant professor of agricultural and biological engineering in the College of Agricultural Sciences at Penn State, leads the team."
+  },
+  {
+    "question": "What type of LED lights are used in this system?",
+    "answer": "The system uses 'over-current driven' LED lights to produce a powerful flash capable of firing multiple times a second."
+  },
+  {
+    "question": "How does the system overcome variable lighting and color inconsistencies due to sunlight?",
+    "answer": "The approach overcomes these issues by creating reliable daytime imaging, which largely eliminates motion blur that occurs due to vehicle movement and vibrations from ground terrain."
+  },
+  {
+    "question": "What tasks might this system guide in the future?",
+    "answer": "In the future, this system or one like it will likely be used to guide mechanisms that independently perform labor-intensive tasks such as pruning apple trees, estimating fruit yield, fruit thinning, and mushroom picking."
+  },
+  {
+    "question": "What was the innovative aspect of this research?",
+    "answer": "The innovative aspect of this research was that the current drawn by the LED lights was increased by a factor of six times its normal rating, resulting in increased illuminance."
+  },
+  {
+    "question": "Who designed the circuit for storing and releasing energy to the LEDs?",
+    "answer": "Omeed Mirbod, a doctoral student in agricultural and biological engineering, designed the circuit."
+  },
+  {
+    "question": "What improvements did the researchers report in their findings?",
+    "answer": "The researchers reported that images captured by the prototype system were of very high quality. During an 11-hour period, the images showed an average decrease of 85% in standard deviation for the hue-saturation-value channels compared to that of the auto-exposure setting."
+  },
+  {
+    "question": "What is the goal of the active LED lighting, machine vision concept designed by Penn State researchers?",
+    "answer": "The goal of the active LED lighting, machine vision concept is to guide ag robots that can work in the field 24 hours a day, seven days a week."
+  },
+  {
+    "question": "Who contributed to this research apart from Daeun Choi and Omeed Mirbod?",
+    "answer": "Roderick Thomas, associate teaching professor of agricultural and biological engineering, and Long He, assistant professor of agricultural and biological engineering, also contributed to this research."
+  }
+]

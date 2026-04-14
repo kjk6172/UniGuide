@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access the FAQ section on the website?",
+    "answer": "The FAQ section can be accessed by clicking on 'About' and then 'FAQ' from the main menu."
+  },
+  {
+    "question": "What is the process to create a new account on the website?",
+    "answer": "To create a new account, you need to click on 'Sign up' after which it's fast and free."
+  },
+  {
+    "question": "Where can I find the search bar on the website?",
+    "answer": "The search bar can be found at the top of the page, next to the main menu."
+  },
+  {
+    "question": "What are the options available for searching content on the website?",
+    "answer": "Users can search content within a specific collection, repository, or across all repositories."
+  },
+  {
+    "question": "How can I update my contact information or customize my password?",
+    "answer": "This can be done by logging in to your account and choosing 'Edit Profile' on the 'My Account' page."
+  },
+  {
+    "question": "What is the purpose of the 'Collections' section on the website?",
+    "answer": "The 'Collections' section allows users to browse various collections of content organized by topic or discipline."
+  },
+  {
+    "question": "Who are the authors whose works can be found on this platform?",
+    "answer": "Authors whose works can be found include those from Dickinson Law and other contributors to the Pennsylvania Research Commons."
+  },
+  {
+    "question": "What is the 'Author Corner' section on the website?",
+    "answer": "The 'Author Corner' section provides resources and information specifically for authors contributing to the platform."
+  },
+  {
+    "question": "What is the 'Penn State Dickinson Law' link on the main menu?",
+    "answer": "This link directs users to the Penn State Dickinson Law website, providing more information about the law school."
+  },
+  {
+    "question": "What is the 'Montague Law Library' and what role does it play on the platform?",
+    "answer": "The Montague Law Library is a physical library at Penn State Dickinson Law. On the platform, it provides access to digital versions of its resources."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the main topic of the website?",
+    "answer": "The main topic of the website is Pesticide Management."
+  },
+  {
+    "question": "What are some subtopics related to pesticide management on the website?",
+    "answer": "Subtopics include Requirements/Guidelines, Training, Resources, Forms, Additional Information, Integrated Pest Management, Refrigerant Management, Spotted Lanternfly Quarantine Implementation, Storage Tank Management, and Monthly Pesticide Facility Checklist."
+  },
+  {
+    "question": "What forms are available for pesticide management on the website?",
+    "answer": "Forms available include Monthly Pesticide Facility Checklist, Annual Pesticide Inventory Form, General and Restricted Use Pesticide Application Records for Penn State Applicators Form, Pesticide Facility Annual Self Audit, Pesticide Incident Documentation, Pesticide Post-Incident Investigation, Eyewash Inspection Form, WPS - Acknowledgement of Worker Training, WPS – Acknowledgement of Handler Training."
+  },
+  {
+    "question": "Who can be contacted for more information about the website?",
+    "answer": "Jason Haney at [email protected] or 814-865-6391."
+  },
+  {
+    "question": "What are some quick links on the website?",
+    "answer": "Quick links include In Case of Emergency, Report a Safety Issue, Training Satisfaction Survey, Program Snapshots, and Safety Data Sheets."
+  },
+  {
+    "question": "What is Integrated Pest Management (IPM)?",
+    "answer": "Integrated Pest Management (IPM) is a subtopic of pesticide management that focuses on long-term prevention or suppression of pests by combining biological, cultural, physical and chemical tools in a way that minimizes economic, health, and environmental risks."
+  },
+  {
+    "question": "What is Refrigerant Management?",
+    "answer": "Refrigerant Management is a subtopic of pesticide management that deals with the handling, storage, and disposal of refrigerants."
+  },
+  {
+    "question": "What is Spotted Lanternfly Quarantine Implementation?",
+    "answer": "Spotted Lanternfly Quarantine Implementation is a subtopic of pesticide management that deals with the management strategies for controlling the spread of the Spotted Lanternfly."
+  },
+  {
+    "question": "What is Storage Tank Management?",
+    "answer": "Storage Tank Management is a subtopic of pesticide management that deals with the safe handling, storage, and disposal of pesticides in storage tanks."
+  }
+]

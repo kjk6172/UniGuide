@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and what does it focus on?",
+    "answer": "The course is GEOG 858: Spatial Data Science for Emergency Management. It focuses on analyzing, writing, and collaborating to plan and implement geospatial solutions for all stages of emergency management activities."
+  },
+  {
+    "question": "What are the objectives of this course?",
+    "answer": "By the end of this course, students will have gained a detailed understanding of emergency management as an application domain for geospatial science. They will be able to produce effective analyses, project reports, and proposals to support geospatial research and development, implementation, or training activities in emergency management."
+  },
+  {
+    "question": "What are the weekly lessons focused on in this course?",
+    "answer": "Weekly lessons focus on learning about different facets of emergency management and how geospatial perspectives and technologies are currently being used, critical appraisal of relevant literature, in-depth consideration and demonstrations of an emerging geospatial technology trend, and online discussions with the class and instructor."
+  },
+  {
+    "question": "What are some specific topics covered in this course?",
+    "answer": "Topics include hazards and disasters, vulnerability assessment and hazard mitigation, preparedness, response, recovery, using scenarios to plan GIS for emergency management, case studies, and geospatial artificial intelligence."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "Major assignments include discussions, exercises, activities (essay assignment, collaborative Esri Story Maps, mini-research project), and a term project involving multiple components like a project concept and abstract, project outline, short video presentation, draft, final term project, and video summary presentation."
+  },
+  {
+    "question": "What textbooks are required for this course?",
+    "answer": "The required textbooks for this class are 'Geographic Information Systems (GIS) for Disaster Management' by Tomaszewski and 'Digital Humanitarians: How Big Data Is Changing the Face of Humanitarian Response' by Patrick Meier."
+  },
+  {
+    "question": "What is expected from students in this course?",
+    "answer": "Students are expected to achieve the learning objectives listed, keep up with the class schedule, communicate with the instructor and fellow students, and spend an average of 12 – 15 hours per week on class work."
+  },
+  {
+    "question": "What is the term project for this course?",
+    "answer": "The term project for this course involves multiple components like a project concept and abstract, project outline, short video presentation, draft, final term project, and video summary presentation."
+  },
+  {
+    "question": "What are some emerging challenges to traditional emergency management covered in this course?",
+    "answer": "Emerging challenges to traditional emergency management include multi-hazard approaches (e.g., dealing with disasters like hurricanes in the context of pandemics)."
+  },
+  {
+    "question": "What is the role of geospatial science in each stage of emergency management?",
+    "answer": "Geospatial science plays a crucial role in all stages of emergency management, including hazards and disasters, vulnerability assessment and hazard mitigation, preparedness, response, recovery, and using scenarios to plan GIS for emergency management."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain?",
+    "answer": "The main domain of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service provides and maintains the website?",
+    "answer": "The service that provides and maintains the website is Information Technology at Penn State."
+  },
+  {
+    "question": "What happens during the time period between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "During this time, one or more services may not be available as Penn State IT tests systems."
+  },
+  {
+    "question": "How can users access the LISTSERV web interface?",
+    "answer": "Users can log in to access the LISTSERV web interface."
+  },
+  {
+    "question": "What is required to log in to the website?",
+    "answer": "A valid email address and password are required to log in to the website."
+  },
+  {
+    "question": "Where can users find the LISTSERV Archives?",
+    "answer": "Users can access the LISTSERV Archives through the website's interface."
+  },
+  {
+    "question": "What is YAWRITE Home on the website?",
+    "answer": "YAWRITE Home is not explicitly mentioned in the provided context, but it could be a specific section or page within the LISTSERV web interface."
+  },
+  {
+    "question": "How can users register on the website?",
+    "answer": "Users can register by providing an email address and password on the registration page."
+  },
+  {
+    "question": "What should users do if they forget their password?",
+    "answer": "Users can click on 'Forgot Password?' to recover or reset their password."
+  },
+  {
+    "question": "Where can users find the LISTSERV home page?",
+    "answer": "Users can return to the LISTSERV home page at LISTS.PSU.EDU."
+  }
+]

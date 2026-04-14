@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the course GEOG 585 about?",
+    "answer": "GEOG 585, Open Web Mapping, is a course that teaches students how to create web mapping applications using open-source software alternatives such as QGIS, GeoServer, and Leaflet."
+  },
+  {
+    "question": "What are the objectives of this course?",
+    "answer": "By the end of this course, students should be able to select and apply different free and open-source software (FOSS) for web mapping projects, explain fundamental concepts related to web mapping, analyze and adapt existing web mapping applications, design and implement interactive web mapping applications, and reflect on the potentials and disadvantages of utilizing FOSS software compared to proprietary approaches."
+  },
+  {
+    "question": "What materials are required for this course?",
+    "answer": "The course requires open-source software that is freely available for Windows. Students may also need to set up an Amazon AWS account and register a credit card to host some of the web map data and applications produced in the class."
+  },
+  {
+    "question": "Is there a required textbook for this course?",
+    "answer": "No, there is no required textbook for this course."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "This course requires students to have enough formal experience with writing computer programs or scripts, JavaScript, HTML, and CSS. Specifically, students should be comfortable identifying and using fundamental constructs such as variables, loops, decision structures, error handling, objects, and so forth."
+  },
+  {
+    "question": "What is the evaluation criteria for this course?",
+    "answer": "Students' achievement will be evaluated in relation to three criteria: Weekly Assignments (50% of total course grade), Quizzes (20% of total course grade), and Term Project (30% of total course grade)."
+  },
+  {
+    "question": "What is the course schedule like?",
+    "answer": "The course schedule includes weekly lessons, assignments, quizzes, and a term project. Topics covered include FOSS and its use in web mapping, designing web services and web maps, storing and processing spatial data with FOSS, drawing and querying maps on the server with WMS, building tiled maps with FOSS, putting layers together with a web mapping API, going beyond 'dots on a map', exploring open data, VGI, and crowdsourcing."
+  },
+  {
+    "question": "What is the expected workload for this course?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  },
+  {
+    "question": "How will students be graded in this course?",
+    "answer": "Students' achievement will be evaluated in relation to three criteria: Weekly Assignments (50% of total course grade), Quizzes (20% of total course grade), and Term Project (30% of total course grade)."
+  }
+]

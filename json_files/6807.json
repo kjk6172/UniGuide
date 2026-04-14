@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the researchers partnering with NCAR to investigate renewable energy uncertainties?",
+    "answer": "Penn State researchers, led by Guido Cervone"
+  },
+  {
+    "question": "What is the main obstacle facing renewable energy that the researchers are investigating?",
+    "answer": "Uncertainty in energy production due to atmospheric conditions like cloud cover or wind speed"
+  },
+  {
+    "question": "What are the new algorithms the team seeks to develop?",
+    "answer": "Algorithms that better predict the amount of energy produced by solar and wind sources"
+  },
+  {
+    "question": "What is the goal of developing these new algorithms?",
+    "answer": "To increase the use of renewable energy on a daily basis and reduce costs"
+  },
+  {
+    "question": "Why is there uncertainty with renewable energy production?",
+    "answer": "Because of rapidly changing cloud cover and variable wind speeds"
+  },
+  {
+    "question": "Where will the researchers spend three months analyzing atmospheric data?",
+    "answer": "NCAR's facilities in Boulder, Colorado"
+  },
+  {
+    "question": "What will the researchers use to test their models and compare predictions with actual data?",
+    "answer": "NCAR's Yellowstone supercomputer"
+  },
+  {
+    "question": "Who sponsors NCAR and manages it?",
+    "answer": "The National Science Foundation and the University Corporation for Atmospheric Research (UCAR)"
+  },
+  {
+    "question": "How many researchers are serving as affiliates at NCAR today?",
+    "answer": "36 researchers worldwide"
+  },
+  {
+    "question": "What is the funding source for this research?",
+    "answer": "Through a competitive NCAR Advanced Study Program grant"
+  }
+]

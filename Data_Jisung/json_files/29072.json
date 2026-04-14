@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Are the events and programs at your institution open to all students?",
+    "answer": "Yes, our events and programs are open to all students regardless of sex, gender, sexual orientation, race, or any other protected class."
+  },
+  {
+    "question": "What is the commitment of Student Affairs towards building a community of belonging for all students?",
+    "answer": "Student Affairs is committed to building a community of belonging for all students."
+  },
+  {
+    "question": "Which student groups are events and programs specifically targeted at?",
+    "answer": "Events and programs are open to First-year Students, Transfer Students, Change-of-Campus Students, International Students, and various Signature Events and Off-campus Events."
+  },
+  {
+    "question": "Are there any events or programs exclusive to first-year students?",
+    "answer": "There are events and programs specifically targeted at First-year Students, but they are open to all students."
+  },
+  {
+    "question": "What about transfer students, change-of-campus students, and international students? Are there events or programs for them?",
+    "answer": "Yes, there are events and programs specifically targeted at Transfer Students, Change-of-Campus Students, and International Students."
+  },
+  {
+    "question": "Are there any signature events at your institution?",
+    "answer": "Yes, there are Signature Events at the institution."
+  },
+  {
+    "question": "Can off-campus events be attended by students?",
+    "answer": "Yes, Off-campus Events can be attended by students."
+  },
+  {
+    "question": "Does your institution have any academics, colleges, or research programs?",
+    "answer": "Yes, there are Academics, Colleges, and Research programs at the institution."
+  },
+  {
+    "question": "Is there a calendar for upcoming events at your institution?",
+    "answer": "Yes, there is an Events Calendar available."
+  },
+  {
+    "question": "Can students access information about upcoming welcome week events?",
+    "answer": "Yes, information about Upcoming Welcome Week Events can be found."
+  }
+]

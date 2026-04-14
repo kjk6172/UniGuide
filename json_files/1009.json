@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is OneDrive for Business?",
+    "answer": "OneDrive for Business is a Microsoft cloud service that allows individuals to store, share, and access files on all devices."
+  },
+  {
+    "question": "Where are files in OneDrive private by default?",
+    "answer": "Files in OneDrive are private until you share them."
+  },
+  {
+    "question": "How does OneDrive compare to SharePoint document libraries?",
+    "answer": "Files stored in OneDrive are meant to be private, while files in SharePoint document libraries are intended for sharing with other users."
+  },
+  {
+    "question": "What can you think of OneDrive for Business as?",
+    "answer": "OneDrive for Business can be thought of as a personal repository or an online version of your My Documents folder."
+  },
+  {
+    "question": "Can OneDrive files be accessed offline?",
+    "answer": "Yes, OneDrive files can be accessed even when you're offline."
+  },
+  {
+    "question": "Where is OneDrive the starting point for creating a document?",
+    "answer": "OneDrive is the starting point when you begin the process of creating a document."
+  },
+  {
+    "question": "What are some examples of when to use OneDrive?",
+    "answer": "Examples include sharing individual files with only a few users, working on Office documents with others at the same time, and creating a draft before sharing widely via a Team or SharePoint Site document library."
+  },
+  {
+    "question": "What is OneDrive for Business replacing at Penn State?",
+    "answer": "OneDrive for Business is the general replacement for Box at Penn State."
+  },
+  {
+    "question": "Where can you share OneDrive files with colleagues outside of the University?",
+    "answer": "You can share OneDrive files with colleagues outside of the University."
+  },
+  {
+    "question": "What level of data can be stored in OneDrive for Business at Penn State?",
+    "answer": "OneDrive for Business at Penn State can safely store level 1 and 2 data. If you are unsure about the security level your data requires, please see Penn State's data classification guide."
+  }
+]

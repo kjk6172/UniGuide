@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of conducting a correlation analysis?",
+    "answer": "Conducting a correlation analysis helps to answer the research question 'does a linear relationship exist between two continuous random variables?'"
+  },
+  {
+    "question": "How can we conduct a correlation analysis in Minitab?",
+    "answer": "In Minitab, we use the command Stat >> Basic Statistics >> Correlation..."
+  },
+  {
+    "question": "What is the null hypothesis for a correlation analysis?",
+    "answer": "The null hypothesis for a correlation analysis is H0 : ρ = 0"
+  },
+  {
+    "question": "What is the alternative hypothesis for a correlation analysis?",
+    "answer": "The alternative hypothesis for a correlation analysis is HA : ρ ≠ 0"
+  },
+  {
+    "question": "What does linear regression help to answer?",
+    "answer": "Linear regression helps to answer the research question 'what is the linear relationship between a fixed predictor and a random variable?'"
+  },
+  {
+    "question": "How can we conduct a linear regression analysis in Minitab?",
+    "answer": "In Minitab, we use the command Stat >> Regression >> Regression..."
+  },
+  {
+    "question": "What is the equation for a linear regression model?",
+    "answer": "η_y = β_0 + β_1x"
+  },
+  {
+    "question": "In a linear regression analysis, what does y represent?",
+    "answer": "In a linear regression analysis, y represents the random variable"
+  },
+  {
+    "question": "What does x represent in a linear regression analysis?",
+    "answer": "In a linear regression analysis, x represents the fixed predictor"
+  }
+]

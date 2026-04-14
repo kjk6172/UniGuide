@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in to the LISTSERV web interface?",
+    "answer": "Logging in allows access to various services and features provided by the LISTSERV, such as managing subscriptions, posting messages, and accessing archives."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found under the 'LISTSERV Archives' section on the LISTSERV web interface."
+  },
+  {
+    "question": "How do I register for a new account on the LISTSERV?",
+    "answer": "Registration requires an email address and password. You can find the registration form under the 'Register' section on the LISTSERV home page."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV?",
+    "answer": "There is a 'Forgot Password?' option available on the registration form. You can use this to recover your password."
+  },
+  {
+    "question": "Where is the LISTSERV home page located?",
+    "answer": "The LISTSERV home page can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV systems?",
+    "answer": "The LISTSERV systems are maintained by Information Technology at Penn State. They test systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "How can I contact the LISTSERV maintenance team?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements for the LISTSERV?",
+    "answer": "The privacy and legal statements can be found under the 'Privacy and Legal Statements' section on the LISTSERV home page."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV."
+  },
+  {
+    "question": "What is PSU Accessibility on the LISTSERV home page?",
+    "answer": "PSU Accessibility is a section on the LISTSERV home page that likely provides information about accessibility features and guidelines for users with disabilities."
+  }
+]

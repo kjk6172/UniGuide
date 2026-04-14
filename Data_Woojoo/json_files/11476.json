@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain?",
+    "answer": "The main domain of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service does the website provide and maintain?",
+    "answer": "The website provides and maintains the LISTSERV web interface."
+  },
+  {
+    "question": "Where can users log in to access the LISTSERV web interface?",
+    "answer": "Users can log in to the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to access the LISTSERV web interface?",
+    "answer": "Login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "Who maintains the systems tested every day between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "Information Technology at Penn State maintains the systems."
+  },
+  {
+    "question": "What email address should comments and questions be directed to?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright year of the website?",
+    "answer": "The copyright year of the website is 2020."
+  },
+  {
+    "question": "Where can users find the L-CHEM-FULL-P-T home page?",
+    "answer": "Users can find the L-CHEM-FULL-P-T home page on LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the purpose of the 'Register' section on the website?",
+    "answer": "The 'Register' section is used for subscribing or unsubscribing to lists."
+  },
+  {
+    "question": "How can users recover their password if they forget it?",
+    "answer": "Users can recover their password by clicking on the 'Forgot Password?' link."
+  }
+]

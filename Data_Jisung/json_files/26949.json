@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the first recommended strategy for dealing with problematic data points?",
+    "answer": "The first recommended strategy is to check for obvious data errors. If it's a data entry or collection error, correct it. If the data point is not representative of the intended study population, delete it. If the data point is a procedural error and invalidates the measurement, also delete it."
+  },
+  {
+    "question": "What should be considered when incorrectly formulated regression model is suspected?",
+    "answer": "Consider if you left out any important predictors, or if adding some interaction terms would improve the model. Also, consider if there's any nonlinearity that needs to be modeled."
+  },
+  {
+    "question": "Under what circumstances should data points be deleted?",
+    "answer": "Data points should only be deleted when there is a good, objective reason for doing so. If you delete any data after collecting it, justify and describe it in your reports."
+  },
+  {
+    "question": "What happens if you are unsure about what to do with a particular data point?",
+    "answer": "Analyze the data twice - once with and once without the data point - and report the results of both analyses."
+  },
+  {
+    "question": "Is it acceptable to use common sense and knowledge about the situation when dealing with problematic data points?",
+    "answer": "Yes, first, foremost, and finally - it's okay to use your common sense and knowledge about the situation."
+  },
+  {
+    "question": "What is the purpose of using various measures for identifying outliers and influential data points?",
+    "answer": "The purpose is to screen the data set for potentially influential data points, as these measures can lead to different conclusions about the extremity of a particular data point."
+  },
+  {
+    "question": "What should be done if a data point does not fit the preconceived regression model?",
+    "answer": "Do not delete data points just because they do not fit your preconceived regression model. Instead, have a good, objective reason for deleting data points."
+  },
+  {
+    "question": "What should be done if nonlinearity is an issue in the data?",
+    "answer": "If reducing the scope of your model is necessary due to nonlinearity, report it so that readers do not misuse your model."
+  },
+  {
+    "question": "Why should data analysts be cautious when using measures for identifying outliers and influential data points?",
+    "answer": "Data analysts should use these measures only as a way of screening their data set for potentially influential data points, as they can lead to different conclusions about the extremity of a particular data point."
+  }
+]

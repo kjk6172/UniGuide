@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the college that recently awarded seed grants to six research projects?",
+    "answer": "The Penn State College of Information Sciences and Technology"
+  },
+  {
+    "question": "Where is the Westgate Building located, which houses the Penn State College of Information Sciences and Technology?",
+    "answer": "University Park"
+  },
+  {
+    "question": "What is the purpose of the seed grant program at the Penn State College of IST?",
+    "answer": "The program provides funding to support research activities and generate preliminary results that will eventually lead to bigger projects involving external funding."
+  },
+  {
+    "question": "Who reviews the proposals for the seed grant program at the Penn State College of IST?",
+    "answer": "Members of the IST faculty peer-review the proposals."
+  },
+  {
+    "question": "Which project aims to develop and evaluate a cost-effective, automated weight estimation system for poultry farms using AI tools?",
+    "answer": "'Artificial Intelligence (AI) Meets Animal Science: Estimating and Forecasting Body Weights in Poultry Species' by Dongwon Lee, John Boney, and Enrico Casella"
+  },
+  {
+    "question": "What is the objective of the project 'Computer Vision Meets Art History: New Perspectives on Women Artists of the Impressionist Movement'?",
+    "answer": "The project aims to examine the stylistic innovations of Mary Cassatt and Berthe Morisot, merge humanities and STEM disciplines, and advance the study of underrepresented women artists in the Impressionist movement."
+  },
+  {
+    "question": "What is the focus of the project 'Generative AI Models as Social or Economic Agents'?",
+    "answer": "The project aims to develop a framework for aligning AI models with human and social preferences by combining algorithmic techniques from computer science with axiomatic methods rooted in economic theory and social sciences."
+  },
+  {
+    "question": "What is the goal of the project 'Large Language Models (LLMs) and the future of work in Software and Information Technology (IT)'?",
+    "answer": "The project aims to measure and analyze the extent to which the roles of software developers and IT administrators are at risk of being automated or augmented by LLMs."
+  },
+  {
+    "question": "What is the aim of the research 'Mitigating Hallucinations in LLM Generation via Representation Flow Correction'?",
+    "answer": "The teams' research aims to design a novel framework to better mitigate hallucinations and elicit truthful generations from LLMs to ensure their reliable deployment in practical applications."
+  }
+]

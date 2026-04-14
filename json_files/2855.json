@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who led the team that revealed the powerful chain reaction that triggers lightning?",
+    "answer": "Victor Pasko, professor of electrical engineering in the Penn State School of Electrical Engineering and Computer Science"
+  },
+  {
+    "question": "What journal was the study published in?",
+    "answer": "Journal of Geophysical Research"
+  },
+  {
+    "question": "What did the team determine about electric fields in thunderclouds?",
+    "answer": "They determined that strong electric fields in thunderclouds accelerate electrons that crash into molecules like nitrogen and oxygen, producing X-rays and initiating a deluge of additional electrons and high-energy photons"
+  },
+  {
+    "question": "What did the team's findings provide?",
+    "answer": "Their findings provided the first precise, quantitative explanation for how lightning initiates in nature"
+  },
+  {
+    "question": "What phenomenon does the team's model simulate?",
+    "answer": "The Photoelectric Feedback Discharge model simulates physical conditions in which a lightning bolt is likely to originate"
+  },
+  {
+    "question": "Who are some of the co-authors of the study?",
+    "answer": "Sebastien Celestin, professor of physics at the University of Orléans, France; Anne Bourdon, director of research at École Polytechnique, France; Reza Janalizadeh, ionosphere scientist at NASA Goddard Space Flight Center and former postdoctoral scholar under Pasko at Penn State; Jaroslav Jansky, assistant professor of electrical engineering and communication at Brno University of Technology, Czech Republic; and Pierre Gourbin, postdoctoral scholar of astrophysics and atmospheric physics at the Technical University of Denmark"
+  },
+  {
+    "question": "What federal agency supported this research?",
+    "answer": "The U.S. National Science Foundation"
+  },
+  {
+    "question": "Why are terrestrial gamma-ray flashes often produced without flashes of light and radio bursts?",
+    "answer": "Because the high-energy X-rays produced by relativistic electron avalanches generate new seed electrons driven by the photoelectric effect in air, rapidly amplifying these avalanches. This can occur with highly variable strength, often leading to detectable levels of X-rays, while accompanied by very weak optical and radio emissions"
+  },
+  {
+    "question": "What is the name of the study published on July 28, 2025?",
+    "answer": "The study was titled 'Electron avalanches in thunderclouds: A quantitative explanation for lightning initiation and terrestrial gamma-ray flashes'"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is one of the academic departments under Arts and Architecture?",
+    "answer": "Art History"
+  },
+  {
+    "question": "Which department offers courses in Music?",
+    "answer": "Music"
+  },
+  {
+    "question": "In which department can you find Visual Arts courses?",
+    "answer": "Visual Arts"
+  },
+  {
+    "question": "What department is responsible for Business Administration?",
+    "answer": "Business Administration"
+  },
+  {
+    "question": "Which academic department focuses on Cybersecurity Analytics and Operations?",
+    "answer": "Cybersecurity Analytics and Operations"
+  },
+  {
+    "question": "Where can you study Earth and Mineral Science?",
+    "answer": "Earth and Mineral Science"
+  },
+  {
+    "question": "Which department offers Geography courses?",
+    "answer": "Geography"
+  },
+  {
+    "question": "In which department can you find Meteorology courses?",
+    "answer": "Meteorology"
+  },
+  {
+    "question": "What department is responsible for Education courses?",
+    "answer": "Education"
+  },
+  {
+    "question": "Which academic department offers courses in Information Sciences and Technology?",
+    "answer": "Information Sciences and Technology"
+  }
+]

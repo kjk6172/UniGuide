@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can you find the P-value when using an F-statistic in a hypothesis test?",
+    "answer": "You can find the P-value by using Minitab's Probability Distributions feature, selecting F, clicking on Cumulative probability, inputting the numerator and denominator degrees of freedom, and the F-statistic value. The P-value is 1 minus the reported cumulative probability."
+  },
+  {
+    "question": "What are the steps to find an F-based P-value using Minitab?",
+    "answer": "Select Calc >> Probability Distributions >> F, click Cumulative probability, input the numerator and denominator degrees of freedom, type the F-statistic value, click Input constant, select OK, and the P-value will appear in the session window."
+  },
+  {
+    "question": "Where can you find the Minitab dialog box for finding an F-based P-value?",
+    "answer": "The Minitab dialog box for finding an F-based P-value is located under Calc >> Probability Distributions >> F."
+  },
+  {
+    "question": "What information do you need to input in the Minitab dialog box to find an F-based P-value?",
+    "answer": "In the Minitab dialog box, you need to input the number of numerator degrees of freedom, the number of denominator degrees of freedom, and the F-statistic value."
+  },
+  {
+    "question": "What is the default non centrality parameter in the Minitab dialog box for finding an F-based P-value?",
+    "answer": "The default non centrality parameter in the Minitab dialog box for finding an F-based P-value is set as 0."
+  },
+  {
+    "question": "What is the relationship between the cumulative probability and the P-value when finding an F-based P-value using Minitab?",
+    "answer": "The P-value is 1 minus the reported cumulative probability when finding an F-based P-value using Minitab."
+  },
+  {
+    "question": "What does the example provided demonstrate about finding an F-based P-value using Minitab?",
+    "answer": "The example demonstrates how to find the F-based P-value for a partial F-statistic with 2 numerator and 28 denominator degrees of freedom, resulting in a P-value of 0.0012."
+  },
+  {
+    "question": "What is the purpose of the Minitab dialog box's Input constant feature when finding an F-based P-value?",
+    "answer": "The Minitab dialog box's Input constant feature allows you to input the value of your F-statistic for which you want to find the associated cumulative probability."
+  },
+  {
+    "question": "What is the significance of the P-value in a hypothesis test?",
+    "answer": "The P-value in a hypothesis test indicates the probability of observing results as extreme or more extreme than those obtained, assuming the null hypothesis is true. A small P-value (typically less than 0.05) provides evidence against the null hypothesis."
+  }
+]

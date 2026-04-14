@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in a browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does the 'Ray ID' represent in the context provided?",
+    "answer": "The Ray ID is a unique identifier for a request that Cloudflare uses to help debug and identify issues with their services."
+  },
+  {
+    "question": "What is the IP address shown in the context?",
+    "answer": "The IP address shown is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for websites protected by Cloudflare?",
+    "answer": "Performance & security are provided by Cloudflare."
+  },
+  {
+    "question": "What does the 'Click to reveal' in the context refer to?",
+    "answer": "The 'Click to reveal' refers to the IP address shown, which is hidden behind a clickable link for privacy reasons."
+  },
+  {
+    "question": "Why might a website choose to protect their email addresses with Cloudflare?",
+    "answer": "A website may choose to protect their email addresses with Cloudflare to prevent spam and malicious bot access."
+  },
+  {
+    "question": "What service does Cloudflare offer that helps protect websites from malicious bots?",
+    "answer": "Cloudflare offers a service that hides email addresses on protected websites to keep them from being accessed by malicious bots."
+  }
+]

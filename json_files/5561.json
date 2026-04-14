@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I apply to Penn State?",
+    "answer": "You can apply to Penn State through the admissions website."
+  },
+  {
+    "question": "When can I register for classes at Penn State?",
+    "answer": "Registration dates can be found on the registrar's website."
+  },
+  {
+    "question": "How do I set up a payment plan at Penn State?",
+    "answer": "Information about setting up a payment plan can be found on the bursar's website."
+  },
+  {
+    "question": "What is LionChat and how can it help me?",
+    "answer": "LionChat is an AI-powered chatbot that provides around-the-clock answers to enrollment-related questions."
+  },
+  {
+    "question": "Can LionChat answer questions about scholarships at Penn State?",
+    "answer": "Yes, LionChat can provide information about scholarships."
+  },
+  {
+    "question": "What happens if LionChat cannot answer my question?",
+    "answer": "If LionChat cannot answer your question, you will be prompted to fill out an inquiry form."
+  },
+  {
+    "question": "Can I interact with LionChat on the bursar's website?",
+    "answer": "Yes, users can interact with LionChat on the bursar's website."
+  },
+  {
+    "question": "Will LionChat be integrated with LionPATH?",
+    "answer": "Future plans include integrating LionChat with data in LionPATH."
+  },
+  {
+    "question": "Can I still speak to a human directly at Penn State?",
+    "answer": "Yes, speaking to a human directly is still available during normal business hours by calling or emailing the respective offices."
+  }
+]

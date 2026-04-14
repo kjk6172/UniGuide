@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is named 'SRA 111: Introduction to Security and Risk Analysis' and offers 3 credits."
+  },
+  {
+    "question": "What are the main areas that this course covers?",
+    "answer": "This course spans the areas of security, risk, and analysis, including social and legal issues, risk analysis and mitigation, crime intelligence and forensics, information warfare and assurance."
+  },
+  {
+    "question": "What will students learn about in terms of information security?",
+    "answer": "Students will learn about concepts such as confidentiality, integrity, availability, and non-repudiation in the area of information security."
+  },
+  {
+    "question": "What methods of safeguarding security concerns are discussed in this course?",
+    "answer": "Various methods of safeguarding security concerns discussed include single- and multi-factor authentication, encryption, digital signatures, prevention of denial of service attacks, and more."
+  },
+  {
+    "question": "What is the purpose of including case studies in this course?",
+    "answer": "Case studies are included to motivate students to understand the requirements for security in any government agency or business organization."
+  },
+  {
+    "question": "Which specific cases are related to in the segment on case studies?",
+    "answer": "The segment on case studies includes cases related to cyberterrorism, bioterrorism, and critical infrastructure protection."
+  },
+  {
+    "question": "What GenEd learning objectives does this course aim to fulfill?",
+    "answer": "This course aims to fulfill the GenEd learning objectives of Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What principles and approaches are covered in risk analysis in this course?",
+    "answer": "Students study vulnerability analysis, crime and intelligence analysis, forensics, techniques for risk assessment, and risk mitigation in the principles and approaches to risk analysis."
+  },
+  {
+    "question": "What is the focus of 'Introduction to Security and Risk Analysis'?",
+    "answer": "The focus of 'Introduction to Security and Risk Analysis' is broad, with a preliminary introduction to technical terminology, social and legal issues, risk analysis and mitigation, crime intelligence and forensics, information warfare and assurance."
+  },
+  {
+    "question": "What is the objective of this course in terms of understanding security requirements?",
+    "answer": "The objective of this course is to motivate students to understand the requirements for security in any government agency or business organization through the use of case studies."
+  }
+]

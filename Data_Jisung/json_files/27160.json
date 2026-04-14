@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the grading system for undergraduate and graduate students at this institution?",
+    "answer": "Grades for undergraduate and graduate students shall be reported by the following letters: A, A-, B+, B, B-, C+, C, D, or F. In addition, the symbols of SA (Satisfactory) and UN (Unsatisfactory) may be recorded on the student's transcript in accordance with Section 49-60."
+  },
+  {
+    "question": "What are the grade-point equivalents for the grades A, A-, B+, B, B-, C+, C, D, and F?",
+    "answer": "For undergraduates and graduates, the grades of A, A-, B+, B, B-, C+, C, D, and F indicate a gradation in quality from Excellent to Failure and are assigned the following grade-point equivalents: Grade - Grade-Point Equivalent - A - 4 - A- - 3.67 - B+ - 3.33 - B - 3 - B- - 2.67 - C+ - 2.33 - C - 2 - D - 1 - F - 0"
+  },
+  {
+    "question": "What is the grading system for M.D. candidates at this institution?",
+    "answer": "The grading system for candidates enrolled in M.D. programs shall be reported as follows: Phase I (pre-clinical): Grading is Pass or Fail. Pass (P): Successful completion of all course requirements (Grade-point equivalent = 4.00), Fail (F): Failure to meet all course requirements (Grade-point equivalent = 0.00), Does Not Meet Expectations (DNM): Student does not meet requirements in one or more competencies within a course or clerkship and must successfully remediate on the first attempt to pass the course."
+  },
+  {
+    "question": "What is the basis for grades at this institution?",
+    "answer": "Grades shall be assigned to individual students on the basis of the instructor's professional judgment of the student's scholastic achievement as set forth in Section 47-60. The instructor should provide written (paper or electronic form) notification of the basis for grades to students on or before the first class meeting."
+  },
+  {
+    "question": "What is the policy regarding repeating courses at this institution?",
+    "answer": "A student is limited to repeat a course only when a grade of less than C was obtained, for a maximum of two (2) attempts. Attempts are defined as earning a grade in a class or late-dropping the class."
+  },
+  {
+    "question": "What happens if a student officially drops a course after the course drop period at this institution?",
+    "answer": "When a student officially drops a course after the course drop period, a symbol of LD, according to the policies of Sections 34-89, is to be reported."
+  },
+  {
+    "question": "What is the process for correcting grades at this institution?",
+    "answer": "A corrected grade may be submitted by the instructor for a course taken in a previous semester to correct a mistake made in calculating or recording a grade for a particular student. Each student is responsible for checking the semester grade report for accuracy immediately upon receipt and for informing the instructor of any course in which the student suspects an error has been made in grading."
+  },
+  {
+    "question": "What is the policy regarding deferred grades at this institution?",
+    "answer": "A student who is prevented from completing a course within the prescribed time, may request permission from their instructor to defer their grade. If approved, the student and instructor should develop a course completion plan, stating expectations of required coursework, deadlines/due dates, and/or other necessary aspects of the outstanding requirements which need to be completed and met in order to satisfy the academic objectives of the course and comply with the student's major requirements."
+  },
+  {
+    "question": "What happens if a deferred grade is not changed to a quality grade by the instructor ten weeks after the grade reporting deadline at this institution?",
+    "answer": "Ten weeks after the grade reporting deadline, a deferred grade that is not changed to a quality grade by the instructor is automatically changed to an F by the Registrar's Office and is factored into the semester and cumulative GPA."
+  },
+  {
+    "question": "What are the implications of selecting the Deferred Grade option at this institution?",
+    "answer": "Students are strongly advised to research and discuss all implications that selection of the Deferred Grade option may have upon entrance to major requirements, major, minor, general education and other degree requirements, financial aid eligibility, international student visas, honor roll, scholarship and graduation distinctions, graduate school applications, job and internship applications, and any other scenarios in which academic records may impact future life scenarios."
+  }
+]

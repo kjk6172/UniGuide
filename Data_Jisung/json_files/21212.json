@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the ESysE option in graduate studies?",
+    "answer": "The ESysE option focuses on computational and data-analytic methods applied to the design and analysis of energy systems and infrastructures."
+  },
+  {
+    "question": "What are some critical foundations provided by additional courses in this option?",
+    "answer": "Additional courses provide critical foundations in optimization, simulation, statistical analysis, and systems-based approaches."
+  },
+  {
+    "question": "What kind of research projects can students expect to work on with the ESysE option?",
+    "answer": "Research projects may include game-theoretic models of electricity markets, machine learning algorithms for characterizing toxicological risks, and designs for integrating renewable generation technologies into the electric power system."
+  },
+  {
+    "question": "What are some potential challenges in these research projects?",
+    "answer": "Challenges may include physical constraints of electricity flow, uncertainty in system parameters, and the need for innovative mathematical programming solution techniques."
+  },
+  {
+    "question": "What is the purpose of the Energy Systems Engineering option's requirement of a minimum of 12 credits?",
+    "answer": "The requirement of a minimum of 12 credits is to provide a consistent and rigorous track for graduate students whose research focuses on methodological innovations."
+  },
+  {
+    "question": "What areas does the Energy Systems Engineering option cover at its interface?",
+    "answer": "The Energy Systems Engineering option covers the interface of energy science/engineering, energy economics, operations research methods, and statistical and data-analytic methods."
+  },
+  {
+    "question": "What courses are required in addition to the EME Core Courses for the Energy Systems Engineering option?",
+    "answer": "The Energy Systems Engineering option requires a minimum of 12 credits from a provided list."
+  },
+  {
+    "question": "How does the Energy Systems Engineering option balance cost-effectiveness, reliability, and resilience in its designs?",
+    "answer": "The designs represent the operations and constraints of the other generation and demand resources in the grid to balance cost-effectiveness, reliability, and resilience to range of potential system shocks."
+  },
+  {
+    "question": "How does the Energy Systems Engineering option account for the time and weather dependent performance of renewable technologies?",
+    "answer": "The designs for integrating renewable generation technologies into the electric power system account for the time and weather dependent performance of the renewable technologies."
+  },
+  {
+    "question": "What kind of uncertainties does the Energy Systems Engineering option consider in its designs?",
+    "answer": "The Energy Systems Engineering option explicitly considers uncertainties in system properties."
+  }
+]

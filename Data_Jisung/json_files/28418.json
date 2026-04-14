@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the official geospatial data portal for Pennsylvania?",
+    "answer": "PASDA (PA Spatial Data Access) is Pennsylvania's official geospatial data portal."
+  },
+  {
+    "question": "Where can one find governmental GIS data from the PA Department of Conservation and Natural Resources?",
+    "answer": "DCNR Open Data (PA Dept. of Conservation and Natural Resources) provides governmental GIS data from the PA Department of Conservation and Natural Resources."
+  },
+  {
+    "question": "What is Centre County Open Data useful for?",
+    "answer": "Centre County Open Data is a great website to start exploring GIS resources. It provides several categories of digital layers allowing users to easily access public data, including hydrology maps, political boundaries, and locations."
+  },
+  {
+    "question": "What does the Centre County Active Transportation Plan detail?",
+    "answer": "The Centre County Active Transportation Plan details the Centre Region's efforts in reshaping existing pedestrian, vehicle, and biking infrastructure. It involves surveys across the region, with the quantity and scope mapped."
+  },
+  {
+    "question": "What is the purpose of CRPA (Centre Regional Planning Agency)?",
+    "answer": "The CRPA is the planning agency under the Centre Region Council of Governments which serves to unite the efforts of Municipalities and Townships of the region. Its mission statement explains the agency's purpose: ‘The Centre Regional Planning Agency guides regional and municipal efforts to create and sustain a vibrant, healthy, and economically diverse community by providing professional land use planning services that educate and inspire people to make the Centre Region a great place to live.'"
+  },
+  {
+    "question": "What does CRPA: Demographic Summary provide?",
+    "answer": "CRPA: Demographic Summary provides demographic summary of Centre Region population and housing data. Beyond population data and predictions for population growth, the website details the changes in PSU enrollment with time as well as education overall. The website also has a housing map with resources on purpose-built student housing."
+  },
+  {
+    "question": "What does CRPA: Centre Region Bike Map show?",
+    "answer": "CRPA interactive bike map details bike routes in the Centre Region differentiated by their type and characteristics. The symbology allows users to clearly identify shared use paths, bike lanes, bike routes, and forest trails. The map also displays the location of bike repair stations and bicycle shops."
+  },
+  {
+    "question": "What does CRPA: Zoning and Overlay Districts provide?",
+    "answer": "CRPA provides the combined Zoning maps for all municipalities in the Centre Region including State College as well as Ferguson, Patton, Harris, College, and Halfmoon townships. This allows residents to see how land use is differentiated with what developments are permitted."
+  },
+  {
+    "question": "What is ArcUrban?",
+    "answer": "ArcUrban is a unique Esri GIS tool specifically designed for visualizing Urban Planning. The State College Borough uses this tool effectively to manage the large number of developments and projects across the area. The interactive map shows what new buildings or renovations have been recently completed, are under construction, or are in the earlier phases of approval and proposal."
+  },
+  {
+    "question": "What is Commonwealth of PA GeoData?",
+    "answer": "Commonwealth of PA GeoData offers access to a collection of state government spatial data and services. The website was formed through a collaboration between state agency partners. It provides a search bar that allows patrons to search for specific GIS datasets, and it provides categories of spatial data to choose from."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the website for LISTSERV?",
+    "answer": "The website for LISTSERV is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What services may not be available during certain hours at Penn State's LISTSERV?",
+    "answer": "During the time between 5:00 a.m. and 7:00 a.m., one or more services may not be available at Penn State's LISTSERV."
+  },
+  {
+    "question": "How can I access the LISTSERV web interface?",
+    "answer": "To access the LISTSERV web interface, you need to log in."
+  },
+  {
+    "question": "What is required to log in to the LISTSERV web interface?",
+    "answer": "To log in to the LISTSERV web interface, you will need an email address and password."
+  },
+  {
+    "question": "Where can I find the login page for LISTSERV?",
+    "answer": "The login page for LISTSERV is located at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What should I do if I forget my password for LISTSERV?",
+    "answer": "If you forget your password for LISTSERV, there is a 'Forgot Password?' option available on the login page."
+  },
+  {
+    "question": "Can I subscribe or unsubscribe to a list through the LISTSERV web interface?",
+    "answer": "Yes, you can subscribe or unsubscribe to a list through the LISTSERV web interface."
+  },
+  {
+    "question": "Who should I contact for comments and questions about LISTSERV?",
+    "answer": "You can direct comments and questions about LISTSERV to lsvmaint@psu.edu."
+  }
+]

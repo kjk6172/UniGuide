@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can you enter interaction terms into a regression model in Minitab?",
+    "answer": "First, create column(s) in the worksheet that contains the interaction term(s). You can do this by selecting Calc >> Calculator... and specifying the column (or the name of the new variable) in which you want to store the interaction term. In the Expression box, multiply the two predictor variables that go into the interaction terms."
+  },
+  {
+    "question": "What is the name of the dialog box used for creating a new variable in Minitab?",
+    "answer": "The Calculator dialog box"
+  },
+  {
+    "question": "Where should you store the result of the interaction term calculation in Minitab?",
+    "answer": "In the box labeled 'Store the result in variable'"
+  },
+  {
+    "question": "What is an example of an expression for creating an interaction term between two predictor variables in Minitab?",
+    "answer": "'x1'*'x2'"
+  },
+  {
+    "question": "What data set contains information on the birthweight, gestation length, and smoking status of babies born to 32 mothers?",
+    "answer": "birthsmokers.txt"
+  },
+  {
+    "question": "If you wanted to fit a multiple regression model that allowed interaction between gestation length and smoking in the birthsmokers.txt data set, what would be the first step?",
+    "answer": "First, create a variable in your worksheet, GestSmoke say, that contained the interaction term. Use Minitab's calculator to create the interaction term in your worksheet."
+  },
+  {
+    "question": "What is the purpose of the 'GestSmoke' variable in the context of the birthsmokers.txt data set?",
+    "answer": "It contains the interaction term between gestation length and smoking status"
+  },
+  {
+    "question": "What are the three variables available in the birthsmokers.txt data set?",
+    "answer": "birthweight (Wgt), gestation length (Gest), and smoking status (Smoke)"
+  },
+  {
+    "question": "What is the purpose of the 'Calc' option in Minitab?",
+    "answer": "It is used to perform various calculations, including creating interaction terms"
+  }
+]

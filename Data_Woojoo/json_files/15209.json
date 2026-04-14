@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Penn State's Roar supercomputer and where is it housed?",
+    "answer": "Penn State's Roar supercomputer is a high-performance computing (HPC) system that enables researchers to conduct complex simulations, calculations, and analyses on a large scale. It is housed within the Institute for Computational and Data Sciences (ICDS)."
+  },
+  {
+    "question": "What are some of the benefits of using HPC resources like Roar?",
+    "answer": "HPC resources like Roar allow researchers to train machine learning models, run extensive simulations, perform complex statistical and mathematical analyses, store large datasets, and access security and compliance measures necessary for sensitive data. They also offer options for full allocations of HPC resources for longer-term commitments or a credit-based option for intermittent workflows."
+  },
+  {
+    "question": "What is the role of ICDS in Penn State's research community?",
+    "answer": "ICDS serves as a major resource to the high-performance computing (HPC) and big data research community within the University. It aims to enhance inter- and multi-disciplinary research collaborations using computational and data science methodologies, artificial intelligence (AI), and quantum sciences."
+  },
+  {
+    "question": "What kind of research does Ed O'Brien conduct and how does Roar help him?",
+    "answer": "Ed O'Brien, a professor of chemistry in the Eberly College of Science, uses HPC resources to model what is happening inside living cells. He uses Roar to gain new insights into potential disease mechanisms, understand novel aspects of cellular behavior, and store large amounts of research data. His team also uses AI models to better understand cells and their mechanisms."
+  },
+  {
+    "question": "What kind of research does Romit Maulik conduct and how does Roar help him?",
+    "answer": "Romit Maulik, an assistant professor in the College of Information Sciences and Technology, uses a mix of HPC, data science, and applied mathematics to create algorithms for weather forecasting and climate modeling, study the space around merging black holes, and understand how to mitigate disruptions and damage for safe and efficient operation of nuclear fusion reactors. He uses Roar's GPUs to train deep neural networks and conduct simulations of complex dynamical systems."
+  },
+  {
+    "question": "Why is HPC important for inter- and multi-disciplinary research projects?",
+    "answer": "HPC is important for inter- and multi-disciplinary research projects because it allows researchers to tackle large-scale scientific questions, perform complex simulations, build machine learning models, and perform extensive statistical and mathematical analyses that aren't possible on a single personal computer."
+  },
+  {
+    "question": "What is the new access model for Penn State researchers using HPC resources?",
+    "answer": "The new access model allows Penn State researchers to use HPC resources on an as-needed basis for their projects. It offers options for full allocations of HPC resources for longer-term commitments or a credit-based option for intermittent workflows."
+  },
+  {
+    "question": "What is the U.S. National Science Foundation National Synthesis Center for Emergence in the Molecular and Cellular Sciences at Penn State?",
+    "answer": "The U.S. National Science Foundation National Synthesis Center for Emergence in the Molecular and Cellular Sciences at Penn State is a center that uses ICDS Roar resources to examine publicly available, large datasets to explore fundamental questions."
+  },
+  {
+    "question": "What are some examples of applications for AI models designed to mimic how the human brain operates?",
+    "answer": "Examples of applications for AI models designed to mimic how the human brain operates include various computational physics problems, weather forecasting and climate modeling, studying the space around merging black holes, and understanding how to mitigate disruptions and damage for safe and efficient operation of nuclear fusion reactors."
+  }
+]

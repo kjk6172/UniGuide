@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does account identification work on LISTSERV servers?",
+    "answer": "Account identification is always your email address. The password confirms that you are the owner of that email address."
+  },
+  {
+    "question": "What privileges come with an account on a LISTSERV server?",
+    "answer": "Privileges associated with each account are tied to the email address. Site administrators and list owners can assign certain privileges, such as list ownership or access to list archives."
+  },
+  {
+    "question": "How do I log in to a LISTSERV server?",
+    "answer": "To log in, enter your email address and LISTSERV password, then click on the 'Log In' button. If it's your first time or you've forgotten your password, you'll need to get a new one."
+  },
+  {
+    "question": "What happens when I log in to a LISTSERV server?",
+    "answer": "Logging in defines a cookie in your browser that is removed when you log off. If you are working from a public computer, remember to log off to prevent others from using your account."
+  },
+  {
+    "question": "How do I register a LISTSERV password?",
+    "answer": "Enter your email address and the desired password, then click on the 'Register Password' button. Wait for a confirmation email before using the new password."
+  },
+  {
+    "question": "Can I change my LISTSERV password?",
+    "answer": "Yes, enter your email address, current LISTSERV password, and the new password to change it. The password must be at least 6 characters long."
+  },
+  {
+    "question": "What is LISTSERV?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  },
+  {
+    "question": "What is the trademark associated with LISTSERV?",
+    "answer": "The trademark identifies LISTSERV as a brand of email list management software developed by L-Soft."
+  },
+  {
+    "question": "Why does my new password not immediately activate after registration?",
+    "answer": "For your protection, the password is not immediately activated. You'll receive a confirmation email to activate it."
+  },
+  {
+    "question": "Can I log in with cookies disabled in the browser?",
+    "answer": "Yes, but a temporary ticket will be issued that expires after a short time, requiring you to log in again."
+  }
+]

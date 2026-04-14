@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What type of radiation does this program primarily focus on?",
+    "answer": "This program focuses on non-ionizing radiation, specifically radiofrequency (RF), microwave, and magnetic fields."
+  },
+  {
+    "question": "Who does this program apply to?",
+    "answer": "The program applies to all users of devices and equipment designed to generate the specified types of radiation, such as radio transmitters, MRI machines, particle accelerators, etc."
+  },
+  {
+    "question": "What is the purpose of the information provided in this program?",
+    "answer": "The information provided aims to assist users in ensuring safety and regulatory compliance for non-ionizing radiation sources."
+  },
+  {
+    "question": "Where can safety guides be found?",
+    "answer": "Safety guides can be found under the 'Requirements/Guidelines' link."
+  },
+  {
+    "question": "What are some examples of equipment that fall under this program?",
+    "answer": "Examples include radio transmitters, microwave sources for research, MRI machines, SQUID devices, particle accelerators, computer drive erasers, etc."
+  },
+  {
+    "question": "What should be done in case of an emergency related to this program?",
+    "answer": "In case of an emergency, the appropriate steps can be found under the 'In Case of Emergency' quick link."
+  },
+  {
+    "question": "How can a safety issue be reported?",
+    "answer": "A safety issue can be reported through the 'Report a Safety Issue' quick link."
+  },
+  {
+    "question": "Where can information about training satisfaction surveys be found?",
+    "answer": "Information about training satisfaction surveys can be found under the 'Training Satisfaction Survey' quick link."
+  },
+  {
+    "question": "Who are the contacts for this program?",
+    "answer": "The contacts for this program are Aaron Wilmot ([email protected], 814-865-6391) and another individual whose email is [email protected]"
+  },
+  {
+    "question": "Where can Safety Data Sheets be found?",
+    "answer": "Safety Data Sheets can be found under the 'Safety Data Sheets' quick link."
+  }
+]

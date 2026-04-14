@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "STAT 415: Introduction to Mathematical Statistics"
+  },
+  {
+    "question": "Who is the primary author of the materials for this course?",
+    "answer": "Dr. Laura Simon"
+  },
+  {
+    "question": "What are the main goals of STAT 415?",
+    "answer": "To develop a theoretical understanding of estimation, hypothesis testing, nonparametric methods, and basic Bayesian methods."
+  },
+  {
+    "question": "Which statistical software package is required for this course?",
+    "answer": "Minitab 17 or higher"
+  },
+  {
+    "question": "What are the students expected to have access to for marking up assignment .pdf documents?",
+    "answer": "An external trackpad and stylus"
+  },
+  {
+    "question": "Which textbook is primarily used in this course?",
+    "answer": "Hogg, R.V., and Tanis, E.A. (2020). Probability and Statistical Inference, 10th Edition, Pearson."
+  },
+  {
+    "question": "Which chapters of the textbook will be primarily covered in this course?",
+    "answer": "Chapters 6-10"
+  },
+  {
+    "question": "What is the prerequisite for enrolling in STAT 415?",
+    "answer": "Successfully completing STAT 414. However, reviewing calculus methods used in STAT 414 might be beneficial if you had trouble with differentiation, integration, series, and limits."
+  },
+  {
+    "question": "What proctoring software is used for exams in this course?",
+    "answer": "Honorlock"
+  },
+  {
+    "question": "Is there any consent required for the use of proctoring software in this course?",
+    "answer": "Yes, by enrolling in this course, you consent to the use of the proctoring software selected by your instructor, including audio and/or visual monitoring which may be recorded."
+  }
+]

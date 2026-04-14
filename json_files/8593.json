@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the technique used to precisely manipulate a material's properties in the study?",
+    "answer": "The technique used is called strain tuning, which alters a material's properties by stretching or compressing its atomic unit cell."
+  },
+  {
+    "question": "Which material was 'atomic spray painted' for the study and what is it commonly used in?",
+    "answer": "Potassium niobate was 'atomic spray painted' for the study. It is commonly used in advanced electronics."
+  },
+  {
+    "question": "What could drive advancements in consumer electronics, medical devices, and quantum computing due to the findings of this study?",
+    "answer": "Environmentally friendly advancements in consumer electronics, medical devices, and quantum computing could be driven by the findings."
+  },
+  {
+    "question": "What is molecular beam epitaxy (MBE) and what role does it play in the study?",
+    "answer": "Molecular beam epitaxy (MBE) is a technique that involves depositing a layer of atoms on a substrate to form a thin film. In this case, MBE was used to produce a thin film of strain-tuned potassium niobate."
+  },
+  {
+    "question": "What does the novel MBE technique in combination with a crystal template create?",
+    "answer": "The novel MBE technique in combination with a crystal template creates the strain needed to tune the material."
+  },
+  {
+    "question": "How do atoms in the thin films adjust to the underlying substrate's atomic structure according to the researchers?",
+    "answer": "Atoms in the thin films adjust to the underlying substrate's atomic structure, causing strain."
+  },
+  {
+    "question": "What is potassium niobate ferroelectric and what are some key technologies it is used in?",
+    "answer": "Potassium niobate is a ferroelectric material with a natural electric polarization that can be reversed by applying an external electric field. It is used in key technologies such as the internet, ultrasound equipment, infrared cameras, and precision actuators for advanced microdevices."
+  },
+  {
+    "question": "What is the primary consequence of the superior strain sensitivity of potassium niobate compared to other ferroelectrics?",
+    "answer": "The primary consequence of the superior strain sensitivity of potassium niobate is that the ferroelectric performance of it can be remarkably enhanced, even surpassing those of lead titanate or lead zirconate titanate."
+  },
+  {
+    "question": "What temperature at which the material loses its ferroelectric properties was shown to be increased by applying strain according to Gopalan?",
+    "answer": "Gopalan showed that applying strain can increase the temperature at which the material loses its ferroelectric properties to over 975 degrees Kelvin."
+  }
+]

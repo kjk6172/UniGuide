@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are germs?",
+    "answer": "Germs are small organisms that can enter our bodies without us knowing. They can live on surfaces for a short period of time and make a person sick when they invade the human body."
+  },
+  {
+    "question": "What are bacteria?",
+    "answer": "Bacteria are tiny cells that obtain nutrients from their environment, which in some cases may be the human body. They can cause illnesses like ear infections, strep throat, and pneumonia."
+  },
+  {
+    "question": "What are viruses?",
+    "answer": "Viruses need to be inside living cells to reproduce. They can cause diseases such as the common cold, flu, sinusitis, bronchitis, or other illnesses like COVID-19."
+  },
+  {
+    "question": "How can we prevent the spread of germs?",
+    "answer": "The easiest way to prevent the spread of germs is through handwashing. Handwashing involves washing hands with soap and water for at least 20 seconds, especially after blowing noses, coughing, sneezing, going to the bathroom, and before eating or preparing food."
+  },
+  {
+    "question": "What should parents do to help children practice good hygiene?",
+    "answer": "Parents can teach children specific manners like staying away from sick people, coughing or sneezing into their elbow or a tissue, and washing hands regularly. They should also supervise young children when using hand sanitizers."
+  },
+  {
+    "question": "How can we talk to children about the COVID-19 virus?",
+    "answer": "Remain calm and reassuring, make yourself available to listen and talk, avoid language that might blame others and lead to stigma, pay attention to what children see or hear on television or media outlets, provide information that is honest and accurate."
+  },
+  {
+    "question": "What should we do if soap and water are not available?",
+    "answer": "Use a hand sanitizer with at least 60% alcohol. Supervise young children when they use a hand sanitizer to prevent them from swallowing the product."
+  },
+  {
+    "question": "Where can I find more information about COVID-19?",
+    "answer": "Visit the CDC's website at https://www.cdc.gov/coronavirus/"
+  },
+  {
+    "question": "What are some examples of illnesses caused by bacteria?",
+    "answer": "Examples of illnesses caused by bacteria include ear infections, strep throat, and pneumonia."
+  },
+  {
+    "question": "Can antibiotics be used to kill viruses?",
+    "answer": "No, antibiotics cannot be used to kill viruses. Antibiotics are only effective against bacteria."
+  }
+]

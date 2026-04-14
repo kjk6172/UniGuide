@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a population in statistical terms?",
+    "answer": "A population is any large collection of objects or individuals, such as Americans, students, or trees about which information is desired."
+  },
+  {
+    "question": "What is a parameter in statistical terms?",
+    "answer": "A parameter is any summary number, like an average or percentage, that describes the entire population."
+  },
+  {
+    "question": "What is the difference between the population mean and the population proportion?",
+    "answer": "The population mean (\\mu) (the Greek letter 'mu') is the average of a population, while the population proportion (p) is the proportion of individuals in the population with a certain characteristic."
+  },
+  {
+    "question": "What is a sample in statistical terms?",
+    "answer": "A sample is a representative group drawn from the population."
+  },
+  {
+    "question": "What is a statistic in statistical terms?",
+    "answer": "A statistic is any summary number, like an average or percentage, that describes the sample."
+  },
+  {
+    "question": "How can we estimate population parameters when we don't know their real values?",
+    "answer": "We can estimate population parameters by using samples and statistics. We use the known value of the sample statistic to learn about the unknown value of the population parameter."
+  },
+  {
+    "question": "What is an example of a question that could be answered using statistical methods?",
+    "answer": "For example, we might be interested in learning about p, the proportion of all Penn State students who smoke regularly."
+  },
+  {
+    "question": "What is the difference between a sample mean and a population mean?",
+    "answer": "The sample mean (\\bar{x}) is the average weight of a random sample of individuals, while the population mean (\\mu) is the average weight of all individuals in the population."
+  },
+  {
+    "question": "What are confidence intervals and hypothesis tests in statistical terms?",
+    "answer": "Confidence intervals are used to estimate parameters, and hypothesis tests are used to test and draw conclusions about the value of a parameter."
+  }
+]

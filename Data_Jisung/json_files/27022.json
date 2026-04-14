@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of finding a t critical value?",
+    "answer": "The t critical value is used in hypothesis testing when the test statistic follows a Student's t distribution. It helps determine whether the observed data is significantly different from the hypothesized value."
+  },
+  {
+    "question": "How can you find a t critical value using Minitab?",
+    "answer": "In Minitab, you can find a t critical value by going to Calc >> Probability Distributions >> t, selecting 'Inverse cumulative probability', entering the degrees of freedom and the desired cumulative probability, and clicking OK."
+  },
+  {
+    "question": "What information do you need to provide in Minitab to find a t critical value?",
+    "answer": "To find a t critical value in Minitab, you need to specify the degrees of freedom (number of samples minus 1) and the desired cumulative probability."
+  },
+  {
+    "question": "What is the default noncentrality parameter value in Minitab's t distribution function?",
+    "answer": "The default noncentrality parameter value in Minitab's t distribution function is 0, which assumes a central Student's t distribution."
+  },
+  {
+    "question": "What does the t-statistic represent in hypothesis testing?",
+    "answer": "The t-statistic represents the test statistic used to compare the sample mean with the hypothesized population mean when the sample size is small and the population standard deviation is unknown."
+  },
+  {
+    "question": "What is the significance level (α) in hypothesis testing?",
+    "answer": "The significance level (α) is a predetermined probability of rejecting a true null hypothesis. Commonly used values are 0.01, 0.05, and 0.10."
+  },
+  {
+    "question": "How do you compare the t-statistic with the t critical value in hypothesis testing?",
+    "answer": "In hypothesis testing, you compare the calculated t-statistic with the t critical value to determine whether the observed data is significantly different from the hypothesized value at a specified significance level."
+  },
+  {
+    "question": "What does it mean if the calculated t-statistic is greater than the t critical value?",
+    "answer": "If the calculated t-statistic is greater than the t critical value, it indicates that the observed data is significantly different from the hypothesized value at the specified significance level, and you should reject the null hypothesis."
+  },
+  {
+    "question": "What does it mean if the calculated t-statistic is less than the t critical value?",
+    "answer": "If the calculated t-statistic is less than the t critical value, it indicates that the observed data is not significantly different from the hypothesized value at the specified significance level, and you should fail to reject the null hypothesis."
+  },
+  {
+    "question": "What is the recommended daily iron intake for American females between 11 and 50 years old?",
+    "answer": "The US National Research Council currently recommends that females between the ages of 11 and 50 intake 15 milligrams of iron daily."
+  }
+]

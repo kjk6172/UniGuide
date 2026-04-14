@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I capture screenshots on Microsoft Windows?",
+    "answer": "You can use the 'PrtScn' function to copy your entire screen, or use SHIFT + S (Windows 10 only) to select a specific area and then paste it into Word. Alternatively, you can use the built-in Snipping Tool on computers with Windows Vista and later."
+  },
+  {
+    "question": "Where can I find a video tutorial for taking screenshots on PC?",
+    "answer": "You can view a video tutorial for taking a screenshot on PC by clicking 'Show Video Tutorial' next to the 'Using built-in tool: Snipping Tool' option."
+  },
+  {
+    "question": "What is the shortcut for taking a screenshot on macOS?",
+    "answer": "On macOS, you can take a screenshot by pressing ⌘ + shift + 4. By default, this saves your screenshot as a graphic."
+  },
+  {
+    "question": "How can I upload an image to Canvas from the rich content editor as a student?",
+    "answer": "You can upload an image to Canvas by using their rich content editor. Refer to the Canvas documentation for step-by-step procedures."
+  },
+  {
+    "question": "How do I embed images from Canvas into the rich content editor as a student?",
+    "answer": "Refer to the Canvas documentation for instructions on embedding images from Canvas into the rich content editor as a student."
+  },
+  {
+    "question": "What tool can I use to capture the entire screen or just a selection on macOS?",
+    "answer": "On macOS, you can use the Grab tool to capture the entire screen or just a selection."
+  },
+  {
+    "question": "Where can I find a video tutorial for taking a screenshot on your Mac?",
+    "answer": "You can view a video tutorial for taking a screenshot on your Mac by clicking 'Show Video Tutorial' next to the 'Using Built-in tool: Grab' option."
+  },
+  {
+    "question": "What should I do if I need to crop my screenshot in Microsoft Word?",
+    "answer": "You can crop your screenshot in Word by following the instructions provided in 'How to Crop an Image in Word (Microsoft Support Site)'. You can find this link in the context provided."
+  },
+  {
+    "question": "Why is it important to capture graphs, images, and equations in the online environment?",
+    "answer": "Capturing graphs, images, and equations in the online environment is essential for assignments, discussion forums, and troubleshooting issues with instructors or help desks."
+  },
+  {
+    "question": "What skills are important for assignments, discussion forums, and troubleshooting issues in the online environment?",
+    "answer": "Important skills for assignments, discussion forums, and troubleshooting issues in the online environment include capturing graphs, images, and equations."
+  }
+]

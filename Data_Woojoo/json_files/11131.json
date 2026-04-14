@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I request my medical records at Penn State University Health Services?",
+    "answer": "You can submit a records request online at no extra charge*. The service verifies your identity by asking for your student ID number and may require you to take a picture of your Penn State student ID. Alternatively, you can print and complete the Authorization for Use/Disclosure of Protected Health Information Form and mail or fax it to University Health Services."
+  },
+  {
+    "question": "*Is there any fee for the release of medical records?",
+    "answer": "There may be a fee for the release of medical records, dependent on the situation. Please check the 'Fees' section below for more information."
+  },
+  {
+    "question": "What is the process to request a copy of my medical record via the online service?",
+    "answer": "The online service verifies your identity by asking for your student ID number and may require you to take a picture of your Penn State student ID."
+  },
+  {
+    "question": "What should I do if my authorization form is incomplete?",
+    "answer": "Incomplete forms will be returned to you by mail for completion, delaying the release of your medical information."
+  },
+  {
+    "question": "Where can I find the Authorization for Use/Disclosure of Protected Health Information Form?",
+    "answer": "You can print and complete the form or request it to be mailed or faxed to you by calling 814-863-1975."
+  },
+  {
+    "question": "What is the format for entering dates on the Authorization for Use/Disclosure of Protected Health Information Form?",
+    "answer": "Dates must be entered in mm/dd/yr format."
+  },
+  {
+    "question": "Who can access a minor's medical information at Penn State University Health Services?",
+    "answer": "Parents are not provided with access to their child's medical information without written permission (unless he or she is under the age of 18 and is not an emancipated minor). An exception is made in a serious and/or life-threatening situation."
+  },
+  {
+    "question": "What is considered an emancipated minor at Penn State University Health Services?",
+    "answer": "An emancipated minor is a person who is under the age of 18 but is a high school graduate, married or has been married, or pregnant or has been pregnant."
+  },
+  {
+    "question": "What are the contact details for Health Information Management at Penn State University Health Services?",
+    "answer": "Health Information Management can be contacted at 128 Student Health Center, University Park, PA, by phone at 814-865-4UHS (4847), by fax at 814-865-9309, or by email at uhs-him@psu.edu."
+  }
+]

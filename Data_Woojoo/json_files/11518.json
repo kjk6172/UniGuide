@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's name?",
+    "answer": "The website's name is LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service does the website provide and maintain?",
+    "answer": "The website provides and maintains the LISTSERV web interface."
+  },
+  {
+    "question": "What is required to access the LISTSERV web interface?",
+    "answer": "Login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "Where can one find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the website."
+  },
+  {
+    "question": "How can one register on the website?",
+    "answer": "One can register by providing an Email Address and Password on the Register page."
+  },
+  {
+    "question": "What should one do if they forget their password?",
+    "answer": "If one forgets their password, they can click on 'Forgot Password?'."
+  },
+  {
+    "question": "Where is the LISTSERV home page located?",
+    "answer": "The LISTSERV home page is located at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who maintains the website's systems?",
+    "answer": "The systems are maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "When do system tests occur on the website?",
+    "answer": "System tests occur every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can one direct comments and questions about the website?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  }
+]

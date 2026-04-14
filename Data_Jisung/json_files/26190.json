@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a proctored exam?",
+    "answer": "A proctored exam is an online exam that is monitored by a proctor to ensure the academic integrity of the exam process."
+  },
+  {
+    "question": "Who provides the online proctoring service for some Penn State STAT courses?",
+    "answer": "Honorlock provides the online proctoring service for some Penn State STAT courses."
+  },
+  {
+    "question": "Is it necessary to create an account or schedule an appointment in advance for Honorlock?",
+    "answer": "No, Honorlock is available 24/7 and does not require you to create an account or schedule an appointment in advance."
+  },
+  {
+    "question": "What are the minimum system requirements for using Honorlock?",
+    "answer": "The minimum system requirements for using Honorlock include a laptop or desktop, Windows 10, MacOS 10.13 or higher, Chrome OS93 or higher, Google Chrome latest version, internet speed of 1.5 Mbps download and 750 Kbps upload, and a stable internet connection."
+  },
+  {
+    "question": "What is required during the Honorlock authentication process?",
+    "answer": "During the Honorlock authentication process, you will take a picture of yourself, show your ID, and complete a scan of your room."
+  },
+  {
+    "question": "What devices are not compatible with Honorlock?",
+    "answer": "Tablets and cell phones are not compatible with Honorlock."
+  },
+  {
+    "question": "What type of ID is required for Honorlock authentication?",
+    "answer": "A valid Photo ID such as PSU ID, Drivers License or other government issued photo or passport is required for Honorlock authentication."
+  },
+  {
+    "question": "Can military IDs or credit cards be used for Honorlock authentication?",
+    "answer": "No, military IDs or credit cards cannot be used for Honorlock authentication."
+  },
+  {
+    "question": "What happens during the Honorlock exam session?",
+    "answer": "During the Honorlock exam session, your webcam, microphone, and screen will be recorded. Honorlock also has an integrity algorithm that can detect search-engine use, so please do not attempt to search for answers."
+  },
+  {
+    "question": "Where can I find support if I encounter issues with Honorlock?",
+    "answer": "Honorlock support is available 24/7/365. You may contact them through live chat on the support page or within the exam itself."
+  }
+]

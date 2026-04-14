@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can I find the L-ED-UDG-NONUP home page on the LISTSERV website?",
+    "answer": "The L-ED-UDG-NONUP home page can be found on the LISTSERV website at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to access the LISTSERV web interface?",
+    "answer": "Login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "Where can I register for a new account on the LISTSERV website?",
+    "answer": "Registration can be done on the LISTSERV website by clicking 'Register'."
+  },
+  {
+    "question": "What information is required to register on the LISTSERV website?",
+    "answer": "To register, you will need an email address and a password."
+  },
+  {
+    "question": "Is there a way to recover a forgotten password on the LISTSERV website?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the registration page."
+  },
+  {
+    "question": "Who maintains and tests the systems for the LISTSERV service?",
+    "answer": "The systems for the LISTSERV service are maintained by Information Technology at Penn State, and they test systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV service?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements for the LISTSERV service?",
+    "answer": "The privacy and legal statements for the LISTSERV service can be found on the website."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  }
+]

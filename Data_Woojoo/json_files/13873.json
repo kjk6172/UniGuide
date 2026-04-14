@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MGMT 341: Human Resource Management"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does MGMT 341 belong to?",
+    "answer": "MGMT 341 belongs to the Management department."
+  },
+  {
+    "question": "What is the course about?",
+    "answer": "The course is an introduction to the strategic planning and implementation of human resource management, including staffing, development, appraisal, and rewards."
+  },
+  {
+    "question": "What are the enforced prerequisites for MGMT 341?",
+    "answer": "The enforced prerequisites for MGMT 341 are BA 304 or MGMT 301."
+  },
+  {
+    "question": "How many credits does BA 304 have?",
+    "answer": "BA 304 has not been specified with the provided context."
+  },
+  {
+    "question": "How many credits does MGMT 301 have?",
+    "answer": "MGMT 301 has not been specified with the provided context."
+  },
+  {
+    "question": "Is there a specific topic covered in this course related to staffing, development, appraisal, or rewards?",
+    "answer": "The provided context does not specify a particular topic within these areas for MGMT 341."
+  },
+  {
+    "question": "What is the purpose of prerequisites in this course?",
+    "answer": "Prerequisites are required courses that students must complete before enrolling in MGMT 341 to ensure they have the necessary foundational knowledge."
+  },
+  {
+    "question": "Can a student enroll in MGMT 341 without completing BA 304 or MGMT 301?",
+    "answer": "No, a student cannot enroll in MGMT 341 without completing either BA 304 or MGMT 301."
+  }
+]

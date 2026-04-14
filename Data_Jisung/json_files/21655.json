@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare, and the decryption process relies on JavaScript."
+  },
+  {
+    "question": "What does 'Cloudflare Ray ID: 9837c1714e48c593' represent?",
+    "answer": "The 'Ray ID' is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and identifying the specific request."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "Your IP address, as displayed on the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance and security for the website are provided by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses, filtering traffic, and offering various security features like DDoS protection."
+  },
+  {
+    "question": "What is the significance of the 'Performance & security by Cloudflare' statement on the website?",
+    "answer": "The statement indicates that the website leverages Cloudflare for both performance optimization and security enhancement."
+  }
+]

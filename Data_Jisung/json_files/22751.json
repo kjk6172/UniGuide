@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the issue with accessing x.com?",
+    "answer": "The issue is that JavaScript is disabled in the browser, which is required to use x.com."
+  },
+  {
+    "question": "Which browser does x.com support?",
+    "answer": "x.com supports a list of browsers, but the specific details are provided in the Help Center."
+  },
+  {
+    "question": "What is the purpose of JavaScript on x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the functionality required to interact with the website."
+  },
+  {
+    "question": "Why does enabling JavaScript solve the issue?",
+    "answer": "Enabling JavaScript allows the browser to interpret and execute the code necessary for accessing and using x.com."
+  },
+  {
+    "question": "What privacy extensions may cause issues on x.com?",
+    "answer": "Certain privacy-related extensions may interfere with x.com's functionality, causing issues when accessing the website."
+  },
+  {
+    "question": "How can I disable privacy extensions to use x.com?",
+    "answer": "The process for disabling privacy extensions varies depending on the browser and extension being used. Consult your browser's help resources for guidance."
+  },
+  {
+    "question": "What is provided in the Help Center regarding supported browsers?",
+    "answer": "The Help Center provides a list of browsers that are supported by x.com, but specific details are not given in the context provided."
+  },
+  {
+    "question": "What is the copyright information for x.com?",
+    "answer": "© 2025 X Corp."
+  },
+  {
+    "question": "What does 'Something went wrong' mean on x.com?",
+    "answer": "The phrase 'Something went wrong' indicates that there was an error or issue encountered while using x.com."
+  },
+  {
+    "question": "What is the purpose of the 'Try again' button on x.com?",
+    "answer": "The 'Try again' button allows users to attempt accessing x.com again after encountering an error or issue."
+  }
+]

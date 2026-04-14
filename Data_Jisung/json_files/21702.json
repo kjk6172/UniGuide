@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can HMC employees register for Zoom training sessions for SAP Concur?",
+    "answer": "HMC employees must create an LRN profile to register for Zoom training sessions."
+  },
+  {
+    "question": "What is the purpose of the Approver sessions in SAP Concur Training Options?",
+    "answer": "The Approver sessions are instructor-led with demonstrations for new approvers or a good refresher for any approver."
+  },
+  {
+    "question": "Where can I find all LRN SAP Concur Approver sessions?",
+    "answer": "All LRN SAP CONCUR APPROVER SESSIONS can be found here: [Link to Approver sessions]"
+  },
+  {
+    "question": "What will be covered in the Goods & Services New user interface training session?",
+    "answer": "The instructor will demo a step-by-step creation of the first report, including creating a Goods & Services expense report, adding PCARD transactions and out-of-pocket expenses, and completing allocation."
+  },
+  {
+    "question": "When is Session 31392 for Goods & Services New user interface training scheduled?",
+    "answer": "Session 31392 for Goods & Services New user interface training is scheduled on Thursday 9/18/2025 at 1:00 PM."
+  },
+  {
+    "question": "What will be covered in the Travel Expense New user interface training session?",
+    "answer": "The instructor will demo a step-by-step creation of the first report, including creating a Travel Expense report, adding PCARD transactions and out-of-pocket expenses, and completing allocation."
+  },
+  {
+    "question": "When is Session 31390 for Travel Expense New user interface training scheduled?",
+    "answer": "Session 31390 for Travel Expense New user interface training is scheduled on Wednesday 9/3/2025 at 10:00 AM."
+  },
+  {
+    "question": "What is the Request Pcard Maintenance New user interface Training about?",
+    "answer": "The Request Pcard Maintenance New user interface Training demonstrates how to create a new purchasing card request with a Q&A period following."
+  },
+  {
+    "question": "Where can I find more information about SAP Concur Training Options?",
+    "answer": "More information about SAP Concur Training Options can be found on the Learning Resources Network."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through the Cloudflare network. It helps in debugging and troubleshooting issues related to performance and security."
+  },
+  {
+    "question": "What is my IP as seen by Cloudflare?",
+    "answer": "Your IP as seen by Cloudflare is 8.46.37.141."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is benefiting from both performance and security enhancements provided by Cloudflare."
+  },
+  {
+    "question": "Why was the email address hidden on the psu.edu website?",
+    "answer": "The email address was hidden to keep it from being accessed by malicious bots, thus protecting it from spammers."
+  },
+  {
+    "question": "Do I need to enable JavaScript to access the email address?",
+    "answer": "Yes, you need to enable JavaScript in your browser to decode and access the hidden email address."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare provides performance and security enhancements for websites. It helps protect websites from various threats, optimizes their speed, and hides sensitive information like email addresses from malicious bots."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "The purpose of Cloudflare's email protection feature is to prevent email addresses on websites from being accessed by spammers and malicious bots."
+  }
+]

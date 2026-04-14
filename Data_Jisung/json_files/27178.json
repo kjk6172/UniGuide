@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Center for Nanoscale Science?",
+    "answer": "The Center for Nanoscale Science is a Materials Research Science and Engineering Center (MRSEC) supported by the National Science Foundation under grant DMR-2011839. It focuses on collaborative, interdisciplinary research efforts in the area of nanoscale materials, particularly two-dimensional polar metals and complex oxide thin films."
+  },
+  {
+    "question": "Which university hosts the Center for Nanoscale Science?",
+    "answer": "The Center for Nanoscale Science is located at Penn State University."
+  },
+  {
+    "question": "How many students and postdoctoral fellows are involved in the activities of the Center?",
+    "answer": "Approximately thirty students and postdoctoral fellows are involved in the activities of the Center."
+  },
+  {
+    "question": "What are the two interdisciplinary research groups (IRGs) at the Center for Nanoscale Science?",
+    "answer": "The IRGs at the Center for Nanoscale Science investigate emergent behavior of nanoscale systems with common themes of new materials synthesis and nanofabrication, theory-led design, and length scale-dependent physical phenomena."
+  },
+  {
+    "question": "What is the Seed program at the Center for Nanoscale Science?",
+    "answer": "The Seed program at the Center for Nanoscale Science supports new faculty and high risk projects, typically funding 1 to 3 graduate students over ~18 months. It leverages co-funding from Penn State's Materials Research Institute (MRI), the Huck Institutes for the Life Sciences, and the Institutes for Energy and the Environment (IEE)."
+  },
+  {
+    "question": "What educational and outreach activities does the Center for Nanoscale Science engage in?",
+    "answer": "The Center for Nanoscale Science collaborates with various programs such as Science-U, SEECoS, NNIN outreach programs, Chemistry and Physics REU programs at Penn State, and the Franklin Institute. It also welcomes the participation of non-member students and faculty in its outreach efforts."
+  },
+  {
+    "question": "What facilities does the Center for Nanoscale Science operate?",
+    "answer": "The Center for Nanoscale Science operates a Central Facility Laboratory (CFL), housed in Davey Laboratory, which primarily serves the research needs of the two IRGs. It is part of the Materials Research Facility Network (MRFN)."
+  },
+  {
+    "question": "What should publications reporting work supported by the MRSEC include as an acknowledgement?",
+    "answer": "Publications that report work supported by the MRSEC should include an acknowledgement in the form 'ABC and XYZ acknowledge support from the Penn State Materials Research Science and Engineering Center for Nanoscale Science under National Science Foundation award DMR-2011839.'"
+  },
+  {
+    "question": "What other research user facilities connect to MRSEC through MRI?",
+    "answer": "Other research user facilities that connect to MRSEC through MRI are the Penn State Nanofabrication Laboratory and the Materials Computation Center."
+  }
+]

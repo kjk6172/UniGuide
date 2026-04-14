@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the definition of an identity matrix?",
+    "answer": "An identity matrix is a square matrix where every diagonal entry is 1 and all the other entries are 0."
+  },
+  {
+    "question": "What is the trace of a matrix?",
+    "answer": "The trace of an n x n matrix A is the sum of all its diagonal entries. In other words, for an n x n matrix A, tr(A) = Σ\\_i=1^n a\\_i,i."
+  },
+  {
+    "question": "What is the determinant of a 2x2 matrix?",
+    "answer": "The determinant of a 2x2 matrix A is det(A) = |A| = a\\_11*a\\_22 - a\\_12*a\\_21."
+  },
+  {
+    "question": "What is the formula for finding the determinate of a n x n matrix?",
+    "answer": "The determinate of a n x n matrix C can be found using Laplace's formula: det(C) = Σ\\_i=1^n (-1)^(i+j) c\\_i,j * det(C\\_-i,-j), where C\\_-i,-j is the matrix with row i and column j removed."
+  },
+  {
+    "question": "What is the inverse of a matrix?",
+    "answer": "The inverse of a square matrix A, denoted as A^(-1), is a matrix B such that AB = BA = I, where I is the identity matrix."
+  },
+  {
+    "question": "What is the property of determinants for matrices and scalars?",
+    "answer": "If A is an n x n square matrix and c is a scalar, then det(cA) = c^n * det(A)."
+  },
+  {
+    "question": "What is the property of determinants for the product of two matrices?",
+    "answer": "If A and B are square matrices with the same dimensions, then det(AB) = det(A) * det(B)."
+  },
+  {
+    "question": "What is the property of determinants for the transpose of a matrix?",
+    "answer": "det(A^T) = det(A)"
+  },
+  {
+    "question": "What is the identity matrix's determinate?",
+    "answer": "det(I) = 1"
+  },
+  {
+    "question": "What is the inverse of an identity matrix?",
+    "answer": "The inverse of an identity matrix is itself. In other words, I^(-1) = I."
+  }
+]

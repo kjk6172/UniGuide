@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the conference where the research paper was presented?",
+    "answer": "The International Conference on Mining Software Repositories"
+  },
+  {
+    "question": "Which association awarded the Distinguished Paper Award to the research team?",
+    "answer": "Association for Computing Machinery's Special Interest Group on Software Engineering (ACM SIGSOFT)"
+  },
+  {
+    "question": "How many researchers were part of the study conducted by the Penn State Great Valley professors and students?",
+    "answer": "Four researchers"
+  },
+  {
+    "question": "Which four AI assistants were evaluated in the study for solving data science coding problems?",
+    "answer": "Microsoft Copilot, ChatGPT, Claude, and Perplexity Labs"
+  },
+  {
+    "question": "What was the success rate of all models in the study beyond random chance?",
+    "answer": "The models exceeded a 50% baseline success rate."
+  },
+  {
+    "question": "Which two models achieved success rates significantly above a 60% baseline?",
+    "answer": "ChatGPT and Claude"
+  },
+  {
+    "question": "What is the name of the dataset created by the research team for assessing LLM performance in data science coding tasks?",
+    "answer": "A novel dataset for assessing LLM performance in data science coding tasks"
+  },
+  {
+    "question": "Which conference was co-located with the International Conference on Software Engineering in the year the research was presented?",
+    "answer": "The International Conference on Mining Software Repositories"
+  },
+  {
+    "question": "What is the significance of the Distinguished Paper Award received by the research team?",
+    "answer": "The award recognizes exemplary research in software engineering."
+  },
+  {
+    "question": "Who spoke about the value of their experience during the project?",
+    "answer": "Sai Sanjna Chintakunta and Santhosh Anitha Boominathan"
+  }
+]

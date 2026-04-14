@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the formula for the indefinite integral of a function f(x)?",
+    "answer": "The indefinite integral of a function f(x) is given by: \n\n\\[ \\int f(x)\\, dx = F(x) + C, \\\n where F'(x) = f(x)"
+  },
+  {
+    "question": "What is the rule for integrating a function from a to a?",
+    "answer": "The integral of a function f(x) from a to a is always equal to 0: \n\n\\[ \\int_a^a f(x)dx = 0 ]"
+  },
+  {
+    "question": "What is the rule for integrating a function from a to b and then reversing the limits of integration?",
+    "answer": "The integral of a function f(x) from a to b is equal in magnitude but opposite in sign to the integral from b to a: \n\n\\[ \\int_a^b f(x)d(x) = -\\int_b^a f(x)d(x) ]"
+  },
+  {
+    "question": "What is the formula for integrating x raised to a power?",
+    "answer": "The integral of x raised to the power r is given by: \n\n\\[ \\int x^rdx = \\frac{x^{r+1}}{r+1} + C ]"
+  },
+  {
+    "question": "What is the Fundamental Theorem of Calculus (FTC) and how does it relate to integration?",
+    "answer": "The Fundamental Theorem of Calculus states that if a function f is integrable on [a,b] and F is any antiderivative of f, then: \n\n\\[ \\int_a^b f(x)d(x) = F(b) - F(a) ]"
+  },
+  {
+    "question": "What is the formula for integrating a function when n is not equal to -1?",
+    "answer": "The integral of x raised to the power n is given by: \n\n\\[ \\int x^n dx = \\frac{1}{n+1}x^{n+1} + C, \\\n where n ≠ (-1) ]"
+  },
+  {
+    "question": "What is the formula for integrating a reciprocal function?",
+    "answer": "The integral of 1/x with respect to x is given by: \n\n\\[ \\int \\frac{1}{x}dx = \\ln |x| + C ]"
+  },
+  {
+    "question": "What is the formula for integrating an exponential function?",
+    "answer": "The integral of e^x with respect to x is given by: \n\n\\[ \\int e^x dx = e^x + C ]"
+  },
+  {
+    "question": "What is the method for integration using substitution and how does it work?",
+    "answer": "Integration using substitution involves making a substitution u = g(x) where g has a continuous derivative on [a,b] and f is continuous on the range of g. The integral of f(g(x))g'(x)dx from a to b can then be expressed as: \n\n\\[ \\int_a^b f\big(g(x)\big)g'(x)dx = \\int_{g(a)}^{g(b)}f(u)du ]"
+  },
+  {
+    "question": "What is the method for integration by parts and how does it work?",
+    "answer": "Integration by parts involves setting u = some function of x and dv = some other function of x, where du and v are chosen so that the product udv can be integrated easily. The integral of udv from a to b is then given by: \n\n\\[ \\int_a^b udv = [uv]_a^b - \\int_a^b vdu ]"
+  }
+]

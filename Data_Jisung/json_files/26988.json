@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of exponential smoothing methods in forecasting?",
+    "answer": "Exponential smoothing methods are used for modeling patterns in time series data and extrapolating them into the future. They rely on smoothing parameters that determine how fast the weights of the series decay."
+  },
+  {
+    "question": "What is meant by the term 'smoothing constant' in exponential smoothing methods?",
+    "answer": "The smoothing constant is a parameter that determines how fast the weights of the series decay in exponential smoothing methods."
+  },
+  {
+    "question": "How are the error-size criteria used in exponential smoothing methods calculated?",
+    "answer": "The error-size criteria, including Mean Square Error (MSE), Mean Absolute Error (MAE), and Mean Absolute Percent Error (MAPE), are calculated by summing the squared errors, absolute errors, or absolute percent errors respectively for a given time series."
+  },
+  {
+    "question": "What is the role of the backcasting method in exponential smoothing?",
+    "answer": "The backcasting method is used to generate starting values for exponential smoothing by reversing the series so that we forecast into the past instead of into the future."
+  },
+  {
+    "question": "What does single exponential smoothing do when applied to a time series?",
+    "answer": "Single exponential smoothing smooths the data when no trend or seasonal components are present. It constructs a weighted average of the observations, with the weights decreasing exponentially as we move back in time."
+  },
+  {
+    "question": "What are the equations for double exponential smoothing (Holt's method)?",
+    "answer": "The equations for double exponential smoothing are: \n\nLt = αYt + (1 - α)(Lt-1 + Tt-1)\nTt = β(Lt - Lt-1) + (1 - β)Tt-1\n\nHTt = Lt-1 + Tt-1, where Lt is the level at time t, α is the weight for the level, Tt is the trend at time t, and all other quantities are defined as earlier."
+  },
+  {
+    "question": "What does Holt-Winters exponential smoothing do when applied to a time series?",
+    "answer": "Holt-Winters exponential smoothing smooths the data when trend and seasonality are present. It can handle both additive and multiplicative models."
+  },
+  {
+    "question": "What is the difference between additive and multiplicative models in Holt-Winters exponential smoothing?",
+    "answer": "In additive models, the seasonal component is added to the level and trend, while in multiplicative models, the seasonal component is multiplied by the level and trend."
+  },
+  {
+    "question": "What is the role of the smoothing constants (α, β, δ) in Holt-Winters exponential smoothing?",
+    "answer": "The smoothing constants (α, β, δ) determine how much influence the previous observations have on the current level, trend, and seasonal components respectively in Holt-Winters exponential smoothing."
+  }
+]

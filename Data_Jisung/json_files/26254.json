@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a population?",
+    "answer": "A population is any large collection of objects or individuals, such as Americans, students, or trees about which information is desired."
+  },
+  {
+    "question": "What is a parameter?",
+    "answer": "A parameter is any summary number, like an average or percentage, that describes the entire population."
+  },
+  {
+    "question": "What is a sample?",
+    "answer": "A sample is a representative group drawn from the population."
+  },
+  {
+    "question": "What is a statistic?",
+    "answer": "A statistic is any summary number, like an average or percentage, that describes the sample."
+  },
+  {
+    "question": "What is the difference between a parameter and a statistic?",
+    "answer": "A parameter is a summary number for the entire population, while a statistic is a summary number for a sample drawn from the population."
+  },
+  {
+    "question": "What is an example of a population parameter?",
+    "answer": "The average weight of all middle-aged female Americans is an example of a population parameter."
+  },
+  {
+    "question": "What is an example of a sample statistic?",
+    "answer": "The average weight of a random sample of 100 middle-aged female Americans is an example of a sample statistic."
+  },
+  {
+    "question": "How can we use a confidence interval to estimate a population parameter?",
+    "answer": "We can use a confidence interval to find a range of values that we can be really confident contains the population mean. The range of values is called a 'confidence interval'."
+  },
+  {
+    "question": "What is the general form of most confidence intervals?",
+    "answer": "'Sample estimate' ± 'margin of error' is the general form of most confidence intervals."
+  }
+]

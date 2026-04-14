@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the first department listed under Basic Science Departments?",
+    "answer": "Cell and Biological Systems"
+  },
+  {
+    "question": "Which department falls under Comparative Medicine in the Basic Science Departments?",
+    "answer": "Comparative Medicine"
+  },
+  {
+    "question": "What department is listed after Humanities in the Basic Science Departments?",
+    "answer": "Molecular and Precision Medicine"
+  },
+  {
+    "question": "Which department is named Neuroscience and Experimental Therapeutics in the Basic Science Departments?",
+    "answer": "Neuroscience and Experimental Therapeutics"
+  },
+  {
+    "question": "What department is listed after Public Health Sciences in the Basic Science Departments?",
+    "answer": "No further departments are listed after Public Health Sciences in the provided context."
+  },
+  {
+    "question": "Is there a department named 'Physics' or 'Mathematics' in the Basic Science Departments?",
+    "answer": "Neither Physics nor Mathematics are listed as departments in the provided context."
+  },
+  {
+    "question": "How many departments are listed under Basic Science Departments?",
+    "answer": "5 departments are listed under Basic Science Departments in the provided context."
+  },
+  {
+    "question": "What is the last department listed under Basic Science Departments?",
+    "answer": "The last department listed under Basic Science Departments is Public Health Sciences."
+  },
+  {
+    "question": "Are there any institutes, centers, or faculty listed in the provided context?",
+    "answer": "No, only departments are listed in the provided context."
+  },
+  {
+    "question": "What is the URL for the page displaying the Basic Science Departments?",
+    "answer": "/Departments, Institutes, Centers and Faculty/Basic Science Departments"
+  }
+]

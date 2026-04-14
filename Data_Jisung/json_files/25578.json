@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's security measures."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare offers performance and security improvements for websites, such as content delivery network (CDN) services, DDoS protection, and security features like email protection."
+  },
+  {
+    "question": "What is the Cloudflare Ray ID mentioned on the website?",
+    "answer": "The Cloudflare Ray ID is a unique identifier for a specific request that passed through Cloudflare's network. It helps with troubleshooting and identifying issues."
+  },
+  {
+    "question": "What does the 'IP: Click to reveal' section on the website show?",
+    "answer": "The 'IP: Click to reveal' section shows your IP address, which is a unique identifier for your device on the internet."
+  },
+  {
+    "question": "Who provides performance and security services for the website?",
+    "answer": "Performance and security services for the website are provided by Cloudflare."
+  },
+  {
+    "question": "What is the purpose of hiding email addresses on websites?",
+    "answer": "The purpose of hiding email addresses on websites is to prevent them from being accessed by malicious bots, spammers, and hackers."
+  },
+  {
+    "question": "Why do some email addresses appear hidden or encrypted on websites?",
+    "answer": "Some email addresses may appear hidden or encrypted on websites due to security measures like Cloudflare's email protection feature, which aims to prevent spam and malicious activity."
+  }
+]

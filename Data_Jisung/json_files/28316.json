@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is GEOG 362?",
+    "answer": "GEOG 362 is a course titled 'Remote Sensing and Image Analysis', which provides students with foundational understanding of remote sensing principles and practical skills for analyzing remote sensing imagery data."
+  },
+  {
+    "question": "How many credits does GEOG 362 have?",
+    "answer": "GEOG 362 has 3 credits."
+  },
+  {
+    "question": "What topics are covered in GEOG 362?",
+    "answer": "Topics covered in GEOG 362 include the principles of electromagnetic radiation, satellite orbits, sensor characteristics, image processing and analysis such as geometric and radiometric calibration, filtering and enhancement techniques, and the classification and interpretation of imagery."
+  },
+  {
+    "question": "What role does remote sensing play in addressing global challenges?",
+    "answer": "Remote sensing plays a pivotal role in addressing critical global challenges such as land cover change monitoring, weather prediction, water resource management, and climate research."
+  },
+  {
+    "question": "What is the emphasis of GEOG 362?",
+    "answer": "GEOG 362 emphasizes both theoretical knowledge and practical application, focusing on image processing and analysis."
+  },
+  {
+    "question": "What skills will students acquire through hands-on exercises in GEOG 362?",
+    "answer": "Students will acquire essential skills needed to utilize remote sensing in analyzing and solving practical problems through hands-on exercises with datasets."
+  },
+  {
+    "question": "Who is GEOG 362 designed for?",
+    "answer": "GEOG 362 is designed for those new to the field, aiming to equip students with the knowledge and skills to effectively leverage remote sensing technologies for a broad range of applications."
+  },
+  {
+    "question": "What is a prerequisite for enrolling in GEOG 362?",
+    "answer": "A prerequisite for enrolling in GEOG 362 is either GEOG 260 or GEOG 160, and one of several other courses such as GEOG 265, EME 210, GEOSC 210, METEO 273, MATSE 219, FOR 255, CMPSC 101, CMPSC 121, CMPSC 131, IST 140, ERM 300, FORT 260, or WILDL 211."
+  },
+  {
+    "question": "Why is remote sensing becoming increasingly crucial?",
+    "answer": "Remote sensing is becoming increasingly crucial with technological advancements, more accessible imagery, broader coverage, and sophisticated data processing software."
+  }
+]

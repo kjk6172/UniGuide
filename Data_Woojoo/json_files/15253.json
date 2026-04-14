@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the operating hours for the Penn State Bookstore?",
+    "answer": "The Penn State Bookstore operates from Monday to Thursday, 9 a.m.-4 p.m., and on Friday, 9 a.m.-3 p.m. The store is closed on Saturday and Sunday."
+  },
+  {
+    "question": "Is the bookstore hours subject to change?",
+    "answer": "Yes, the hours may change based on campus events."
+  },
+  {
+    "question": "What is the phone number for the Penn State Bookstore?",
+    "answer": "The store can be reached at 610-892-1235."
+  },
+  {
+    "question": "Can students email questions to the bookstore?",
+    "answer": "Yes, any questions can be emailed to [email protected]"
+  },
+  {
+    "question": "How can students charge their Penn State student account for bookstore purchases?",
+    "answer": "Students can charge their Penn State student account at the campus bookstore and online."
+  },
+  {
+    "question": "What are the eligibility criteria for charging bookstore purchases to a student account?",
+    "answer": "Students must be registered for class to be eligible. Charges are limited to course material purchases."
+  },
+  {
+    "question": "What is the limit for charges on a student account per semester?",
+    "answer": "Students can charge up to $500 in course materials to their student account, per semester."
+  },
+  {
+    "question": "Is a Penn State student ID required at the time of purchase?",
+    "answer": "Yes, your Penn State student ID is required at the time of purchase."
+  },
+  {
+    "question": "Who is the manager of the Penn State Bookstore?",
+    "answer": "Jennifer Price Miller is the Manager of the Penn State Bookstore."
+  }
+]

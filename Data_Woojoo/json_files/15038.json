@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the email address as it is hidden and can only be revealed with the help of JavaScript."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It refers to the services provided by Cloudflare that aim to improve website performance and provide security."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the performance of the website."
+  },
+  {
+    "question": "What can I learn about my IP address from the information provided?",
+    "answer": "The information provides your IP address, which is a unique identifier for devices connected to a computer network. In this case, it's represented in IPv6 format."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content and optimizing the delivery of dynamic content, reducing load times and improving user experience."
+  },
+  {
+    "question": "Why might a website choose to protect its email addresses with Cloudflare?",
+    "answer": "A website may choose to protect its email addresses with Cloudflare to prevent them from being accessed by malicious bots, thereby reducing spam and improving user privacy."
+  },
+  {
+    "question": "What is the significance of the IP address '2604:fa00:123:82:4d7c:147e:2082:b21e'?",
+    "answer": "This is the IP address of the device accessing the website. It serves as a unique identifier within the internet network."
+  }
+]

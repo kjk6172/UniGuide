@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is it incorrect to say that the probability that the population mean falls between the lower value L and the upper value U is 1 - alpha?",
+    "answer": "Probability statements are about random variables. The population mean μ is a constant, not a random variable. It makes no sense to make a probability statement about a constant that does not change."
+  },
+  {
+    "question": "What is the correct understanding of confidence intervals according to frequentist statisticians?",
+    "answer": "Frequentist statisticians would like the world to think about confidence intervals as follows: if we take a large number of samples, say 1000, then calculate a 95% confidence interval for each sample, '95% confident' means that we'd expect 95%, or 950, of the 1000 intervals to be correct, that is, to contain the actual unknown value μ."
+  },
+  {
+    "question": "In reality, how many samples do we take when calculating a confidence interval?",
+    "answer": "In reality, we take just one random sample. The interval we obtain is either correct or incorrect."
+  },
+  {
+    "question": "What does it mean for an interval obtained from a single sample to be 'correct' or 'incorrect'?",
+    "answer": "The interval obtained based on the sample we've taken either contains the true population mean or it does not."
+  },
+  {
+    "question": "Since we don't know the value of the true population mean, how can we be confident about our interval being correct?",
+    "answer": "We can just be very confident that we obtained a correct interval (because 95% of the intervals we could have obtained are correct)."
+  },
+  {
+    "question": "What is the issue with making probability statements about constants according to frequentist statisticians?",
+    "answer": "Frequentist statisticians don't like to hear people trying to make probability statements about constants, when they should only be making probability statements about random variables."
+  },
+  {
+    "question": "What is the correct way to interpret a confidence interval according to frequentist statisticians?",
+    "answer": "Frequentist statisticians would like us to think of a confidence interval as providing a range within which the true population mean is likely to fall, based on repeated sampling."
+  },
+  {
+    "question": "What is the problem with saying 'the probability that the population mean is between 27.9 and 30.5 is 0.95'?",
+    "answer": "It is incorrect because the population mean μ is a constant, not a random variable, so it does not have a probability distribution."
+  },
+  {
+    "question": "What is the role of the Z-interval for a mean in frequentist statistics?",
+    "answer": "The Z-interval for a mean is a statistical method used to calculate a range within which the true population mean is likely to fall, based on a given sample and a certain level of confidence."
+  }
+]

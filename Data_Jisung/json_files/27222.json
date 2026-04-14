@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What nonlinear susceptibilities have been demonstrated in 2D polar metals?",
+    "answer": "Nonlinear susceptibilities of 2D polar metals approaching 10 nm/V in the near-IR have been demonstrated, which are among the largest in this electromagnetic region and record breaking for metal second harmonic transduction."
+  },
+  {
+    "question": "What is the significance of these large susceptibilities?",
+    "answer": "These large susceptibilities are unexpected based on symmetry predictions and have important implications, as they could potentially achieve similar performance in the technologically important Vis-NIR range compared to the current state of the art for second order nonlinearities."
+  },
+  {
+    "question": "What is the microscopic origin of this large susceptibility?",
+    "answer": "The large susceptibility is enabled by an out-of-plane symmetry breaking with a <0.2 Angstrom change in metal-metal bond distance reflecting an evolution in bonding character."
+  },
+  {
+    "question": "What evidence is there for the in-plane symmetry?",
+    "answer": "The in-plane symmetry resulting from a rotation of the lattice at step edges is evident in polarization-resolved measurements."
+  },
+  {
+    "question": "What are the limitations of Mid-IR frequencies in current state-of-the-art second order nonlinearities?",
+    "answer": "The current state of the art for second order nonlinearities is achieved by multiple quantum well structures, which are intrinsically limited to Mid-IR frequencies."
+  },
+  {
+    "question": "What material was used in this study and where was it published?",
+    "answer": "2D-polar metals were used in this study. The publication is Knappenberger et. al., Nano Letters, 2020, 20, 11, 8312, 8318."
+  },
+  {
+    "question": "What unique feature of the MRSEC/PREM enabled this achievement?",
+    "answer": "The MRSEC-enabled ability to collaboratively make, model, and measure NLO properties of new materials made this achievement possible."
+  },
+  {
+    "question": "What is the potential impact of this study for future collaborations?",
+    "answer": "This study has demonstrated the ability to connect nonlinear optical properties with atomic level structure, paving the way for future collaborations in tailoring nonlinear optical properties by controlled synthetic or post-synthetic manipulation of material structure."
+  },
+  {
+    "question": "What is the significance of controlling the polarization state of light based on the atomic structure of the material?",
+    "answer": "Controlling the polarization state of light based on the atomic structure of the material has important implications, as it could potentially lead to advancements in various fields such as optoelectronics and photonics."
+  },
+  {
+    "question": "What is the DOI for the publication?",
+    "answer": "The DOI for the publication is 10.1021/acs.nanolett.0c03481"
+  }
+]

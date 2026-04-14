@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What mathematical operations are required for STAT 200?",
+    "answer": "The required mathematical operations for STAT 200 include addition, subtraction, division, multiplication, radicals (square roots), exponents, summations (\\(\\sum\\)), factorials (!), and the ability to perform these operations in the appropriate order."
+  },
+  {
+    "question": "What is the purpose of the self-assessment exam provided on the website?",
+    "answer": "The purpose of the self-assessment exam provided on the website is to help students determine if their prerequisite knowledge in algebra meets the expectations of instructors of STAT 200. A score of 100% indicates that the student has a working knowledge of these topics."
+  },
+  {
+    "question": "What should a student do if they score below 100% on the self-assessment exam?",
+    "answer": "If a student scores below 100% on the self-assessment exam, they are strongly encouraged to review these materials and consider taking MATH 021 or an equivalent course."
+  },
+  {
+    "question": "What is the purpose of the algebra review materials provided on the website?",
+    "answer": "The purpose of the algebra review materials provided on the website is to serve as a simple guide for students, helping them remember the concepts and methods they should have learned in their previous math classes. These materials are not intended to be a complete treatment of the ideas and methods used in algebra."
+  },
+  {
+    "question": "What does completing the self-assessment successfully not guarantee?",
+    "answer": "Completing the self-assessment successfully does not automatically ensure success in any of the courses that use these foundation materials. It is important to keep in mind that this is a review only and further study may be necessary."
+  },
+  {
+    "question": "What is the 'early warning signal' referred to in the website content?",
+    "answer": "The 'early warning signal' refers to the self-assessment exam provided on the website, which serves as a means of helping students assess their understanding and preparation for taking STAT 200."
+  },
+  {
+    "question": "What is the role of summations (\\(\\sum\\)) in algebra?",
+    "answer": "Summations (\\(\\sum\\)) are a mathematical operation used in algebra, specifically to represent the sum of a sequence of terms."
+  },
+  {
+    "question": "What is the role of factorials (!) in algebra?",
+    "answer": "Factorials (!) are a mathematical operation used in algebra, specifically to represent the product of all positive integers up to a certain number."
+  },
+  {
+    "question": "Why is it important for students to have a working knowledge of these topics before taking STAT 200?",
+    "answer": "Having a working knowledge of these algebraic concepts and operations is necessary for success in STAT 200. Students who do not possess this knowledge will struggle to participate successfully in the course."
+  }
+]

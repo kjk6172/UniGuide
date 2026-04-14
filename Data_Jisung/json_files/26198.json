@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a population in statistical terminology?",
+    "answer": "A population is any large collection of objects or individuals, such as Americans, students, or trees about which information is desired."
+  },
+  {
+    "question": "What is a parameter in statistical terminology?",
+    "answer": "A parameter is any summary number, like an average or percentage, that describes the entire population."
+  },
+  {
+    "question": "What is the difference between the population mean and the population proportion?",
+    "answer": "The population mean (\\mu) (the greek letter 'mu') is the average of a population, while the population proportion (p) is the proportion of individuals in the population that have a certain characteristic."
+  },
+  {
+    "question": "What is a sample in statistical terminology?",
+    "answer": "A sample is a representative group drawn from the population."
+  },
+  {
+    "question": "What is a statistic in statistical terminology?",
+    "answer": "A statistic is any summary number, like an average or percentage, that describes the sample."
+  },
+  {
+    "question": "How can we estimate population parameters when we don't know their real values?",
+    "answer": "We estimate the parameter by using samples and statistics. We determine the actual value of any statistic from the sample and use it to learn about the unknown value of the population parameter."
+  },
+  {
+    "question": "What was the prevalence of smoking at Penn State University before the 'no smoking' policy?",
+    "answer": "The population is all 42,000 students at Penn State University. The parameter of interest is p, the proportion of students at Penn State University who smoke regularly. A sample of 987 students was surveyed, and 43% (0.43) of the sampled students reported that they smoked regularly."
+  },
+  {
+    "question": "Are the grades of college students inflated?",
+    "answer": "The population is equal to all 7 million college students in the United States today. The parameter of interest is \\mu, the average GPA of all college students in the United States today. If we take a random sample of 100 college students, the statistic is the mean grade point average, \\bar{x}, of the sample of 100 college students. The value of the sample mean is 2.9."
+  },
+  {
+    "question": "Is there a linear relationship between birth weight and length of gestation?",
+    "answer": "The dashed line summarizes the (unknown) relationship —\\mu_Y = \\beta_0+\\beta_1x— between birth weight and gestation length of all births in the population. The solid line summarizes the relationship —\\hat{y} = \\beta_0+\\beta_1x— between birth weight and gestation length in our random sample of 32 births. The goal of linear regression analysis is to use the solid line (the sample) in hopes of learning about the dashed line (the population)."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID appears to be a unique identifier assigned by Cloudflare to each request that passes through its network. It's used for debugging and troubleshooting purposes."
+  },
+  {
+    "question": "What is my IP as shown on the website?",
+    "answer": "Your IP, as shown on the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What does enabling JavaScript have to do with accessing email addresses on a website protected by Cloudflare?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email addresses on a website protected by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots, such as those used for spamming."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to prevent email addresses on a website from being accessed by malicious bots, thereby reducing the risk of spamming."
+  },
+  {
+    "question": "What benefits does Cloudflare offer for websites?",
+    "answer": "Cloudflare offers performance and security enhancements for websites, including protection against malicious bots, email address obfuscation, and content delivery network services."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of conducting a hypothesis test for the population correlation coefficient rho?",
+    "answer": "The purpose of conducting a hypothesis test for the population correlation coefficient (rho) is to learn about a linear association between two variables when it isn't obvious which variable should be regarded as the response. This helps in determining whether there is a significant linear relationship between the predictor and response variables in the population."
+  },
+  {
+    "question": "What are the null and alternative hypotheses for testing the population correlation coefficient rho?",
+    "answer": "The null hypothesis (H0) for testing the population correlation coefficient is H0: rho = 0, indicating no linear relationship between the variables. The alternative hypothesis (HA) can be HA: rho ≠ 0, or HA: rho < 0 or HA: rho > 0, depending on whether a positive or negative correlation is expected."
+  },
+  {
+    "question": "What is the formula for calculating the test statistic when testing the population correlation coefficient rho?",
+    "answer": "The formula for calculating the test statistic (t*) when testing the population correlation coefficient is t* = (r * sqrt(n - 2)) / sqrt(1 - R^2), where r is the sample correlation, n is the sample size, and R^2 is the coefficient of determination."
+  },
+  {
+    "question": "How is the P-value calculated when testing the population correlation coefficient rho?",
+    "answer": "The P-value is calculated by comparing the test statistic (t*) to a t-distribution with (n - 2) degrees of freedom, where n is the sample size. The P-value is determined as the probability of observing a test statistic more extreme than the calculated value."
+  },
+  {
+    "question": "What decision is made based on the P-value when testing the population correlation coefficient rho?",
+    "answer": "If the P-value is smaller than the significance level (α), we reject the null hypothesis and conclude that there is sufficient evidence to find a linear relationship between the predictor and response variables in the population. If the P-value is larger than α, we fail to reject the null hypothesis and cannot conclude that there is a significant linear relationship."
+  },
+  {
+    "question": "What are the guidelines for using the t-test for testing H0: rho = 0?",
+    "answer": "The guidelines for using the t-test for testing H0: rho = 0 include when it is not obvious which variable is the response, when the (x, y) pairs are a random sample from a bivariate normal population, for each x, the y's are normal with equal variances, for each y, the x's are normal with equal variances, either y can be considered a linear function of x or x can be considered a linear function of y, and the (x, y) pairs are independent."
+  },
+  {
+    "question": "What is the significance level (α) in hypothesis testing for the population correlation coefficient rho?",
+    "answer": "The significance level (α) in hypothesis testing for the population correlation coefficient rho is a predetermined value, often set at 0.05 or 0.01, which represents the maximum probability of rejecting the null hypothesis when it is actually true. A smaller α value results in a more stringent test."
+  },
+  {
+    "question": "What is the role of statistical software like Minitab in testing the population correlation coefficient rho?",
+    "answer": "Statistical software like Minitab can automate the process of calculating the test statistic, P-value, and other relevant statistics when testing the population correlation coefficient rho. It also provides visualizations and output to help interpret the results."
+  },
+  {
+    "question": "What is the Pearson correlation coefficient (r) in the context of hypothesis testing for the population correlation coefficient rho?",
+    "answer": "The Pearson correlation coefficient (r) is a measure of the linear relationship between two variables. In the context of hypothesis testing for the population correlation coefficient rho, it is used as an input to calculate the test statistic and P-value."
+  }
+]

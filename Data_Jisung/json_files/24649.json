@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I contact the Website Administrator for assistance with a technical issue on one of your websites?",
+    "answer": "You can contact the Website Administrator by using the provided form, which requires you to provide Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I need program or research support instead of website assistance?",
+    "answer": "In that case, you should contact the Technical Assistance team instead."
+  },
+  {
+    "question": "Is it mandatory to provide a description of the issue when reporting a website problem?",
+    "answer": "While not explicitly stated, providing an optional description of the issue might help the Website Administrator understand and resolve the problem more efficiently."
+  },
+  {
+    "question": "What information is required to report a technical issue with one of your websites?",
+    "answer": "To report a website issue, you need to provide Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for website-related issues?",
+    "answer": "No, the Technical Assistance team is for program or research support, not website assistance."
+  },
+  {
+    "question": "What happens if I don't provide a description of the issue when reporting a website problem?",
+    "answer": "If you do not provide a description, the Website Administrator may still be able to assist you based on the information provided, but it might take longer to identify and resolve the issue."
+  },
+  {
+    "question": "Is there a specific format for reporting website issues?",
+    "answer": "The provided form is the recommended method for reporting website issues. It requires Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I'm unsure about which team to contact for my issue?",
+    "answer": "If you are unsure whether to contact the Website Administrator or the Technical Assistance team, it might be best to start with the Website Administrator and provide as much detail as possible about your issue."
+  },
+  {
+    "question": "Can I report multiple website issues at once?",
+    "answer": "Based on the provided form, it appears that you can only report one issue at a time. If you have multiple issues, you may need to submit separate reports for each problem."
+  },
+  {
+    "question": "Is there a specific deadline for reporting website issues?",
+    "answer": "The provided information does not specify a deadline for reporting website issues. It is recommended to report any issues as soon as possible to ensure the quickest resolution."
+  }
+]

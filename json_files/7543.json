@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the new biomaterial developed by Penn State engineers and how does it function?",
+    "answer": "The new biomaterial mimics extracellular matrices, which act like scaffolding and enable cells to heal after damage."
+  },
+  {
+    "question": "What are some potential applications of this biomaterial?",
+    "answer": "Potential applications include regenerative medicine, disease modeling, soft robotics, and more."
+  },
+  {
+    "question": "Why were previous iterations of the material limited in their practical applications?",
+    "answer": "Previous iterations had limitations due to a lack of desired combination of mechanical responsiveness and biological mimicry of ECMs."
+  },
+  {
+    "question": "What are the key building blocks of mammalian tissues that the biomaterial mimics?",
+    "answer": "The biomaterial mimics extracellular matrices, which are key building blocks of mammalian tissues."
+  },
+  {
+    "question": "What materials were used to create the acellular nanocomposite living hydrogels (LivGels)?",
+    "answer": "The LivGels were made from 'hairy' nanoparticles composed of nanocrystals and disordered cellulose chains."
+  },
+  {
+    "question": "What are the self-healing properties of LivGels necessary for?",
+    "answer": "Self-healing properties are necessary for tissue structure and survival."
+  },
+  {
+    "question": "Why is the material entirely made of biological materials important?",
+    "answer": "The material avoids synthetic polymers with potential biocompatibility issues."
+  },
+  {
+    "question": "What are some future steps for the research team regarding LivGels?",
+    "answer": "Future steps include optimizing LivGels for specific tissue types, exploring in vivo applications, integrating LivGels with 3D bioprinting platforms, and investigating potential in dynamic wearable or implantable devices."
+  },
+  {
+    "question": "Who were the co-authors on the paper about the research?",
+    "answer": "Roya Koshani, a chemical engineering post-doctoral scholar at Penn State, and Sina Kheirabadi, a doctoral candidate in chemical engineering at Penn State."
+  },
+  {
+    "question": "What organizations provided support for this research?",
+    "answer": "Support was provided by Penn State, including from the Dorothy Foehr Huck and J. Lloyd Huck Early Career Chair, the Convergence Center for Living Multifunctional Material Systems, the Cluster of Excellence Living, Adaptive and Energy-autonomous Materials Systems, the Materials Research Institute, and the College of Engineering Materials Matter at the Human Level seed grants."
+  }
+]

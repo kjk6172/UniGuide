@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is an attractive alternative to reduce fossil fuel use in plastics manufacturing according to Penn State researchers?",
+    "answer": "Efficient, customizable catalytic reactions where two metals are combined using a catalyst."
+  },
+  {
+    "question": "How can controlling the placement of each atom on the catalyst surface make catalytic reactions less wasteful and more cost effective?",
+    "answer": "By cutting down on unneeded competitive reactions and isolating a successful, predictable reaction."
+  },
+  {
+    "question": "What did Michael Janik and his team publish in Nature Chemistry?",
+    "answer": "They published a paper detailing efficient, customizable catalytic reactions that cut down on unneeded competitive reactions and isolated a successful, predictable one."
+  },
+  {
+    "question": "What metals did the researchers use to form an intermetallic for their study?",
+    "answer": "They used palladium as the active catalyst component and zinc as the inert host."
+  },
+  {
+    "question": "What was found when testing different amounts of zinc and palladium?",
+    "answer": "Different ratios of zinc-to-palladium had widely different catalytic reactivity."
+  },
+  {
+    "question": "Which reaction did the researchers demonstrate both palladium monomers and trimers could hydrogenate?",
+    "answer": "They demonstrated that both palladium monomers and trimers could hydrogenate —or add hydrogen gas to — acetylene."
+  },
+  {
+    "question": "What was the undesired consequence of using palladium trimers in the process?",
+    "answer": "Palladium trimers also catalyzed an ethylene hydrogenation reaction, an undesired consequence, which ruled out using trimers."
+  },
+  {
+    "question": "What configuration of palladium was found to be effective for selectively hydrogenating acetylene?",
+    "answer": "Isolated palladium monomers surrounded by zinc atoms were an effective configuration for selectively hydrogenating acetylene."
+  },
+  {
+    "question": "What is the name of the publicly available web application that calculates the arrangement and shape of any combination of active and inert metals?",
+    "answer": "Nuclearity Zoo"
+  },
+  {
+    "question": "Who contributed to the study along with Michael Janik and his team?",
+    "answer": "Penn State materials science and engineering professor Zi-Kui Liu, Penn State materials science and engineering graduate students Rushi Gong and Shun-Li Shang, Anish Dasgupta, Haoran He, Eric K. Zimmerer from Penn State, and Randall J. Meyer from ExxonMobil."
+  }
+]

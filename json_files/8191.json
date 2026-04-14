@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What services does Penn State provide to aid researchers and faculty in their work?",
+    "answer": "Penn State provides a variety of services and tools including Research Services, Research Cyberinfrastructure, Research Computing, Research Data, Institute for Computational and Data Sciences (ICSD), Research Network, Penn State Libraries Research Data Services (RDS), Computing, Data Center Services, Cloud Services, VM Hosting, WebLabs, Sites at Penn State, Virtual Private Network (VPN), OneDrive, Google Workspace, Penn State Access Account Storage Space (PASS), Qualtrics, Yammer, Zoom, GitLab, Administrative and Business services, IT Learning and Development, LinkedIn Learning, IT Service Desk, IT Alerts, and Knowledge Base."
+  },
+  {
+    "question": "What is the Institute for Computational and Data Sciences (ICSD) at Penn State?",
+    "answer": "The Institute for Computational and Data Sciences is one of seven interdisciplinary research institutes within Penn State's Office of the Vice President for Research. It helps researchers team up to develop and apply innovative, high-performance computation methods."
+  },
+  {
+    "question": "What is the ServiceNow catalog of research services?",
+    "answer": "The ServiceNow catalog provides additional IT support for research, including research computing support by campus location, college-specific support, and lab management systems. Not all areas have been onboarded to ServiceNow."
+  },
+  {
+    "question": "What is the Research Network at Penn State?",
+    "answer": "The Research Network gives faculty access to secure, high-performance research data transfers. More information can be found on the Frequently Asked Questions page."
+  },
+  {
+    "question": "What are some important research tools available through Penn State Libraries Research Data Services (RDS)?",
+    "answer": "Important research tools include databases, e-journals, course reserves, citation guides, and data archiving and preservation. Schedule a consultation meeting to discuss how RDS can help with research projects."
+  },
+  {
+    "question": "What are the data centers at Penn State?",
+    "answer": "The data centers are state-of-the-art facilities where departments and units can relocate and securely house their business and research data. Precision cooling systems are provided at all locations, and only authorized persons are permitted to enter."
+  },
+  {
+    "question": "What cloud services does Penn State partner with?",
+    "answer": "Penn State partners with industry-leading cloud service providers to empower the University community's development of IT resources, services, and solutions. These capabilities are delivered securely without the need for purchasing or maintaining physical hardware."
+  },
+  {
+    "question": "What is Roar supercomputer at Penn State?",
+    "answer": "Roar is a high-performance research cloud provided by the Institute for Computational and Data Sciences (ICDS) to help researchers get an account and perform their research."
+  },
+  {
+    "question": "What is VM Hosting at Penn State?",
+    "answer": "VM Hosting provides cost-effective, reliable Virtual Machines for departments, colleges, and research units. Users are responsible for the setup, security, and maintenance of the operating systems and applications installed on hosted virtual servers."
+  },
+  {
+    "question": "What is WorkLion at Penn State?",
+    "answer": "WorkLion is the University's human resources portal that you can use to access Workday, Penn State's cloud-based payroll system, and learn about benefits, recruiting, and time tracking."
+  }
+]

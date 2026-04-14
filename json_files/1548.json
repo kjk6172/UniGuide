@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the current rate for Federal Withholding based on Form W-4?",
+    "answer": "6.20%"
+  },
+  {
+    "question": "What is the current rate for Medicare tax?",
+    "answer": "1.45%"
+  },
+  {
+    "question": "Is there a cap on OASDI (Social Security) tax for 2025?",
+    "answer": "Yes, $176,100"
+  },
+  {
+    "question": "What is the current rate for PA State Income Tax?",
+    "answer": "3.07%"
+  },
+  {
+    "question": "Is there a cap on Medicare tax?",
+    "answer": "No, there is no cap; resets annually."
+  },
+  {
+    "question": "Are Graduate Assistants exempt from PA State Unemployment Tax?",
+    "answer": "Yes, if identified as a Non-Taxable Grad Assistant (per your Terms-Of-Offer letter)."
+  },
+  {
+    "question": "How can students qualify for the Local Services Tax Exemption Certificate?",
+    "answer": "By completing a Local Services Tax Exemption Certificate."
+  },
+  {
+    "question": "What is the tax rate for Federal Income Tax calculated using IRS Publication 15-T instructions?",
+    "answer": "The amount of Federal Income Tax deducted from your pay is determined by the elections entered on your electronic IRS Form W-4 Federal Tax elections in Workday."
+  },
+  {
+    "question": "What determines Academic Course Load for tax exemption purposes?",
+    "answer": "The Academic Course Load is not determined by the payroll office. It is determined by the LionPath Academics section, stating an Academic Course Load stated as Enrolled Half-Time or more in Graduate Assistant activities."
+  },
+  {
+    "question": "Where can I find my Local EIT withholding rates?",
+    "answer": "By entering your work and home addresses in the rate calculator provided by the Pennsylvania Dept of Community & Economic Development, PA Municipal Statistics."
+  }
+]

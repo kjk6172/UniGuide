@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Kaltura?",
+    "answer": "Kaltura is Penn State's tool for storing, publishing, and streaming media."
+  },
+  {
+    "question": "What are some features of Kaltura?",
+    "answer": "Kaltura drives student engagement, interactive learning experiences, and better learning outcomes, as well as powering remote teaching and learning. It also offers media hosting, mobile readiness, Kaltura Capture, Zoom and Canvas Integration, Immersive Video, Accessibility, and various training & support options."
+  },
+  {
+    "question": "How can I access recorded lectures on Kaltura?",
+    "answer": "Recordings can be accessed on any desktop, laptop, or mobile device."
+  },
+  {
+    "question": "Is there a mobile app for Kaltura?",
+    "answer": "Yes, the Kaltura MediaSpace Go app is available for download on iOS and Android devices."
+  },
+  {
+    "question": "How do I record videos using Kaltura Capture?",
+    "answer": "A step-by-step guide is available to get you started."
+  },
+  {
+    "question": "How does Kaltura integrate with Zoom and Canvas?",
+    "answer": "All Penn State Zoom recordings are automatically uploaded and stored in Kaltura. With Canvas, recordings can be used for coursework such as video-based reflection assignments and in-video quizzes."
+  },
+  {
+    "question": "What accessibility features does Kaltura offer?",
+    "answer": "Kaltura's menu items, buttons, and other major functions are navigable with assistive technology. See how Kaltura meets Penn State's accessibility standards."
+  },
+  {
+    "question": "Where can I find training resources for Kaltura?",
+    "answer": "Training resources include the Penn State IT Knowledge Base, the Kaltura User Group on Yammer, Penn State's online collection of on-demand videos and documentation, and Tech Tutors."
+  },
+  {
+    "question": "What are the terms and conditions for using Kaltura?",
+    "answer": "Users must sign in with their Penn State Access account. Recording meetings requires informing participants, and this tool should only be used for Level 1 and Level 2 information, in compliance with University Policy AD95."
+  }
+]

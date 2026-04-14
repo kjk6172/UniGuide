@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the provided website belongs to?",
+    "answer": "The department is the Department of Geosciences."
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "You can find information about the department's mission and strategic plan under 'About > Mission and Strategic Plan'."
+  },
+  {
+    "question": "How can I apply for an undergraduate degree program in Geosciences?",
+    "answer": "You can find information on how to apply for an undergraduate degree program under 'Undergraduate > Admissions and Aid > How to Apply'."
+  },
+  {
+    "question": "What are some research focus areas within the Department of Geosciences?",
+    "answer": "Some research focus areas include Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, among others. You can find more details under 'Research > Research Focus Areas'."
+  },
+  {
+    "question": "Where can I find a list of faculty members in the Department of Geosciences?",
+    "answer": "You can find a list of faculty members under 'Research > Faculty Directory'."
+  },
+  {
+    "question": "What are some graduate degree programs offered by the Department of Geosciences?",
+    "answer": "Some graduate degree programs include Master of Science in Geosciences, Ph.D. in Geosciences, and others. You can find more details under 'Graduate > Graduate Degree Programs'."
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions for the Department of Geosciences?",
+    "answer": "You can find information about upcoming recruitment sessions under 'News & Events > Upcoming Recruitment Sessions'."
+  },
+  {
+    "question": "What is the Africa Array Initiative and where can I find more information about it?",
+    "answer": "The Africa Array Initiative is one of the research centers within the Department of Geosciences. You can find more information under 'Research > Research Centers > Africa Array Initiative'."
+  },
+  {
+    "question": "Where can I find information about alumni awards and recognition in the Department of Geosciences?",
+    "answer": "You can find information about alumni awards and recognition under 'Alumni > Awards and Recognition'."
+  },
+  {
+    "question": "How can I get involved with volunteering or mentoring programs for the Department of Geosciences Alumni?",
+    "answer": "You can find information about volunteering, mentoring programs under 'Alumni > Get Involved'."
+  }
+]

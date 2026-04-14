@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Beescape and who created it?",
+    "answer": "Beescape is an online tool for assessing the quality of landscapes for supporting bees and other pollinators. It was created by a Penn State-led team."
+  },
+  {
+    "question": "How does Beescape work?",
+    "answer": "Beescape is a mapping tool that allows users to highlight a particular location or area and get information about the habitat quality for bees, including the amount of flowering plants available, nesting habitat, and crop insecticides being used."
+  },
+  {
+    "question": "What changes have been made to Beescape recently?",
+    "answer": "The updates include several changes to make the website more interactive and user-friendly, based on feedback given by stakeholders including growers, beekeepers, scientists, and conservationists."
+  },
+  {
+    "question": "What information does Beescape provide about pollinators?",
+    "answer": "Beescape provides information on the amount of flowering plants available to bees (bees depend on floral nectar and pollen for their food), the available nesting habitat (wild bees nest in the ground, in plant stems or branches, or in cavities in trees), and the amount of crop insecticides being used (insecticides can have negative effects on bees)."
+  },
+  {
+    "question": "What is a solitary bee hotel?",
+    "answer": "A solitary bee hotel is a structure that provides nesting sites for wild bees."
+  },
+  {
+    "question": "Why is it important to know about the broader landscape when creating gardens and habitat for pollinators?",
+    "answer": "Since bees can fly several miles to look for flowering plants, it is important to know what is going on in the broader landscape. Beescape allows people to get a ‘bees'-eye view' of their gardens, neighborhoods, and farms so they can better plan how to create a landscape that can best support bees."
+  },
+  {
+    "question": "What new feature does Beescape include regarding temperature and precipitation?",
+    "answer": "One of the new features in Beescape includes information on the monthly average temperature and total precipitation and how these compare to the 10-year averages for the selected location."
+  },
+  {
+    "question": "What economic value do pollination services by bees contribute to agricultural production?",
+    "answer": "Studies have shown that insect pollinators contributed $34 billion to agricultural production in the United States in 2012. The updated Beescape includes information on the amount of economic value that pollination services by bees and other insects contribute to agricultural production in the user-selected area."
+  },
+  {
+    "question": "Who are the collaborators on the Beescape project?",
+    "answer": "Additional collaborators include Sarah Goslee, USDA-ARS Pasture Systems & Watershed Management Research; David McLaughlin, Penn State Institute for Computational and Data Sciences; Eric Lonsdorf, assistant professor at Emory University; and Maggie Douglas, assistant professor at Dickinson College."
+  }
+]

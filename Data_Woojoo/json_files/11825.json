@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the list discussed on the website?",
+    "answer": "The list discussed on the website is TEI-ONTO-SIG"
+  },
+  {
+    "question": "Where can one find the archives for the TEI-ONTO-SIG list?",
+    "answer": "The archives for the TEI-ONTO-SIG list can be found at TEI-ONTO-SIG@LISTS.PSU.EDU"
+  },
+  {
+    "question": "Who maintains the service provided on this website?",
+    "answer": "The service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What are the options available for accessing the archives on the website?",
+    "answer": "Options include using Forum View, entering a date range, or viewing all messages in chronological order."
+  },
+  {
+    "question": "What is the email address to direct comments and questions about the service?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu"
+  },
+  {
+    "question": "What are the available formats for receiving list messages?",
+    "answer": "Formats include ATOM, RSS1, RSS2, and text/plain or text/xml."
+  },
+  {
+    "question": "What is the purpose of the access control setting on the website?",
+    "answer": "The access control setting is intended to allow anyone who wants to know whose on this list for any intelligent reason to be able to get this information, while avoiding giving spammers an easy way to collect a bunch of valid e-mail addresses."
+  },
+  {
+    "question": "What happens during the daily testing period by Penn State IT?",
+    "answer": "During the daily testing period between 5:00 a.m. and 7:00 a.m., one or more services may not be available."
+  },
+  {
+    "question": "What is the copyright owner of the website?",
+    "answer": "The copyright owner of the website is The Pennsylvania State University"
+  }
+]

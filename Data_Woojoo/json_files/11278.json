@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Where can I charge my electric vehicle (EV) on campus?",
+    "answer": "You can charge your EV at Nittany Deck or West Deck. However, a $1/hour charging fee applies, and for the first hour, an additional $2 fee is charged. Parking fees may be higher during special events. A valid parking permit or payment is required."
+  },
+  {
+    "question": "How much does it cost to charge my EV at Nittany Deck?",
+    "answer": "At Nittany Deck, the charging fee is $1 per hour, and for the first hour, an additional $2 fee is charged. Parking fees may be higher during special events."
+  },
+  {
+    "question": "How much does it cost to charge my EV at West Deck?",
+    "answer": "At West Deck, the charging fee is $1 per hour, and for the first hour, an additional $2 fee is charged. Parking fees may be higher during special events."
+  },
+  {
+    "question": "Do I need a valid parking permit to charge my EV on campus?",
+    "answer": "Yes, a valid parking permit or payment is required to charge your EV at Nittany Deck or West Deck."
+  },
+  {
+    "question": "Can the charging fees at Nittany Deck and West Deck change during special events?",
+    "answer": "Yes, parking fees may be higher during special events."
+  },
+  {
+    "question": "What should I do once my EV is fully charged at Nittany Deck or West Deck?",
+    "answer": "Vehicles must exit charging spaces once fully charged."
+  },
+  {
+    "question": "How can I start charging my EV on campus?",
+    "answer": "Activate your free account to start charging. Download the ChargePoint app to check for an open station and plug in."
+  },
+  {
+    "question": "Is there a specific app I need to use to charge my EV on campus?",
+    "answer": "Yes, download the ChargePoint app to check for an open station and plug in."
+  },
+  {
+    "question": "Are there any parking decks specifically designated for electric vehicles on campus?",
+    "answer": "There are no specific parking decks exclusively for electric vehicles on campus. However, you can charge your EV at Nittany Deck or West Deck."
+  }
+]

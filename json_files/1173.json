@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of Penn State World Campus's largest research library?",
+    "answer": "University Libraries"
+  },
+  {
+    "question": "How many online research databases does University Libraries have?",
+    "answer": "Hundreds"
+  },
+  {
+    "question": "What is the purpose of the Interlibrary Loan and book delivery services at Penn State World Campus?",
+    "answer": "To help students obtain materials they need when online access isn't available or if a physical copy is preferred."
+  },
+  {
+    "question": "How can you search for materials on the Libraries' website?",
+    "answer": "By using the search function on the Libraries' website"
+  },
+  {
+    "question": "What kind of information can be found using research guides based on subject or course?",
+    "answer": "High-quality information created by librarians with discipline expertise."
+  },
+  {
+    "question": "Where can you find a guide on how to effectively use the library?",
+    "answer": "On the Libraries' website"
+  },
+  {
+    "question": "What kind of live help is available through the Libraries' online chat service?",
+    "answer": "Email, phone, text, and virtual consultations are also available."
+  },
+  {
+    "question": "Can Penn State World Campus students access University Libraries resources at any Penn State campus in Pennsylvania?",
+    "answer": "Yes"
+  },
+  {
+    "question": "What service does University Libraries now offer for military service members with APO/FPO addresses?",
+    "answer": "Physical delivery services of library materials via the U.S. Postal Service."
+  },
+  {
+    "question": "Where can you find more details about accessing library resources as a World Campus student and contact information for assistance?",
+    "answer": "At the University Libraries website"
+  }
+]

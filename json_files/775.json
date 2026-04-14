@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is mpox?",
+    "answer": "Mpox is a viral infection primarily spread through prolonged close contact."
+  },
+  {
+    "question": "Is mpox a sexually transmitted infection (STI)?",
+    "answer": "No, mpox is not a sexually transmitted infection. It can be contracted by all people, regardless of sexual orientation or gender identity."
+  },
+  {
+    "question": "How does mpox spread?",
+    "answer": "Mpox spreads through close or intimate contact with a person with mpox, direct contact with an infected animal, or contact with contaminated objects."
+  },
+  {
+    "question": "Who is at risk for mpox?",
+    "answer": "Anybody can be at risk for mpox. Risk factors include close contact with someone who has mpox, direct contact with an infected animal, or contact with contaminated objects."
+  },
+  {
+    "question": "What are the symptoms of mpox?",
+    "answer": "Symptoms of mpox include fever, rash, and swollen lymph nodes. Other symptoms may include chills, exhaustion, muscle aches, backache, headache, respiratory symptoms like a sore throat, nasal congestion, or cough."
+  },
+  {
+    "question": "Can mpox be treated?",
+    "answer": "Individuals usually heal on their own without medical treatment. However, individuals with underlying health conditions may experience a more severe case of mpox if contracted."
+  },
+  {
+    "question": "Are mpox vaccines available for students at University Health Services?",
+    "answer": "Yes! Students can schedule an appointment through myUHS to receive the mpox vaccine."
+  },
+  {
+    "question": "What should I do if I develop symptoms of mpox?",
+    "answer": "Students who develop symptoms of mpox should self-isolate and schedule an appointment with University Health Services or their healthcare provider."
+  },
+  {
+    "question": "What should I do if I have been in contact with someone with a case of mpox?",
+    "answer": "Anyone who may have been in contact with a person with a case of mpox should monitor their health closely, consider mpox vaccination, and contact University Health Services or their healthcare provider to schedule an appointment if symptoms appear."
+  },
+  {
+    "question": "Where can I find more information about mpox?",
+    "answer": "Visit the CDC website for more information on mpox."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the method used so far for estimating the regression line?",
+    "answer": "The method used so far for estimating the regression line is Ordinary Least Squares (OLS)."
+  },
+  {
+    "question": "What does OLS estimate in terms of the beta coefficients?",
+    "answer": "OLS estimates the beta coefficients as the values that minimize the sum of squared residuals, represented by σ<sub>i<sup>2</sup> for i from 1 to n."
+  },
+  {
+    "question": "What is the formula for finding OLS estimates?",
+    "answer": "The formula for finding OLS estimates is ω<sub>OLS</sub> = (δ<sup>T</sup>X)^−1 δ<sup>T</sup>XY, where X is the design matrix and Y is the vector of dependent variables."
+  },
+  {
+    "question": "What are some data aspects that may require a different method for estimating the regression line?",
+    "answer": "Data aspects such as nonconstant variance or outliers may require a different method for estimating the regression line."
+  },
+  {
+    "question": "What is Weighted Least Squares and what are its applications?",
+    "answer": "Weighted Least Squares (WLS) is an alternative to OLS that assigns different weights to each observation based on their variance. It is applied in regression examples with nonconstant variance."
+  },
+  {
+    "question": "What are the objectives of this lesson?",
+    "answer": "The objectives of this lesson are to explain the idea behind WLS, apply WLS to regression examples with nonconstant variance, understand the purpose behind robust regression methods."
+  },
+  {
+    "question": "Where can you find the data sets used in this lesson?",
+    "answer": "The data sets used in this lesson can be found in a zip file named STAT501_Lesson13.zip."
+  },
+  {
+    "question": "What are some examples of data sets used in this lesson?",
+    "answer": "Some examples of data sets used in this lesson include ca_learning.txt, home_price.txt, market_share.txt, quality_measure.txt."
+  },
+  {
+    "question": "Why is the ordinary least squares estimate written as ω<sub>OLS</sub> instead of b in this lesson?",
+    "answer": "The ordinary least squares estimate is written as ω<sub>OLS</sub> instead of b to distinguish it from the alternative estimates introduced in this lesson."
+  }
+]

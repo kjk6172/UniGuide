@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What resources are recommended to prepare for math courses?",
+    "answer": "Math Support"
+  },
+  {
+    "question": "Where can I find tutoring and other resources to help with statistics courses?",
+    "answer": "Statistics Support"
+  },
+  {
+    "question": "What resources are available for writing support at this institution?",
+    "answer": "Writing Support"
+  },
+  {
+    "question": "Where can I find tutoring and recommended resources from the Economics Department?",
+    "answer": "Economics Support"
+  },
+  {
+    "question": "What is a resource for language learning support at this institution?",
+    "answer": "World Languages Support"
+  },
+  {
+    "question": "Is Duolingo one of the resources provided for world languages support?",
+    "answer": "Yes, Duolingo is one of the resources provided for world languages support."
+  },
+  {
+    "question": "What resources are available to help with math courses beyond Math Support?",
+    "answer": "Additional resources for math may be found in other academic support centers or online platforms."
+  },
+  {
+    "question": "Are there any specific tutoring options available for statistics courses?",
+    "answer": "Yes, Statistics Support likely offers tutoring and additional resources specifically tailored to statistics courses."
+  },
+  {
+    "question": "What kind of support is offered by the Graduate Writing Center in the Writing Support section?",
+    "answer": "The Graduate Writing Center provides tutoring for advanced writing skills, such as thesis and dissertation writing."
+  },
+  {
+    "question": "Can I use Duolingo for learning languages other than those offered by World Languages Support?",
+    "answer": "Duolingo offers a variety of language courses beyond what may be provided by the institution's World Languages Support."
+  }
+]

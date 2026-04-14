@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who are eligible employees for University-sponsored benefit plans?",
+    "answer": "Employees who are actively employed in a benefit-eligible, full-time position of the University."
+  },
+  {
+    "question": "Are Postdoctoral Scholars and Fellows eligible for all University-sponsored benefits?",
+    "answer": "Postdoctoral Scholars and Fellows are eligible for the medical plan, but not eligible for benefits into retirement as outlined in policy HR54."
+  },
+  {
+    "question": "When does coverage become effective for a new, benefit-eligible, full-time employee?",
+    "answer": "Coverage becomes effective on the employee's date of hire, provided the employee has completed the necessary enrollment through Workday no later than thirty-one days from their date of employment."
+  },
+  {
+    "question": "Can an employee cover their dependent spouse even if that individual is also an employee of the University?",
+    "answer": "Yes, an employee may cover their dependent spouse even if that individual is also an employee of the University."
+  },
+  {
+    "question": "Who are eligible dependents for University-sponsored benefit plans?",
+    "answer": "Active employees and retirees who are participating in University-sponsored benefit plans have the ability to extend coverage to eligible dependents. Dependent coverage cannot be elected unless the employee is covered under the plan being selected. Individuals who are considered to be eligible dependents of University-sponsored benefits plans are a spouse (unless legally divorced), dependent children, and children under a Qualified Medical Child Support Order (QMCSO)."
+  },
+  {
+    "question": "Can an employee cover their legal dependent spouse if they also have coverage available through their own employer?",
+    "answer": "Yes, but the employee will be assessed a monthly surcharge to cover that person on the employee's Penn State medical plan."
+  },
+  {
+    "question": "What happens if a legal spouse who is enrolled in the employee's Penn State medical plan also has coverage available through their own employer?",
+    "answer": "The Penn State employee will be assessed a monthly surcharge to cover that person on the employee's Penn State medical plan."
+  },
+  {
+    "question": "What is the eligibility for same-sex domestic partners and children of those individuals at Penn State?",
+    "answer": "Effective 07/01/2015, Penn State will no longer be offering benefits to new employees' same-sex domestic partners and the children of those individuals."
+  },
+  {
+    "question": "Can common-law spouses be eligible for Penn State benefits?",
+    "answer": "No, because of the state of Pennsylvania's requirement for a state license to wed, common-law spouses are not eligible for Penn State benefits."
+  }
+]

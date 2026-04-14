@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the Matrix Self-Assessment Exam provided on the website?",
+    "answer": "The Matrix Self-Assessment Exam is designed to allow students to assess their understanding of matrix algebra concepts and methods covered in this section. It serves as a self-check tool."
+  },
+  {
+    "question": "Which courses are listed as prerequisites for the sections in this matrix algebra review?",
+    "answer": "The prerequisite courses listed for the sections in this matrix algebra review are STAT 414, STAT 501, STAT 504, and STAT 505."
+  },
+  {
+    "question": "What is the recommended course for students who score below 70% on the Matrix Self-Assessment Exam?",
+    "answer": "Students who score below 70% are strongly encouraged to take MATH 220 (2 credits) or an equivalent course."
+  },
+  {
+    "question": "What is the purpose of the additional linear algebra online materials provided on the website?",
+    "answer": "The additional linear algebra online materials, such as MIT Lectures from Open Courseware, Princeton Review Sessions, Khan Academy Review on Linear Algebra, and Wikipedia Articles on Linear Algebra, are intended to provide further resources for students who wish to learn more about linear algebra."
+  },
+  {
+    "question": "What is the recommended level of completion for sections M.1 - M.4 in the matrix algebra review?",
+    "answer": "Sections M.1 - M.4 are marked as 'Required', indicating that students should have a good understanding of these topics."
+  },
+  {
+    "question": "What advanced topics are covered in section M.5 of the matrix algebra review?",
+    "answer": "Section M.5 covers advanced topics in matrix algebra, with 5.1 and 5.4 marked as 'Required' and 5.2 and 5.3 marked as 'Recommended'."
+  },
+  {
+    "question": "What is the purpose of the 'Early Warning Signal' mentioned in the matrix algebra review?",
+    "answer": "The 'Early Warning Signal' is intended to serve as a signal for students who may struggle with the concepts and methods presented in this matrix algebra review, indicating that they might face difficulties in courses that expect this foundation."
+  },
+  {
+    "question": "Does completing the self-assessment successfully guarantee success in related courses?",
+    "answer": "Completing the self-assessment successfully does not automatically ensure success in any of the courses that use this foundation."
+  },
+  {
+    "question": "What is the purpose of the matrix definitions, arithmetic, properties, and inverse sections (M.1 - M.4) in the matrix algebra review?",
+    "answer": "The matrix definitions, arithmetic, properties, and inverse sections (M.1 - M.4) are essential parts of the matrix algebra review, providing students with a foundational understanding of matrices."
+  },
+  {
+    "question": "What is the purpose of the ethics and statistics section in the matrix algebra review?",
+    "answer": "The 'Ethics and Statistics' section is not explicitly covered in the provided context. However, it can be found as a separate topic in the matrix algebra review, focusing on the ethical considerations and applications of statistics."
+  }
+]

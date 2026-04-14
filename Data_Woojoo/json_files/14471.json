@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is CYBER 456: Information Security Management, offering 3 credits."
+  },
+  {
+    "question": "What are the contemporary security issues covered in this course?",
+    "answer": "Contemporary security issues covered include communication technologies supporting critical infrastructure services, networked systems complexity, greater access, and a growing emphasis on the Internet."
+  },
+  {
+    "question": "What are the security management processes, architecture, and models taught in this course?",
+    "answer": "Security management processes, architecture, and models taught include security planning, analysis, and safeguards."
+  },
+  {
+    "question": "What is the focus of risk analysis and management in this course?",
+    "answer": "Risk analysis and management focuses on identifying, assessing, and mitigating potential risks to information systems and network security."
+  },
+  {
+    "question": "What does the course cover regarding security policies development and administration?",
+    "answer": "The course covers developing and administering security policies for effective management of information security."
+  },
+  {
+    "question": "What is included in contingency planning, incident handling, and response in this course?",
+    "answer": "Contingency planning, incident handling, and response cover preparing for and responding to security incidents or emergencies."
+  },
+  {
+    "question": "What are the security standards and certification processes covered in this course?",
+    "answer": "The course covers various security standards and certification processes that organizations follow to ensure secure operations."
+  },
+  {
+    "question": "What is the major component of the course regarding case studies and projects?",
+    "answer": "Several case studies and a final team-based project are a major component of the course, incorporating collaborative and action-learning experiences wherever appropriate."
+  },
+  {
+    "question": "What enforced prerequisites are required for enrollment in this course?",
+    "answer": "Enforced prerequisites at enrollment include a C or better in IST 220 and either SRA 221 or CYBER 221."
+  },
+  {
+    "question": "What skills will students practice through this course?",
+    "answer": "Students will practice writing, speaking, and application of concepts, theories, and technologies that define the course."
+  }
+]

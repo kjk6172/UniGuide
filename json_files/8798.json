@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the device made of that provides experimental proof for controlling the momentum of electrons?",
+    "answer": "The device is made of bilayer graphene."
+  },
+  {
+    "question": "Who directed the research on the device made of bilayer graphene?",
+    "answer": "Jun Zhu, associate professor of physics at Penn State."
+  },
+  {
+    "question": "What is the new field of physics that this research contributes to?",
+    "answer": "The research contributes to a new field of physics called valleytronics."
+  },
+  {
+    "question": "How does the device manipulate electrons based on other variables?",
+    "answer": "The device manipulates electrons based on their valley state, which is based on their energy in relation to their momentum."
+  },
+  {
+    "question": "What are the red and blue valley states inside a sheet of bilayer graphene normally occupied by?",
+    "answer": "Inside a sheet of bilayer graphene, electrons will normally occupy both red and blue valley states and travel in all directions."
+  },
+  {
+    "question": "What does the device created by Jing Li do to the red and blue cars (electrons) inside the gap?",
+    "answer": "The device makes the red cars go in one direction and the blue cars go in the opposite direction."
+  },
+  {
+    "question": "Why are smaller resistance and lower power consumption important for electronic devices?",
+    "answer": "Smaller resistance means power consumption is lower in electronic devices, and less heat is generated. Both power consumption and thermal management are challenges in current miniaturized devices."
+  },
+  {
+    "question": "What is the name of the journal where the paper about this research appears?",
+    "answer": "The paper appears online in the journal Nature Nanotechnology."
+  },
+  {
+    "question": "Who performed numerical studies to model the behavior of the wires in the research?",
+    "answer": "Ke Wang and Yafei Ren, and their advisor Zenhua Qiao of University of Science and Technology of China."
+  },
+  {
+    "question": "What funding agencies supported this project?",
+    "answer": "The U.S. Office of Naval Research, the National Science Foundation, and funding agencies in China and Japan funded this project."
+  }
+]

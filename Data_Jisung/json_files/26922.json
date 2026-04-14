@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are transformations of variables used for in regression?",
+    "answer": "Transformations of variables are used in regression to describe curvature and sometimes to adjust for nonconstant variance in the errors (and y-variable)."
+  },
+  {
+    "question": "How can one determine a model that fits the data when there is a curvature in the data?",
+    "answer": "One might have to use trial and error data exploration to determine a model that fits the data. In the trial and error approach, you might try polynomial models or transformations of the x-variable(s) and/or y-variable such as square root, logarithmic, or reciprocal transformations."
+  },
+  {
+    "question": "When should transformations be applied to the predictors or response?",
+    "answer": "If there are strong nonlinear trends in one or more residual plots, try transformations of the x-variable(s). If there is evidence of nonnormality and/or nonconstant variance problems in one or more residual plots, try transformations of the y-variable (e.g., ln(y), sqrt(y), y^-1)."
+  },
+  {
+    "question": "Why are logarithms often used in regression?",
+    "answer": "Logarithms are often used because they are connected to common exponential growth and power curve relationships. An equivalent way to express exponential growth is that the logarithm of y is a straight-line function of x, and an equivalent way to write a power curve equation is that the logarithm of y is a straight-line function of the logarithm of x."
+  },
+  {
+    "question": "What is a log-log regression equation?",
+    "answer": "A log-log regression equation is an equivalent way to write a power curve equation, where the logarithm of y is a straight-line function of the logarithm of x."
+  },
+  {
+    "question": "What are Box-Cox transformations?",
+    "answer": "Box-Cox transformations are a family of power transformations on Y such that Y'=Y^λ, where λ is a parameter to be determined using the data."
+  },
+  {
+    "question": "What is the normal error regression model with a Box-Cox transformation?",
+    "answer": "The normal error regression model with a Box-Cox transformation is Y_i^λ = β_0 + β_1X_i + ε_i."
+  },
+  {
+    "question": "How can the maximum likelihood estimate λ be found using Box-Cox transformations?",
+    "answer": "The estimation method of maximum likelihood can be used to estimate λ or a simple search over a range of candidate values may be performed (e.g., λ=-4.0,-3.5,-3.0,... ,3.0,3.5,4.0)."
+  },
+  {
+    "question": "What is the standardization process for Box-Cox transformations?",
+    "answer": "The standardization is Wi = {K1(Yi^λ - 1), if λ ≠ 0 and Ki = 1/λ K2^(λ-1) if λ = 0, where Ki = ∏i=1n Yi^(1/n) and Wi are the standardized observations."
+  },
+  {
+    "question": "What is the purpose of standardizing the observations in Box-Cox transformations?",
+    "answer": "The standardization is performed so that the analysis using the SSEs does not depend on λ."
+  }
+]

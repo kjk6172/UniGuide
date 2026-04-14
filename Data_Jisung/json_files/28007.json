@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is CHEM 213 Laboratory in Organic Chemistry, offering 2 credits."
+  },
+  {
+    "question": "What are some basic laboratory operations covered in this course?",
+    "answer": "Basic laboratory operations include synthesis and chemical or instrumental analysis, recrystallization/melting point determination, distillation, liquid/liquid extraction, thin layer chromatography, column chromatography."
+  },
+  {
+    "question": "What techniques will students learn to master in this course?",
+    "answer": "Students will learn to master basic techniques such as recrystallization/melting point determination, distillation, liquid/liquid extraction, thin layer chromatography, and column chromatography."
+  },
+  {
+    "question": "What kind of instrumentation will students have access to for characterizing synthetic products or organic unknowns?",
+    "answer": "Students will have access to instrumentation such as IR, NMR, UV/Vis spectroscopy, mass spectrometry, polarimetry, HPLC, GC, and GC-MS."
+  },
+  {
+    "question": "What is the prerequisite for this course?",
+    "answer": "The prerequisite for this course is Chemistry 210."
+  },
+  {
+    "question": "Is CHEM 212 a prerequisite or co-requisite for this course?",
+    "answer": "Chemistry 212 may be a co-requisite for this course, as it provides the theoretical background for the reaction chemistry and spectroscopic characterization of organic molecules."
+  },
+  {
+    "question": "Why can't students receive credit for both CHEM 203 and CHEM 213?",
+    "answer": "Students may not receive credit for both CHEM 203 and CHEM 213 because of duplication of subject matter."
+  },
+  {
+    "question": "How does the format of CHEM 213 vary across locations?",
+    "answer": "The number of credits and meeting times for CHEM 213 may vary from location to location. Some locations offer it as two one-credit courses to be taken in sequential semesters, whereas others offer it as a single-semester two-credit course."
+  },
+  {
+    "question": "What is the prerequisite/concurrent requirement for CHEM 212 when CHEM 213 is taken as a single-semester two-credit course?",
+    "answer": "The prerequisite/concurrent requirement for CHEM 212 does not apply when CHEM 213 is taken as a single-semester two-credit course."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What methods can be used to assess the assumptions of a multiple linear regression model?",
+    "answer": "The methods learned in Lesson 4 can be used to assess the assumptions of a multiple linear regression model, including creating scatterplots with residuals on the vertical axis and fitted values or predictors on the horizontal axis, checking for approximate normality using histograms, boxplots, and normal probability plots, and examining the residuals over time or space."
+  },
+  {
+    "question": "What does the 'L' condition in a multiple linear regression model refer to?",
+    "answer": "The 'L' condition in a multiple linear regression model refers to the average of the residuals remaining close to 0 as we scan the plot from left to right, which affirms that the mean of the response variable is correctly predicted by the model."
+  },
+  {
+    "question": "What does the 'E' condition in a multiple linear regression model refer to?",
+    "answer": "The 'E' condition in a multiple linear regression model refers to the spread of the residuals remaining approximately constant as we scan the plot from left to right, which affirms that the variance of the response variable is correctly predicted by the model."
+  },
+  {
+    "question": "What may necessitate remedial action in a multiple linear regression model?",
+    "answer": "Violation of any of the three conditions (L, E, and I) may necessitate remedial action such as transforming one or more predictors and/or the response variable, depending on the severity of the violation."
+  },
+  {
+    "question": "What does the 'I' condition in a multiple linear regression model refer to?",
+    "answer": "The 'I' condition in a multiple linear regression model refers to there being no systematic non-random pattern when creating a scatterplot with residuals on the vertical axis and time or space sequence on the horizontal axis, which affirms that there is no trend in the data over time or space."
+  },
+  {
+    "question": "What may suggest the need for transformations of one or more predictors and/or the response variable in a multiple linear regression model?",
+    "answer": "Violation of either the 'L' or 'E' condition for at least one residual plot may suggest the need for transformations of one or more predictors and/or the response variable."
+  },
+  {
+    "question": "What can be done to check for approximate normality in a multiple linear regression model?",
+    "answer": "Create a histogram, boxplot, and/or normal probability plot of the residuals to check for approximate normality (the 'N' condition)."
+  },
+  {
+    "question": "What may indicate the predictor in question might be usefully added to the model?",
+    "answer": "Creating a scatterplot with the residuals on the vertical axis and each of the available predictors that have been omitted from the model on the horizontal axes and visually assessing whether there are no strong linear or simple nonlinear trends in the plot may indicate the predictor in question might be usefully added to the model."
+  },
+  {
+    "question": "What can be done if a scatterplot of completely random points appears to have patterns?",
+    "answer": "Residual analysis should be done thoroughly and carefully but without over-interpreting every slight anomaly. Serious problems with the multiple linear regression model generally reveal themselves pretty clearly in one or more residual plots. If a residual plot looks 'mostly OK,' chances are it is fine."
+  }
+]

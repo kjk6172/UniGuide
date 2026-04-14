@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Greek letter sigma used for in mathematics?",
+    "answer": "The Greek letter sigma is used to indicate that we need to sum (i.e., add) a series of numbers."
+  },
+  {
+    "question": "How can we represent the sum of four numbers using sigma notation?",
+    "answer": "σx> represents the sum of four numbers, where x> = {x1, x2, x3, x4}."
+  },
+  {
+    "question": "What is an example of a problem that can be solved using sigma notation?",
+    "answer": "Four children comparing their pieces of candy: σx> = 9 + 8 + 10 + 8 = 35."
+  },
+  {
+    "question": "What does the expression σx>2 represent?",
+    "answer": "σx>2 represents the sum of all squared values in a series."
+  },
+  {
+    "question": "How can we square a series of numbers that have already been added using sigma notation?",
+    "answer": "(σx>)2 represents the square of a sum of a series of numbers."
+  },
+  {
+    "question": "What is the difference between σx>2 and (σx>)2?",
+    "answer": "σx>2 represents the sum of all squared values in a series, while (σx>)2 represents the square of the sum of a series."
+  },
+  {
+    "question": "What is the purpose of the sigma notation in statistics?",
+    "answer": "Sigma notation is used to simplify complex mathematical expressions, especially in statistics, where it is often used to represent the sum of many terms."
+  },
+  {
+    "question": "How does sigma notation help in solving problems involving multiple variables?",
+    "answer": "Sigma notation allows us to represent and solve problems involving multiple variables by treating them as a single entity, making it easier to understand and manipulate the problem."
+  },
+  {
+    "question": "What is the significance of the variable 'x' in sigma notation?",
+    "answer": "In sigma notation, x represents each term in the series being summed. The subscript i indicates the position of the term in the series."
+  }
+]

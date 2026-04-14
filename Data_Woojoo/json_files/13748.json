@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named REST 575: Quantitative Analysis for Real Estate"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the purpose of REST 575?",
+    "answer": "The purpose of REST 575 is to provide students with working knowledge of some quantitative methods and their applications in business, as well as using statistical analysis software for business analyses and decision-making."
+  },
+  {
+    "question": "What problems can students solve by the end of this course?",
+    "answer": "By the end of the course, students will be able to solve real estate, financial, marketing, and risk management problems."
+  },
+  {
+    "question": "What is expected from students in terms of interpreting results?",
+    "answer": "Students are expected to interpret results in ways that are correct, insightful, and useful."
+  },
+  {
+    "question": "What potential problems are students aware of regarding each method?",
+    "answer": "Students will be aware of potential problems of each method."
+  },
+  {
+    "question": "What corrections can students make if the problems are present?",
+    "answer": "Students know how to make corrections if these problems are present."
+  },
+  {
+    "question": "What software will students have working knowledge of by the end of this course?",
+    "answer": "Students will have developed working knowledge of statistical analysis software widely used by quantitative analysts."
+  },
+  {
+    "question": "What is the prerequisite for REST 575?",
+    "answer": "The prerequisite for REST 575 is STAT 500"
+  },
+  {
+    "question": "How does this course contribute to students' understanding of quantitative methods?",
+    "answer": "This course contributes to students' understanding of the purposes of these methods and how to use them for solving real estate, financial, marketing, and risk management problems."
+  }
+]

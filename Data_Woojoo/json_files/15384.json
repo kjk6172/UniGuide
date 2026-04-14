@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What operating systems does Canvas, Penn State's Learning Management System (LMS), support?",
+    "answer": "Canvas supports most recent versions of Microsoft Windows and Apple Mac operating systems. To determine if your operating system is supported, please review the Canvas Computer Specifications."
+  },
+  {
+    "question": "What browsers does Canvas support?",
+    "answer": "Canvas supports the last two versions of every major browser release. We highly recommend updating to the newest version of whatever browser you are using. To determine if your browser is supported, please review the list of Canvas Supported Browsers."
+  },
+  {
+    "question": "Does Canvas support Internet Explorer?",
+    "answer": "No, Canvas does not support the use of Internet Explorer. Students and instructors should choose a different browser to use."
+  },
+  {
+    "question": "What are the additional requirements for using Canvas LMS?",
+    "answer": "For a list of software, hardware, and computer settings specifically required by the Canvas LMS, please review Canvas' computer specifications."
+  },
+  {
+    "question": "What software do Penn State students have access to?",
+    "answer": "All Penn State students have access to Microsoft Office 365, including Microsoft Office applications such as Word, Excel, and PowerPoint."
+  },
+  {
+    "question": "What is a recommended PDF reader for Canvas?",
+    "answer": "A recommended PDF reader for Canvas is Adobe Reader."
+  },
+  {
+    "question": "What are the minimum monitor resolution requirements for using Canvas?",
+    "answer": "A monitor capable of at least 1024 x 768 resolution is required."
+  },
+  {
+    "question": "What audio equipment is needed for using Canvas?",
+    "answer": "Microphone and speakers are required."
+  },
+  {
+    "question": "Is a webcam recommended for using Canvas?",
+    "answer": "A standard webcam is recommended as many courses may require a webcam for assignments or exam proctoring software."
+  },
+  {
+    "question": "Can I use the Canvas mobile app on my device?",
+    "answer": "To determine if your device is capable of using the Canvas Mobile App, please review the Canvas Mobile App Requirements."
+  }
+]

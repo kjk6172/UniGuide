@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Aerogel?",
+    "answer": "Aerogel is the lightest and lowest-density solid known to exist. It is typically 50-99.5% air, yet can hold 500 to 4,000 times its weight in applied force!"
+  },
+  {
+    "question": "What demonstrates the power of increased surface area?",
+    "answer": "A bubbling catalytic breakdown of hydrogen peroxide with either silver foil or powder."
+  },
+  {
+    "question": "What is the goal of the Antibodies Procedure demonstration?",
+    "answer": "The goal of this demonstrate to visitors that antibodies help in preventing sickness by destroying antigens that enter the body."
+  },
+  {
+    "question": "What happens when you charge your cell phone in the Batteries activity?",
+    "answer": "In this activity, hook up a simple electrochemical cell to a voltmeter to see how chemical energy can be converted to electricity."
+  },
+  {
+    "question": "What is the goal of the Color Displays demonstration?",
+    "answer": "Look through a lens to see the individual pixels on the screen, and then turn up the magnification to see that each pixel is composed of red, green, and blue subpixels. Play with a macro-scale model that uses a tricolor LED to represent how the color of a pixel can be tuned to any color of the rainbow."
+  },
+  {
+    "question": "What does Computer Logic activity break down?",
+    "answer": "Break down the process in this activity as you help a friendly character make some decisions about his day through basic truth tables and logic gates. The activity has built-in levels that can be presented as appropriate for different age and time constraints."
+  },
+  {
+    "question": "What is the goal of the Environmental Cleanup activity?",
+    "answer": "This activity demonstrates new technology that uses nanoparticles of iron to combat toxic pollutants in soil and ground water."
+  },
+  {
+    "question": "What does Gore-Tex demonstrate?",
+    "answer": "Gore-tex can allow some things through but keeps others out. Specifically, it lets through gases but keeps water or other liquids out."
+  },
+  {
+    "question": "What is the goal of the Nano-Gold for Cancer Therapy activity?",
+    "answer": "In this activity, visitors tackle this problem, experimenting with LED flashlights and real nano-gold solutions to determine the optimal wavelength of light and particle size."
+  }
+]

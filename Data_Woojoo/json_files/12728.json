@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the form for the Spend A Summer Day Questionnaire?",
+    "answer": "The form includes fields for First Name, Last Name, Email Address, T-Shirt Size, Intended Major, a question for additional inquiries, an option to schedule a follow-up session on Zoom, and a field for comments about the visit to campus."
+  },
+  {
+    "question": "What are the available options for intended major in the Spend A Summer Day Questionnaire?",
+    "answer": "The available options for intended major are Advertising/Public Relations, Film Production, Journalism, Media Studies, Telecommunications and Media Industries, and Undecided."
+  },
+  {
+    "question": "What T-Shirt sizes are available in the Spend A Summer Day Questionnaire?",
+    "answer": "The available T-Shirt sizes are Small, Medium, Large, and Extra Large."
+  },
+  {
+    "question": "Is there a field for comments about the visit to campus in the Spend A Summer Day Questionnaire?",
+    "answer": "Yes, there is a field for comments about the visit to campus in the Spend A Summer Day Questionnaire."
+  },
+  {
+    "question": "What is the purpose of the Spend A Summer Day Questionnaire?",
+    "answer": "The Spend A Summer Day Questionnaire is used to gather information from visitors, such as their contact details and intended major, and to offer a free Bellisario College T-shirt. It also includes an option for scheduling a follow-up session on Zoom and a field for comments about the visit to campus."
+  },
+  {
+    "question": "What is the question in the Spend A Summer Day Questionnaire that asks if there are any additional inquiries?",
+    "answer": "The question in the Spend A Summer Day Questionnaire that asks if there are any additional inquiries is: 'Is there anything you would like to know that was not covered during your visit?'"
+  },
+  {
+    "question": "What options are available for scheduling a follow-up session on Zoom in the Spend A Summer Day Questionnaire?",
+    "answer": "The options for scheduling a follow-up session on Zoom in the Spend A Summer Day Questionnaire are 'Yes' and 'No'."
+  },
+  {
+    "question": "What is the purpose of the field for comments about the visit to campus in the Spend A Summer Day Questionnaire?",
+    "answer": "The purpose of the field for comments about the visit to campus in the Spend A Summer Day Questionnaire is to gather feedback from visitors about their experience on campus."
+  },
+  {
+    "question": "What is the question in the Spend A Summer Day Questionnaire that asks if the visitor would like to schedule a follow-up session on Zoom?",
+    "answer": "The question in the Spend A Summer Day Questionnaire that asks if the visitor would like to schedule a follow-up session on Zoom is: 'Would you like to schedule a follow-up session on Zoom?'"
+  },
+  {
+    "question": "What is the purpose of the Spend A Summer Day Questionnaire's field for intended major?",
+    "answer": "The purpose of the Spend A Summer Day Questionnaire's field for intended major is to gather information about the visitor's intended major at the Bellisario College."
+  }
+]

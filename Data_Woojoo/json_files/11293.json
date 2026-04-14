@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is LISTSERV?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  },
+  {
+    "question": "How can I subscribe or unsubscribe to a list using LISTSERV?",
+    "answer": "You can use the subscription management screen to subscribe or unsubscribe to a list. If all settings are not displayed, use the 'Show Advanced' button."
+  },
+  {
+    "question": "What information do I need to provide for my subscription?",
+    "answer": "You need to provide a List Name, Email Address, and either a first and last name or 'Anonymous'. You can also change your subscription name using the Name text box."
+  },
+  {
+    "question": "What are the different types of subscriptions available?",
+    "answer": "The available subscription types are Regular, Digest (Traditional), Digest (MIME Format), Digest (HTML Format), Index (Traditional), and Index (HTML Format)."
+  },
+  {
+    "question": "What is a digest subscription?",
+    "answer": "With a digest subscription, you receive larger messages called digests at regular intervals. These digests are collections of individual list postings. Digests are a good compromise between reading everything as it is posted and feeling like the list is clogging your mailbox with a large number of individual postings."
+  },
+  {
+    "question": "What are the different digest formats?",
+    "answer": "There are three digest formats: a traditional text-only format, a MIME format, and an HTML format."
+  },
+  {
+    "question": "What is an index subscription?",
+    "answer": "With an index subscription, you receive short index messages at regular intervals. These indexes show you what is being discussed on the list without including the text of the individual postings. For each posting, the date, the author's name and email address, the subject of the message, and the number of lines are listed."
+  },
+  {
+    "question": "What are the mail header style options?",
+    "answer": "The mail header style options are Normal LISTSERV-Style Header, Full mail headers (normally the default), containing Internet routing information, MIME headers, and so forth. The 'To' header contains the address of the list. The other option is LISTSERV-Style with List Name in Subject."
+  },
+  {
+    "question": "What are acknowledgement options?",
+    "answer": "Acknowledgement options include No Acknowledgements, Short Message Confirming Receipt (typically the default), and Receive Copy of Own Postings."
+  }
+]

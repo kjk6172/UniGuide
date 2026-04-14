@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What equipment measures concentrations of ammonia-nitrogen, nitrate-nitrogen and nitrite-nitrogen, phosphate-P, and total phosphorus and silica?",
+    "answer": "The Automated Wet Chemistry Analyzer (Seal AQ2). For more information or to utilize this equipment, please contact Ekaterina (Katya) Bazilevskaya."
+  },
+  {
+    "question": "What is the purpose of the Oryx DTS?",
+    "answer": "The Oryx Distributed Temperature Sensor measures temperatures by means of optical fibers. If you are interested in using this equipment, please contact Sanjay Srinivasan."
+  },
+  {
+    "question": "What is the Syscak Pro Switch 48 Resistivity ERI used for?",
+    "answer": "The Syscak Pro Switch 48 Resistivity ERI is an all-in-one multi-node resistivity and induction polarization imaging system. For more information or to utilize this equipment, please contact Andrew Nyblade."
+  },
+  {
+    "question": "What does the California Analytical Instruments 700 FTIR analyzer measure?",
+    "answer": "The California Analytical Instruments 700 FTIR analyzer provides fast, continuous measurement of gases that have an infrared absorption spectrum. For more information or to utilize this equipment, please contact Eileen Fabian."
+  },
+  {
+    "question": "What is the GSSI EMP-400 profiler used for?",
+    "answer": "The GSSI EMP-400 profiler is a powerful electromagnetic induction tool. For more information or to utilize this equipment, please contact Patrick Drohan."
+  },
+  {
+    "question": "What can the INNOVA Photoacoustic Multi-Gas Infrared Analyzer be used to measure?",
+    "answer": "The California Analytical Instruments 1412 IR is a bench-top analyzer that can be used to measure any gas in the IR absorption spectrum. For more information or to utilize this equipment, please contact Eileen Fabian."
+  },
+  {
+    "question": "What does the Dionex ICS-3000 Integrion HP Ion Chromatograph (HPIC) measure?",
+    "answer": "The Dionex ICS-3000 Integrion HP Ion Chromatograph (HPIC) measures concentrations of anions and cations. For more information or to utilize this equipment, please contact Nathaniel Warner."
+  },
+  {
+    "question": "What is the LI-6400XT used for?",
+    "answer": "The LI-6400XT is a gas exchange system that computes photosynthesis from differences in CO2 and H2O between in-chamber conditions and pre-chamber conditions. For more information or to utilize this equipment, please contact Michela Centinari."
+  },
+  {
+    "question": "What does the Milestone DMA-80 Direct Mercury Analyzer measure?",
+    "answer": "The Milestone DMA-80 Direct Mercury Analyzer measures mercury concentrations in liquid and solid samples. For more information or to utilize this equipment, please contact Jordan Bisanz."
+  },
+  {
+    "question": "What does the TSI Nanoscan SMPS Nanoparticle Sizer 3910 and Optical PSA measure?",
+    "answer": "The TSI Nanoscan SMPS Nanoparticle Sizer 3910 and Optical PSA is a portable real-time instrument that quickly and accurately measures particles ranging three orders of size magnitude from 10 nanometers to 10 micrometers. For more information or to utilize this equipment, please contact Shimin Liu."
+  }
+]

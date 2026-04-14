@@ -1,0 +1,42 @@
+[
+  {
+    "question": "At which campus can I study the Computer Engineering, Minor (Engineering) program?",
+    "answer": "Requirements for a minor may be completed at any campus location offering the specified courses for the minor. Students may not change from a campus that offers their major to a campus that does not offer their major for the purpose of completing a minor."
+  },
+  {
+    "question": "What is Computer Engineering?",
+    "answer": "Computer engineering is the study of the design, analysis, and implementation of computer systems including processors, memory, embedded devices, and data communication systems for a wide range of application domains. It includes the study of digital systems, computer architecture, and computer networks."
+  },
+  {
+    "question": "What are the objectives of the university's academic advising program?",
+    "answer": "The objectives of the university's academic advising program are to help advisees identify and achieve their academic goals, to promote their intellectual discovery, and to encourage students to take advantage of both in-and out-of class educational opportunities in order that they become self-directed learners and decision makers."
+  },
+  {
+    "question": "What careers can graduates with a minor in computer engineering find?",
+    "answer": "Graduates with a minor in computer engineering can find positions where they will apply their knowledge of hardware systems and skills with technology companies and with companies in a broader range of fields such as aerospace, communication, entertainment, finance, healthcare, transportation, and defense."
+  },
+  {
+    "question": "What graduate studies can graduates of this minor pursue?",
+    "answer": "Graduates of this minor can pursue graduate studies in computer engineering, and related disciplines, concentrating in specialized areas such as multicore architectures, low-power architectures, application-specific hardware architectures, and computer networking."
+  },
+  {
+    "question": "What is the program code for Computer Engineering, Minor (Engineering)?",
+    "answer": "The program code for Computer Engineering, Minor (Engineering) is CMPEN_UMNR."
+  },
+  {
+    "question": "What are the prescribed courses required for the Computer Engineering, Minor (Engineering)?",
+    "answer": "The prescribed courses for the Computer Engineering, Minor (Engineering) include Computer Organization And Design (CMPEN 331), Introduction to Computer Architecture (CMPEN 431), Communication Networks (CMPEN/EE 362)."
+  },
+  {
+    "question": "What additional courses can be taken for the Computer Engineering, Minor (Engineering)?",
+    "answer": "Additional courses for the Computer Engineering, Minor (Engineering) include Digital Design: Theory and Practice (CMPEN 270), Introduction to Digital Systems (CMPEN 271), and Digital Design Laboratory (CMPEN 275)."
+  },
+  {
+    "question": "Who can I contact for academic advising in the Department of Computer Science and Engineering at University Park?",
+    "answer": "For academic advising in the Department of Computer Science and Engineering at University Park, you can contact trk149@psu.edu or bam136@psu.edu."
+  },
+  {
+    "question": "Where can I find more information about potential career options for graduates with a minor in Computer Engineering?",
+    "answer": "More information about potential career options for graduates with a minor in Computer Engineering can be found at <https://www.eecs.psu.edu>"
+  }
+]

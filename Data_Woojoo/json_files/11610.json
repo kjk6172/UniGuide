@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided by Penn State IT?",
+    "answer": "The service provided by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "Where can one find the archives for LISTSERV messages?",
+    "answer": "The archives for LISTSERV messages can be found at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can a user log in to access LISTSERV services?",
+    "answer": "A user can log in to access LISTSERV services by visiting LISTS.PSU.EDU and clicking on the 'Log In' button."
+  },
+  {
+    "question": "What is the email address for comments and questions about LISTSERV?",
+    "answer": "The email address for comments and questions about LISTSERV is lsvmaint@psu.edu."
+  },
+  {
+    "question": "When does Penn State IT test systems, which may affect the availability of services like LISTSERV?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What are the options available for viewing LISTSERV archives?",
+    "answer": "The options available for viewing LISTSERV archives include ATOM, RSS1, and RSS2 formats."
+  },
+  {
+    "question": "How can a user register for LISTSERV services?",
+    "answer": "A user can register for LISTSERV services by clicking on the 'Register' button at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the name of Penn State University Libraries Newswire?",
+    "answer": "The name of Penn State University Libraries Newswire is L-LIBRARIES-WIRE."
+  },
+  {
+    "question": "Who maintains the LISTSERV service at Penn State?",
+    "answer": "The LISTSERV service at Penn State is maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What is the copyright year for the website content?",
+    "answer": "The copyright year for the website content is 2020, as stated on the footer of the page."
+  }
+]

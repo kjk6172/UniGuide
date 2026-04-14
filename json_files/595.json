@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who founded the Integrated Circuits and Systems Laboratory (ICSL) in August 2014?",
+    "answer": "Dr. Mehdi Kiani"
+  },
+  {
+    "question": "What are the main research fields at ICSL?",
+    "answer": "Analog, Mixed-Signal, RF, and Power-Management Integrated Circuits and Systems, Wireless Power and Data Transfer (Inductive, Ultrasound, Magnetoelectric), Neural Interface, Implantable Microelectronic Devices, Ultrasound-Based Medical Technologies, Wireless Sensing and Actuating, Energy Harvesting"
+  },
+  {
+    "question": "What is the ultimate goal of ICSL?",
+    "answer": "To develop novel technologies for state-of-the-art medical devices and self-powered wireless sensing and actuating systems to help people with disabilities and improve the quality of life"
+  },
+  {
+    "question": "What was the title of the Integrated Circuit (IC) Design presented in JSSC17 and ISSCC17?",
+    "answer": "Voltage/current-mode power management IC for robust inductive power transmission"
+  },
+  {
+    "question": "What was the title of the Neural Interface System-on-Chip presented in Sensors16?",
+    "answer": "Wireless Multi-Channel Gastric Interface IC"
+  },
+  {
+    "question": "What is the title of the Energy Harvesting IC presented in ISSCC19?",
+    "answer": "Multi-Beam Piezoelectric Energy Harvesting IC"
+  },
+  {
+    "question": "What is the title of the Wireless Power/Data Transfer technology presented in TCAS-II17?",
+    "answer": "Hybrid Inductive/Ultrasonic Link"
+  },
+  {
+    "question": "What is the title of the Assistive Technology presented at TBioCAS19?",
+    "answer": "Eyelid Drive System"
+  },
+  {
+    "question": "Who received the 'Melvin P. Bloom Memorial Outstanding Doctoral Research Award' in Electrical Engineering?",
+    "answer": "Hesam"
+  },
+  {
+    "question": "Who received the 2019 'Harold F. Martin Graduate Assistant Outstanding Teaching Award'?",
+    "answer": "Philip"
+  }
+]

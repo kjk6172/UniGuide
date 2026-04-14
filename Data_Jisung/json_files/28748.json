@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is MATH 231: Calculus of Several Variables"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 2 credits."
+  },
+  {
+    "question": "What is the subject of MATH 231?",
+    "answer": "The subject of MATH 231 is Analytic geometry in space; partial differentiation and applications."
+  },
+  {
+    "question": "Who can enroll in this course?",
+    "answer": "Students who have passed MATH 230 or MATH 230H may not schedule this course. Enforced Prerequisite at Enrollment: MATH 141, MATH 141B, MATH 141E, MATH 141G, or MATH 141H."
+  },
+  {
+    "question": "What is the prerequisite for this course if you have passed MATH 230 or MATH 230H?",
+    "answer": "If you have passed MATH 230 or MATH 230H, you cannot schedule this course."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in MATH 231 if you haven't passed MATH 230 or MATH 230H?",
+    "answer": "The prerequisite for enrolling in MATH 231 if you haven't passed MATH 230 or MATH 230H is to have completed one of the following courses: MATH 141, MATH 141B, MATH 141E, MATH 141G, or MATH 141H."
+  },
+  {
+    "question": "Which degree program requires MATH 231 as a part of its curriculum?",
+    "answer": "MATH 231 is a part of the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What are the possible course codes for the prerequisite of MATH 231?",
+    "answer": "The possible course codes for the prerequisite of MATH 231 are MATH 141, MATH 141B, MATH 141E, MATH 141G, and MATH 141H."
+  },
+  {
+    "question": "What is the purpose of MATH 231?",
+    "answer": "The purpose of MATH 231 is to study analytic geometry in space; partial differentiation and applications."
+  }
+]

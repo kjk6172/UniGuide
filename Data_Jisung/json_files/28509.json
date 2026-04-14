@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "GD 210: User Interface Design and Prototyping"
+  },
+  {
+    "question": "How many credits does GD 210 have?",
+    "answer": "3 Credits/Maximum of 6"
+  },
+  {
+    "question": "What will students learn in this course?",
+    "answer": "Students will apply knowledge in User Interface (UI) design and practice designing and prototyping compelling visual interfaces for multiple platforms."
+  },
+  {
+    "question": "Which platforms will students focus on in this course?",
+    "answer": "Students will focus on websites, physical spaces, mobile environments, and wearable environments."
+  },
+  {
+    "question": "What is the emphasis of the course for designing interfaces?",
+    "answer": "The emphasis of the course is placed upon designing for desktop and mobile environments through project-based learning and critique."
+  },
+  {
+    "question": "What knowledge will students acquire in GD 210 that they already have from GD 110?",
+    "answer": "Students will apply the knowledge they acquired in GD 110: User Experience Design: Concepts & Principals, which includes understanding user behavior and applying technical knowledge in learning design systems and standards for desktop and mobile devices."
+  },
+  {
+    "question": "What software will students learn to increase their design capabilities?",
+    "answer": "Students will learn user interface design software to increase their design capabilities."
+  },
+  {
+    "question": "What additional skill sets will students acquire in GD 210?",
+    "answer": "Students will further their interaction design skill sets by learning prototyping software."
+  },
+  {
+    "question": "What are the enforced prerequisites at enrollment for GD 210?",
+    "answer": "The enforced prerequisite at enrollment is a C or better in GD 110."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for GD 210?",
+    "answer": "The GenEd Learning Objectives for GD 210 are Effective Communication, Creative Thinking, and Key Literacies."
+  }
+]

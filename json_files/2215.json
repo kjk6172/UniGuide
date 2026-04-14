@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the Acceptable Use of University Information Resources policy at Penn State?",
+    "answer": "The purpose of this policy is to establish and define the 'acceptable use' of The Pennsylvania State University's electronic resources to support the educational, research, and service missions of the University."
+  },
+  {
+    "question": "Who does this policy apply to?",
+    "answer": "This policy applies to all faculty, staff, students, and other individuals using Penn State's network resources, and individuals who are conducting Penn State business using external networks."
+  },
+  {
+    "question": "What is included in the scope of this policy?",
+    "answer": "The scope includes all University-owned, licensed, or managed hardware and software, the use of University network via a physical or wireless connection, regardless of the ownership of the computer or device connected to the network, and use of information."
+  },
+  {
+    "question": "What is general consent in this policy?",
+    "answer": "Individuals with access to the University's information technology resources are responsible for their appropriate use, and by their use, agree to comply with all applicable University policies, guidelines, and standards, and applicable State and Federal laws and regulations."
+  },
+  {
+    "question": "What are the principles of acceptable use in this policy?",
+    "answer": "All individuals granted access to Penn State information technology resources must agree to and accept using only authorized resources, utilizing appropriate authentication mechanisms, not attempting to access unauthorized resources, protecting their account, password, and/or authentication credentials, sharing data appropriately, not misrepresenting non-University groups or organizations, not assessing or weakening security strength without authorization, not engaging in disruptive activities, not forging identities or sending anonymous messages without recipient agreement, not damaging others' resources, complying with all licenses and contracts, protecting the security and integrity of information resources from unauthorized use, and reporting transmitting devices to University officials if requested."
+  },
+  {
+    "question": "What rights does the University reserve in terms of limiting or terminating account or use of Information Resources?",
+    "answer": "The University reserves the right, at its sole discretion, to limit, restrict, or terminate any account or use of Information Resources, and to inspect, copy, remove, or otherwise alter any data, file, or system resources that may undermine authorized use."
+  },
+  {
+    "question": "What are the consequences for policy violations?",
+    "answer": "Penn State departments or units found to operate in violation of this policy may be held accountable for remediation costs associated with a resulting information security incident or other regulatory non-compliance penalties. Faculty, staff, or students who violate this policy may be subject to appropriate disciplinary action, specifically including suspension or termination of access and/or network privileges."
+  },
+  {
+    "question": "Where can further information about this policy be found?",
+    "answer": "For questions, additional details, or to request a change to this Policy, please contact the Office of Information Security at security@psu.edu."
+  },
+  {
+    "question": "What policies does this policy cross-reference?",
+    "answer": "This policy cross-references AD53 - Privacy Statement and AD95 - Information Assurance and IT Security."
+  }
+]

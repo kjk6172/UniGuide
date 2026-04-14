@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of OSHA's publication on hearing conservation?",
+    "answer": "OSHA Hearing Conservation Publication (#3074)"
+  },
+  {
+    "question": "Where can one find information about hearing conservation provided by OSHA?",
+    "answer": "OSHA Hearing Conservation Information"
+  },
+  {
+    "question": "What organization is dedicated to hearing conservation and related issues?",
+    "answer": "National Hearing Conservation Association (NHCA)"
+  },
+  {
+    "question": "Who can be contacted for more information or assistance regarding safety at the provided website?",
+    "answer": "Doug Noble at [email protected] or 814-865-6391"
+  },
+  {
+    "question": "What safety topic is related to the prevention and protection from fire?",
+    "answer": "Fire Prevention and Protection"
+  },
+  {
+    "question": "Which safety topic deals with the safe use of machinery in a shop environment?",
+    "answer": "Machine Shop Safety"
+  },
+  {
+    "question": "What safety topic involves the safe handling, storage, and disposal of hazardous chemicals?",
+    "answer": "Hazard Communication (HazCom)"
+  },
+  {
+    "question": "Which safety topic covers the safe use of powered industrial trucks such as forklifts?",
+    "answer": "Powered Industrial Trucks (PIT)"
+  },
+  {
+    "question": "What safety topic is concerned with the prevention and control of exposure to respirable crystalline silica?",
+    "answer": "Respirable Crystalline Silica"
+  },
+  {
+    "question": "Which safety topic deals with the safe use of equipment for working at height, such as scaffolds or ladders?",
+    "answer": "Scaffold Safety"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can a student change their name on their academic record at Penn State?",
+    "answer": "The process involves completing the Name Change Form, providing two forms of identification bearing the revised name requested (one with a photograph), and submitting it to the Office of the University Registrar."
+  },
+  {
+    "question": "Can a student change their citizenship on their academic record at Penn State?",
+    "answer": "Yes, students can request an update to their status on their official Penn State academic record by completing the Citizenship Change Form and providing one of the specified documents of citizenship change."
+  },
+  {
+    "question": "How can a student change their gender on their academic record at Penn State?",
+    "answer": "Requests are initiated by the student (in person, via mail or fax). For requests due to an error, identification that confirms corrected gender is required. For requests due to a gender change, an updated driver's license or passport is needed."
+  },
+  {
+    "question": "How can a student change their ethnic background information on their academic record at Penn State?",
+    "answer": "Students can log into LionPATH and make changes on the Ethnicity page in the 'My Information' section, or they may request a change by completing the Ethnic Background Change Form and submitting it to the Office of the University Registrar."
+  },
+  {
+    "question": "What is required for a student receiving federal or state aid to change their name at Penn State?",
+    "answer": "Students must change their name with the Social Security Administration before changing their name with Penn State."
+  },
+  {
+    "question": "Where can students find the Name Change Form and Citizenship Change Form at Penn State?",
+    "answer": "Both forms can be found on the Office of the University Registrar's website."
+  },
+  {
+    "question": "What documents are required for a student to change their citizenship status on their academic record at Penn State?",
+    "answer": "One of the following documents of citizenship change is needed: Permanent Resident Card, Certificate of Citizenship, U.S. Passport, Naturalization Certificate."
+  },
+  {
+    "question": "What identification is required for a student to change their gender on their academic record at Penn State?",
+    "answer": "For requests due to an error, identification that confirms corrected gender (such as a driver's license) is needed. For requests due to a gender change, an updated driver's license or passport is required."
+  },
+  {
+    "question": "Where can students find the Ethnic Background Change Form at Penn State?",
+    "answer": "The form can be found on the Office of the University Registrar's website."
+  }
+]

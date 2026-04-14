@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research article?",
+    "answer": "Post-Traumatic Stress Disorder Is Associated With Increased Emergency Department Services and Similar Rates of Opioid Prescriptions Following Primary Total Hip Arthroplasty: A Propensity Matched Analysis"
+  },
+  {
+    "question": "What is the purpose of this study?",
+    "answer": "The purpose of this study was to compare the rates of postoperative complications, prescriptions, health care utilization, and revision arthroplasty of patients who had PTSD undergoing primary THA against a propensity matched control group of patients who did not have PTSD (NPTSD)."
+  },
+  {
+    "question": "How were the patients in the study selected?",
+    "answer": "The TriNetX database was queried to identify PTSD patients undergoing primary THA. Patients were then propensity matched in a 1:1 ratio based on twelve preoperative characteristics to a cohort of NPTSD patients."
+  },
+  {
+    "question": "What were the postoperative prescriptions and health care utilization analyzed for?",
+    "answer": "They were analyzed within 5 days, 14 days, and 1 month postoperatively."
+  },
+  {
+    "question": "What were the complications analyzed for?",
+    "answer": "Complications were analyzed within one month."
+  },
+  {
+    "question": "What were the revision arthroplasty rates analyzed for?",
+    "answer": "Revision arthroplasty rates were analyzed within 1 year and 2 years."
+  },
+  {
+    "question": "What was found regarding emergency department visits in PTSD patients?",
+    "answer": "Patients who have PTSD presented to the emergency department at significantly higher rates than NPTSD patients within 14 days and 1 month postoperatively."
+  },
+  {
+    "question": "Were opioid analgesics prescribed at similar rates between cohorts?",
+    "answer": "Within 1 month postoperatively, cohorts were prescribed opioid analgesics at similar rates (P = .709)."
+  },
+  {
+    "question": "Did patients who had PTSD receive more prescriptions per patient compared to NPTSD patients?",
+    "answer": "Yes, patients who had PTSD received more prescriptions per patient compared to NPTSD patients."
+  },
+  {
+    "question": "Were the rates of revision hip arthroplasty comparable between cohorts?",
+    "answer": "Within 2 years postoperatively, rates of revision hip arthroplasty were comparable between cohorts (P = .912)."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What service provides and maintains the LISTSERV system?",
+    "answer": "The service that provides and maintains the LISTSERV system is Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "You can find the LISTSERV Archives on the LISTSERV web interface."
+  },
+  {
+    "question": "What is UE-COUNCIL-L Home?",
+    "answer": "UE-COUNCIL-L Home refers to a specific LISTSERV list or discussion group."
+  },
+  {
+    "question": "How can I register for the LISTSERV service?",
+    "answer": "You can register for the LISTSERV service by providing an email address and password on the registration page."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV service?",
+    "answer": "If you forget your password, you can click on the 'Forgot Password?' link to recover it."
+  },
+  {
+    "question": "When are systems tested at Penn State IT?",
+    "answer": "Systems at Penn State IT are tested every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  }
+]

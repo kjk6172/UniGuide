@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security solutions for websites."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on certain websites?",
+    "answer": "Email addresses are hidden on certain websites protected by Cloudflare to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the purpose of the 'Performance & security by Cloudflare' statement on the website?",
+    "answer": "The statement 'Performance & security by Cloudflare' indicates that the website is protected and enhanced for performance by Cloudflare."
+  },
+  {
+    "question": "What does the 'Your IP:' section reveal on the website?",
+    "answer": "The 'Your IP:' section reveals your current IP address, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What does the 'Cloudflare Ray ID' represent on the website?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a request that Cloudflare processes. In this case, it is 9837c1313d4ec593."
+  }
+]

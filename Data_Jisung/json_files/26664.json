@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of some machine learning methods?",
+    "answer": "The focus of some machine learning methods is on building models to predict a quantitative or qualitative output based on a collection of inputs."
+  },
+  {
+    "question": "What is the goal of other machine learning methods?",
+    "answer": "The goal of other machine learning methods is simply to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What does this course aim to do in the field of machine learning?",
+    "answer": "This course takes an applied approach to understand the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in the field of machine learning."
+  },
+  {
+    "question": "What is Statistical Modeling in the context of this course?",
+    "answer": "Statistical Modeling, in the context of this course, refers to understanding and applying various computational tools for understanding large, complex datasets."
+  },
+  {
+    "question": "Which software is used for Statistical Modeling in this course?",
+    "answer": "R is the software used for Statistical Modeling in this course."
+  },
+  {
+    "question": "What is Univariate Linear Modeling in the context of this course?",
+    "answer": "Univariate Linear Modeling, in the context of this course, refers to a method used for building models with one input variable and one output variable."
+  },
+  {
+    "question": "What are Multivariate Methods in the context of this course?",
+    "answer": "Multivariate Methods, in the context of this course, refer to methods that involve multiple input variables and may or may not have an output variable."
+  },
+  {
+    "question": "What is Machine Learning in the context of this course?",
+    "answer": "Machine Learning, in the context of this course, refers to a broad field of study that uses computational tools to understand large, complex datasets and make predictions or find relationships."
+  },
+  {
+    "question": "What is the role of data mining in machine learning?",
+    "answer": "Data mining is a part of machine learning that involves finding patterns and relationships within large datasets."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I search for messages containing specific words on LISTSERV?",
+    "answer": "You can search for messages by entering a search string in the 'Search' box. For example, to find messages about John Kennedy, type 'John Kennedy'. To search for exact phrases or to exclude certain words, use single quotation marks and operators like OR and NOT."
+  },
+  {
+    "question": "How do I sort the results of my LISTSERV search?",
+    "answer": "You can sort the results by date/time (most recent first or chronological), subject line (A-Z or Z-A), or list name (A-Z or Z-A)."
+  },
+  {
+    "question": "Can I restrict my LISTSERV search to messages from a specific author?",
+    "answer": "Yes, you can restrict your search to messages posted by a particular person by entering their email address in the 'Author's Address' box. You don't need to know the exact email address; just the username and hostname are sufficient."
+  },
+  {
+    "question": "What happens if I use wildcards in the LISTSERV search?",
+    "answer": "Do not try to use wildcards because the author search box uses a different syntax. Using 'john@*.xyz.com' is not correct."
+  },
+  {
+    "question": "How many lists will be displayed on a single page in my LISTSERV search results?",
+    "answer": "The default is 50 lists per page, but you can change this by entering the desired number of lists in the 'Hits per Page' box and clicking 'Update'."
+  },
+  {
+    "question": "How does LISTSERV handle non-English searches?",
+    "answer": "LISTSERV archives messages in their original format, which can include various encoding methods. Some formats may not produce the expected results, such as MIME base64 text and proprietary encoding methods like WINMAIL.DAT."
+  },
+  {
+    "question": "What should I know about case-insensitive searches on LISTSERV?",
+    "answer": "Case-insensitive searches may not give correct results with non-ASCII characters due to the tables used being designed for the Latin-1 (ISO-8859-1) code page."
+  },
+  {
+    "question": "What happens if I search for a character in an incompatible code page on LISTSERV?",
+    "answer": "If you search for one of the characters in the Icelandic code page, LISTSERV may incorrectly match messages written in another code page where this character is not present."
+  },
+  {
+    "question": "What is LISTSERV and who developed it?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  }
+]

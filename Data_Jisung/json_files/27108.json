@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What year was R released?",
+    "answer": "R was released in 1997."
+  },
+  {
+    "question": "Why has R become popular for statistical analysis and research?",
+    "answer": "The flexibility and extensibility of R are key attributes that have driven its adoption."
+  },
+  {
+    "question": "What is one advantage of using R related to its command line interface (CLI)?",
+    "answer": "One advantage of using R related to its CLI is its ability to perform complex statistical analyses."
+  },
+  {
+    "question": "What is the goal of the Intro to Base R course?",
+    "answer": "The goal of the Intro to Base R course is to build familiarity with the basic R toolkit for statistical analysis and graphics, including becoming comfortable using R to manage and manipulate data, learning some of R's most commonly used statistical procedures, exploring simple programming in R, developing good analytical practices, and collaborating with others in the R user/learner community."
+  },
+  {
+    "question": "What is the focus of the Intro to Base R course for students who have already taken STAT 484?",
+    "answer": "For students who have already taken STAT 484, the focus of the Intro to Base R course is to become familiar with using R for common statistical analyses, learning how to use R graphics to develop sophisticated figures, exploring simple programming in R, developing good analytical practices, and collaborating with others in the R user/learner community."
+  },
+  {
+    "question": "What are some of the advantages of using R?",
+    "answer": "Some of the advantages of using R include its flexibility and extensibility, its ability to perform complex statistical analyses, and its command line interface (CLI) form."
+  },
+  {
+    "question": "What is one aspect of good analytical practices that is emphasized in the Intro to Base R course?",
+    "answer": "One aspect of good analytical practices that is emphasized in the Intro to Base R course is documenting analysis and data manipulation."
+  },
+  {
+    "question": "What is another important aspect of the Intro to Base R course?",
+    "answer": "Another important aspect of the Intro to Base R course is collaborating with others in the R user/learner community."
+  },
+  {
+    "question": "What is the purpose of the R graphics component of the Intro to Base R course?",
+    "answer": "The purpose of the R graphics component of the Intro to Base R course is to learn how to use R graphics to develop sophisticated figures."
+  },
+  {
+    "question": "What is simple programming in R and why is it explored in the Intro to Base R course?",
+    "answer": "Simple programming in R refers to writing scripts or functions to automate repetitive tasks. It is explored in the Intro to Base R course to help students manage and manipulate data more efficiently."
+  }
+]

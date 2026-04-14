@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "Where can users log in to access the LISTSERV service?",
+    "answer": "Users can log in to the LISTSERV service at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is BR-BOOKSTORE@LISTS.PSU.EDU?",
+    "answer": "BR-BOOKSTORE@LISTS.PSU.EDU is an email list associated with the BR-BOOKSTORE service."
+  },
+  {
+    "question": "Is it necessary to register to use the LISTSERV service?",
+    "answer": "Yes, registration is required to use the LISTSERV service."
+  },
+  {
+    "question": "What are some actions users can perform on the LISTSERV service?",
+    "answer": "Users can log in, access LISTSERV Archives, search archives, subscribe or unsubscribe, and register."
+  },
+  {
+    "question": "Where can users find the LISTSERV home page?",
+    "answer": "The LISTSERV home page can be found at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the purpose of the BR-BOOKSTORE service?",
+    "answer": "The purpose of the BR-BOOKSTORE service is unknown, but it may be related to bookstore operations at Penn State."
+  },
+  {
+    "question": "When are systems tested by Penn State IT?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who should users contact for comments or questions about the LISTSERV service?",
+    "answer": "Users should direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the LISTSERV service?",
+    "answer": "The copyright for the LISTSERV service belongs to The Pennsylvania State University in 2020."
+  }
+]

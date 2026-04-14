@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I obtain a copy of Minitab?",
+    "answer": "Penn State users have access to the Minitab Web App, the cloud-based version of the software. All faculty and students who use Minitab software for coursework will need to order the Minitab Web App. See: How do I access the Minitab Web App"
+  },
+  {
+    "question": "How can I open a .mpx file in Minitab Web App?",
+    "answer": "To open Minitab project files (.mpx) in the Minitab Web App, go to File > Open > Project and find your Minitab project file."
+  },
+  {
+    "question": "How can I open a data file (.xlsx or .csv) in Minitab Web App?",
+    "answer": "To open a data file (.xlsx or .csv) in the Minitab Web App, go to File > Open > Worksheet and find your data file."
+  },
+  {
+    "question": "Where can I find instructions on using Minitab to analyze data?",
+    "answer": "The Minitab Help and How-To documentation provides step-by-step instructions on using Minitab to analyze data."
+  },
+  {
+    "question": "How can I copy output appearing in the Session window in Minitab Web App?",
+    "answer": "To copy output appearing in the Session window, select the desired output using your mouse."
+  },
+  {
+    "question": "How can I copy a graph window in Minitab Web App?",
+    "answer": "To copy a graph window, make the graph window active by clicking anywhere in it, and then select Edit > Copy Graph."
+  },
+  {
+    "question": "How can I save my work as a Minitab project?",
+    "answer": "To save your work as a Minitab project, select File > Save Project As..., and provide an appropriate filename in the dialog box. Minitab projects are given a '.MPJ' extension."
+  },
+  {
+    "question": "Where can I find Minitab help?",
+    "answer": "You can look for help in the Minitab Help on-line manual also listed in the pull-down menu. You can use the various sets of Minitab instructions provided to you throughout the course. Finally, you can post a question to a discussion in Canvas."
+  },
+  {
+    "question": "What resources does Minitab offer for support?",
+    "answer": "Minitab offers several resources that are helpful for you. These include Minitab 20 Support - Getting Started, Help, Tutorials, and the Minitab support web site."
+  },
+  {
+    "question": "How can I contact Minitab's technical support specialists?",
+    "answer": "Visit the Minitab support web site or call +1-814-231-2682 to speak with Minitab's technical support specialists."
+  }
+]

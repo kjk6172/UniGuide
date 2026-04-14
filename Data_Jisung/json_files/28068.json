@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the lecturer in the Integrative Science department?",
+    "answer": "Lecturer's name is not provided."
+  },
+  {
+    "question": "What are some courses offered by this lecturer in the Earth Sciences field?",
+    "answer": "[EARTH 101: Natural Disasters]"
+  },
+  {
+    "question": "Which geography courses does the lecturer teach?",
+    "answer": "[GEOG 10: Physical Geography, GEOG 30N: Environment and Society, GEOG 128: Geography of International Affairs]"
+  },
+  {
+    "question": "Are there any courses related to weather offered by this lecturer?",
+    "answer": "[METEO 3: Weather Revealed, METEO 4: Weather & Risk, METEO 5: Severe and Unusual Weather, METEO 6N: History & Weather]"
+  },
+  {
+    "question": "Does the lecturer teach any courses related to community-building?",
+    "answer": "[HDFS 287Y: Intercultural Community-Building]"
+  },
+  {
+    "question": "What is the course GEOG 10 about?",
+    "answer": "GEOG 10: Physical Geography details are not provided."
+  },
+  {
+    "question": "Can you provide information on GEOG 30N?",
+    "answer": "GEOG 30N: Environment and Society details are not provided."
+  },
+  {
+    "question": "What is the focus of GEOG 128?",
+    "answer": "GEOG 128: Geography of International Affairs details are not provided."
+  },
+  {
+    "question": "What topics does HDFS 287Y cover?",
+    "answer": "HDFS 287Y: Intercultural Community-Building details are not provided."
+  },
+  {
+    "question": "Is there any information available about METEO 6N?",
+    "answer": "METEO 6N: History & Weather details are not provided."
+  }
+]

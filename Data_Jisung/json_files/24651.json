@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should I do if I am experiencing a technical issue with one of the websites?",
+    "answer": "Contact our Website Administrator for assistance using this form."
+  },
+  {
+    "question": "Who should I contact for program or research support?",
+    "answer": "Contact our Technical Assistance team."
+  },
+  {
+    "question": "What information is required to report a website issue?",
+    "answer": "Name, Email, Website Issue, Website Name, and Website Address are required. An optional Describe the Issue field is also available."
+  },
+  {
+    "question": "Where can I find the form to contact the Website Administrator?",
+    "answer": "Use this form provided on the website."
+  },
+  {
+    "question": "Is it necessary to provide a detailed description of the issue when reporting it?",
+    "answer": "While not required, an optional Describe the Issue field is available for providing more details about the problem."
+  },
+  {
+    "question": "What happens after I submit the form with my website issue?",
+    "answer": "Your submission will be reviewed by our Website Administrator and they will respond to you as soon as possible."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for website-related issues?",
+    "answer": "No, contact the Technical Assistance team only for program or research support."
+  },
+  {
+    "question": "Is there a specific email address to contact for technical assistance?",
+    "answer": "The form provided on the website is the recommended method of contacting our Technical Assistance team."
+  },
+  {
+    "question": "Can I still report a website issue without filling out all the required fields?",
+    "answer": "While Name, Email, Website Issue, Website Name, and Website Address are required, you can choose not to fill out the Describe the Issue field if you prefer."
+  },
+  {
+    "question": "What should I do if I am unsure about which website I need assistance with?",
+    "answer": "Include as much information as possible about the problematic website when filling out the form."
+  }
+]

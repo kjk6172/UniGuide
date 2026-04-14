@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in this context?",
+    "answer": "Cloudflare Ray ID appears to be a unique identifier for a specific request made through Cloudflare's network. It can help with troubleshooting and understanding how requests are being handled."
+  },
+  {
+    "question": "What is the IP address shown on this page?",
+    "answer": "The IP address shown on this page is 8.46.37.141, which is the IP address from where the request was made."
+  },
+  {
+    "question": "Is it possible to view the actual IP address of the user making a request?",
+    "answer": "No, due to privacy concerns and Cloudflare's security measures, the actual IP address of the user making a request is not shown on this page."
+  },
+  {
+    "question": "What does it mean when a website is protected by Cloudflare?",
+    "answer": "When a website is protected by Cloudflare, it means that the website benefits from Cloudflare's services, which include performance optimization, security features, and email protection."
+  },
+  {
+    "question": "What are some of the benefits of using Cloudflare for a website?",
+    "answer": "Benefits of using Cloudflare for a website include improved performance, enhanced security, and email protection to keep email addresses from being accessed by malicious bots."
+  }
+]

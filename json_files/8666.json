@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What undergraduate programs does the College of Arts and Architecture offer?",
+    "answer": "The College offers B.F.A. in Acting, B.Arch. in Architecture, B.S. in Art Education, B.A. in Art History, B.A. in Art, B.F.A. in Art, Bachelor of Design in Digital Arts and Media Design, B.Des. in Digital Multimedia Design, B.Des. in Graphic Design, B.A. in Integrative Arts, Bachelor of Landscape Architecture, Bachelor of Music Education, Bachelor of Arts in Music, Bachelor of Music, Bachelor of Musical Arts, B.F.A. in Musical Theatre, B.Des. in Professional Photography, B.A. in Theatre, B.F.A. in Theatre."
+  },
+  {
+    "question": "What are some minors and certificates offered by the College?",
+    "answer": "Minors include Architectural History, Architecture Studies, Art History, Art, Arts Entrepreneurship, Digital Arts, Graphic Design, International Arts, Jazz Performance, Landscape Architecture, Music Performance, Music Studies, Music Technology, Photography, Theatre. Certificates include Museum Studies."
+  },
+  {
+    "question": "What undergraduate degree program is for those interested in acting?",
+    "answer": "B.F.A. in Acting"
+  },
+  {
+    "question": "What undergraduate degree program is for those interested in architecture?",
+    "answer": "B.Arch. in Architecture"
+  },
+  {
+    "question": "What undergraduate degree program is for those interested in art education?",
+    "answer": "B.S. in Art Education"
+  },
+  {
+    "question": "What undergraduate degree program is for those interested in digital arts and media design?",
+    "answer": "Bachelor of Design in Digital Arts and Media Design"
+  },
+  {
+    "question": "What undergraduate degree program is for those interested in graphic design?",
+    "answer": "B.Des. in Graphic Design"
+  },
+  {
+    "question": "What undergraduate degree program is for those interested in landscape architecture?",
+    "answer": "Bachelor of Landscape Architecture"
+  },
+  {
+    "question": "What undergraduate degree program is for those interested in music education?",
+    "answer": "Bachelor of Music Education"
+  }
+]

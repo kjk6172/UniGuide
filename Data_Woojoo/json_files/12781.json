@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that addresses the theory and application of structural analysis using the direct stiffness method?",
+    "answer": "AE 530: Computer Modeling of Building Structures"
+  },
+  {
+    "question": "How many credits does AE 530 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of AE 530?",
+    "answer": "The course is designed to provide students with the ability to create computer models representative of actual building response and in line with prevalent modeling techniques implemented using commercial structural analysis software."
+  },
+  {
+    "question": "What are the primary objectives of AE 530?",
+    "answer": "Primary objectives include developing an understanding of the process used by computers to solve structural systems, with emphasis on the use of computer models in the analysis and design process to satisfy building code requirements."
+  },
+  {
+    "question": "What are the prerequisites for AE 530?",
+    "answer": "Students must have completed an undergraduate course in structural analysis of determinate and indeterminate systems. Also required is the knowledge of elementary matrix algebra and exposure to advanced programming of electronic spreadsheets."
+  },
+  {
+    "question": "What is AE 531 about?",
+    "answer": "AE 531: Legal Aspects of Engineering and Construction covers basic legal doctrines, contractual relationships between parties, analysis of construction contract clauses, contract performance, and professional practice problems."
+  },
+  {
+    "question": "What is the prerequisite for AE 531?",
+    "answer": "C E 431W"
+  },
+  {
+    "question": "What is the focus of AE 532?",
+    "answer": "AE 532: Post-Tensioned Concrete Building Design explores a set of structural solutions that are often selected when buildings need long spans and/or thinner structural solutions, including efficient transfer members."
+  },
+  {
+    "question": "What is the prerequisite for AE 532?",
+    "answer": "AE 430"
+  },
+  {
+    "question": "What is the concurrent course for AE 534?",
+    "answer": "AE 431"
+  }
+]

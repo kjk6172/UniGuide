@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Is there sufficient evidence at the α = 0.05 level to conclude that smoking history has an effect on the time to maximum oxygen uptake?",
+    "answer": "Yes, based on the analysis of variance (ANOVA) results, the P-value is very small (< 0.001), indicating there is sufficient evidence at the 0.05 level to conclude that smoking history has an effect on the timing of maximum oxygen uptake."
+  },
+  {
+    "question": "Is there sufficient evidence at the α = 0.05 level to conclude that the type of stress test has an effect on the time to maximum oxygen uptake?",
+    "answer": "Yes, based on the ANOVA results, the P-value is very small (< 0.001), indicating there is sufficient evidence at the 0.05 level to conclude that the type of stress test has an effect on the timing of maximum oxygen uptake."
+  },
+  {
+    "question": "What is the null hypothesis for testing whether there is an interaction between smoking history and the type of stress test?",
+    "answer": "The null hypothesis is H0: ηδ≡ 0, for i = 1, 2, 3, and j = 1, 2, 3."
+  },
+  {
+    "question": "What is the P-value for testing whether there is an interaction between smoking history and the type of stress test?",
+    "answer": "The P-value is 0.927, which is very large, indicating that we do not reject the null hypothesis that the interaction terms are all zero. That is, there is insufficient evidence at the 0.05 level to conclude that there is an interaction between smoking history and the type of stress test."
+  },
+  {
+    "question": "What assumptions were made for the analysis of variance (ANOVA) model?",
+    "answer": "The assumptions made are that the Xδβ≈ normal random variables with common variance σ² and mean: μδ = μ + γδ + εβ, subject to the following constraints: ∑δγ = 0 and ∑βε = 0."
+  },
+  {
+    "question": "How were the data entered into Minitab for analysis?",
+    "answer": "The data were entered into a Minitab worksheet in an unstacked manner."
+  },
+  {
+    "question": "What is the R-squared value for the ANOVA model?",
+    "answer": "The R-squared value is 86.69%."
+  },
+  {
+    "question": "What does the adjusted R-squared value represent in the ANOVA model?",
+    "answer": "The adjusted R-squared value represents the proportion of the total variation in the response variable that is explained by the model, taking into account the number of predictors in the model."
+  },
+  {
+    "question": "What is the difference between the R-squared and adjusted R-squared values?",
+    "answer": "The R-squared value represents the proportion of the total variation in the response variable that is explained by the model, while the adjusted R-squared value takes into account the number of predictors in the model and provides a more accurate estimate of the goodness of fit."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's service."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including protecting against malicious traffic, optimizing content delivery, and improving load times."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's IP address shown on the page?",
+    "answer": "The IP address displayed by Cloudflare represents the server that the user is currently connected to. This helps with troubleshooting and security."
+  },
+  {
+    "question": "What does 'Ray ID' mean in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned by Cloudflare to each request that passes through its network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "This phrase indicates that the website is protected and optimized for performance by Cloudflare's services."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites but not others?",
+    "answer": "Some websites choose to hide their email addresses using Cloudflare or other similar services as a security measure against spam and malicious bots."
+  },
+  {
+    "question": "What is the benefit of hiding email addresses on websites?",
+    "answer": "Hiding email addresses on websites can help prevent spam, phishing attempts, and other forms of cyber attacks. It also helps protect users' privacy by keeping their email addresses hidden from malicious actors."
+  }
+]

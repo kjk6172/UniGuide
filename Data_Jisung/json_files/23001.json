@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What course is GEOG 484?",
+    "answer": "GEOG 484 is a course on GIS Database Development, where students learn to integrate geographic data compiled from various sources."
+  },
+  {
+    "question": "Which software is required for GEOG 484?",
+    "answer": "GEOG 484 requires the use of Esri's ArcGIS software."
+  },
+  {
+    "question": "What are the learning objectives of GEOG 484?",
+    "answer": "The learning objectives include georeferencing images, creating vector and raster data, applying techniques to prevent, find, and correct errors in spatial and attribute data, understanding SQL basics, and designing and implementing a relational database."
+  },
+  {
+    "question": "What are the major assignments in GEOG 484?",
+    "answer": "The major assignments include ArcGIS Pro Software Status (1% of course grade), six lessons with associated quizzes (70% of course grade), and a final project (29% of course grade)."
+  },
+  {
+    "question": "What is the final project in GEOG 484 about?",
+    "answer": "The final project in GEOG 484 involves reconstructing 1920 Charlottesville, Virginia, which will be completed in teams of approximately three individuals or individually."
+  },
+  {
+    "question": "What are the expectations for students in GEOG 484?",
+    "answer": "Students are expected to keep up with the class schedule, communicate with instructors and fellow students, and spend an average of 12 - 15 hours per week on classwork."
+  },
+  {
+    "question": "What materials are included in GEOG 484?",
+    "answer": "Materials for GEOG 484 may include ArcGIS (free to current Penn State students), but a definitive list will be available in the course syllabus and Canvas when the course begins."
+  },
+  {
+    "question": "What is the prerequisite for GEOG 484?",
+    "answer": "The prerequisite for GEOG 484 is GEOG 483 or equivalent experience."
+  },
+  {
+    "question": "Is GEOG 484 a 'paced' course?",
+    "answer": "Yes, GEOG 484 is a 'paced' course, which means that there is an established start and end date, and students will interact with other students throughout the course."
+  }
+]

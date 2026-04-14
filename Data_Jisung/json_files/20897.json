@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the study area focused on in the context provided?",
+    "answer": "The study area focuses on the atmospheric structure and behavior in the regions astride the Equator, roughly between 30° north and south latitude."
+  },
+  {
+    "question": "What are some phenomena associated with the weather and climate of the tropics?",
+    "answer": "Some phenomena associated with the weather and climate of the tropics include trade winds, hurricanes, intertropical convergence zones, jet streams, monsoons, and the El Niño Southern Oscillation."
+  },
+  {
+    "question": "What are trade winds?",
+    "answer": "Trade winds are persistent winds that blow towards the equator near the Earth's surface in both hemispheres. They are caused by the rotation of the Earth and the heating of the tropics."
+  },
+  {
+    "question": "What are hurricanes?",
+    "answer": "Hurricanes are large storm systems that form over warm ocean waters and move towards land, characterized by high winds and heavy rainfall. They can cause significant damage and loss of life."
+  },
+  {
+    "question": "Where is the intertropical convergence zone located?",
+    "answer": "The intertropical convergence zone (ITCZ) is a belt around the Earth where north and south trade winds converge, typically located near the Equator."
+  },
+  {
+    "question": "What are jet streams?",
+    "answer": "Jet streams are fast-moving air currents that form at high altitudes in the atmosphere, particularly over mid-latitude regions. They are caused by temperature differences between polar and tropical air masses."
+  },
+  {
+    "question": "What are monsoons?",
+    "answer": "Monsoons are seasonal wind patterns characterized by a shift in prevailing winds, typically bringing heavy rainfall to certain regions during specific times of the year."
+  },
+  {
+    "question": "What is the El Niño Southern Oscillation (ENSO)?",
+    "answer": "The El Niño Southern Oscillation (ENSO) is a recurring climate pattern characterized by warming ocean temperatures in the eastern tropical Pacific, which can have widespread impacts on weather patterns around the world."
+  },
+  {
+    "question": "How does the rotation of the Earth affect winds in the tropics?",
+    "answer": "The rotation of the Earth causes the Coriolis effect, which deflects winds to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. This results in the formation of trade winds."
+  }
+]

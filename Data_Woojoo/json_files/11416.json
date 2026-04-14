@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the listserv discussed in the context?",
+    "answer": "ISRE-L"
+  },
+  {
+    "question": "Who maintains the listserv service?",
+    "answer": "Information Technology at Penn State"
+  },
+  {
+    "question": "What is the email address for ISRE-L listserv?",
+    "answer": "ISRE-L@LISTS.PSU.EDU"
+  },
+  {
+    "question": "Who can post items on the ISRE-L listserv?",
+    "answer": "Listmembers who are members of the International Society for Research on Emotions"
+  },
+  {
+    "question": "What kind of posts are acceptable on the ISRE-L listserv?",
+    "answer": "Items concerned with emotions research as well as announcements of publications, conferences, or professional opportunities of interest to ISRE members."
+  },
+  {
+    "question": "How can one access the archives of the ISRE-L listserv?",
+    "answer": "By logging in and selecting 'LISTSERV Archives' from the options"
+  },
+  {
+    "question": "What is the purpose of the 'Options: Show Latest Messages' feature on the ISRE-L listserv?",
+    "answer": "It allows users to view the latest messages posted on the listserv"
+  },
+  {
+    "question": "What happens during the time period between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "One or more services may not be available as Penn State IT tests systems during this time."
+  },
+  {
+    "question": "Where can comments and questions about the listserv be directed?",
+    "answer": "lsvmaint@psu.edu"
+  }
+]

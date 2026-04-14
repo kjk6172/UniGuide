@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is it necessary to log in to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What information is needed for logging into the LISTSERV web interface?",
+    "answer": "For logging in, an email address and password are required."
+  },
+  {
+    "question": "Is there a 'Forgot Password' option available on the LISTSERV website?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the LISTSERV website."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems every day?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "During which hours might one or more services not be available on the LISTSERV website?",
+    "answer": "One or more services may not be available during the testing period, between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who should I contact for comments and questions regarding the LISTSERV service?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the LISTSERV website?",
+    "answer": "The copyright information for the LISTSERV website is &copyCopyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "Is there any accessibility statement available on the LISTSERV website?",
+    "answer": "Yes, there is a PSU Accessibility statement available on the LISTSERV website."
+  }
+]

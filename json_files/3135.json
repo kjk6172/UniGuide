@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is required for admission to Penn State Great Valley?",
+    "answer": "To be admitted, you must hold either a baccalaureate degree from a regionally accredited U.S. institution or a tertiary (postsecondary) degree that is deemed comparable to a four-year bachelor's degree from a regionally accredited U.S. institution."
+  },
+  {
+    "question": "What degrees are considered for admission to the program at Penn State Great Valley?",
+    "answer": "You should have a bachelor's degree in computer science, engineering, or mathematics to be considered for admission to this program. If your degree is in another discipline, you will be considered based on prior course work and standardized test scores."
+  },
+  {
+    "question": "What is the GPA requirement for admission to Penn State Great Valley?",
+    "answer": "You should have at least a 3.00 junior/senior GPA (on a 4.00 scale) in your baccalaureate program."
+  },
+  {
+    "question": "Is the GRE required for admission to Penn State Great Valley?",
+    "answer": "GRE is not required."
+  },
+  {
+    "question": "What are the mathematics requirements for admission to Penn State Great Valley?",
+    "answer": "You must complete Calculus I (equivalent to Penn State's MATH 140), one semester of probability or statistics, and one semester of linear algebra."
+  },
+  {
+    "question": "What are the programming requirements for admission to Penn State Great Valley?",
+    "answer": "You must complete two introductory-level programming courses where both courses used the same language. If you believe your work experience satisfies the background, please include a recommendation letter from a technical colleague describing your coding contributions at work."
+  },
+  {
+    "question": "What should you do if you have not met the math and programming prerequisite courses for Penn State Great Valley?",
+    "answer": "An admissions representative may recommend that you take Penn State Great Valley's low-cost, non-credit bridge courses in these subjects to prepare you to complete the degree program successfully."
+  },
+  {
+    "question": "Can a person with a bachelor's degree in another discipline be considered for admission to Penn State Great Valley?",
+    "answer": "Yes, if your degree is in another discipline, you will be considered based on prior course work (including the entrance requirements for mathematics and programming) and standardized test scores."
+  },
+  {
+    "question": "Is a recommendation letter required for admission to Penn State Great Valley?",
+    "answer": "If you believe your work experience satisfies the background, please include a recommendation letter from a technical colleague describing your coding contributions at work."
+  }
+]

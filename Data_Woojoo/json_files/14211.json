@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I access the FAQ section on the website?",
+    "answer": "The FAQ section can be accessed by navigating to 'About' from the homepage."
+  },
+  {
+    "question": "Where is the login option for my account located?",
+    "answer": "The login option for your account can be found at the top right corner of the homepage."
+  },
+  {
+    "question": "How do I update my contact information or customize my password?",
+    "answer": "You can update your contact information or customize your password by logging into your account and choosing 'Edit Profile' on your 'My Account' page."
+  },
+  {
+    "question": "Is it necessary to create an account to complete a request?",
+    "answer": "Yes, you will need to create an account to complete your request. This process is fast and free."
+  },
+  {
+    "question": "How can I search within a specific collection or repository on the website?",
+    "answer": "You can search within a specific collection or repository by selecting 'in this collection' or 'in this repository' in the search options."
+  },
+  {
+    "question": "Can I search across all repositories on the website?",
+    "answer": "Yes, you can search across all repositories by selecting 'across all repositories' in the search options."
+  },
+  {
+    "question": "What is the 'Advanced Search' option for?",
+    "answer": "The 'Advanced Search' option allows for more specific searches with additional filters and parameters."
+  },
+  {
+    "question": "How can I receive email or RSS notifications for new content on the website?",
+    "answer": "You can receive email or RSS notifications by entering your email address or choosing the RSS option in the search results."
+  },
+  {
+    "question": "What are some of the main sections on the website?",
+    "answer": "The main sections on the website include Home, About, FAQ, My Account, Accessibility Statement, Privacy, Copyright, and Browse."
+  }
+]

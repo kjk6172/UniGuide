@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in to the LISTSERV web interface?",
+    "answer": "Logging in allows access to the LISTSERV web interface."
+  },
+  {
+    "question": "Where can users find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the L-PENN-STATE-CFSF Home page."
+  },
+  {
+    "question": "How can a user subscribe or unsubscribe to a listserv?",
+    "answer": "Users can subscribe or unsubscribe by registering on the LISTSERV website."
+  },
+  {
+    "question": "What information is required for registration?",
+    "answer": "Registration requires an email address and password."
+  },
+  {
+    "question": "Is a password provided during registration or does the user have to create one?",
+    "answer": "Users must create their own password during registration."
+  },
+  {
+    "question": "What should users do if they forget their password?",
+    "answer": "Users can click on 'Forgot Password?' for assistance."
+  },
+  {
+    "question": "Where is the LISTSERV home page located?",
+    "answer": "The LISTSERV home page is located at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV service?",
+    "answer": "Information Technology at Penn State maintains and tests the LISTSERV service."
+  },
+  {
+    "question": "When is system testing performed by Penn State IT?",
+    "answer": "Penn State IT performs system testing every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can users direct comments or questions about the LISTSERV service?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of conducting a hypothesis test for the population correlation coefficient rho (ρ) in regression analysis?",
+    "answer": "The purpose of conducting a hypothesis test for the population correlation coefficient ρ is to draw conclusions about populations, not just samples. It helps researchers learn if there is a linear association between two variables when it isn't obvious which variable should be regarded as the response."
+  },
+  {
+    "question": "In what step of regression analysis does the hypothesis test for the population correlation coefficient ρ fit?",
+    "answer": "The hypothesis test for the population correlation coefficient ρ fits in the 'Model use' step, where the model is used to answer a specific research question."
+  },
+  {
+    "question": "What are the null and alternative hypotheses when conducting a hypothesis test for the population correlation coefficient ρ?",
+    "answer": "The null hypothesis (H0) is ρ = 0, and the alternative hypothesis (HA) can be either ρ ≠ 0 or ρ < 0 or ρ > 0."
+  },
+  {
+    "question": "What is the formula for calculating the test statistic when conducting a hypothesis test for the population correlation coefficient ρ?",
+    "answer": "The test statistic is calculated using the formula: t* = (r * sqrt(n - 2)) / sqrt(1 - r^2), where r is the sample correlation, and n is the sample size."
+  },
+  {
+    "question": "How is the P-value determined in a hypothesis test for the population correlation coefficient ρ?",
+    "answer": "The P-value is determined by referring to a t-distribution with (n - 2) degrees of freedom, where n is the sample size."
+  },
+  {
+    "question": "What decision do researchers make based on the P-value in a hypothesis test for the population correlation coefficient ρ?",
+    "answer": "If the P-value is smaller than the significance level α, they reject the null hypothesis and conclude 'there is sufficient evidence at the α level to conclude that there is a linear relationship in the population between the predictor x and response y.' If the P-value is larger than α, they fail to reject the null hypothesis and conclude 'there is not enough evidence at the α level to conclude that there is a linear relationship in the population between the predictor x and response y.'"
+  },
+  {
+    "question": "What are some examples of research questions where the hypothesis test for the population correlation coefficient ρ would be used?",
+    "answer": "Examples include evaluating whether or not there is a linear relationship between skin cancer mortality and latitude, or between a husband's age and his wife's age."
+  },
+  {
+    "question": "What are the assumptions for using the t-test for testing H0: ρ = 0?",
+    "answer": "The assumptions are that it is not obvious which variable is the response, the (x, y) pairs are a random sample from a bivariate normal population, for each x, the y's are normal with equal variances, for each y, the x's are normal with equal variances, either y can be considered a linear function of x or x can be considered a linear function of y, and the (x, y) pairs are independent."
+  },
+  {
+    "question": "Why do statistical software like Minitab report the same P-value for different tests when testing the existence of a linear relationship?",
+    "answer": "Statistical software like Minitab reports the same P-value for different tests because they all test the same hypothesis (H0: ρ = 0) and use the same data. However, it's important to report the results of the test that makes sense for your particular situation."
+  }
+]

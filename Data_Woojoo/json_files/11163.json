@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the system used in the context provided?",
+    "answer": "The system used in the context is referred to as 'Starfish'."
+  },
+  {
+    "question": "What programming language does the Starfish system use?",
+    "answer": "The Starfish system uses JavaScript."
+  },
+  {
+    "question": "Why can't the content be viewed in the browser?",
+    "answer": "The content cannot be viewed in the browser because either JavaScript is not supported by the browser or it has been turned off."
+  },
+  {
+    "question": "What action is suggested to view the content properly?",
+    "answer": "To view the content properly, JavaScript should be enabled in the browser or a different browser that supports JavaScript can be used."
+  },
+  {
+    "question": "Why is JavaScript important for this context?",
+    "answer": "JavaScript is important because it is the programming language used by the Starfish system to function and display its content."
+  },
+  {
+    "question": "What happens if JavaScript is not supported or disabled in the browser?",
+    "answer": "If JavaScript is not supported or disabled in the browser, the content provided will not be displayed properly."
+  },
+  {
+    "question": "Can the content be viewed without enabling JavaScript?",
+    "answer": "No, the content cannot be viewed without enabling JavaScript or using a different browser that supports JavaScript."
+  },
+  {
+    "question": "What is meant by 'Skip to Content' in this context?",
+    "answer": "In this context, 'Skip to Content' is likely a link provided for users who have JavaScript disabled and want to skip the JavaScript content and go directly to the main content."
+  },
+  {
+    "question": "What are some common browsers that support JavaScript?",
+    "answer": "Some common browsers that support JavaScript include Google Chrome, Mozilla Firefox, Safari, Microsoft Edge, and Opera."
+  },
+  {
+    "question": "Why is JavaScript commonly used in web development?",
+    "answer": "JavaScript is commonly used in web development because it allows for dynamic and interactive content on websites, enhancing user experience."
+  }
+]

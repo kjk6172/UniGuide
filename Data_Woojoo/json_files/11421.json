@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "When was LISTSERV created?",
+    "answer": "LISTSERV was created on June 4, 1997."
+  },
+  {
+    "question": "Who created LISTSERV?",
+    "answer": "LISTSERV was created by WHV."
+  },
+  {
+    "question": "How can one access the LISTSERV home page?",
+    "answer": "The LISTSERV home page can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is login required to use certain services on LISTSERV?",
+    "answer": "Yes, login is required for certain services on LISTSERV."
+  },
+  {
+    "question": "What happens during the time period between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "During this time period, one or more services may not be available as Penn State IT tests systems."
+  },
+  {
+    "question": "How can comments and questions about LISTSERV be directed?",
+    "answer": "Comments and questions about LISTSERV should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the service?",
+    "answer": "The copyright owner of the service is The Pennsylvania State University."
+  },
+  {
+    "question": "Is there any specific statement about privacy and legality on the service?",
+    "answer": "Yes, there are Privacy and Legal Statements on the service."
+  }
+]

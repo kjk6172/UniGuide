@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What must be submitted for credits from a previous institution to be eligible for transfer to Penn State?",
+    "answer": "Official transcripts showing the credits you earned."
+  },
+  {
+    "question": "Are unofficial transcripts eligible for consideration at Penn State?",
+    "answer": "No, only official transcripts are accepted."
+  },
+  {
+    "question": "What is a requirement for the institution(s) from which you earned the credits to be eligible for transfer to Penn State?",
+    "answer": "The institution(s) must be recognized by a regional higher education accrediting association."
+  },
+  {
+    "question": "What grade(s) are required for credits to be eligible for transfer to Penn State?",
+    "answer": "Grades must be equivalent to a C or higher."
+  },
+  {
+    "question": "Does Penn State have a program or course offering similar to the one(s) you would like to transfer?",
+    "answer": "Yes, Penn State must have a program or course offering similar to the one(s) you would like to transfer."
+  },
+  {
+    "question": "Are credits from a previous institution eligible to be transferred no matter how much time has passed since the credits were earned?",
+    "answer": "Yes, as long as these requirements are met, credits from a previous institution are eligible to be transferred to Penn State."
+  },
+  {
+    "question": "How can you find out whether a course from another institution has been previously evaluated by Penn State?",
+    "answer": "You may check the Transfer Credit Tool."
+  },
+  {
+    "question": "What happens if transfer courses you submit are not included in the Transfer Credit Tool?",
+    "answer": "These courses will be placed in a pending status and will receive a temporary designation of XFRPEN in your transfer credit report."
+  },
+  {
+    "question": "How can courses that have not previously been reviewed by Penn State be evaluated?",
+    "answer": "Courses can be reviewed by faculty to determine whether they are applicable to your intended degree. If you have one or more transfer courses in pending status, you will be asked to submit syllabi for faculty evaluation."
+  },
+  {
+    "question": "How can you obtain syllabi for submission during the transfer credit process?",
+    "answer": "You may send your syllabi via email, fax, or mail. Detailed instructions are provided on the Penn State Undergraduate Admissions website."
+  }
+]

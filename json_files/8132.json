@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a Data Use Agreement (DUA)?",
+    "answer": "A ‘Data Use Agreement' (DUA) is an agreement from a Data Provider that requires a signature, that can be electronically accepted, or that must be acknowledged in some other way to receive data from another party."
+  },
+  {
+    "question": "What is the purpose of a DUA?",
+    "answer": "Generally, a DUA describes how to access, store, protect, use, and transmit data types such as Protected Health Information (PHI), Personally Identifiable Information (PII), Limited Data Sets, and/or Proprietary (Confidential) Information."
+  },
+  {
+    "question": "Who may sign a DUA?",
+    "answer": "Only an authorized representative of Penn State may approve terms and conditions on behalf of the University."
+  },
+  {
+    "question": "How do I request review of a DUA or obtain approval to access a Data Set? (Incoming Data)",
+    "answer": "If you are in receipt of a Data Use Agreement or want to otherwise request access to a Data Set, you should complete an electronic Data Acquisition Request (eDAR)."
+  },
+  {
+    "question": "Who may accept an electronic DUA?",
+    "answer": "Before accepting the terms and conditions electronically, please submit an eDAR and provide a copy of, or a link to, the provider's terms and conditions."
+  },
+  {
+    "question": "Do I need IRB approval for the use of a Data Set that is covered under a DUA?",
+    "answer": "Depending on the specific Data Set and the requirements set forth in the DUA, IRB review and approval or determination may be needed."
+  },
+  {
+    "question": "Who is permitted to access Data received under a Data Use Agreement?",
+    "answer": "Data Use Agreements may specify only named project personnel as authorized to access data under the terms and conditions of the Agreement. If the Agreement does not require specific individuals to be named, only University employees are authorized to have access to the data received under the agreement."
+  },
+  {
+    "question": "If you would like to allow student (undergraduate and MBA student) access to data received under a Data Use Agreement, what should you do?",
+    "answer": "Please contact the Office of Sponsored Programs prior to allowing access."
+  },
+  {
+    "question": "How do I share PSU Data? (Outgoing Data, Data Share)",
+    "answer": "A researcher seeking to transfer Data outside of Penn State is directed to contact the Office of Technology Transfer to initiate an Outgoing DUA at ottinfo@psu.edu."
+  }
+]

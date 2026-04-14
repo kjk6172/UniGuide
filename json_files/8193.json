@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is authorship according to Penn State Guidance RPG01?",
+    "answer": "Authorship is defined as the process by which the results of original research are translated to published form to facilitate the communication of new knowledge to the professional community."
+  },
+  {
+    "question": "What is plagiarism according to Penn State Policy RP02?",
+    "answer": "Plagiarism is defined as the appropriation of another person's ideas, processes, results, or words without giving appropriate credit."
+  },
+  {
+    "question": "Who develops policies related to the detection, investigation, and prevention of research misconduct?",
+    "answer": "The Office for Research Integrity (ORI) develops policies, procedures, and regulations related to the detection, investigation, and prevention of research misconduct."
+  },
+  {
+    "question": "What is an example of a plagiarism issue according to ORI?",
+    "answer": "An example of a plagiarism issue is when someone uses multiple verbatim passages from other articles without properly acknowledging that they were not their own words."
+  },
+  {
+    "question": "What is an example of an authorship or acknowledgement issue rather than a plagiarism issue?",
+    "answer": "An example of an authorship or acknowledgement issue is when one collaborator feels they should receive credit for their work on a project, but was not included as a coauthor and is not mentioned in the acknowledgements."
+  },
+  {
+    "question": "What can be used to help determine what contributions would merit authorship?",
+    "answer": "Guidelines can be used to help determine what contributions would merit authorship. It is also recommended to request authorship contribution statements to help determine authorship order and document who was responsible for the various aspects of the publication."
+  },
+  {
+    "question": "What is CRediT (Contributor Roles Taxonomy)?",
+    "answer": "CRediT (Contributor Roles Taxonomy) is a system developed by Elsevier, along with the ICMJE, Harvard University, Wellcome Trust, and input from researchers to recognize individual author contributions, reduce authorship disputes, and facilitate collaboration."
+  },
+  {
+    "question": "What might merit acknowledgement but might not merit authorship?",
+    "answer": "Examples of contributions that might merit acknowledgement but might not merit authorship include providing standard materials, performing incidental assays or measurements, and collecting or analyzing data in a routine format."
+  },
+  {
+    "question": "What is the Office for Research Protections (ORP)?",
+    "answer": "The Office for Research Protections (ORP) ensures that research at the University is conducted in accordance with federal, state, and local regulations and guidelines that protect human participants, animals, students, and personnel involved with research."
+  }
+]

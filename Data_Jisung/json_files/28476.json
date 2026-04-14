@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "IST 250: Introduction to Web Design and Development"
+  },
+  {
+    "question": "How many credits does IST 250 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the purpose of IST 250?",
+    "answer": "To provide an introduction to the visual/information design of Web sites and the technologies of the World Wide Web."
+  },
+  {
+    "question": "What is a recommended prerequisite for IST 250?",
+    "answer": "IST 110"
+  },
+  {
+    "question": "When should IST 110 be taken in relation to IST 250?",
+    "answer": "Before or at the same time as IST 250"
+  },
+  {
+    "question": "What will students gain from IST 250?",
+    "answer": "A sound conceptual understanding of how to design and construct simple to complex web sites, and how this knowledge can be applied in practical ways across all disciplines."
+  },
+  {
+    "question": "How does the knowledge gained in IST 250 support the Information Sciences and Technology (IST) Associate degree?",
+    "answer": "The knowledge gained in this course will support the Information Sciences and Technology (IST) Associate degree."
+  },
+  {
+    "question": "What other degree options within IST and across the university does the knowledge gained in IST 250 support?",
+    "answer": "Other degree options within IST and across the university."
+  },
+  {
+    "question": "How will the knowledge gained in IST 250 support other disciplines within the University?",
+    "answer": "The Web becomes the predominant publication medium of the 21st Century."
+  },
+  {
+    "question": "What are the two major course objectives of IST 250?",
+    "answer": "(1) students will be able to perform a written critical evaluation of any web site, using the criteria listed below for evaluation; (2) students will be able to develop a written and/or electronic comprehensive proposal for the design or redesign of a web site, based on their understanding of visual and information design."
+  }
+]

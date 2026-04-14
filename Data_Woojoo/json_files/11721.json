@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the website's main domain?",
+    "answer": "The main domain of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service does Penn State IT test daily between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "During the specified time, one or more services may not be available due to Penn State IT testing systems."
+  },
+  {
+    "question": "How can users access the LISTSERV home page?",
+    "answer": "Users can access the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the email address for comments and questions regarding the service?",
+    "answer": "Users should direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Where can users find the L-TOADS conference archive?",
+    "answer": "The L-TOADS conference archive can be found in the LISTSERV Archives section."
+  },
+  {
+    "question": "What is the email address for L-TOADS@LISTS.PSU.EDU?",
+    "answer": "L-TOADS@LISTS.PSU.EDU is an email list service, and its details are not explicitly provided on the website."
+  },
+  {
+    "question": "What is the purpose of the LISTSERV Archives section?",
+    "answer": "The LISTSERV Archives section allows users to access archived messages from various email lists managed by Penn State IT."
+  },
+  {
+    "question": "How can users log in to the service?",
+    "answer": "Users can log in to the service using the Log In option provided on the website."
+  },
+  {
+    "question": "What is the purpose of the Register option?",
+    "answer": "The Register option allows users to create an account for accessing various services offered by Penn State IT."
+  }
+]

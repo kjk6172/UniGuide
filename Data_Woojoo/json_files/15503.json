@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that introduces and develops mathematical skills required for analyzing change and creating mathematical models?",
+    "answer": "MATH 140B: Calculus and Biology I"
+  },
+  {
+    "question": "How many credits does MATH 140B have?",
+    "answer": "The course has 4 credits."
+  },
+  {
+    "question": "What is the goal of the calculus courses, including MATH 140B?",
+    "answer": "The goals include developing students' knowledge of calculus techniques and using the calculus environment to develop critical thinking and problem-solving skills."
+  },
+  {
+    "question": "What is the central concept in calculus that is studied early in MATH 140B?",
+    "answer": "The concept of limit is central to calculus and is studied early in the course."
+  },
+  {
+    "question": "Which topics are covered under differential calculus in MATH 140B?",
+    "answer": "Differential calculus topics include derivatives, related rates, linearization, optimization, graphing techniques, and more."
+  },
+  {
+    "question": "What is the Fundamental Theorem of Calculus studied in MATH 140B?",
+    "answer": "The Fundamental Theorem of Calculus begins the study of Integral Calculus in MATH 140B."
+  },
+  {
+    "question": "What techniques are used in integration applications of finding areas of plane figures and volumes of solids of revolution in MATH 140B?",
+    "answer": "Antidifferentiation and the technique of substitution are used in integration applications of finding areas of plane figures and volumes of solids of revolution."
+  },
+  {
+    "question": "Which subjects include trigonometric functions in every topic in MATH 140B?",
+    "answer": "Trigonometric functions are included in every topic in MATH 140B."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for MATH 140B?",
+    "answer": "The enforced prerequisite at enrollment for MATH 140B is Math 22 and Math 26 or Math 26 and satisfactory performance on the mathematics placement examination, or Math 40 or Math 41 or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "What is the GenEd Learning Objective: Crit and Analytical Think associated with MATH 140B?",
+    "answer": "The GenEd Learning Objective: Crit and Analytical Think associated with MATH 140B is to develop critical thinking and problem-solving skills."
+  }
+]

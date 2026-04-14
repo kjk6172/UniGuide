@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course WWNDS 500 about?",
+    "answer": "WWNDS 500 is a graduate course offering individual instruction in flute for half an hour per week."
+  },
+  {
+    "question": "How many credits does WWNDS 501 have?",
+    "answer": "WWNDS 501 is a graduate course that offers individual instruction in oboe for half an hour per week and has 1 credit."
+  },
+  {
+    "question": "What is the focus of WWNDS 502?",
+    "answer": "WWNDS 502 provides individual instruction in clarinet for half an hour per week."
+  },
+  {
+    "question": "What course offers individual instruction in bassoon for half an hour per week?",
+    "answer": "WWNDS 503 offers individual instruction in bassoon for half an hour per week."
+  },
+  {
+    "question": "How many credits does WWNDS 504 have?",
+    "answer": "WWNDS 504 is a graduate course that offers individual instruction in saxophone for half an hour per week and has 1 credit."
+  },
+  {
+    "question": "What is the course WWNDS 510 about?",
+    "answer": "WWNDS 510 is a graduate course offering individual instruction in flute for one hour per week and has 2 credits."
+  },
+  {
+    "question": "What does WWNDS 511 focus on?",
+    "answer": "WWNDS 511 provides individual instruction in oboe for one hour per week and is a graduate course with 2 credits."
+  },
+  {
+    "question": "What course offers individual instruction in clarinet for one hour per week?",
+    "answer": "WWNDS 512 offers individual instruction in clarinet for one hour per week and has 2 credits."
+  },
+  {
+    "question": "What is the focus of WWNDS 513?",
+    "answer": "WWNDS 513 provides individual instruction in bassoon for one hour per week."
+  },
+  {
+    "question": "What course offers individual instruction in saxophone for one hour per week?",
+    "answer": "WWNDS 514 offers individual instruction in saxophone for one hour per week and has 2 credits."
+  }
+]

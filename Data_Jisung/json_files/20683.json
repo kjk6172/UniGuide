@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the search bar on the Penn State website?",
+    "answer": "The search bar on the Penn State website allows users to search for specific content, departments, or people within the Penn State domain."
+  },
+  {
+    "question": "How can I view the results of a Google search related to Penn State?",
+    "answer": "You can view the results of a Google search related to Penn State by clicking on the 'View the results at Google' link provided on the Penn State website."
+  },
+  {
+    "question": "What happens if I enable JavaScript on the Penn State website?",
+    "answer": "Enabling JavaScript on the Penn State website may allow for additional functionality, but it is not explicitly stated what this functionality might be."
+  },
+  {
+    "question": "Is there an alternative way to search all Penn State sites, departments, or people?",
+    "answer": "Yes, you can use the 'Penn State Search' to search all Penn State Sites, Departments, or People."
+  },
+  {
+    "question": "What should I do if I cannot find what I am looking for on the Penn State website?",
+    "answer": "If you cannot find what you are looking for on the Penn State website, you can try using the 'Penn State Search' to broaden your search."
+  },
+  {
+    "question": "What should I do if I want to perform a keyword search on the Penn State website?",
+    "answer": "To perform a keyword search on the Penn State website, simply enter your keywords into the search bar and click 'Search'."
+  },
+  {
+    "question": "What happens when I enter my keywords and click 'Search' on the Penn State website?",
+    "answer": "When you enter your keywords and click 'Search' on the Penn State website, the results of the search will be displayed."
+  },
+  {
+    "question": "What does the Penn State Search yield if it doesn't find any results for my query?",
+    "answer": "If the Penn State Search doesn't find any results for your query, a message stating 'Your search yielded no results.' will be displayed."
+  },
+  {
+    "question": "Can I view the results of a Google search related to Penn State without using the Penn State website?",
+    "answer": "Yes, you can perform a Google search for Penn State and view the results directly on the Google search engine without using the Penn State website."
+  },
+  {
+    "question": "What is the difference between searching on the Penn State website and Google?",
+    "answer": "Searching on the Penn State website will yield results specific to Penn State, while a Google search will yield results from across the internet. Both methods can be useful depending on your search query."
+  }
+]

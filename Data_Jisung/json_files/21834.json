@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a Cloudflare-protected website?",
+    "answer": "JavaScript is required to decode the email address on a Cloudflare-protected website because it's hidden and needs to be decoded for viewing."
+  },
+  {
+    "question": "What does 'Cloudflare Ray ID: 9837de257f14d6a3' represent?",
+    "answer": "The 'Ray ID' is a unique identifier assigned by Cloudflare to each request that passes through its network. It helps in troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141, but it's a placeholder for demonstration purposes and may not represent the actual user's IP address."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is protected and optimized for performance by Cloudflare, a service that provides various security and performance benefits."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to prevent them from being accessed by malicious bots, which can lead to spamming or other unwanted activities."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's service for website owners?",
+    "answer": "Cloudflare offers various services to website owners, including protection against malicious traffic, performance optimization, and security features like email protection."
+  }
+]

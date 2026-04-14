@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What program does Penn State offer online?",
+    "answer": "Penn State offers an online Master of Engineering in Electrical Engineering program."
+  },
+  {
+    "question": "Who teaches the courses in this program?",
+    "answer": "The courses are taught by Penn State's recognized engineering faculty."
+  },
+  {
+    "question": "What is the degree conferred upon completion of this program?",
+    "answer": "Upon completion, the degree conferred is M. Eng."
+  },
+  {
+    "question": "How can I request more information about this program?",
+    "answer": "More information and applications can be found on the World Campus' Master of Engineering in Electrical Engineering page."
+  },
+  {
+    "question": "What personal details are required for requesting more information?",
+    "answer": "The required details include First name, Last name, Address, City/Town, State/Province, and ZIP/Postal Code."
+  },
+  {
+    "question": "Where can I find the list of states/provinces for requesting information?",
+    "answer": "The list includes Alabama to Wyoming, as well as 'Other' and 'None' options."
+  },
+  {
+    "question": "What countries are included in the country list for requesting information?",
+    "answer": "The country list includes Afghanistan to Zimbabwe, as well as 'Other' and 'None' options."
+  },
+  {
+    "question": "What other details are required for requesting more information?",
+    "answer": "Additional details include Email and Phone. Anticipated Start, Semester, and the type of program (Master's Program, Doctoral Program, etc.) can also be specified."
+  },
+  {
+    "question": "Is there a CAPTCHA for requesting more information?",
+    "answer": "Yes, there is a CAPTCHA for verifying that the request is not automated."
+  },
+  {
+    "question": "What happens after submitting the request for more information?",
+    "answer": "After submission, you will receive more information and applications on the World Campus' Master of Engineering in Electrical Engineering page."
+  }
+]

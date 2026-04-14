@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the null hypothesis for testing if the population standard deviation exceeds 40 pounds?",
+    "answer": "The null hypothesis is H_0 : σ^2 = 1600"
+  },
+  {
+    "question": "What is the test statistic used to test if the population standard deviation exceeds 40 pounds?",
+    "answer": "χ^2 = \frac{(n-1)S^2}{40^2}"
+  },
+  {
+    "question": "What is the value of the test statistic for testing if the population standard deviation exceeds 40 pounds?",
+    "answer": "χ^2 = 57.336"
+  },
+  {
+    "question": "What is the critical value approach used to determine if the null hypothesis can be rejected for testing if the population standard deviation exceeds 40 pounds?",
+    "answer": "The critical value approach involves finding the threshold value such that the probability of rejecting the null hypothesis if it were true, that is, of committing a Type I error, is small... 0.05, in this case."
+  },
+  {
+    "question": "What is the cutoff value for the critical value approach when testing if the population standard deviation exceeds 40 pounds?",
+    "answer": "The cutoff value is 54.572"
+  },
+  {
+    "question": "Does the test statistic fall in the rejection region when testing if the population standard deviation exceeds 40 pounds?",
+    "answer": "Yes, the test statistic falls in the rejection region."
+  },
+  {
+    "question": "What is the conclusion for testing if the population standard deviation exceeds 40 pounds at the ε = 0.05 level?",
+    "answer": "There is sufficient evidence, at the 0.05 level, to conclude that the population standard deviation exceeds 40."
+  },
+  {
+    "question": "What is the P-value approach used in testing if the population standard deviation exceeds 40 pounds?",
+    "answer": "The P-value approach involves determining the probability that we would observe a chi-square(39) random variable more extreme than 57.336."
+  },
+  {
+    "question": "What is the P-value when testing if the population standard deviation exceeds 40 pounds?",
+    "answer": "P-value = 0.029"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain name?",
+    "answer": "The main domain name of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can I find the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface by logging in at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to access the LISTSERV web interface?",
+    "answer": "Access to the LISTSERV web interface requires login."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the LISTS.PSU.EDU website."
+  },
+  {
+    "question": "How can I register for a new account on the website?",
+    "answer": "You can register by clicking 'Register' and providing an email address and password."
+  },
+  {
+    "question": "What should I do if I forget my password?",
+    "answer": "If you forget your password, click 'Forgot Password?' to recover it."
+  },
+  {
+    "question": "Who maintains the service provided on this website?",
+    "answer": "The service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems daily?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can I direct comments and questions about the website?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Who owns the copyright for the website content?",
+    "answer": "The Pennsylvania State University holds the copyright for the website content."
+  }
+]

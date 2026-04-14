@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What vaccines are required for incoming degree-seeking students at Penn State?",
+    "answer": "Incoming degree-seeking students at Penn State must provide proof of two doses of Measles (Rubeola), two doses of Mumps, and one dose of Rubella OR two doses of the MMR immunization OR results from a blood test showing immunity. The first dose must have been given on or after the student's first birthday."
+  },
+  {
+    "question": "What additional vaccine is required for students living in University housing at Penn State?",
+    "answer": "Students living in University housing at Penn State must also provide proof of the Meningococcal conjugate vaccine (MCV4)."
+  },
+  {
+    "question": "How many doses of Varicella (Chicken Pox) immunization are needed for immunity?",
+    "answer": "Two doses of varicella (chicken pox) immunization are needed for immunity. The doses must be administered at least 28 days apart."
+  },
+  {
+    "question": "What is the requirement for Tetanus-Diphtheria-Pertussis (Tdap) immunization?",
+    "answer": "One dose of Tdap (tetanus toxoid, reduced diphtheria toxoid and acellular pertussis) immunization is needed for immunity. A Td immunization booster is also needed if it has been greater than ten years since the Tdap was administered."
+  },
+  {
+    "question": "How many doses of Hepatitis B immunization are needed for immunity?",
+    "answer": "Three doses of Hepatitis B immunization are needed for immunity. Doses one and two must be administered at least four weeks apart. Dose three should be at least six months after the first dose and eight weeks after dose two."
+  },
+  {
+    "question": "What is the requirement for Hepatitis A Vaccine (HepA)?",
+    "answer": "HepA vaccine is a 2-dose series given 6-18 months apart. In some cases, Hep A and Hep B are given as a combined immunization, which would necessitate that 3 doses are needed for immunity."
+  },
+  {
+    "question": "What vaccines are recommended for students at Penn State?",
+    "answer": "Other recommended immunizations include Meningococcal Vaccine (MenB), Human Papilloma Virus (HPV), Pneumococcal Vaccine, and COVID-19 Vaccine."
+  },
+  {
+    "question": "How can students submit their immunization information to Penn State?",
+    "answer": "Students can submit their immunization information through myUHS."
+  },
+  {
+    "question": "What is the purpose of the Meningococcal vaccine at Penn State?",
+    "answer": "The Meningococcal vaccine is important because it protects against meningococcal disease, a bacterial infection that can cause meningitis or bacteremia. Incidence of meningococcal disease peaks among adolescents and young adults aged sixteen through twenty-one years."
+  },
+  {
+    "question": "How can students request exemptions from immunization requirements at Penn State?",
+    "answer": "Students can request exemptions from immunization requirements by completing the appropriate waiver form (MMR Waiver Request Form or Meningococcal Waiver Request Form) and having it signed by their healthcare provider. Requests for philosophical exemptions must include a detailed written statement of personal beliefs."
+  }
+]

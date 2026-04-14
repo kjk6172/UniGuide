@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the definition of a derivative?",
+    "answer": "The derivative of a function f(x) is defined as: f'(x) = lim(h->0) [f(x+h) - f(x)]/h"
+  },
+  {
+    "question": "What is the Power Rule for derivatives?",
+    "answer": "The Power Rule states that the derivative of x^n is n*x^(n-1)"
+  },
+  {
+    "question": "What is the formula for finding the derivative of ln(x)?",
+    "answer": "The derivative of ln(x) is 1/x"
+  },
+  {
+    "question": "What is the formula for finding the derivative of a^x?",
+    "answer": "The derivative of a^x is a^x*ln(a)"
+  },
+  {
+    "question": "What is the Product Rule for derivatives?",
+    "answer": "[f(x)g(x)]' = f'(x)g(x) + f(x)g'(x)"
+  },
+  {
+    "question": "What is the Quotient Rule for derivatives?",
+    "answer": "[f(x)/g(x)]' = [g(x)f'(x) - f(x)g'(x)] / (g(x))^2"
+  },
+  {
+    "question": "What is the Chain Rule for derivatives?",
+    "answer": "If y = f(g(x)), then y' = f'(g(x))*g'(x)"
+  },
+  {
+    "question": "What is L'Hopital's Rule and how does it help in finding limits of indeterminate forms?",
+    "answer": "L'Hopital's Rule is used to find the limit of an expression that has an indeterminate form (such as 0/0 or ∞/∞). If the limit of the derivative of the expression exists, then the limit of the original expression is equal to the limit of its derivative."
+  },
+  {
+    "question": "How can I find the derivative of a function like f(x) = 10x^9 - 5x^5 + 7x^3 - 9?",
+    "answer": "To find the derivative of this function, you would apply the Power Rule and subtract or add terms accordingly."
+  },
+  {
+    "question": "How can I find the derivative of a function like f(x) = x/(x^2 + 5)?",
+    "answer": "To find the derivative of this function, you would use the Quotient Rule and simplify the expression."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What did the Penn State-led research team find about air quality and future premature deaths?",
+    "answer": "The researchers found that population aging and economic development setbacks may outpace the health benefits of less air pollution and slowed climate change. They created an integrated modeling framework to combine air quality simulations with macro-level sociodemographic drivers like global population and economic development."
+  },
+  {
+    "question": "What is the greatest threat to global health according to the researchers?",
+    "answer": "Exposure to ambient particulate matter caused by fossil fuel emissions is the greatest threat to global health, according to the researchers."
+  },
+  {
+    "question": "Which countries contribute less than half of the global carbon emissions but suffer from 60% of the world's health damage due to air pollution?",
+    "answer": "Emerging markets like China and India contribute less than half of the global carbon emissions, but they suffer from 60% of the world's health damage due to air pollution."
+  },
+  {
+    "question": "Why do China and India account for the highest estimated premature death numbers in most future scenarios?",
+    "answer": "China and India account for the highest estimated premature death numbers in most future scenarios due to higher rates of exposure due to the lack of controls, combined with an aging population that is more vulnerable to pollution exposure."
+  },
+  {
+    "question": "What factors were better predictors of premature deaths than exposure to air pollution alone according to the researchers?",
+    "answer": "Aging and declining baseline mortality — the natural death rate unrelated to air pollution — were better predictors of premature deaths than exposure to air pollution alone, according to the researchers."
+  },
+  {
+    "question": "Which socio-economic conditions tend to have higher baseline mortality rates?",
+    "answer": "Areas with unsatisfying socio-economic conditions and limited access to health care tend to have higher baseline mortality rates."
+  },
+  {
+    "question": "What did the researchers use to estimate how changing socioeconomic trends and climate mitigation efforts may influence global fossil fuel use and resulting air quality?",
+    "answer": "The researchers integrated data from the World Climate Research Programme's Scenario Model Intercomparison Project with the National Oceanic and Atmospheric Administration's (NOAA) Geophysical Fluid Dynamics Laboratory to estimate how changing socioeconomic trends and climate mitigation efforts may influence global fossil fuel use and resulting air quality."
+  },
+  {
+    "question": "What did the researchers publish their findings in?",
+    "answer": "The researchers published their findings in the journal Nature Sustainability."
+  },
+  {
+    "question": "Who supported this work financially?",
+    "answer": "The National Science Foundation and a seed grant from the Penn State-Monash Collaboration Development Fund supported this work."
+  }
+]

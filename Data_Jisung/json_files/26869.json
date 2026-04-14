@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 4"
+  },
+  {
+    "question": "What is the zip file name that contains all the data sets used in this lesson?",
+    "answer": "STAT501_Lesson04.zip"
+  },
+  {
+    "question": "How many text files are listed in the context provided for the data sets?",
+    "answer": "16"
+  },
+  {
+    "question": "Which procedures in this lesson have Minitab and R commands covered on the next two pages?",
+    "answer": "Not specified in the context"
+  },
+  {
+    "question": "What is the title of the next page after 'Software Help 4'?",
+    "answer": "Minitab Help 4: SLR Model Assumptions"
+  },
+  {
+    "question": "Is there any information about the procedures covered in previous lessons?",
+    "answer": "No, the context only mentions the procedures in this lesson (Software Help 4)"
+  },
+  {
+    "question": "What is the name of the first text file listed for the data sets?",
+    "answer": "adaptive.txt"
+  },
+  {
+    "question": "Are there any links or buttons for 'Previous' and 'Next' navigation on this page?",
+    "answer": "Yes, there are links for 'Previous' and 'Next'"
+  },
+  {
+    "question": "What is the title of the page before 'Software Help 4'?",
+    "answer": "Not specified in the context"
+  },
+  {
+    "question": "Is there any information about the data sets used in this lesson other than their names?",
+    "answer": "No, the context only lists the names of the data sets without providing additional details"
+  }
+]

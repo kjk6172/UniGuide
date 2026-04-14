@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the research question being investigated in this context?",
+    "answer": "The research question is 'Is there a (linear) relationship between skin cancer mortality and latitude?'"
+  },
+  {
+    "question": "What does the scatter plot suggest about the linear relationship between skin cancer mortality and latitude?",
+    "answer": "The scatter plot suggests that the linear relationship looks fairly strong."
+  },
+  {
+    "question": "What is the estimated slope of the regression line for this data set?",
+    "answer": "The estimated slope is negative, not equal to 0."
+  },
+  {
+    "question": "How can we use a t-test to answer the research question about the relationship between skin cancer mortality and latitude?",
+    "answer": "We can use the t-test for testing the null hypothesis (\\(H_{0} \\\beta_{1} = 0\\)) against the alternative hypothesis (\\(H_{A} \\\beta_{1} \\neq 0\\))."
+  },
+  {
+    "question": "What is the P-value of the t-test for 'Lat' in this context?",
+    "answer": "The P-value of the t-test for 'Lat' is less than 0.001."
+  },
+  {
+    "question": "What does the small P-value of the t-test suggest about the relationship between skin cancer mortality and latitude?",
+    "answer": "There is enough statistical evidence to conclude that the slope is not 0, that is, there is a linear relationship between skin cancer mortality and latitude."
+  },
+  {
+    "question": "What does the analysis of variance (ANOVA) F-test tell us about the relationship between skin cancer mortality and latitude?",
+    "answer": "The ANOVA F-test similarly tells us that there is enough statistical evidence to conclude that there is a linear relationship between skin cancer mortality and latitude."
+  },
+  {
+    "question": "What does the total sum of squares represent in this context?",
+    "answer": "The total sum of squares quantifies how much the observed responses vary if you don't take into account their latitude."
+  },
+  {
+    "question": "What does the regression sum of squares represent in this context?",
+    "answer": "The regression sum of squares quantifies how far the estimated regression line is from the no relationship line."
+  }
+]

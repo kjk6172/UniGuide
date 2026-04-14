@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of Penn State Clinical and Translational Science Institute?",
+    "answer": "Penn State Clinical and Translational Science Institute provides tools, services, and training to make health research more efficient at Penn State. It serves as a bridge between basic scientists and clinical researchers, encouraging collaboration to discover new treatments, medical procedures, and ways to diagnose disease."
+  },
+  {
+    "question": "What services does the institute offer for data storage and collection?",
+    "answer": "The institute offers a tool called REDCap, a secure, HIPAA-compliant, web-based application for databases and online surveys for research purposes. It also provides several tools to search the electronic health record for research population discovery and study feasibility."
+  },
+  {
+    "question": "What resources does the institute offer for study design?",
+    "answer": "The institute offers biostatistics, epidemiology, and research design consultations that provide training in biostatistical and epidemiological methodologies. It also assists with community engagement, regulatory and ethics, and Trial Innovation Network for national, multi-site clinical trials."
+  },
+  {
+    "question": "What human subjects research infrastructure does the institute offer?",
+    "answer": "The institute offers human subjects research infrastructure through its Clinical Research Centers located in both Hershey and University Park. Both centers include research nursing staff, dedicated clinic space, and equipment."
+  },
+  {
+    "question": "What study recruitment help is available through the institute?",
+    "answer": "Study recruitment help is available through consultations with the institute's study recruitment project manager. The institute also sponsors Studyfinder, a tool for the public to search for actively recruiting studies, and ResearchMatch, a national tool to connect willing participants with studies they might be qualified to volunteer for."
+  },
+  {
+    "question": "What training programs does the institute offer?",
+    "answer": "The institute offers several training programs including an Early-Stage Investigator Program (KL2), a Graduate Student Training Program (TL1), a Medical/Graduate Student Translational Science Fellowship, a Community-Engaged Research Faculty Fellowship, and a dual-title graduate degree in clinical and translational science."
+  },
+  {
+    "question": "What is the role of the institute's informatics project manager?",
+    "answer": "The institute's informatics project manager aids in the integration of informatics in translational research activities, integrates electronic health records with genomic, contextual (environmental and socioeconomic) and wearable sensor data, and designs, implements, and deploys advanced data analytics."
+  },
+  {
+    "question": "What is the purpose of Community Engagement Studios?",
+    "answer": "Community Engagement Studios are one-time, 90-minute meetings where community members give feedback and advice to improve upon investigators' research projects."
+  },
+  {
+    "question": "What tools does the institute offer for team science?",
+    "answer": "The institute offers a team science toolbox that provides tools and resources for forming, launching, and maintaining research teams. It addresses specific and common team needs and assessment methods."
+  },
+  {
+    "question": "What is the purpose of the Penn State Clinical and Translational Science Institute's biostatistics consultations?",
+    "answer": "The institute's biostatistics consultations offer design and analysis strategies for research proposals, sample size and power calculations, advice on the selection and implementation of appropriate statistical methods for research data, statistical review of grant proposals, protocols, and manuscripts, and advice on data management and REDCap database development for research studies."
+  }
+]

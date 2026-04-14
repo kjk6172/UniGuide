@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does the Payroll Office calculate payroll related state and local tax withholdings?",
+    "answer": "The Payroll Office uses your work and home address on file to calculate payroll related state and local tax withholdings from your pay."
+  },
+  {
+    "question": "Where can I access my current Federal, State, and Local tax withholding elections?",
+    "answer": "You can access your current Federal, State, and Local tax withholding elections in Workday by clicking on your Benefits and Pay application and then clicking on Withholding Elections."
+  },
+  {
+    "question": "Who is responsible for accurately withholding state and/or local income tax based on my work location(s)?",
+    "answer": "The University is responsible for accurately withholding your state and/or local income tax based on your actual work location(s)."
+  },
+  {
+    "question": "How can I change my work location if it needs to be updated?",
+    "answer": "If your work location needs to be changed, you can do this by submitting an inquiry to HR via the Worklion Portal. The employee does not have access to update a work location."
+  },
+  {
+    "question": "What should I do if I live outside of PA and want to complete the State Election form for my state?",
+    "answer": "If you live outside of PA and want to complete the State Election form for your state, you can do this in Workday. Click on your Benefits and Pay application, then click on Withholding Elections. Select the State Elections tab, click update and OK."
+  },
+  {
+    "question": "What happens if I select the Exempt Box for state tax withholding?",
+    "answer": "Selecting the Exempt Box will prevent state tax withholding. This does not mean that you will not have to pay tax on your earnings, only that we will not withhold tax on your earnings."
+  },
+  {
+    "question": "What is State Reciprocity and which states are included?",
+    "answer": "If you work in PA but live in Indiana, Maryland, New Jersey, Ohio, Virginia or West Virginia, you may complete the Rev-419 and provide it to the Payroll office. Once this form is on file, Payroll will withhold state tax for your resident state only."
+  },
+  {
+    "question": "Where can I send the completed State Reciprocity form?",
+    "answer": "You can complete the form, print, and mail it to the Penn State University-Payroll Office at 120 S. Burrowes Street, Suite 101, State College PA 16801. Or you can complete it and email it to [email protected]."
+  },
+  {
+    "question": "What should I do if I include my Social Security number on the State Reciprocity form when sending it through email?",
+    "answer": "If you are going to send this form through email, please do not include your Social Security number as this is PII data. Instead, place your 9-digit PSU ID number in the SSN field."
+  }
+]

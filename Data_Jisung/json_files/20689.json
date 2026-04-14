@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What program provides information about key requirements and applicability for various Penn State Environmental Health and Safety (EHS) programs/topics?",
+    "answer": "The EHS Program Snapshots"
+  },
+  {
+    "question": "Which EHS program offers safety guidelines for the use of aerial lifts and scissor lifts?",
+    "answer": "Aerial and Scissor Lift Safety Program"
+  },
+  {
+    "question": "What is the EHS program related to handling asbestos materials?",
+    "answer": "Asbestos"
+  },
+  {
+    "question": "Which EHS program offers guidelines for safe handling and disposal of biological agents in laboratories?",
+    "answer": "Biosafety"
+  },
+  {
+    "question": "What EHS program provides safety measures for exposure to bloodborne pathogens?",
+    "answer": "Bloodborne Pathogen"
+  },
+  {
+    "question": "Which EHS program offers guidelines for evacuating buildings during emergencies?",
+    "answer": "Building Emergency Evacuation Program"
+  },
+  {
+    "question": "What is the EHS program related to managing and disposing of hazardous chemicals and waste?",
+    "answer": "Chemical & Hazardous Waste"
+  },
+  {
+    "question": "Which EHS program offers guidelines for managing chemical inventories using the CHIMS system?",
+    "answer": "Chemical Inventory Management System (CHIMS)"
+  },
+  {
+    "question": "What is the EHS program related to working in confined spaces with potential hazards?",
+    "answer": "Confined Space"
+  },
+  {
+    "question": "Which EHS program offers safety guidelines for working near energized electrical equipment?",
+    "answer": "Energized Electrical Safety Program"
+  }
+]

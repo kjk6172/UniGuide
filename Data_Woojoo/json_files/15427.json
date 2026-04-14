@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Penn State Wilkes-Barre's Information Technology Services (ITS) and what services do they provide?",
+    "answer": "Penn State Wilkes-Barre's ITS provides local technology services and support to faculty, staff, and students. They are available between 8:00 a.m. and 5:00 p.m. on weekdays, with evening hours available by appointment."
+  },
+  {
+    "question": "How can I contact the Wilkes-Barre I.T. Help Desk?",
+    "answer": "You can contact the Wilkes-Barre I.T. Help Desk at 570-675-9140 during their operating hours. Calls placed outside of these hours will be forwarded to the University Help Desk."
+  },
+  {
+    "question": "What happens if I email the Wilkes-Barre I.T. Help Desk?",
+    "answer": "If you email [email protected], your issue will be forwarded to the appropriate staff person."
+  },
+  {
+    "question": "How can I submit an online help ticket at Penn State Wilkes-Barre's ITS?",
+    "answer": "You can fill out an online help ticket to submit your issue to Penn State Wilkes-Barre's ITS."
+  },
+  {
+    "question": "What happens if I submit an online help ticket at Penn State Wilkes-Barre's ITS?",
+    "answer": "Your issue will be forwarded to the appropriate staff person once you submit an online help ticket."
+  },
+  {
+    "question": "Are there any specific hours for contacting the Wilkes-Barre I.T. Help Desk?",
+    "answer": "The Wilkes-Barre I.T. Help Desk is available between 8:00 a.m. and 5:00 p.m. on weekdays, with evening hours available by appointment."
+  },
+  {
+    "question": "Who can contact the Wilkes-Barre I.T. Help Desk?",
+    "answer": "Faculty, staff, and students at Penn State Wilkes-Barre can contact the Wilkes-Barre I.T. Help Desk."
+  },
+  {
+    "question": "What happens if I call the Wilkes-Barre I.T. Help Desk outside of their standard hours?",
+    "answer": "Calls placed outside of the standard hours (8:00 a.m. to 5:00 p.m. on weekdays) will be forwarded to the University Help Desk, which is staffed 24/7 except for University holidays."
+  },
+  {
+    "question": "What is the email address for the Wilkes-Barre I.T. Help Desk?",
+    "answer": "[email@example.com]"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of Lesson 26 in statistics?",
+    "answer": "Lesson 26 focuses on the theoretical properties of the hypothesis tests learned for various population parameters, such as the mean and proportion."
+  },
+  {
+    "question": "What specific aspect of hypothesis tests are investigated in Lesson 26?",
+    "answer": "In Lesson 26, we investigate how we know that the hypothesis tests use the best critical regions, which are most powerful regions."
+  },
+  {
+    "question": "Which population parameters' hypothesis tests are under consideration in Lesson 26?",
+    "answer": "The hypothesis tests for the mean (\\mu) and proportion (p) are under consideration in Lesson 26."
+  },
+  {
+    "question": "What does 'best critical regions' or 'most powerful regions' refer to in statistics?",
+    "answer": "Best critical regions or most powerful regions in statistics refer to the hypothesis tests that have the highest probability of correctly rejecting a false null hypothesis."
+  },
+  {
+    "question": "What is discussed in the previous lesson (25.3) before Lesson 26?",
+    "answer": "The previous lesson, 25.3, discusses calculating sample size."
+  },
+  {
+    "question": "What is the topic of the next lesson after Lesson 26?",
+    "answer": "The Neyman-Pearson Lemma is the topic of the next lesson after Lesson 26 (26.1)."
+  },
+  {
+    "question": "Can you explain the Neyman-Pearson Lemma in a few sentences?",
+    "answer": "The Neyman-Pearson Lemma is a fundamental result in hypothesis testing that describes the relationship between the power of a test and the significance level."
+  },
+  {
+    "question": "What are some key concepts learned in Lesson 26 and its following lessons?",
+    "answer": "Key concepts learned in Lesson 26 and its following lessons include understanding the theoretical properties of hypothesis tests, best critical regions, most powerful regions, Neyman-Pearson Lemma, and their applications."
+  },
+  {
+    "question": "What is the significance of understanding the 'best critical regions' or 'most powerful regions' in statistics?",
+    "answer": "Understanding best critical regions or most powerful regions in statistics helps statisticians design more effective hypothesis tests that have a higher probability of correctly rejecting a false null hypothesis."
+  },
+  {
+    "question": "What is the purpose of Lesson 26 and its following lessons in the context of hypothesis testing?",
+    "answer": "The purpose of Lesson 26 and its following lessons is to provide an understanding of the theoretical properties of hypothesis tests, including best critical regions or most powerful regions, which are essential for designing effective hypothesis tests."
+  }
+]

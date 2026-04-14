@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP' refer to in the context of this webpage?",
+    "answer": "The 'Your IP' section displays the Internet Protocol (IP) address that is currently being used to access the webpage."
+  },
+  {
+    "question": "What does 'Cloudflare Ray ID' represent on the webpage?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier assigned by Cloudflare to each request that passes through its network."
+  },
+  {
+    "question": "What service does 'Performance & security by Cloudflare' provide?",
+    "answer": "The phrase 'Performance & security by Cloudflare' indicates that the website is benefiting from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What does it mean if my IP address is displayed on this webpage?",
+    "answer": "Your IP address being displayed on the webpage means that the website can identify your current Internet Protocol (IP) address."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots and spammers."
+  }
+]

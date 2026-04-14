@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the course GEOG 892 about?",
+    "answer": "GEOG 892 is a course on Geospatial Applications of Unmanned Aerial Systems (UAS). It provides an introduction to UAS from a geospatial perspective, covering topics like sensors and platforms, civilian and remote sensing applications, operational requirements, data processing software, evaluating data quality, generating digital data products, rules and regulations governing UAS in the United States, and concerns surrounding UAS safety, security, and privacy issues."
+  },
+  {
+    "question": "What are the objectives of GEOG 892?",
+    "answer": "The objectives of GEOG 892 include understanding the capabilities and limitations of UAS and data post-processing systems, assessing commercially available UAS and processing software, designing UAS-based aerial imagery operations and flight missions, evaluating data quality and accuracy, understanding rules and regulations governing operating a UAS in the United States, and applying acquired knowledge to solve real-world problems."
+  },
+  {
+    "question": "What textbooks are required for GEOG 892?",
+    "answer": "The required textbooks for GEOG 892 are 'Introduction to UAV Systems' by Paul G. Fahlstrom, Thomas J. Gleason, Mohammad H. Sadraey, 'Fundamentals of Capturing and Processing Drone Imagery and Data' edited by Amy Frazier and Kunwar Singh, and 'Unmanned Vehicle Systems for Geomatics: Towards Robotic Mapping' edited by Costas Armenakis and Petros Patias. These books are either available for purchase or as E-books through PSU libraries."
+  },
+  {
+    "question": "What are the prerequisites for GEOG 892?",
+    "answer": "Prospective students should have some working knowledge of photogrammetry, geographic information system (GIS), basic GIS or CAD data processing experience, datums and coordinate systems, and maps accuracy standards."
+  },
+  {
+    "question": "What is the expected workload for GEOG 892?",
+    "answer": "The course will require a minimum of 5-10 hours of student activity per week. This includes online quizzes, activities, and a final project presentation."
+  },
+  {
+    "question": "What are the major assignments in GEOG 892?",
+    "answer": "The major assignments in GEOG 892 include nine online quizzes (30%), eleven activities including online discussions or reports development (50%), and a final project and presentation (20%)."
+  },
+  {
+    "question": "What is the course schedule for GEOG 892?",
+    "answer": "The course schedule for GEOG 892 includes topics like Introduction to the Unmanned Aerial System, Unmanned Aerial System Elements, Concept of Operation (CONOP) and Risk Assessment for UAS, UAS Mission Planning and Control, Geospatial Mapping and Maps Production, Fundamentals of Unmanned Aerial System Operations, Aviation Regulatory and Certificate of Authorization (COA) Process, Geospatial Data Quality, Accuracy, and Mapping Standards, Civilian and Commercial Applications of the Unmanned Aerial System, UAS Safety and Privacy Concerns, and a final Comprehensive Quiz."
+  },
+  {
+    "question": "What are the policies for GEOG 892?",
+    "answer": "The policies for GEOG 892 include weekly Zoom meetings, online discussions, quizzes, project ideas submission, Pix4D processing materials submission, final project report and presentation slides submission, COA Application submission, digital image classification exercise materials submission, and a final comprehensive quiz."
+  },
+  {
+    "question": "What are the recommended materials for GEOG 892?",
+    "answer": "The recommended material for GEOG 892 is 'Introduction to the Unmanned Aircraft Systems' by Douglas M. Marshall, R. Kurt Barnhart, Eric Shappee, Michael Most, and 'Elements of Photogrammetry with Applications in GIS' by Wolf, P., DeWitt, B., and Wilkinson, B."
+  }
+]

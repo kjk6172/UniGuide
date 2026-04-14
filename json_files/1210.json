@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who can answer questions about federal student aid?",
+    "answer": "The Office of Student Aid can answer questions regarding federal student aid."
+  },
+  {
+    "question": "How can I contact the Office of Student Aid?",
+    "answer": "You can submit your inquiry to the Office of Student Aid at [email protected]."
+  },
+  {
+    "question": "What does the Office of the Bursar manage?",
+    "answer": "The Office of the Bursar manages the student account (billing, payments, installment payment plan, collections, financial holds, late fees, refunds of excess aid)."
+  },
+  {
+    "question": "How can I submit a question to the Office of the Bursar?",
+    "answer": "To submit your question, please fill out the form below and press 'Submit Question'."
+  },
+  {
+    "question": "Where can I find answers to general questions about the student account?",
+    "answer": "You can find answers on the Bursar FAQ page."
+  },
+  {
+    "question": "What is the mailing address for the Office of the Bursar at Penn State?",
+    "answer": "The mailing address is: Penn State, Office of the Bursar, 103 Shields Building, 664 Curtin Road, University Park, PA 16802."
+  },
+  {
+    "question": "What are the phone service hours for the Office of the Bursar?",
+    "answer": "Phone service hours are from 8:30 A.M. – 4:15 P.M., Monday - Friday."
+  },
+  {
+    "question": "What number should I call for billing, payments, refunds, or Form 1098-T?",
+    "answer": "Call 814-865-6528."
+  },
+  {
+    "question": "What number should I call for Federal Perkins loans, University loans, Delinquent Tuition, or Form 1098-E?",
+    "answer": "Call 814-865-6528, option 5."
+  },
+  {
+    "question": "Where can I find information for other University offices?",
+    "answer": "You can find information on the University Links page."
+  }
+]

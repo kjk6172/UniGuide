@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Simple Linear Regression?",
+    "answer": "Simple Linear Regression (SLR) is a statistical method used to establish a relationship between two continuous variables, where one variable (predictor or independent variable) is used to predict the other variable (response or dependent variable)."
+  },
+  {
+    "question": "What is the 'Best Fitting Line' in SLR?",
+    "answer": "The 'best fitting line' in SLR is a line that minimizes the sum of squared differences between the observed and predicted values of the response variable."
+  },
+  {
+    "question": "What is The Simple Linear Regression Model?",
+    "answer": "The Simple Linear Regression Model is an equation that represents the relationship between the predictor and response variables. It takes the form y = b0 + b1*x, where y is the response variable, x is the predictor variable, b0 is the intercept (y-intercept), and b1 is the slope."
+  },
+  {
+    "question": "What is The Common Error Variance in SLR?",
+    "answer": "The common error variance in SLR refers to the variation in the response variable that cannot be explained by the predictor variable. It is represented by the term σ^2_e in the equation."
+  },
+  {
+    "question": "What is The Coefficient of Determination, R^2?",
+    "answer": "The Coefficient of Determination (R^2) is a statistical measure that represents the proportion of the variation in the response variable that can be explained by the predictor variable."
+  },
+  {
+    "question": "What is The Pearson Correlation Coefficient, r?",
+    "answer": "The Pearson Correlation Coefficient (r) is a statistical measure that indicates the strength and direction of the linear relationship between two continuous variables. It ranges from -1 to 1."
+  },
+  {
+    "question": "What are some examples in SLR?",
+    "answer": "Examples in Simple Linear Regression include predicting a student's test score based on the number of hours studied, or predicting a person's weight based on their height."
+  },
+  {
+    "question": "What are the cautions for R^2?",
+    "answer": "R^2 has limitations as it can increase even when the model is poor if more predictors are added, and it may overestimate the predictive ability of the model."
+  },
+  {
+    "question": "What is the hypothesis test for the population correlation coefficient?",
+    "answer": "The hypothesis test for the population correlation coefficient involves testing whether the true correlation between two variables is significantly different from zero."
+  },
+  {
+    "question": "What are further examples in SLR?",
+    "answer": "Further examples in Simple Linear Regression include predicting a person's lifespan based on their smoking habits, or predicting a company's sales based on the number of employees."
+  }
+]

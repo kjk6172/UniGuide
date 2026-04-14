@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The department is named the Department of Geosciences."
+  },
+  {
+    "question": "Where can I find information about the department head?",
+    "answer": "You can find information about the department head under 'Meet the Department Head'."
+  },
+  {
+    "question": "What is the mission and strategic plan of the department?",
+    "answer": "The mission and strategic plan can be found under 'Mission and Strategic Plan'."
+  },
+  {
+    "question": "Where can I find information about faculty honors and awards?",
+    "answer": "Information about faculty honors and awards can be found under 'Faculty Honors and Awards'."
+  },
+  {
+    "question": "How can I apply for an undergraduate program in Geosciences?",
+    "answer": "You can find information on how to apply under 'Undergraduate Main Menu - Col 3 > How to Apply'."
+  },
+  {
+    "question": "What are the research focus areas of the department?",
+    "answer": "The research focus areas include Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, among others. You can find more details under 'Research Main Menu - Col 2 > Research Focus Areas'."
+  },
+  {
+    "question": "What are some graduate degree programs offered by the department?",
+    "answer": "Some graduate degree programs include Master of Science (M.S.) and Doctor of Philosophy (Ph.D.). You can find more details under 'Graduate Degree Programs'."
+  },
+  {
+    "question": "Where can I find information about internships and career resources for graduate students?",
+    "answer": "Information about internships and career resources can be found under 'Graduate Main Menu - Col 2 > Internships and Career Resources'."
+  },
+  {
+    "question": "What is the Africa Array Initiative?",
+    "answer": "The Africa Array Initiative is one of the research centers in the department. You can find more details under 'Research Main Menu - Col 4 > Research Centers'."
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions for industry partners?",
+    "answer": "Information about upcoming recruitment sessions can be found under 'News & Events Main Menu - Col 3 > Upcoming Recruitment Sessions'."
+  }
+]

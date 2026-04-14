@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the plan code for the Artificial Intelligence Engineering degree at Penn State?",
+    "answer": "AIE_BS"
+  },
+  {
+    "question": "At which campus can one study the Artificial Intelligence Engineering program at Penn State?",
+    "answer": "Any Penn State Campus, with University Park as the end campus."
+  },
+  {
+    "question": "What are the prerequisite courses for entrance to the Artificial Intelligence Engineering major at Penn State?",
+    "answer": "MATH 140, MATH 141, (CMPSC 131 or CMPSC 121), (CMPSC 132 or CMPSC 122), PHYS 211."
+  },
+  {
+    "question": "What is the minimum grade point average required to be eligible for entrance to the Artificial Intelligence Engineering major at Penn State?",
+    "answer": "A minimum grade point average of 2.6 prior to and through the end of the semester during which the entrance to major is requested."
+  },
+  {
+    "question": "How many credits are required for the Bachelor of Science degree in Artificial Intelligence Engineering at Penn State?",
+    "answer": "A minimum of 126 credits is required."
+  },
+  {
+    "question": "What is the title of a course that covers responsible AI at Penn State's Artificial Intelligence Engineering program?",
+    "answer": "A-I 341W: Responsible Artificial Intelligence"
+  },
+  {
+    "question": "Which course in the Artificial Intelligence Engineering program focuses on problem formulation and automated problem solving?",
+    "answer": "A-I 370: Problem Formulation and Automated Problem Solving"
+  },
+  {
+    "question": "What is a suggested elective course for students in the Artificial Intelligence Engineering program at Penn State?",
+    "answer": "CAS 100A: Effective Speech"
+  },
+  {
+    "question": "Which course in the Artificial Intelligence Engineering program covers machine learning and algorithmic AI?",
+    "answer": "CMPSC 448: Machine Learning and Algorithmic AI"
+  }
+]

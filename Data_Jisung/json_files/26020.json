@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is generalized anxiety disorder (GAD) and why is it significant?",
+    "answer": "Generalized anxiety disorder (GAD) is a condition characterized by daily excessive worry lasting at least six months. It has a high relapse rate even after treatment, making it significant for researchers to find ways to predict long-term recovery and personalize patient treatments."
+  },
+  {
+    "question": "How can AI help clinicians in the treatment of GAD?",
+    "answer": "AI models, specifically machine learning, may help clinicians identify factors that predict whether a patient with GAD will recover and help personalize patient treatments. The models can analyze various factors such as psychological, sociodemographic, health, and lifestyle variables."
+  },
+  {
+    "question": "What data did the researchers use for their study on GAD?",
+    "answer": "The researchers used data from the U.S. National Institutes of Health's longitudinal study called Midlife in the United States (MIDUS), which samples health data from continental U.S. residents aged 25 to 74 who were first interviewed in 1995-96."
+  },
+  {
+    "question": "What variables did the machine learning models identify as most important for predicting recovery or nonrecovery?",
+    "answer": "The machine learning models identified higher education level, older age, more friend support, higher waist-to-hip-ratio, and higher positive affect as most important for recovery. Meanwhile, depressed affect, daily discrimination, greater number of sessions with a mental health professional in the past 12 months, and greater number of visits to medical doctors in the past 12 months were most important for predicting nonrecovery."
+  },
+  {
+    "question": "What was the accuracy of the machine learning models in predicting recovery or nonrecovery?",
+    "answer": "The machine learning models identified up to 72% accuracy in predicting recovery and nonrecovery at the end of a nine-year period."
+  },
+  {
+    "question": "Which machine learning models were used by the researchers for their study on GAD?",
+    "answer": "The researchers ran the baseline variables through two machine learning models: a linear regression model and a nonlinear model."
+  },
+  {
+    "question": "What are the potential benefits of using AI in personalizing treatments for GAD patients?",
+    "answer": "Using AI to identify predictors of recovery could help create evidence-based, personalized treatments for long-term recovery, especially for those with compounding diagnoses."
+  },
+  {
+    "question": "What percentage of people with GAD have comorbid depression?",
+    "answer": "Nearly 50% to 60% of people with GAD have comorbid depression."
+  },
+  {
+    "question": "Who funded the research on using AI for personalizing treatments for GAD patients?",
+    "answer": "The U.S. National Institutes of Health, through the National Institute of Mental Health, supported this research."
+  },
+  {
+    "question": "What does the study suggest about the future of tailored treatments for GAD patients?",
+    "answer": "The study lays the groundwork for more tailored treatments that can help clinicians understand more ways to personalize treatment for specific individuals with GAD."
+  }
+]

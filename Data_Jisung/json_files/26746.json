@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the test statistic used to test the null hypothesis H0:β=β0 against the alternative hypothesis HA:β≠β0 in a simple linear regression model?",
+    "answer": "The test statistic is T = (hat(β) - β0) / sqrt((MSE / ∑(x_i - bar(x))^2))."
+  },
+  {
+    "question": "What distribution does the test statistic T follow in a simple linear regression model?",
+    "answer": "The test statistic T follows a t_n-2 distribution."
+  },
+  {
+    "question": "What is the null hypothesis H0 in the context of testing for the slope parameter β in a simple linear regression model?",
+    "answer": "The null hypothesis H0:β=β0 states that there is no relationship between the predictor and response variables."
+  },
+  {
+    "question": "What is the alternative hypothesis HA in the context of testing for the slope parameter β in a simple linear regression model?",
+    "answer": "The alternative hypothesis HA can be any of three forms: HA:β≠β0, HA:β<β0, or HA:β>β0."
+  },
+  {
+    "question": "What is the regression equation for log weight (logW) and log length (logL) in a dataset of alligators?",
+    "answer": "The regression equation is logW = - 8.48 + 3.43 logL."
+  },
+  {
+    "question": "What is the test statistic value for testing H0:β=0 against HA:β≠0 in the alligator dataset using Minitab?",
+    "answer": "The test statistic value is t = 25.80."
+  },
+  {
+    "question": "What is the p-value for testing H0:β=0 against HA:β≠0 in the alligator dataset using Minitab?",
+    "answer": "The p-value is less than 0.001."
+  },
+  {
+    "question": "At the α=0.05 level, what conclusion can be drawn from the test result for H0:β=0 against HA:β≠0 in the alligator dataset?",
+    "answer": "There is sufficient evidence to conclude that there is a linear relationship between log length and log weight among the population of alligators."
+  },
+  {
+    "question": "What is the value of ∑(x_i - bar(x))^2 in the alligator dataset?",
+    "answer": "The value of ∑(x_i - bar(x))^2 is 0.8548."
+  }
+]

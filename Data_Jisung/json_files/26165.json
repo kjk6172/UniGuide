@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are asynchronous online discussions?",
+    "answer": "Asynchronous online discussions are one of the most common and convenient methods of instructor-student, student-instructor, and student-student interactions."
+  },
+  {
+    "question": "Which tool does Canvas provide for whole class or group interactions?",
+    "answer": "Canvas provides a discussion tool for whole class or group interactions."
+  },
+  {
+    "question": "How can you subscribe to a discussion in Canvas?",
+    "answer": "By subscribing to a discussion, you receive updates on the activity within the forum via email or text messaging. You can set your notification preferences."
+  },
+  {
+    "question": "How can you upload a screen capture to a post in Canvas?",
+    "answer": "There are times when you may need to share something on your screen in order to ask or answer a question. This page will show you how to take a screen capture on your computer and upload it to a Canvas discussion."
+  },
+  {
+    "question": "What is Piazza?",
+    "answer": "Piazza is an online class discussions tool that your instructor may have elected to use for holding class discussions, question and answer forums, or group work."
+  },
+  {
+    "question": "What are some key features of Piazza?",
+    "answer": "Piazza offers many great features for students and instructors. Some key features include a free app available for mobile devices, folders, tags, an easy-to-use search function, 'wiki' style 'Student Answer', built-in LaTeX equation editor, anonymous posting, and integration with Canvas."
+  },
+  {
+    "question": "Can you access Piazza on the go?",
+    "answer": "Yes, Piazza has a free app available for mobile devices both for iOS and Android."
+  },
+  {
+    "question": "How can you find a question faster in Piazza?",
+    "answer": "Folders, tags, and an easy-to-use search function help to keep the discussions organized. You can find a question faster!"
+  },
+  {
+    "question": "Can mathematical concepts be easily added to questions and answers in Piazza?",
+    "answer": "Yes, Mathematical concepts can be easily added to questions and answers using the built-in LaTeX equation editor."
+  },
+  {
+    "question": "What is the purpose of anonymous posting in Piazza?",
+    "answer": "Anonymous posting allows shy students to post questions for help. Don't be embarrassed! Ask your question to other students anonymously!"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses on its protected websites."
+  },
+  {
+    "question": "What is the role of Cloudflare in website performance and security?",
+    "answer": "Cloudflare provides performance and security for websites by hiding email addresses, blocking threats, optimizing content delivery, and improving website speed."
+  },
+  {
+    "question": "What does the Ray ID represent in the context of Cloudflare?",
+    "answer": "The Ray ID is a unique identifier assigned to each request that goes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance and security for the website are provided by Cloudflare."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser on a Cloudflare-protected website?",
+    "answer": "If you don't enable JavaScript in your browser on a Cloudflare-protected website, you won't be able to access email addresses that are hidden for protection."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' button on the website?",
+    "answer": "The 'Click to reveal' button on the website allows users to view the hidden email address once they have enabled JavaScript in their browser."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the distinction between outliers and high leverage data points?",
+    "answer": "Outliers are data points that deviate significantly from other observations, while high leverage data points have large leverages (influential values) that can impact the regression analysis."
+  },
+  {
+    "question": "How does the existence of outliers and high leverage data points impact regression analyses?",
+    "answer": "Outliers can distort the results of a regression analysis, making it difficult to accurately model the relationship between variables. High leverage data points can also influence the predicted responses, estimated slope coefficients, or hypothesis test results."
+  },
+  {
+    "question": "What is an influential data point?",
+    "answer": "An influential data point unduly influences any part of a regression analysis, such as the predicted responses, the estimated slope coefficients, or the hypothesis test results."
+  },
+  {
+    "question": "How can we detect outliers, high leverage data points, and influential data points?",
+    "answer": "We can use measures like leverages, residuals, studentized residuals (or internally studentized residuals), unstandardized deleted residuals (or PRESS prediction errors), studentized deleted residuals (or externally studentized residuals), difference in fits (DFFITS), and Cook's distance measure to detect these problematic data points."
+  },
+  {
+    "question": "What are leverages?",
+    "answer": "Leverages are a measure of the influence that each data point has on the fit of the regression line. They are calculated as the diagonal elements of the hat matrix (H)."
+  },
+  {
+    "question": "What are residuals?",
+    "answer": "Residuals are the differences between the observed and predicted values for each data point in a regression analysis."
+  },
+  {
+    "question": "What are studentized residuals?",
+    "answer": "Studentized residuals (or internally studentized residuals) are standardized residuals that take into account both the magnitude of the residual and its leverage. They are used to identify outliers and influential data points."
+  },
+  {
+    "question": "What are deleted residuals?",
+    "answer": "Deleted residuals (or unstandardized deleted residuals) are the differences between the observed values and the predicted values when a particular data point is left out of the regression analysis. They are used to calculate Cook's distance measure."
+  },
+  {
+    "question": "What are studentized deleted residuals?",
+    "answer": "Studentized deleted residuals (or externally studentized residuals) are standardized versions of deleted residuals that take into account the leverage of each data point. They are used to identify influential data points."
+  },
+  {
+    "question": "What is Cook's distance measure?",
+    "answer": "Cook's distance measure quantifies the influence of a single data point on the regression analysis by combining its leverage and the size of its studentized deleted residual."
+  }
+]

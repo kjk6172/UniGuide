@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the biosensing platform developed by Penn State engineering researchers used for?",
+    "answer": "The biosensing platform is used to simultaneously test for SARS-CoV-2, the virus that causes COVID-19, and vitamin C."
+  },
+  {
+    "question": "What materials does the biosensing platform incorporate?",
+    "answer": "The biosensing platform incorporates two-pass laser induced graphene with commercial transistors."
+  },
+  {
+    "question": "When were the results of the research published?",
+    "answer": "The results were published as the cover article of the November 2024 issue of ACS Applied Materials & Interfaces."
+  },
+  {
+    "question": "What could the simultaneous detection of SARS-CoV-2 and vitamin C levels help with?",
+    "answer": "The simultaneous detection could help individuals and their health care providers decide on more effective treatment options."
+  },
+  {
+    "question": "Who is the corresponding author of the research?",
+    "answer": "Aida Ebrahimi, the Thomas and Sheila Roell Early Career Associate Professor of electrical engineering, of biomedical engineering and of materials science and engineering."
+  },
+  {
+    "question": "What are the advantages of the developed device compared to existing methods for vitamin C detection?",
+    "answer": "The device is portable, easy to operate, and can detect vitamin C and SARS-CoV-2 simultaneously, with the option to add new target molecules in the future."
+  },
+  {
+    "question": "How does the device send results?",
+    "answer": "After processing a small sample of saliva, the device sends results wirelessly to a user's cell phone."
+  },
+  {
+    "question": "What is laser-induced graphene and how is it fabricated?",
+    "answer": "Laser-induced graphene is an incredibly thin material with high sensitivity and other desirable properties. It is fabricated by a highly precise laser printing method to create the sensing material, which has a three dimensional, porous structure."
+  },
+  {
+    "question": "What are the impacts of the number of passes on the sensor's sensitivity and limit of detection?",
+    "answer": "The number of passes impacts the sensor's sensitivity and limit of detection, with two laser printing passes showing significant improvement for both vitamin C and SARS-CoV-2."
+  },
+  {
+    "question": "What organizations supported this research?",
+    "answer": "This research was supported by the U.S. National Science Foundation and the National Institutes of Health."
+  }
+]

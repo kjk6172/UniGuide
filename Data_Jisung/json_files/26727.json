@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the null hypothesis in the given example?",
+    "answer": "The null hypothesis is H0:μ=120"
+  },
+  {
+    "question": "What is the alternative hypothesis in the given example?",
+    "answer": "Because there is no specific direction implied, the alternative hypothesis is HA:μ≠120"
+  },
+  {
+    "question": "How does the test statistic T for testing the null hypothesis H0:μ=μ0 against any of the possible alternative hypotheses HA:μ ≠ μ0, HA:μ<μ0, and HA:μ>μ0 look like?",
+    "answer": "The value of the test statistic is T=(X̄-μ0)/(S/σn)"
+  },
+  {
+    "question": "What is the value of the test statistic for the given example?",
+    "answer": "For the given example, the value of the test statistic is t=4.762"
+  },
+  {
+    "question": "What are the critical values for rejecting the null hypothesis at the α=0.05 level using the critical region approach?",
+    "answer": "The critical region for rejecting the null hypothesis at the α=0.05 level is (-1.9842, 1.9842)"
+  },
+  {
+    "question": "What is the p-value for the given example?",
+    "answer": "The p-value for the given example is less than 0.01"
+  },
+  {
+    "question": "How can we interpret the results of the t-test in the given example?",
+    "answer": "We reject the null hypothesis because the p-value is less than the significance level (α=0.05), indicating that there is a significant difference between the sample mean and the hypothesized population mean"
+  },
+  {
+    "question": "What is the 95% confidence interval for the mean systolic blood pressure of the Honolulu population?",
+    "answer": "(125.89, 134.31) mm Hg"
+  },
+  {
+    "question": "How does the critical region approach for the α=0.05 hypothesis test tell us to reject the null hypothesis that μ=120?",
+    "answer": "If t=(X̄-μ0)/(s/σn) is greater than or equal to 1.9842, or if t is less than or equal to -1.9842"
+  },
+  {
+    "question": "What are the endpoints of the 95% confidence interval for the mean in the given example?",
+    "answer": "The endpoints of the 95% confidence interval for the mean are 125.89 and 134.31"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who developed Professor Nittany, the question-answering chatbot for World Campus advising?",
+    "answer": "Professor Nittany was developed by Meng Su, an associate professor of computer science and software engineering, along with a team of students at Penn State Behrend."
+  },
+  {
+    "question": "In what stage is Professor Nittany currently?",
+    "answer": "As of the provided context, Professor Nittany is in its alpha test stage."
+  },
+  {
+    "question": "What is the purpose of Professor Nittany?",
+    "answer": "Professor Nittany is designed to help students with World Campus advising questions."
+  },
+  {
+    "question": "Where was Professor Nittany developed?",
+    "answer": "Professor Nittany was developed at Penn State Behrend."
+  },
+  {
+    "question": "What field of study is Meng Su associated with?",
+    "answer": "Meng Su is associated with computer science and software engineering."
+  },
+  {
+    "question": "Who are the other members involved in developing Professor Nittany?",
+    "answer": "The context does not provide specific names of the students who were part of the team that developed Professor Nittany along with Meng Su."
+  },
+  {
+    "question": "When was Professor Nittany first developed?",
+    "answer": "The exact date of when Professor Nittany was first developed is not provided in the context, but it can be inferred that it was developed before February 20, 2018, as this is the date the information about it was published."
+  },
+  {
+    "question": "What is the current status of Professor Nittany?",
+    "answer": "As it's in the alpha test stage, the current status of Professor Nittany is under testing and development."
+  },
+  {
+    "question": "What kind of questions can Professor Nittany help with?",
+    "answer": "Professor Nittany helps students with World Campus advising questions."
+  },
+  {
+    "question": "Is Professor Nittany fully functional or still under development?",
+    "answer": "As it's in the alpha test stage, Professor Nittany is still under development and not yet fully functional."
+  }
+]

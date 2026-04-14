@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can anyone obtain an account on any LISTSERV server?",
+    "answer": "Anyone can obtain an account on any LISTSERV server. Your account identification is always your email address."
+  },
+  {
+    "question": "What confirms that you are the owner of an email address on a LISTSERV server?",
+    "answer": "Your password merely confirms that you are the owner of that email address on a LISTSERV server."
+  },
+  {
+    "question": "What privileges are associated with each account on a LISTSERV server?",
+    "answer": "Privileges associated with each account are tied to the email address. Site administrators can assign certain privileges, such as list ownership, to certain addresses."
+  },
+  {
+    "question": "How do I log in to a LISTSERV server?",
+    "answer": "To log in, please enter your email address and your LISTSERV password, and click on the 'Log In' button."
+  },
+  {
+    "question": "What should I do if this is the first time I see the login prompt or if I have forgotten my password?",
+    "answer": "If this is the first time you see this prompt, or if you have forgotten your password, you will need to get a new LISTSERV password first."
+  },
+  {
+    "question": "What happens when I log in on a public computer?",
+    "answer": "When you log in on a public computer, a cookie is defined in your browser, which is removed when you log off. If you are working from a public computer, you must remember to log off when you are done, or someone else will be able to use your account."
+  },
+  {
+    "question": "How do I register a LISTSERV password?",
+    "answer": "To register a LISTSERV password, please enter your email address and the desired password, then click on the 'Register Password' button."
+  },
+  {
+    "question": "What is the process for changing my LISTSERV password?",
+    "answer": "To change your LISTSERV password, please enter your email address, your current LISTSERV password, the password you would like to change it to, and then click on the 'Change Password' button."
+  },
+  {
+    "question": "What is LISTSERV and who developed it?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  }
+]

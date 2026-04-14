@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the faculty members in Penn State's Statistical Network Science research group?",
+    "answer": "The faculty members include Dave Hunter, Maggie Niu, Michael Schweinberger, Lingzhou Xue, and Yubai Yuan."
+  },
+  {
+    "question": "What is the email address of Professor David Hunter at Penn State?",
+    "answer": "His email address is drh20@psu.edu"
+  },
+  {
+    "question": "What are the areas of research for Maggie Niu in Penn State's Statistical Network Science group?",
+    "answer": "Her areas of interest include Bayesian Statistics, Latent Variable Models, Multivariate Analysis, and Network Models."
+  },
+  {
+    "question": "What is the phone number for Lingzhou Xue at Penn State?",
+    "answer": "His phone number is (814) 865-1290"
+  },
+  {
+    "question": "What are the research interests of Yubai Yuan in Penn State's Statistical Network Science group?",
+    "answer": "His interests include Complex Network Analysis, Active Learning, Mediation Analysis, Optimal Transport."
+  },
+  {
+    "question": "Who is the Director of the Statistical Consulting Center at Penn State?",
+    "answer": "Maggie Niu is the Director of the Statistical Consulting Center."
+  },
+  {
+    "question": "What is the email address for Michael Schweinberger at Penn State?",
+    "answer": "His email address is mus47@psu.edu"
+  },
+  {
+    "question": "Which faculty member's interests include High-Dimensional Data, Statistical Learning, Graphical Models, Network Analysis, Nonparametric Statistics, and Large-Scale Optimization?",
+    "answer": "Lingzhou Xue's interests include High-Dimensional Data, Statistical Learning, Graphical Models, Network Analysis, Nonparametric Statistics, and Large-Scale Optimization."
+  },
+  {
+    "question": "What is the phone number for Professor Yubai Yuan at Penn State?",
+    "answer": "His phone number is 814-865-3235"
+  },
+  {
+    "question": "Which faculty member's research focuses on latent structure models that capture who is close to whom?",
+    "answer": "Maggie Niu's areas of research include latent structure models."
+  }
+]

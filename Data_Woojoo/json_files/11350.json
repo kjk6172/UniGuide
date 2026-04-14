@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided by Penn State IT?",
+    "answer": "The service provided by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "Where can one find the archives for BD-FEMALESTUDENTS listserv at Penn State Behrend?",
+    "answer": "The archives for BD-FEMALESTUDENTS listserv at Penn State Behrend can be found at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can one log in to the LISTSERV service?",
+    "answer": "One can log in to the LISTSERV service by visiting LISTS.PSU.EDU and using their login credentials."
+  },
+  {
+    "question": "What is the email address for BD-FEMALESTUDENTS listserv at Penn State Behrend?",
+    "answer": "The email address for BD-FEMALESTUDENTS listserv at Penn State Behrend is BD-FEMALESTUDENTS@LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can one register for the LISTSERV service?",
+    "answer": "One can register for the LISTSERV service by visiting LISTS.PSU.EDU."
+  },
+  {
+    "question": "What actions can be performed on the LISTSERV service (subscribe, unsubscribe, etc.)?",
+    "answer": "On the LISTSERV service, one can subscribe or unsubscribe to various lists."
+  },
+  {
+    "question": "Is a login required to access certain parts of the LISTSERV service?",
+    "answer": "Yes, some parts of the LISTSERV service require a login."
+  },
+  {
+    "question": "What is the email address for comments and questions regarding the LISTSERV service at Penn State?",
+    "answer": "The email address for comments and questions regarding the LISTSERV service at Penn State is lsvmaint@psu.edu."
+  },
+  {
+    "question": "When does Penn State IT perform system tests that may affect the availability of certain services?",
+    "answer": "Penn State IT performs system tests every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Who maintains the LISTSERV service at Penn State?",
+    "answer": "The LISTSERV service at Penn State is provided and maintained by Information Technology at Penn State."
+  }
+]

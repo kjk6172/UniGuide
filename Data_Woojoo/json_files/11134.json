@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What services does the Radiology Department at University Health Services offer?",
+    "answer": "The department offers diagnostic X-ray and ultrasound services to registered students, spouses of students enrolled in the Student Health Insurance Plan for Penn State (SHIP), injured Penn State employees, Penn State visitors, and sports camp participants while on campus."
+  },
+  {
+    "question": "Who staffs the Radiology Department at University Health Services?",
+    "answer": "The department is staffed by X-ray technologists certified through the American Registry of Radiology Technologists and ultrasound technologists certified through the American Registry for Diagnostic Medical Sonography."
+  },
+  {
+    "question": "What kind of X-ray services are provided at University Health Services?",
+    "answer": "The department provides diagnostic X-ray services only (we do not offer special procedures such as fluoroscopy)."
+  },
+  {
+    "question": "What ultrasound exams does University Health Services currently offer?",
+    "answer": "University Health Services offers ultrasound exams for abdomen, small parts, and gynecological exams."
+  },
+  {
+    "question": "How can I request access to my x-ray or ultrasound images and reports at University Health Services?",
+    "answer": "You need to PRINT and complete the Radiology request form in its entirety, then mail, fax, or electronically submit the form using the provided information."
+  },
+  {
+    "question": "Are there any fees for X-ray/ultrasound imaging services at University Health Services?",
+    "answer": "Basic University Health Services medical service fees do not include the cost of X-ray/ultrasound imaging services. Imaging services are subject to separate charges for each service performed."
+  },
+  {
+    "question": "What insurance plans does University Health Services accept for imaging services?",
+    "answer": "University Health Services accepts insurance for imaging services. For more information on accepted insurance plans, please visit their website."
+  },
+  {
+    "question": "How can I contact University Health Services?",
+    "answer": "You can contact University Health Services by phone at 814-865-4UHS (4847), email at uhs-info@psu.edu, or visit their website for more information."
+  },
+  {
+    "question": "What should I do if I need immediate assistance?",
+    "answer": "If you need immediate assistance, please call 911."
+  }
+]

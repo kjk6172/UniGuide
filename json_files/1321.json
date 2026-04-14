@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the degree audit?",
+    "answer": "The degree audit is an academic advising document that maps a student's degree requirements against their academic transcript. Its purpose is to provide information to assist in academic planning and appropriate course scheduling."
+  },
+  {
+    "question": "How can currently enrolled undergraduate degree students access their degree audits?",
+    "answer": "Currently enrolled undergraduate degree students can access their degree audits by using LionPATH or requesting a current audit on a 'walk-in' basis from their department office, advising center, or campus registrar."
+  },
+  {
+    "question": "What should a student do if they feel that their audit is not correctly analyzing their program requirements?",
+    "answer": "If a student feels that their audit is not correctly analyzing their program requirements, they should contact their department office or advising center."
+  },
+  {
+    "question": "Can students thinking about changing their major or adding a minor request a 'what if' audit?",
+    "answer": "Yes, students thinking about changing their major or adding a minor can request a 'what if' audit. This audit will assist in determining how courses they have already completed would apply to the new major or minor and what courses they would need to complete."
+  },
+  {
+    "question": "Is it possible for Integrative Studies to double count?",
+    "answer": "No, per Faculty Senate approved curriculum, majors can allow for 9 units of GN, 6 units of GA GH GS, and 3 units of GHW (9 GWS, 6 GQ). Depending on how many knowledge domain units are permitted to double count per major, this fluctuates the amount of General Education - Exploration that is needed on the Degree Audit (0-6 units of Exploration)."
+  },
+  {
+    "question": "What happens if a student's major was not in effect at the time of their admission?",
+    "answer": "If a student's major was not in effect at the time of their admission, Major is only coded with SU2023 General Education requirements. Update Academics will go to Dean's Review (because major was not in effect of the time of student's admission). You will need to review the exceptions that may have been processed on the Degree Audit and remove those exceptions. When change of major is approved, change the Program Requirement term and the Plan Requirement term to the new effective dated term or after."
+  },
+  {
+    "question": "Where can students find instructions on how to interpret their degree audits?",
+    "answer": "For instructions on how to interpret the degree audit, students can read instructions on How to Interpret a Degree Audit and Frequently Asked Questions about the Degree Audit."
+  },
+  {
+    "question": "What are the two options for waiving the integrative studies requirement?",
+    "answer": "If the student must be excluded from completing Inter-Domain coursework, the college/department has two options: Waive the integrative studies requirement and increase the General Education Exploration area to add those 6 units back into general education. Direct 6 units of knowledge domain coursework that are not already used in degree requirements into integrative studies."
+  },
+  {
+    "question": "What is the difference between a 'what if' audit and a regular degree audit?",
+    "answer": "A 'what if' audit is used by students thinking about changing their major or adding a minor. It will assist in determining how courses they have already completed would apply to the new major or minor and what courses they would need to complete. A regular degree audit maps a student's degree requirements against their academic transcript."
+  },
+  {
+    "question": "What is the role of the Office of the University Registrar in making its websites accessible?",
+    "answer": "The Office of the University Registrar is committed to making its websites accessible to all users. They accept comments or suggestions about making accessibility improvements at registrar@psu.edu."
+  }
+]

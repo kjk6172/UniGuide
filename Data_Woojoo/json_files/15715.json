@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on a website hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "How can I find my IP address on the website?",
+    "answer": "On this specific website, your IP address can be found by clicking on it, which reveals '2604:fa00:123:82:4d7c:147e:2082:b21e'."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content, optimizing images, and minimizing latency."
+  },
+  {
+    "question": "How does Cloudflare enhance website security?",
+    "answer": "Cloudflare enhances website security by blocking malicious traffic, providing DDoS protection, and offering SSL encryption."
+  },
+  {
+    "question": "What is the significance of 'worldcampus.psu.edu' being a Cloudflare-protected website?",
+    "answer": "Being a Cloudflare-protected website means that worldcampus.psu.edu has implemented Cloudflare's security and performance features to protect its content and users."
+  }
+]

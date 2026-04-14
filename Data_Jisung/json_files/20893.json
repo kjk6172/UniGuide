@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the scientific term for acquiring information about the Earth's surface without physical contact?",
+    "answer": "Remote sensing"
+  },
+  {
+    "question": "How does remote sensing acquire data about the Earth's surface?",
+    "answer": "By sensing and recording reflected or emitted energy"
+  },
+  {
+    "question": "What is the purpose of processing, analyzing, and applying the information gathered through remote sensing?",
+    "answer": "To gain a better understanding of the Earth's surface"
+  },
+  {
+    "question": "What type of energy is often used in remote sensing?",
+    "answer": "Reflected or emitted energy"
+  },
+  {
+    "question": "Can remote sensing be done without being in contact with the Earth's surface?",
+    "answer": "Yes, that is its defining characteristic"
+  },
+  {
+    "question": "What are some examples of technologies used in remote sensing?",
+    "answer": "Satellites, aircraft, and ground-based sensors"
+  },
+  {
+    "question": "Why is remote sensing important for understanding the Earth's surface?",
+    "answer": "It provides a cost-effective and efficient way to gather data over large areas"
+  },
+  {
+    "question": "What are some applications of remote sensing?",
+    "answer": "Mapping, environmental monitoring, urban planning, agriculture, and disaster management"
+  },
+  {
+    "question": "How has remote sensing evolved over time?",
+    "answer": "It has become more advanced with the development of new technologies and methods"
+  },
+  {
+    "question": "What are some challenges faced in remote sensing?",
+    "answer": "Data accuracy, data interpretation, and dealing with varying environmental conditions"
+  }
+]

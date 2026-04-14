@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the three steps involved in the general linear F-test?",
+    "answer": "The general linear F-test involves defining a larger full model, defining a smaller reduced model, and using an F-statistic to decide whether or not to reject the smaller reduced model in favor of the larger full model."
+  },
+  {
+    "question": "What is the full model in simple linear regression?",
+    "answer": "The full model in simple linear regression is the model thought to be most appropriate for the data, which is represented by the equation: y_i=(\beta_0+\beta_1x_{i1})+η_i."
+  },
+  {
+    "question": "What is the reduced model in simple linear regression?",
+    "answer": "The reduced model in simple linear regression is the model described by the null hypothesis H_0, which is often represented by the equation: y_i=\beta_0+η_i."
+  },
+  {
+    "question": "What is the general linear F-statistic?",
+    "answer": "The general linear F-statistic is a statistic used to test the null hypothesis that there is no relationship between two variables, against the alternative hypothesis that there is a relationship. It is calculated as (MSR/MSE), where MSR is the mean square for the reduced model and MSE is the mean square for the error."
+  },
+  {
+    "question": "What is the significance of a large F-statistic?",
+    "answer": "A large F-statistic indicates that there is strong evidence against the null hypothesis, suggesting that there is a statistically significant relationship between the variables being tested."
+  },
+  {
+    "question": "How is the P-value calculated in the general linear F-test?",
+    "answer": "The P-value is determined by comparing F* to an F distribution with 1 numerator degree of freedom and (n - 2) denominator degrees of freedom, where n is the number of observations."
+  },
+  {
+    "question": "What does it mean to reject or fail to reject the null hypothesis in the general linear F-test?",
+    "answer": "Rejecting the null hypothesis means that there is evidence to suggest that there is a statistically significant relationship between the variables being tested, while failing to reject the null hypothesis means that there is no evidence to suggest a statistically significant relationship."
+  },
+  {
+    "question": "What is the significance of a small P-value in the general linear F-test?",
+    "answer": "A small P-value indicates that there is strong evidence against the null hypothesis, suggesting that there is a statistically significant relationship between the variables being tested."
+  },
+  {
+    "question": "What is the purpose of the reduced model in the general linear F-test?",
+    "answer": "The reduced model serves as a baseline for comparison with the full model. It represents the simplest possible model that could explain the data, and allows us to test whether adding additional variables to the model improves its ability to explain the data."
+  },
+  {
+    "question": "What is the purpose of the full model in the general linear F-test?",
+    "answer": "The full model represents a more complex model that includes all possible explanatory variables for the data. It allows us to test whether adding additional variables to the model improves its ability to explain the data, and whether there is a statistically significant relationship between the variables being tested."
+  }
+]

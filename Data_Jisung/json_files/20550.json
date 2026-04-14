@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the main topic on the academic website?",
+    "answer": "Hazard Communication (HazCom)"
+  },
+  {
+    "question": "Which safety program is related to the safe use of aerial/scissor lifts and automated external defibrillators (AED)?",
+    "answer": "Not explicitly mentioned, but it could be included in the 'Integrated Safety Plan' or specific training programs."
+  },
+  {
+    "question": "What safety program is related to the prevention of bloodborne pathogens?",
+    "answer": "Bloodborne Pathogen"
+  },
+  {
+    "question": "What program ensures a safe evacuation in case of an emergency in a building?",
+    "answer": "Building Emergency Evacuation Program"
+  },
+  {
+    "question": "What safety program is related to working in confined spaces?",
+    "answer": "Confined Space"
+  },
+  {
+    "question": "What safety program deals with the safe operation of cranes, hoists, and slings?",
+    "answer": "Crane, Hoist, & Sling Safety"
+  },
+  {
+    "question": "What safety program is related to safe driving practices?",
+    "answer": "Driver Safety"
+  },
+  {
+    "question": "What safety program ensures safe work around energized electrical equipment?",
+    "answer": "Energized Electrical Safety"
+  },
+  {
+    "question": "What program deals with ergonomics and preventing work-related musculoskeletal disorders?",
+    "answer": "Ergonomics"
+  },
+  {
+    "question": "What safety program is related to the prevention of falls from heights?",
+    "answer": "Fall Protection"
+  }
+]

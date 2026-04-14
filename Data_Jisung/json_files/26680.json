@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of Lesson 3 in this academic content?",
+    "answer": "Lesson 3: Confidence Intervals for Two Means"
+  },
+  {
+    "question": "What are the objectives of completing Lesson 3?",
+    "answer": "Upon completion of this lesson, you should be able to derive confidence intervals for the difference in two population means under three circumstances: when the populations are independent and normally distributed with a common variance, when the populations are independent and normally distributed with unequal variances, and when the populations are dependent and normally distributed."
+  },
+  {
+    "question": "What is the first circumstance for which confidence intervals for the difference in two population means are derived in Lesson 3?",
+    "answer": "The first circumstance is when the populations are independent and normally distributed with a common variance"
+  },
+  {
+    "question": "What is the second circumstance for which confidence intervals for the difference in two population means are derived in Lesson 3?",
+    "answer": "The second circumstance is when the populations are independent and normally distributed with unequal variances"
+  },
+  {
+    "question": "What is the third circumstance for which confidence intervals for the difference in two population means are derived in Lesson 3?",
+    "answer": "The third circumstance is when the populations are dependent and normally distributed"
+  },
+  {
+    "question": "What is the title of the next lesson after Lesson 3?",
+    "answer": "3.1 - Two-Sample Pooled t-Interval"
+  },
+  {
+    "question": "What is the title of the previous lesson before Lesson 3?",
+    "answer": "2.6 - Non-normal Data"
+  },
+  {
+    "question": "What is the name of the interval used to derive confidence intervals for the difference in two population means under the three circumstances mentioned in Lesson 3?",
+    "answer": "t-interval"
+  },
+  {
+    "question": "What is the symbol used to represent the common variance in the first circumstance mentioned in Lesson 3?",
+    "answer": "\\sigma^2"
+  },
+  {
+    "question": "What is the name of the distribution that the populations are assumed to be normally distributed in all three circumstances mentioned in Lesson 3?",
+    "answer": "Normal Distribution"
+  }
+]

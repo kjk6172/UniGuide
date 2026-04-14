@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the correct term for an unbiased estimate in regression analysis?",
+    "answer": "An unbiased estimate in regression analysis is an estimate where the average of the values of the statistics determined from all possible random samples equals the parameter being estimated."
+  },
+  {
+    "question": "What does it mean for a regression model to be correctly specified?",
+    "answer": "A regression model is correctly specified if the regression equation contains all of the relevant predictors, including any necessary transformations and interaction terms. There are no missing, redundant, or extraneous predictors in the model."
+  },
+  {
+    "question": "What happens when a regression model is underspecified?",
+    "answer": "An underspecified model yields biased regression coefficients and biased predictions of the response. This situation is perhaps the worst-case scenario because an underspecified model consistently underestimates or overestimates the population slopes and the population means."
+  },
+  {
+    "question": "What is meant by extraneous variables in a regression model?",
+    "answer": "Extraneous variables are variables that are neither related to the response nor to any of the other predictors. It is as if we went overboard and included extra predictors in the model that we didn't need."
+  },
+  {
+    "question": "What happens when a regression model contains one or more redundant predictor variables?",
+    "answer": "If the regression model is overspecified, it contains one or more redundant predictor variables. Redundant predictors lead to problems such as inflated standard errors for the regression coefficients."
+  },
+  {
+    "question": "What are the consequences of including extraneous variables in a regression model?",
+    "answer": "Including extraneous variables does yield unbiased regression coefficients, unbiased predictions of the response, and an unbiased SSE. However, because we have more parameters in our model, our confidence intervals tend to be wider and our hypothesis tests tend to have lower power. It's not the worst thing that can happen, but it's not too great either."
+  },
+  {
+    "question": "What is the recommended approach to building a good and useful regression model?",
+    "answer": "Know your goal, and know your research question. Identify all of the possible candidate predictors. Use variable selection procedures to find the middle ground between an underspecified model and a model with extraneous or redundant variables. Fine-tune the model to get a correctly specified model."
+  },
+  {
+    "question": "What are stepwise regression and best subsets regression?",
+    "answer": "Stepwise regression and best subsets regression are variable selection procedures used to find the middle ground between an underspecified model and a model with extraneous or redundant variables."
+  },
+  {
+    "question": "What is multicollinearity in regression analysis?",
+    "answer": "Multicollinearity is a situation where two or more predictor variables are highly correlated, leading to problems such as inflated standard errors for the regression coefficients."
+  }
+]

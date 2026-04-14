@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is Cody A. Gonzalez and what is his field of study?",
+    "answer": "Cody A. Gonzalez is a doctoral student studying mechanical engineering at Penn State."
+  },
+  {
+    "question": "What scholarship has Cody A. Gonzalez been awarded?",
+    "answer": "Cody A. Gonzalez has been awarded the Alfred P. Sloan Minority Graduate Scholarship."
+  },
+  {
+    "question": "What is the purpose of the Alfred P. Sloan Minority Graduate Scholarship?",
+    "answer": "The scholarship supports efforts to diversify the doctoral degree-holding workforce and help change the demographics of science, technology, engineering, and mathematics (STEM) faculty in colleges and universities."
+  },
+  {
+    "question": "What group does Cody A. Gonzalez belong to at Penn State?",
+    "answer": "Cody A. Gonzalez is a Bunton-Waller fellow and works in the Engineering Design and Optimization Group."
+  },
+  {
+    "question": "Who are Cody A. Gonzalez's co-advisors at Penn State?",
+    "answer": "Cody A. Gonzalez is co-advised by Mary Frecker, professor of mechanical and biomedical engineering, and Christopher Rahn, the J. Lee Everett Professor and associate dean for innovation."
+  },
+  {
+    "question": "What research area does Cody A. Gonzalez focus on?",
+    "answer": "Cody A. Gonzalez aims to optimize battery actuators to create self-powered, soft robots."
+  },
+  {
+    "question": "Why is silicon important in the research conducted by Cody A. Gonzalez?",
+    "answer": "Silicon can hold 10 times the charge of graphite and theoretically could dramatically increase the energy density of a battery, such as one used in an electric vehicle."
+  },
+  {
+    "question": "What is the challenge with using pure silicon in batteries?",
+    "answer": "Pure silicon is a brittle material that undergoes a large volume expansion as it interacts with lithium, which typically causes damage to battery systems."
+  },
+  {
+    "question": "How does Cody A. Gonzalez's research aim to address the challenge of using pure silicon in batteries?",
+    "answer": "Cody A. Gonzalez and his team are seeking to take advantage of the large volume expansion of silicon by using a soft coating layer that includes silicon, forming a composite actuator that allows the battery to bend its shape."
+  },
+  {
+    "question": "What could be the potential benefits of Cody A. Gonzalez's research on self-powered, soft robots?",
+    "answer": "When arranged in a network, these enhanced batteries could theoretically be constructed in complex and customized shapes. An added benefit is the connections between the batteries could enable successive charging by providing power to one battery that can charge the next in the sequence."
+  }
+]

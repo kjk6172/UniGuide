@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are accessing benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "A Ray ID is a unique identifier assigned to each request that goes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' mean?",
+    "answer": "It means that the IP address of the device you are using to access the website is 8.46.37.141."
+  },
+  {
+    "question": "What does Cloudflare do for a website's performance and security?",
+    "answer": "Cloudflare improves a website's performance by caching static content, optimizing images, and minimizing latency. It enhances security by blocking malicious traffic, protecting against DDoS attacks, and hiding email addresses."
+  },
+  {
+    "question": "What is the significance of 'worldcampus.psu.edu' in this context?",
+    "answer": "It is the website from which you were redirected to the page where the email address was hidden due to Cloudflare's protection."
+  }
+]

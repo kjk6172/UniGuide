@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I find a Safety Data Sheet (SDS) for a specific chemical?",
+    "answer": "You can search for the exact SDS of a chemical from the manufacturer's website using any internet search browser, such as Google, Firefox, or AOL. Alternatively, you can visit dedicated websites like Pesticide Safety Data Sheet Sources or Chemical Safety Website, which allow you to search for SDS by a specific manufacturer."
+  },
+  {
+    "question": "What information does a Safety Data Sheet (SDS) provide?",
+    "answer": "A Safety Data Sheet summarizes the chemical's properties, health and physical hazards, including toxicity information, and related safety information."
+  },
+  {
+    "question": "Where can I find multiple SDS for different chemicals?",
+    "answer": "You can visit websites like Chemical Safety Website, which allows you to search for SDS by a specific manufacturer, providing access to multiple SDS for various chemicals."
+  },
+  {
+    "question": "What should I do if I cannot find the SDS online?",
+    "answer": "If you are unable to find the SDS online, you can contact the manufacturer directly for assistance."
+  },
+  {
+    "question": "Are there any specific websites dedicated to providing Safety Data Sheets (SDS)?",
+    "answer": "Yes, websites like Pesticide Safety Data Sheet Sources and Chemical Safety Website are dedicated to providing Safety Data Sheets. These websites allow you to search for SDS by a specific manufacturer."
+  },
+  {
+    "question": "What other resources can I find on the website related to safety?",
+    "answer": "The website also provides quick links, emergency response information, a safety issue reporting feature, training satisfaction surveys, program snapshots, and various other safety-related resources."
+  },
+  {
+    "question": "Can I report a safety issue on the website?",
+    "answer": "Yes, the website provides a feature for reporting safety issues."
+  },
+  {
+    "question": "Is there a satisfaction survey for training available on the website?",
+    "answer": "Yes, the website offers a Training Satisfaction Survey."
+  },
+  {
+    "question": "What are Program Snapshots on the Safety Data Sheets website?",
+    "answer": "Program Snapshots provide brief overviews or summaries of various programs available on the Safety Data Sheets website."
+  },
+  {
+    "question": "What should I do if I encounter an emergency related to a chemical?",
+    "answer": "The website provides In Case of Emergency information, which you can refer to in case of an emergency related to a chemical."
+  }
+]

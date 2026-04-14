@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Penn State Student Newswire?",
+    "answer": "The Penn State Student Newswire is a compilation of the week's news of particular interest to students, plus some information for students from other sources. It is provided by the Department of Public Information."
+  },
+  {
+    "question": "Where can I find the latest news on PSUNEWS-L?",
+    "answer": "You can find the latest news on PSUNEWS-L by visiting LISTS.PSU.EDU and accessing the archives."
+  },
+  {
+    "question": "What are the available formats for accessing the archives of PSUNEWS-L?",
+    "answer": "The archives of PSUNEWS-L can be accessed in ATOM, RSS1, and RSS2 formats."
+  },
+  {
+    "question": "How do I log in to access the archives of PSUNEWS-L?",
+    "answer": "To log in, visit LISTS.PSU.EDU and use your credentials to access the archives."
+  },
+  {
+    "question": "What is the email address for comments and questions regarding the service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "When does Penn State IT test systems, which may affect the availability of services?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can I find more information about the LISTSERV home page?",
+    "answer": "You can visit LISTS.PSU.EDU to access the LISTSERV home page."
+  },
+  {
+    "question": "Who provides and maintains this service at Penn State?",
+    "answer": "This service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What is the copyright information for the Penn State Student Newswire?",
+    "answer": "The copyright for the Penn State Student Newswire is ©Copyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "Is there any accessibility statement available for the Penn State Student Newswire?",
+    "answer": "Yes, there is a PSU Accessibility statement available."
+  }
+]

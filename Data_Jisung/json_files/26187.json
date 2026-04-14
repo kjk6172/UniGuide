@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Learning Management System used for online courses at World Campus?",
+    "answer": "Canvas"
+  },
+  {
+    "question": "What are the minimum technical requirements for World Campus courses?",
+    "answer": "Visit the World Campus Technical Requirements page to see the minimum technical requirements."
+  },
+  {
+    "question": "How can students check the minimum technical requirements for individual statistical software packages?",
+    "answer": "Visit the technical support pages of the individual vendors."
+  },
+  {
+    "question": "Are students encouraged to do before the beginning of classes?",
+    "answer": "Students are strongly encouraged to download, install, and test computer and browser requirements prior to the beginning of classes."
+  },
+  {
+    "question": "What technical requirements are needed for courses with Proctored Exams using Honorlock?",
+    "answer": "Desktop computer or laptop, Windows 10 or 11, MacOSX 10.14 and higher, ChromeOS 93 and higher, webcam and microphone, at least 1.5 Mbps download speed and 750 Sbps upload, Chrome Browser version 93 or higher with pop-up blocker disabled, Installed Honorlock Chrome Extension."
+  },
+  {
+    "question": "What devices are currently incompatible with Honorlock?",
+    "answer": "iPads and Walmart Branded Camera (Onn)"
+  },
+  {
+    "question": "What is the contact information for Honorlock 24/7/365 Support?",
+    "answer": "Phone: 1 (844) 243-2500, Email: support@honorlock.com, Live Chat: Click on the live chat link located at the bottom right corner of your Canvas exam page, Honorlock support: Click on the link at the top right-hand corner of your Canvas exam page."
+  },
+  {
+    "question": "How does the Honorlock Chrome Extension work?",
+    "answer": "Once you install the extension, you get the protection and ease of simply logging into your school's learning management system and getting started."
+  },
+  {
+    "question": "What is a 60-second pre-test checklist in Honorlock?",
+    "answer": "A quick 60-second pre-test checklist to make sure you're ready to go."
+  },
+  {
+    "question": "Why are hot spots not recommended for Honorlock?",
+    "answer": "Hot spots are not recommended due to connection issues that may arise."
+  }
+]

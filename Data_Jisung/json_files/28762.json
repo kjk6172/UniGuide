@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Federal Regulation that requires postsecondary institutions to establish a policy for determining whether an eligible student is making satisfactory academic progress (SAP) in their educational program to receive federal student aid?",
+    "answer": "The Federal Regulation is 34 CFR 668.34"
+  },
+  {
+    "question": "Which office at Penn State monitors the academic progress of all students for financial aid SAP purposes?",
+    "answer": "The Office of Student Aid"
+  },
+  {
+    "question": "What are the two main standards for financial aid SAP at Penn State?",
+    "answer": "Qualitative standards (Grade-Point Average) and quantitative standards (Maximum Timeframe and Pace of Completion)"
+  },
+  {
+    "question": "What is the minimum cumulative GPA required for undergraduate students to meet the qualitative standard for financial aid SAP at Penn State?",
+    "answer": "2.0"
+  },
+  {
+    "question": "What happens if a student fails to make financial aid satisfactory academic progress at Penn State?",
+    "answer": "The student will be placed on financial aid suspension"
+  },
+  {
+    "question": "What is the maximum timeframe for students to complete their program based on units attempted at Penn State?",
+    "answer": "150% of the published length of the academic program"
+  },
+  {
+    "question": "What is the minimum pace of completion required for students to maintain at Penn State?",
+    "answer": "67%, using standard rounding rules"
+  },
+  {
+    "question": "Which types of courses are not included in a student's GPA for financial aid SAP purposes at Penn State?",
+    "answer": "Medical Degree Programs, Physician Assistant Program, Practical Nursing Program, Golf Course Turfgrass Management"
+  },
+  {
+    "question": "What happens if a student's grade is changed after it was initially factored into their SAP status at Penn State?",
+    "answer": "The change is factored into the student's SAP status at the next evaluation. The student may contact the Office of Student Aid to request a reevaluation."
+  },
+  {
+    "question": "What are some examples of academic actions that may result in an adjustment of the maximum timeframe for students exceeding it at Penn State?",
+    "answer": "Change of major, concurrent majors, second subsequent degree, or transfer credits not counting towards a current degree program"
+  }
+]

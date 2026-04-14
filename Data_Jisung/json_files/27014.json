@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can you create residual plots in Minitab?",
+    "answer": "You can create residual plots in Minitab by following the procedure: Select Stat >> Regression >> Regression, specify the response and the predictor(s), under Graphs... select Residuals for Plots, choose either Regular or Standardized, under Residuals Plots select the desired types of residual plots, specify the predictor variable in the box labeled 'Residuals versus the variables', and finally select OK."
+  },
+  {
+    "question": "What are the options for residuals in Minitab?",
+    "answer": "In Minitab, you can choose between Regular or Standardized residuals. The Standardized residuals are normalized to have a mean of zero and a standard deviation of one."
+  },
+  {
+    "question": "How do you create a normal plot of the standardized residuals in Minitab?",
+    "answer": "To create a normal plot of the standardized residuals in Minitab, follow the procedure mentioned earlier and under Residuals Plots select 'Normal Probability Plot'."
+  },
+  {
+    "question": "What is the purpose of a standardized residuals vs. fits plot?",
+    "answer": "A standardized residuals vs. fits plot helps to check if the errors are randomly distributed around zero and if the variance is constant, which are important assumptions for regression analysis."
+  },
+  {
+    "question": "What is the role of the predictor variable in Minitab's residual plots?",
+    "answer": "The predictor variable is used to specify the variable against which you want to plot the residuals. For example, if you have a response variable 'y' and a predictor variable 'x', you can create a residuals vs. predictor plot."
+  },
+  {
+    "question": "How do you interpret a residual plot in Minitab?",
+    "answer": "A residual plot helps to check the assumptions of linear regression, such as homoscedasticity (constant variance), independence, and normality of errors. If the residuals are randomly scattered around zero and show no patterns, it suggests that the model is a good fit."
+  },
+  {
+    "question": "What does the session window display after creating residual plots in Minitab?",
+    "answer": "After creating residual plots in Minitab, the standard regression output will appear in the session window."
+  },
+  {
+    "question": "Can you provide an example of data set used for creating residual plots in Minitab?",
+    "answer": "The data set 'bluegills.txt' contains the lengths (in mm) and ages (in years) of 78 bluegill fish. Treating length as the response and age as the predictor, you can request a normal plot of the standardized residuals and a standardized residuals vs. fits plot."
+  },
+  {
+    "question": "How do you access video reviews for creating residual plots in Minitab?",
+    "answer": "You can find video reviews for creating residual plots in Minitab by clicking on the 'Video Review' button located at the bottom of the dialog boxes."
+  },
+  {
+    "question": "What are the next and previous options in Minitab's dialog boxes?",
+    "answer": "The 'Next' and 'Previous' options in Minitab's dialog boxes allow you to navigate through different procedures or steps in the analysis."
+  }
+]

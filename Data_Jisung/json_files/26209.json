@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the definition of a derivative?",
+    "answer": "The derivative of a function f(x) is defined as f'(x) = lim(h->0) [f(x+h) - f(x)]/h"
+  },
+  {
+    "question": "What is the Power Rule for derivatives?",
+    "answer": "The Power Rule states that the derivative of x^n is nx^(n-1)"
+  },
+  {
+    "question": "What is the Product Rule for derivatives?",
+    "answer": "[f(x)g(x)]' = f'(x)g(x) + f(x)g'(x)"
+  },
+  {
+    "question": "What is the Quotient Rule for derivatives?",
+    "answer": "[f(x)/g(x)]' = (g(x)f'(x) - f(x)g'(x))/(g(x)^2)"
+  },
+  {
+    "question": "What is the Chain Rule for derivatives?",
+    "answer": "If y = f(g(x)), then the derivative of y is f'(g(x))g'(x)"
+  },
+  {
+    "question": "What is L'Hopital's Rule and when can it be used?",
+    "answer": "L'Hopital's Rule can be used to evaluate limits of the form 0/0, χ/χ, 0^0, and ∞^∞. It states that if lim(x->u) f(x) = lim(x->u) g(x) = 0, and lim(x->u) [f'(x)/g'(x)] exists in either the finite or infinite sense, then lim(x->u) [f(x)/g(x)] = lim(x->u) [f'(x)/g'(x)]"
+  },
+  {
+    "question": "How can I find the derivative of a function like f(x) = 10x^9 - 5x^5 + 7x^3 - 9?",
+    "answer": "You can find the derivative using the Power Rule and basic algebra. The derivative is 90x^8 - 25x^4 + 21x^2"
+  },
+  {
+    "question": "How can I find the derivative of a function like f(x) = x/(x^2+5)?",
+    "answer": "You can use the Quotient Rule to find the derivative. The derivative is -x^2/(x^2+5)^2"
+  },
+  {
+    "question": "How can I find the derivative of a function like f(x) = 1/√x?",
+    "answer": "You can use the Power Rule and basic algebra to find the derivative. The derivative is -1/(2σx²)"
+  }
+]

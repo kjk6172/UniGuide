@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the prevalence of colonoscopy procedures and what is their clinical purpose?",
+    "answer": "More than 19 million colonoscopies are performed in the U.S. each year, with 60% of adults ages 55 to 75 having at least one within the last decade. Colonoscopies provide physicians with minimally invasive access to diagnose and treat diseases such as colorectal cancer."
+  },
+  {
+    "question": "Why are advanced simulators needed for colonoscopy training?",
+    "answer": "Up to 28% of polyps are missed during screening, leading to a high false-negative cancer detection rate. Lack of appropriate identification can lead to multiple procedures and unnecessary health care costs."
+  },
+  {
+    "question": "What advances does your training method provide over existing approaches?",
+    "answer": "Our advanced colonoscopy training system utilizes a manikin embedded with sensors that allow us to identify, through automated performance feedback, a physician's skill level for maneuvering the device and locating polyps."
+  },
+  {
+    "question": "How will your research improve patient health and experience?",
+    "answer": "Our training system will improve patient health by improving physicians' ability to identify and locate polyps. This is vital because early detection is directly related to patient outcomes with colorectal cancer."
+  },
+  {
+    "question": "This project includes collaboration with researchers from the College of Medicine. Could you tell us more about that collaboration?",
+    "answer": "This project utilizes an interdisciplinary research team to guide the design and deployment of our training system to improve the impact of the work. I bring expertise in tissue-to-instrument modeling and medical training device development, while Professor Miller is an expert in the design and evaluation of complex training systems, graphical user interfaces and simulation."
+  },
+  {
+    "question": "How do you see this improving the training process for residents? If you had access to this as a trainee, what would be different for you?",
+    "answer": "We hope to utilize this training model to supplement how our trainees learn to perform safe and effective colonoscopy procedures. For example, current colonoscopy simulators do not provide force feedback to trainees, who need to learn when they are applying excessive force to the colon wall."
+  },
+  {
+    "question": "What is the goal of the team led by Penn State College of Engineering researchers that received a $1.7 million grant from the National Institutes of Health's National Institute of Diabetes and Digestive and Kidney Diseases?",
+    "answer": "The goal is to further develop the new colonoscopy training system, deploy it and examine its effectiveness."
+  },
+  {
+    "question": "What is the total number of patient cases a physician needs to achieve benchmarks set by the medical profession for locating and identifying polyps throughout the colon?",
+    "answer": "It takes physicians more than 400 patient cases to achieve benchmarks set by the medical profession for locating and identifying polyps throughout the colon."
+  },
+  {
+    "question": "What is the mean cost of a colonoscopy procedure in the U.S.?",
+    "answer": "The mean cost of a colonoscopy procedure in the U.S. is $2,125 per procedure."
+  }
+]

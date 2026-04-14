@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the home page of the academic website?",
+    "answer": "Home"
+  },
+  {
+    "question": "Where can I find information about research on the academic website?",
+    "answer": "Research"
+  },
+  {
+    "question": "What is the Research Overview section on the academic website?",
+    "answer": "It provides an overview of the research resources and services offered by the library."
+  },
+  {
+    "question": "Where can I find information about borrowing, renewing, and returning books on the academic website?",
+    "answer": "Borrowing, Renewing & Returning"
+  },
+  {
+    "question": "What is Interlibrary Loan on the academic website?",
+    "answer": "A service that allows you to borrow materials not available in the library's collection from other libraries."
+  },
+  {
+    "question": "Where can I find databases for law studies on the academic website?",
+    "answer": "Databases (Law)"
+  },
+  {
+    "question": "What is the purpose of Research Guides on the academic website?",
+    "answer": "They provide research assistance and guidance on various subjects."
+  },
+  {
+    "question": "Where can I find information about faculty services on the academic website?",
+    "answer": "Faculty"
+  },
+  {
+    "question": "What is the purpose of the Course Support section on the academic website?",
+    "answer": "It provides support for course-related research and assignments."
+  },
+  {
+    "question": "Where can I find information about study rooms for students on the academic website?",
+    "answer": "Students Overview"
+  }
+]

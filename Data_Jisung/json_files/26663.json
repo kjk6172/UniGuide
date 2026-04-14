@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of data mining and statistical learning methods?",
+    "answer": "The main focus of data mining and statistical learning methods is understanding large, complex datasets. In some cases, the goal is to build models to predict a quantitative or qualitative output based on a collection of inputs. In others, the goal is simply to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What are the objectives of students completing the Multivariate Methods course?",
+    "answer": "Students completing this course should be able to select appropriate methods of multivariate data analysis, given multivariate data and study objectives; write SAS and/or Minitab programs to carry out multivariate data analyses; interpret results of multivariate data analyses."
+  },
+  {
+    "question": "What is the approach of this course towards understanding methodology in the field of statistical modeling?",
+    "answer": "This course takes an applied approach to understand the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in the field of statistical modeling."
+  },
+  {
+    "question": "Which software is used for carrying out multivariate data analyses according to this course?",
+    "answer": "This course mentions SAS and Minitab as software that can be used to carry out multivariate data analyses."
+  },
+  {
+    "question": "What is the role of R in statistical modeling, as per the provided context?",
+    "answer": "R is mentioned as a tool for Modeling with R in the context, but specific details about its role are not provided."
+  },
+  {
+    "question": "What kind of methods does this course cover in Multivariate Methods?",
+    "answer": "The course covers a variety of computational tools and methods for multivariate data analysis, including data mining and statistical learning methods."
+  },
+  {
+    "question": "What is the purpose of univariate linear modeling in this context?",
+    "answer": "Univariate Linear Modeling is not explicitly defined in the provided context, but it is mentioned as part of the course offerings under Multivariate Methods."
+  },
+  {
+    "question": "What is the focus of the Machine Learning section in this course?",
+    "answer": "The focus of the Machine Learning section in this course is not explicitly defined in the provided context."
+  },
+  {
+    "question": "Which tool is used for understanding large, complex datasets according to the provided context?",
+    "answer": "Data mining and statistical learning methods are mentioned as tools for understanding large, complex datasets."
+  },
+  {
+    "question": "What is the goal of some data mining and statistical learning methods, as per the provided context?",
+    "answer": "Some data mining and statistical learning methods aim to build models to predict a quantitative or qualitative output based on a collection of inputs."
+  }
+]

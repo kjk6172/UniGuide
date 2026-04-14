@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the LISTSERV web interface?",
+    "answer": "The LISTSERV web interface is used to access various services, such as subscribing or unsubscribing to lists, searching archives, and logging in."
+  },
+  {
+    "question": "Where do I log in to the LISTSERV web interface?",
+    "answer": "You can log in to the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What do I need to log in to the LISTSERV web interface?",
+    "answer": "To log in, you will need an email address and password. If you haven't registered yet, you can do so on the same page."
+  },
+  {
+    "question": "What happens if I forget my password for the LISTSERV web interface?",
+    "answer": "If you forget your password, there is an option to reset it on the login page."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "When are systems tested for the LISTSERV service?",
+    "answer": "Systems for the LISTSERV service are tested every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV service?",
+    "answer": "Comments and questions about the LISTSERV service should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the LISTSERV service?",
+    "answer": "The copyright for the LISTSERV service belongs to The Pennsylvania State University in 2020."
+  },
+  {
+    "question": "Is there an accessibility statement for the LISTSERV service?",
+    "answer": "Yes, there is a PSU Accessibility statement for the LISTSERV service."
+  }
+]

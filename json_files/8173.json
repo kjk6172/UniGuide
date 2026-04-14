@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of ORIS?",
+    "answer": "The Office of Research Information Systems (ORIS) supports the University's Research Mission by providing support to all researchers and more than 180 staff members by designing, developing and maintaining web-based software systems."
+  },
+  {
+    "question": "What systems does ORIS primarily support?",
+    "answer": "ORIS primarily supports the Office of Sponsored Programs and the Office for Research Protections."
+  },
+  {
+    "question": "Which system is used by research executives and administrators at all Penn State locations to track, manage, and report on proposals and awards?",
+    "answer": "The Strategic Information Management System (SIMS)"
+  },
+  {
+    "question": "What is the function of the budgets module in SIMS?",
+    "answer": "The budgets module (SIMS budgets) is used to develop budgets for research grants and contracts and for electronic submission of proposals to the federal government (grants.gov)."
+  },
+  {
+    "question": "What system is used by faculty members, review boards and committees, and research protections staff at both University Park and the College of Medicine?",
+    "answer": "The Protocol Review and Approval Management System (PRAMS) and its replacement system the Centralized Application Tracking System (CATS)"
+  },
+  {
+    "question": "What is CORES system used for?",
+    "answer": "CORES system is being implemented for core research facilities to manage scheduling and billing for use of equipment, supplies and services."
+  },
+  {
+    "question": "Where is the ORIS office located?",
+    "answer": "200 Innovation Blvd, Suite 110, University Park, PA 16802"
+  },
+  {
+    "question": "How can I contact ORIS Help Desk?",
+    "answer": "Phone: 814-865-5445, Email: ORISHelp@psu.edu"
+  },
+  {
+    "question": "What is the function of the reports module in SIMS?",
+    "answer": "The reports module (SIMS reports) is used by research executives and administrators at all Penn State locations."
+  }
+]

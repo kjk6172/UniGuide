@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is MATH 140H: Honors Calculus with Analytic Geometry I, offering 4 credits."
+  },
+  {
+    "question": "What is the importance of calculus in a professional's education?",
+    "answer": "Calculus is an important building block in the education of any professional who uses quantitative analysis."
+  },
+  {
+    "question": "What are the goals of the calculus courses offered?",
+    "answer": "The goals include developing students' knowledge of calculus techniques and using the calculus environment to develop critical thinking and problem-solving skills."
+  },
+  {
+    "question": "What is the central concept in calculus that MATH 140 begins with?",
+    "answer": "The concept of limit is central to calculus, which is studied at the beginning of MATH 140."
+  },
+  {
+    "question": "What topics are covered under differential calculus in MATH 140?",
+    "answer": "Differential calculus topics include derivatives and their applications to rates of change, related rates, linearization, optimization, and graphing techniques."
+  },
+  {
+    "question": "What is the Fundamental Theorem of Calculus studied in MATH 140?",
+    "answer": "The Fundamental Theorem of Calculus, relating differential and integral calculus, begins the study of Integral Calculus in MATH 140."
+  },
+  {
+    "question": "What techniques are used in integration applications in MATH 140?",
+    "answer": "Antidifferentiation and the technique of substitution are used in integration applications for finding areas of plane figures and volumes of solids of revolution in MATH 140."
+  },
+  {
+    "question": "Are there any prerequisites enforced at enrollment for MATH 140H?",
+    "answer": "Yes, the enforced prerequisite at enrollment for MATH 140H is Math 22 and Math 26 or Math 26 and satisfactory performance on the mathematics placement examination or Math 40 or Math 41 or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "What is the Quantification General Education (GQ) that MATH 140H falls under?",
+    "answer": "MATH 140H falls under the Bachelor of Arts: Quantification and General Education: Quantification (GQ)."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for MATH 140H?",
+    "answer": "The GenEd Learning Objectives for MATH 140H include Critical and Analytical Thinking, and Key Literacies."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a grant?",
+    "answer": "A grant is gift aid that does not have to be repaid."
+  },
+  {
+    "question": "How are grants awarded at Penn State?",
+    "answer": "Grants are awarded based on financial need, enrollment status, expected family contribution, and cost of attendance. Recipients must maintain certain eligibility requirements."
+  },
+  {
+    "question": "What grants do undergraduate students automatically consider for after completing a FAFSA at Penn State?",
+    "answer": "Undergraduate students who complete a Free Application for Federal Student Aid (FAFSA) are automatically considered for the grants listed on the menu."
+  },
+  {
+    "question": "What is the Federal Pell Grant Program?",
+    "answer": "The Federal Pell Grant Program is federally funded student gift aid that does not need to be repaid. It is awarded to undergraduate students who have high financial need and are working on their first bachelor's degree."
+  },
+  {
+    "question": "What factors determine the awarding of a Federal Supplemental Educational Opportunity Grant (SEOG)?",
+    "answer": "The Federal Supplemental Educational Opportunity Grant is federally-funded gift aid awarded by Penn State to undergraduate students with exceptional financial need who are working on their first bachelor's degree. Recipients must be enrolled for at least half-time (six credits)."
+  },
+  {
+    "question": "What is the Penn State Tuition Assistance Grant?",
+    "answer": "The Penn State Tuition Assistance Grant is university-funded gift aid awarded to undergraduate students with high financial need who are working on their first bachelor's degree. The student must be enrolled full-time (twelve credits) in a degree program and must have a GPA of at least 2.0."
+  },
+  {
+    "question": "What is the Pennsylvania State Resident Grant?",
+    "answer": "The Pennsylvania State Resident Grant is state-funded gift aid awarded by the Pennsylvania Higher Education Assistance Agency (PHEAA) to undergraduate Pennsylvania residents who demonstrate high financial need."
+  },
+  {
+    "question": "What are the eligibility requirements for Non-Pennsylvania Resident Grant?",
+    "answer": "Non-Pennsylvania residents from certain states may receive state grants from their respective states. Please access our list of state grants for out-of-state students."
+  },
+  {
+    "question": "What are the PHEAA Grant regulations regarding coursework eligibility?",
+    "answer": "PHEAA Grant regulations state that, for an approved program of study, at least 50% of the coursework for the minimum program length must be taken through classroom instruction in order to remain eligible for PHEAA Grant consideration. This does not include online or independent learning courses."
+  }
+]

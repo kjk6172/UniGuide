@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who won second place for their research poster at the Penn State Institute for Computational and Data Sciences symposium?",
+    "answer": "Praneeth Sunkavalli and Jainil Kakka, graduate students in Penn State Great Valley's data analytics program."
+  },
+  {
+    "question": "What was the topic of the research project by Praneeth Sunkavalli and Jainil Kakka?",
+    "answer": "They used machine learning to analyze event data from soccer games to measure the success rates of a defensive tactic called 'pressing'."
+  },
+  {
+    "question": "What is pressing in the context of their research project?",
+    "answer": "Pressing refers to a defensive tactic where players pressure their opponents in an attempt to regain the ball."
+  },
+  {
+    "question": "Why did Praneeth Sunkavalli and Jainil Kakka choose to research pressing tactics?",
+    "answer": "They noticed a lack of studies on defensive tactics like pressing, and they combined their love for soccer with their expertise in data analysis."
+  },
+  {
+    "question": "What did Praneeth Sunkavalli and Jainil Kakka examine to quantify the intensity of pressing strategies?",
+    "answer": "They examined player positioning, movement patterns, and other information from soccer games."
+  },
+  {
+    "question": "What do Praneeth Sunkavalli and Jainil Kakka hope their research can achieve for coaches and analysts?",
+    "answer": "They aim to empower coaches to make informed decisions and help analysts identify key moments that influence match outcomes."
+  },
+  {
+    "question": "What implications does their research have for training players in pressing skills?",
+    "answer": "Their analysis can provide insights for optimizing pressing tactics during soccer matches and training players in pressing skills."
+  },
+  {
+    "question": "Which conferences have Praneeth Sunkavalli and Jainil Kakka presented their research at?",
+    "answer": "They have presented their research at two other recent data science conferences."
+  },
+  {
+    "question": "Where has Praneeth Sunkavalli and Jainil Kakka submitted a paper for publication?",
+    "answer": "They have submitted a paper to be considered for publication in a sports analytics journal."
+  },
+  {
+    "question": "How does Praneeth Sunkavalli feel about the recognition they received at the Penn State Institute for Computational and Data Sciences symposium?",
+    "answer": "He feels that this recognition marks an incredible milestone in their research careers."
+  }
+]

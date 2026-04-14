@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is GEOG 588 - Analytical Approaches for Spatial Data Science."
+  },
+  {
+    "question": "What does this course focus on?",
+    "answer": "This course focuses on theoretical discussions in spatial data science, applying a range of spatial data science skills and tools to solve real-world problems, and modeling geographic phenomena."
+  },
+  {
+    "question": "What are the objectives of the course?",
+    "answer": "The objectives of the course include evaluating and justifying the selection of appropriate methods for Spatial Data Science tasks, developing key scientific programming skills, synthesizing, analyzing, and visualizing multiple types of spatial data, creating troubleshooting and debugging strategies, and more."
+  },
+  {
+    "question": "What are the required materials for this course?",
+    "answer": "Typically, there are no required materials for this course. However, students will find a definitive list in the course syllabus when the course begins."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "The prerequisites for this course are GEOG 485: GIS Programming and Software Development, GEOG 487: Environmental Challenges in Spatial Data Science, or equivalent experience."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "The major assignments include a Personal Introduction Video, Reading Discussions, Technical Discussions, Lab Assignments, Reflective Practices, a Lightning Talk, and a Final Project."
+  },
+  {
+    "question": "What is the first topic covered in this course?",
+    "answer": "The first topic covered in this course is Introduction to Spatial Data Science."
+  },
+  {
+    "question": "What is the final project in this course about?",
+    "answer": "The final project includes topic selection and discussion, term-project proposal, peer review, rough draft, and final draft."
+  },
+  {
+    "question": "How much time should students expect to spend on class work per week?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  },
+  {
+    "question": "What is the purpose of the discussion forums in this course?",
+    "answer": "Discussion forums provide a platform for students to discuss the readings, address coding challenges and problems, and collaborate with fellow students."
+  }
+]

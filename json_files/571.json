@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "Algorithmic Foundations for Artificial Intelligence"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of this course?",
+    "answer": "The focus of this course is on algorithm design and analysis techniques with a focus on application in data science and machine learning."
+  },
+  {
+    "question": "Which data structures are introduced in this course?",
+    "answer": "Elementary and advanced data structures to store and manipulate data."
+  },
+  {
+    "question": "What are the different algorithm design and analysis techniques taught in this course?",
+    "answer": "Classical paradigms such as divide and conquer, greedy, and dynamic programming, and advanced techniques such as randomized methods and algorithm tailored to machine learning such as gradient descent and online decision making."
+  },
+  {
+    "question": "What types of data are explored in this course?",
+    "answer": "Different data types used in machine learning such as matrices, graphs, and sequences."
+  },
+  {
+    "question": "What programming demonstrations and coding exercises are provided to facilitate student learning?",
+    "answer": "Exemplary programming demonstrations and coding exercises."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "(CMPSC 132 or CMPSC 122) and (MATH 225 or (MATH 220 and (MATH 231 or MATH 230))) and (CMPSC 360 or MATH 311W) and (STAT 401 or STAT 414 or STAT 418 or EE 465 or STAT 318)"
+  },
+  {
+    "question": "What is the purpose of the enforced prerequisites?",
+    "answer": "The enforced prerequisites ensure that students have the necessary background knowledge to succeed in this course."
+  }
+]

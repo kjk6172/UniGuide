@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the Accessibility of Information and Communications Technology policy at Penn State?",
+    "answer": "The Pennsylvania State University's Accessibility of Information and Communications Technology policy aims to ensure equal access to information, programs, and activities for all constituencies in accordance with the Americans with Disabilities Act (ADA) and Section 504 of the Rehabilitation Act of 1973."
+  },
+  {
+    "question": "What does 'Accessible' mean according to this policy?",
+    "answer": "According to this policy, 'Accessible' means a person with a disability is afforded the opportunity to acquire the same information, engage in the same interactions, and enjoy the same services within the same time frame as a person without a disability in an equally effective and equally integrated manner."
+  },
+  {
+    "question": "What is considered 'Active ICT' according to this policy?",
+    "answer": "According to this policy, 'Active ICT' refers to technology that is regularly accessed by people greater than or equal to 5 times per year."
+  },
+  {
+    "question": "What is the definition of 'Equally Effective Alternate Access Plan' ('EEAAP')?",
+    "answer": "An 'Equally Effective Alternate Access Plan' ('EEAAP') describes how to provide alternate access to the same information or services offered by a less-than-accessible technology."
+  },
+  {
+    "question": "What is the definition of 'Information and Communication Technology' (ICT) according to this policy?",
+    "answer": "According to this policy, 'Information and Communication Technology' (ICT) includes various electronic devices, systems, technologies, or processes used for creating, manipulating, storing, displaying, receiving, or transmitting electronic data and information."
+  },
+  {
+    "question": "What is the purpose of 'Accessibility (Web) Liaisons'?",
+    "answer": "Accessibility Liaisons are responsible for helping ensure that ICT purchased, developed, and deployed conform to accessibility standards and guidelines."
+  },
+  {
+    "question": "What should be displayed on all web pages and web-based applications according to this policy?",
+    "answer": "All web pages and web-based applications must display a statement or link to a statement referring to the University's commitment to accessibility."
+  },
+  {
+    "question": "What procedures should be followed for ICT procurement and adoption at Penn State?",
+    "answer": "Each University campus, college, school, department, program, or unit shall implement the procedures governing the procurement, acquisition, use, or adoption of ICT from third parties as described in the policy's Standards."
+  },
+  {
+    "question": "What are some possible exemptions from this policy?",
+    "answer": "Possible exemptions from this policy may include situations where accessibility cannot be achieved due to undue burden, fundamental alteration, or technology limitations."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the regression equation for skin cancer mortality and latitude?",
+    "answer": "Mort = 389 - 5.98 Lat"
+  },
+  {
+    "question": "How many states were in the data set for skin cancer mortality and latitude analysis?",
+    "answer": "There were 49 states in the data set."
+  },
+  {
+    "question": "What is the sum of squares error (SSE) for the skin cancer data?",
+    "answer": "The SSE for the skin cancer data is 17173."
+  },
+  {
+    "question": "What are the degrees of freedom associated with SSR, SSTO, and SSE in the skin cancer data analysis?",
+    "answer": "For the skin cancer data, the degrees of freedom associated with SSR is 1, SSTO is 48, and SSE is 47."
+  },
+  {
+    "question": "What is the expected value of MSR for the simple linear regression model?",
+    "answer": "The expected value of MSR for the simple linear regression model is σ^2 + β1^2 μ(X1 - μ(X))^2."
+  },
+  {
+    "question": "What is the expected value of MSE for the simple linear regression model?",
+    "answer": "The expected value of MSE for the simple linear regression model is σ^2."
+  },
+  {
+    "question": "Why do we use the ratio MSR/MSE to test H0 : β1 = 0 versus HA : β1 ≠ 0?",
+    "answer": "We use the ratio MSR/MSE to test H0 : β1 = 0 versus HA : β1 ≠ 0 because if β1 = 0, then we'd expect the ratio MSR/MSE to equal 1. If β1 ≠ 0, then we'd expect the ratio MSR/MSE to be greater than 1."
+  },
+  {
+    "question": "Why can't we use the ratio MSR/MSE to test H0 : β1 = 0 versus HA : β1 < 0 or HA : β1 > 0?",
+    "answer": "We can't use the ratio MSR/MSE to test H0 : β1 = 0 versus HA : β1 < 0 or HA : β1 > 0 because β1 is squared in E(MSR), so we can only use MSR/MSE to test H0 : β1 = 0 versus HA : β1 ≠ 0."
+  },
+  {
+    "question": "What is the F-statistic labeled in the analysis of variance table?",
+    "answer": "The F-statistic is labeled F* in the analysis of variance table because it follows an F distribution with 1 numerator degree of freedom and n - 2 denominator degrees of freedom."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services to websites, including hiding email addresses to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to keep them from being accessed by malicious bots, such as spammers."
+  },
+  {
+    "question": "What do I need to enable to decode the email address on a Cloudflare-protected website?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "How can I access my email address if it's hidden on a Cloudflare-protected website?",
+    "answer": "To access your email address on a Cloudflare-protected website, you need to have the actual email address and enable JavaScript in your browser."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID on a website?",
+    "answer": "Cloudflare Ray ID is a unique identifier for a specific request that helps with troubleshooting and performance analysis."
+  },
+  {
+    "question": "How can I find my IP address when accessing a Cloudflare-protected website?",
+    "answer": "Your IP address can be found when accessing a Cloudflare-protected website by clicking on the 'Your IP' link, which will reveal your IP address."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are accessing is using Cloudflare for performance and security enhancements."
+  }
+]

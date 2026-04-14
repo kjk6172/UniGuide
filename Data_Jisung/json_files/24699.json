@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I contact the Website Administrator for assistance with a technical issue on one of your websites?",
+    "answer": "You can contact the Website Administrator by using the provided form, which requires you to provide your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I need program or research support instead of website assistance?",
+    "answer": "In that case, you should contact the Technical Assistance team instead of the Website Administrator."
+  },
+  {
+    "question": "Is it necessary to provide a description of the issue when contacting the Website Administrator?",
+    "answer": "While not mandatory, providing an optional description of the issue can help the administrator understand and address your problem more effectively."
+  },
+  {
+    "question": "What information is required to submit a request for website assistance through the form?",
+    "answer": "The form requires you to provide your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for website-related issues?",
+    "answer": "No, the Technical Assistance team is not responsible for website assistance. You should contact the Website Administrator instead."
+  },
+  {
+    "question": "What happens if I forget to provide my email address when submitting a request for website assistance?",
+    "answer": "Without an email address, it may be difficult for the administrator to respond to your request or provide further assistance."
+  },
+  {
+    "question": "Is there a specific format for describing the issue in the optional description field of the form?",
+    "answer": "There is no specified format for the description. However, providing clear and detailed information about the problem can help expedite the resolution process."
+  },
+  {
+    "question": "Can I contact the Website Administrator through any other means apart from the provided form?",
+    "answer": "The website does not provide any alternative methods for contacting the Website Administrator. It is recommended to use the provided form for assistance."
+  },
+  {
+    "question": "What should I do if I am unsure about which website I need assistance with?",
+    "answer": "When filling out the form, be sure to specify the name of the website you are experiencing issues with. This will help the administrator identify and address your problem more efficiently."
+  },
+  {
+    "question": "Is it possible to receive immediate assistance from the Website Administrator?",
+    "answer": "The response time for assistance requests may vary, but submitting a detailed request through the provided form can help expedite the process."
+  }
+]

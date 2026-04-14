@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the article?",
+    "answer": "Reading Between the Lines: Determinants of a High-Quality Letter of Recommendation in Cardiothoracic Surgery"
+  },
+  {
+    "question": "Who are the authors of the article?",
+    "answer": "Pauline H. Go, Emma R. Zulch, Monica Zukowski, Matthew D. Taylor, Michael F. Reed"
+  },
+  {
+    "question": "What is the journal where the article was published?",
+    "answer": "Annals of Thoracic Surgery Short Reports"
+  },
+  {
+    "question": "In what year was the article published?",
+    "answer": "2025"
+  },
+  {
+    "question": "What is the most important characteristic of a letter writer according to program directors?",
+    "answer": "Personal acquaintanceship with the writer"
+  },
+  {
+    "question": "What are the most important applicant attributes according to program directors?",
+    "answer": "Interpersonal skills, teamwork, and professionalism"
+  },
+  {
+    "question": "Which phrases were rated highest by program directors in a letter of recommendation?",
+    "answer": "['I give my highest recommendation', 'we plan to recruit this candidate']"
+  },
+  {
+    "question": "What is the weighted average for personal acquaintanceship with the writer?",
+    "answer": "4.77"
+  },
+  {
+    "question": "What is the weighted average for interpersonal skills, teamwork, and professionalism?",
+    "answer": "['4.00', '3.88', '3.76']"
+  },
+  {
+    "question": "What is the weighted average for inclusion of personal interactions or experiences with the applicant?",
+    "answer": "4.65"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Factorization Theorem in statistics?",
+    "answer": "The Factorization Theorem states that a statistic Y is sufficient for a parameter theta if and only if the joint probability density function (or mass function) can be factored into two components: one depending on the data only through the function u(x1, x2, ... , xn), and another not depending on theta."
+  },
+  {
+    "question": "What is the condition for a statistic Y to be sufficient for a parameter theta according to the Factorization Theorem?",
+    "answer": "The joint probability density function (or mass function) must be able to be factored into two components: one depending on the data only through the function u(x1, x2, ... , xn), and another not depending on theta."
+  },
+  {
+    "question": "What does the phi function represent in the Factorization Theorem?",
+    "answer": "The phi function represents a function that depends on the data x1, x2, ... , xn only through the function u(x1, x2, ... , xn)."
+  },
+  {
+    "question": "What does the h function represent in the Factorization Theorem?",
+    "answer": "The h function represents a function that does not depend on the parameter theta."
+  },
+  {
+    "question": "What is an example of a sufficient statistic for the parameter lambda in a Poisson distribution?",
+    "answer": "The sum of all observations (Y = Σxi) and the sample mean (Y = X-bar) are both sufficient statistics for the parameter lambda in a Poisson distribution."
+  },
+  {
+    "question": "What is an example of a sufficient statistic for the parameter mu in a normal distribution?",
+    "answer": "The sample mean (Y = X-bar) is a sufficient statistic for the parameter mu in a normal distribution."
+  },
+  {
+    "question": "What is an example of a statistic that is not sufficient for the parameter mu in a normal distribution?",
+    "answer": "The square of the sample mean (Y = X-bar^2) is not a sufficient statistic for the parameter mu in a normal distribution because it is not a one-to-one function."
+  },
+  {
+    "question": "What is an example of a sufficient statistic for the parameter theta in an exponential distribution?",
+    "answer": "The sum of all observations (Y = Σxi) and the sample mean (Y = X-bar) are both sufficient statistics for the parameter theta in an exponential distribution."
+  },
+  {
+    "question": "What does it mean if a statistic is a one-to-one function?",
+    "answer": "A one-to-one function is a function that maps each element of its domain to exactly one element of its range, and vice versa. In the context of sufficient statistics, if a statistic is a one-to-one function, it implies that every one-to-one function of the statistic not involving theta is also a sufficient statistic for theta."
+  }
+]

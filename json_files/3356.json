@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the rating that Hershey Medical Center's Cardiac Surgery program has earned from the Society of Thoracic Surgeons?",
+    "answer": "The program has earned a distinguished three-star rating, which denotes the highest category of quality."
+  },
+  {
+    "question": "In what categories did Hershey Medical Center's Cardiac Surgery program earn a three-star rating?",
+    "answer": "The program earned three-star ratings for Isolated coronary artery bypass grafting (CABG), Isolated aortic valve replacement (AVR) surgery, and Multi-procedural composite measures."
+  },
+  {
+    "question": "What does the Society of Thoracic Surgeons' star rating system measure?",
+    "answer": "The star rating is calculated using a combination of quality measures for specific procedures performed by an STS Adult Cardiac Surgery Database participant."
+  },
+  {
+    "question": "Approximately what percentage of participants receive a three-star rating for isolated AVR surgery?",
+    "answer": "Approximately 4% to 8% of participants receive a three-star rating for isolated AVR surgery."
+  },
+  {
+    "question": "What percentage of hospital participants receive a three-star rating for isolated CABG surgery?",
+    "answer": "Approximately 20% of hospital participants receive a three-star rating for isolated CABG surgery."
+  },
+  {
+    "question": "When does the latest analysis of data covered by the STS star rating system end?",
+    "answer": "The latest analysis of data covers the calendar years 2022 through 2024."
+  },
+  {
+    "question": "Who is the director of the Penn State Heart and Vascular Institute, chair of the Department of Surgery, and professor of surgery at Penn State College of Medicine?",
+    "answer": "Behzad Soleimani"
+  },
+  {
+    "question": "What is the purpose of the STS National Database?",
+    "answer": "The STS National Database aims to improve care and safety for patients undergoing cardiothoracic surgery."
+  },
+  {
+    "question": "How many surgical records does the STS National Database include?",
+    "answer": "The database includes nearly 6.9 million surgical records."
+  },
+  {
+    "question": "What percentage of U.S. hospitals that perform heart surgeries are represented in the STS National Database?",
+    "answer": "More than 90% of U.S. hospitals that perform heart surgeries are represented in the STS National Database."
+  }
+]

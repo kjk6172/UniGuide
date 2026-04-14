@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What technique is used to weave new possibilities for health sensors that can be part of clothing made with nanofiber materials?",
+    "answer": "Electrospinning"
+  },
+  {
+    "question": "Which university led a team that developed a new fabrication approach for electrospun fibers?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "What journal did the researchers publish their findings in?",
+    "answer": "Journal of Applied Physics"
+  },
+  {
+    "question": "Which polymer is the new material based on, known for its ability to generate an electric charge when pressed or bent?",
+    "answer": "Poly(vinylidene fluoride-trifluoroethylene), or PVDF-TrFE"
+  },
+  {
+    "question": "What property of PVDF-TrFE makes it a strong candidate for use in electronics that convert motion into energy or signals?",
+    "answer": "Piezoelectricity"
+  },
+  {
+    "question": "Which researcher is a visiting postdoctoral student in the Department of Electrical Engineering and the Materials Research Institute and co-lead author of the study?",
+    "answer": "Guanchun Rui"
+  },
+  {
+    "question": "What was the first intended application of the material, funded by the National Institutes of Health (NIH)?",
+    "answer": "Face masks"
+  },
+  {
+    "question": "Which professor of chemical engineering and dean of the Schreyer Honors College is a co-author of the study?",
+    "answer": "Patrick Mather"
+  },
+  {
+    "question": "What could be important for energy-harvesting systems according to Patrick Mather, regarding electrospinning?",
+    "answer": "Producing large sheets"
+  }
+]

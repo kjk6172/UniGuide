@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the database that provides a four-year comparison of funds by type?",
+    "answer": "The name of the database that provides a four-year comparison of funds by type is 'Funds Comparison - Multi Year Database'. It was updated in April 2012."
+  },
+  {
+    "question": "What does the SAP Concur DW Reports Database provide?",
+    "answer": "The SAP Concur DW Reports Database provides summary and detailed reporting for all SAP Ccncur transactions from the SAP CcncurS Datawarehouse. It includes expense report menu with employee-based and account-based reports, purchasing card report menu with employee-based and account-based reports with the option to view by transaction status, and delegate and delegator reports."
+  },
+  {
+    "question": "What is the purpose of the SAP Ccncur - P-Card Unassigned Excel Application?",
+    "answer": "The SAP Ccncur - P-Card Unassigned Excel Application provides support for unsubmitted P-Card charges including those that are assigned or unassigned."
+  },
+  {
+    "question": "What report provides tuition income by Semester and Location?",
+    "answer": "The 'Campus Tuition Income Database' provides tuition income by Semester and Location (i.e., BD, NK, etc.). After downloading the report into your AccessReports folder, you need to re-link the tables via 'Linked Table Manager'."
+  },
+  {
+    "question": "What does the PCard Reports Database provide?",
+    "answer": "The PCard Reports Database provides Purchasing Card reports: Fiscal Year for all transactions for an individual reconciler/cardholder or for all reconcilers/cardholders; Transaction Date range for all transactions for an individual reconciler/cardholder or for all reconcilers/cardholders; Status reports for New, Viewed, or Autopost transactions for all cardholders or for an individual cardholder; and Administrative reports for inactive cardholders with transactions, for cardholders with a suspended card, for inactive cardholders with an active purchasing card, and the SIC exceptions report."
+  },
+  {
+    "question": "What does the PCard Reconciler Volume Report provide?",
+    "answer": "The PCard Reconciler Volume Report provides Purchasing Card Reconciler reports, volume by Admin area and/or by reconciler."
+  },
+  {
+    "question": "What report provides a list of students with deferred payment plans and the balances they still owe?",
+    "answer": "The 'Deferred Student Billing' report provides a list of students with deferred payment plans and the balances they still owe, by Location (i.e., UP, BD, NK, etc.)."
+  },
+  {
+    "question": "What database provides an object code summary report by Administrative Area for a specified fiscal year?",
+    "answer": "The 'ObjectCodesSummary Database' provides an object code summary report by Administrative Area for a specified fiscal year. Various reports are provided for general accounts and/or restricted accounts. Summarized reports for equipment purchases (capital and non-capital) and travel (professional development and business travel) are provided."
+  },
+  {
+    "question": "What database provides summarized object code expense reports based on your selection of a begin and end month?",
+    "answer": "The 'ObjectCodeSummaryRptMnth Database' provides summarized object code expense reports based on your selection of a begin and end month. Various reports are provided for general accounts and/or restricted accounts. Summarized reports for equipment purchases (capital and non-capital) and travel (professional development and business) are provided."
+  },
+  {
+    "question": "What database provides summarized object code expenses for four years?",
+    "answer": "The 'ObjectCodeSummary-4-Year Comparison Database' provides summarized object code expenses for four years (based upon your selection of fiscal year and report month). You may also choose to view various reports for general and/or restricted funds. Reports can be displayed in account order or by mnemonic order."
+  }
+]

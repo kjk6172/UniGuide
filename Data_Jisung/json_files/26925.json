@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the dataset used to study the relationship between bluegill fish length and age?",
+    "answer": "The Bluegills dataset"
+  },
+  {
+    "question": "How many bluegills were randomly sampled from Lake Mary in Minnesota for the study?",
+    "answer": "78 bluegills"
+  },
+  {
+    "question": "What are the response and potential predictor variables used in the study of bluegill fish length and age?",
+    "answer": "Response: length (in mm) of the fish. Potential predictor: age (in years) of the fish."
+  },
+  {
+    "question": "What is the nature of the regression function used to model the relationship between bluegill fish length and age?",
+    "answer": "The regression function is a quadratic or second-order polynomial model."
+  },
+  {
+    "question": "What does the quadratic regression equation for the bluegill fish data look like?",
+    "answer": "\"\bought{length} = 13.6 + 54.05 age - 4.719 age^2\""
+  },
+  {
+    "question": "What percentage of the variation in the length of bluegill fish is reduced by taking into account a quadratic function of the age of the fish?",
+    "answer": "80.1%"
+  },
+  {
+    "question": "What is the estimated length (in mm) of a randomly selected five-year-old bluegill fish, with a 95% confidence interval and prediction interval?",
+    "answer": "Length: 165.902 mm, 95% Confidence Interval: (160.386, 171.418), 95% Prediction Interval: (143.487, 188.318)"
+  },
+  {
+    "question": "What is the name of the dataset containing measurements of yield from an experiment done at five different temperature levels?",
+    "answer": "Yield data"
+  },
+  {
+    "question": "What are the variables in the Yield data set?",
+    "answer": "y: yield, x: temperature in degrees Fahrenheit."
+  }
+]

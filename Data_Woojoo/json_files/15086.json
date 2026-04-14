@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is BIOL 419: Ecological and Environmental Problem Solving, offering 3 credits."
+  },
+  {
+    "question": "What is the main focus of this course?",
+    "answer": "The focus of this course is on theoretical and computer modeling approaches, while maintaining a strong link to data and real systems."
+  },
+  {
+    "question": "Which areas will applied problems be drawn from throughout the semester?",
+    "answer": "Applied problems will be drawn from all areas of conservation, harvesting, pest control, and epidemiology."
+  },
+  {
+    "question": "What are the prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisite at enrollment is BIOL 220W or BIOL 220M, MATH 140, MATH 140B, or MATH 140H."
+  },
+  {
+    "question": "Does the course require any modeling experience?",
+    "answer": "No modeling experience is necessary as the course will start from basic principles."
+  },
+  {
+    "question": "What topics will students learn to develop and use in this course?",
+    "answer": "Students will learn to develop and use simple and stochastic optimization models for individual organisms, as well as applying basic game theory to interactions between individuals."
+  },
+  {
+    "question": "What sequence of population demographic models will students explore in this course?",
+    "answer": "Students will explore a sequence of population demographic models of increasing complexity, ranging from unlimited, unstructured population growth to density-dependent, structured population growth, in non-spatial and spatial contexts, culminating in individual-based models for population dynamics."
+  },
+  {
+    "question": "What types of interactions between species will students learn about in this course?",
+    "answer": "Students will explore mutualistic, competitive, and host-natural enemy interactions."
+  },
+  {
+    "question": "Will the course cover theory for communities of species in space and time?",
+    "answer": "Yes, the students will explore theory for communities of species in space and time."
+  },
+  {
+    "question": "What is the introduction to modeling covered in this course?",
+    "answer": "The introduction to modeling covers basic principles and techniques for understanding ecological and environmental problems."
+  }
+]

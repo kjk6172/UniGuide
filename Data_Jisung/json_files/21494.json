@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a multiphase carbon analyzer?",
+    "answer": "A multiphase carbon analyzer is a tool used for the analysis of carbon materials, particularly those with multiple phases. It provides detailed information about the composition and properties of these complex carbon materials."
+  },
+  {
+    "question": "What is metallographic sample preparation for microscopy?",
+    "answer": "Metallographic sample preparation for microscopy refers to a series of processes used to prepare solid samples, such as cokes, for examination under a microscope. These processes include cutting, grinding, polishing, and etching to reveal the internal structure of the material."
+  },
+  {
+    "question": "What is polarized-light microscopy used for in the context of cokes?",
+    "answer": "Polarized-light microscopy is used for optical texture characterization of cokes. It allows researchers to study the internal structure and properties of cokes by analyzing the way light passes through them."
+  },
+  {
+    "question": "What are flow reactors used for in the context of activated carbon preparation?",
+    "answer": "Flow reactors are used for the preparation of activated carbon. They provide a controlled environment where carbon can be activated, or transformed into a highly porous form, through various chemical or physical processes."
+  },
+  {
+    "question": "What is temperature-programmed oxidation and what is it used for in carbon analysis?",
+    "answer": "Temperature-programmed oxidation (TPO) is a technique used to profile the reactivity of solid carbons. In this method, a sample is heated while oxygen is introduced, and the resulting gases are analyzed to determine the reactivity of different regions of the carbon material."
+  },
+  {
+    "question": "What is temperature-programmed desorption and what is it used for in carbon analysis?",
+    "answer": "Temperature-programmed desorption (TPD) is a technique used to analyze surface functional groups on solid carbons. In this method, a sample is heated while the gases desorbed from the surface are analyzed to identify and quantify different functional groups."
+  },
+  {
+    "question": "What is the significance of temperature-programmed oxidation and temperature-programmed desorption in carbon analysis?",
+    "answer": "Temperature-programmed oxidation (TPO) and temperature-programmed desorption (TPD) are important techniques for characterizing solid carbons. They provide detailed information about the reactivity, surface functional groups, and internal structure of these materials, which is crucial for understanding their properties and applications."
+  },
+  {
+    "question": "What is the role of microscopy in the study of cokes?",
+    "answer": "Microscopy plays a significant role in the study of cokes. Techniques such as polarized-light microscopy are used to characterize the optical texture and internal structure of these materials, providing valuable insights into their properties and behavior."
+  },
+  {
+    "question": "What is the purpose of activated carbon preparation using flow reactors?",
+    "answer": "The purpose of activated carbon preparation using flow reactors is to produce highly porous forms of carbon. This activated carbon has a large surface area, making it useful for various applications such as water filtration, air purification, and chemical reactions."
+  },
+  {
+    "question": "What are some common techniques used in the analysis of solid carbons?",
+    "answer": "Some common techniques used in the analysis of solid carbons include multiphase carbon analysis, metallographic sample preparation for microscopy, polarized-light microscopy, flow reactors for activated carbon preparation, temperature-programmed oxidation, temperature-programmed desorption, and other characterization methods."
+  }
+]

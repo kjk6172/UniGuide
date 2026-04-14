@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the online data analytics master's degree program offered by Penn State?",
+    "answer": "Master of Data Analytics"
+  },
+  {
+    "question": "Where can the course work for this program be completed?",
+    "answer": "100% Online"
+  },
+  {
+    "question": "What is the application deadline for this program?",
+    "answer": "Apply by November 1 to start January 12"
+  },
+  {
+    "question": "How many credits are required for this master's degree in data analytics?",
+    "answer": "30 credits"
+  },
+  {
+    "question": "What is the cost per credit for this program?",
+    "answer": "$1,078 per credit"
+  },
+  {
+    "question": "Is Penn State's graduate IT program nationally recognized?",
+    "answer": "Yes, it is highly ranked by U.S. News & World Report."
+  },
+  {
+    "question": "What skills will students gain from this program?",
+    "answer": "Students will learn to apply data science and analytics to real-world data sets, frame analytics problems, identify data sources, determine analytics methodologies, design and deploy analytics systems at scale, communicate data-driven findings to executive stakeholders, and use contemporary 'big data' tools like R, Python, Tableau, SQL, NoSQL databases, Hadoop, and the Apache suite."
+  },
+  {
+    "question": "What are some of the online data analytics courses offered in this program?",
+    "answer": "Courses include Data Mining (DAAN 545), Foundations of Predictive Analytics (IE 575), Applied Statistics (STAT 500), Network and Predictive Analytics for Socio-Technical Systems (DAAN 846), Data Visualization (DAAN 871), Data-Driven Decision-Making (DAAN 881), and electives like Deep Learning (A-I 570), Reinforcement Learning (A-I 572), Natural Language Processing (A-I 574), Individual Studies (A-I 596), Foundations of Artificial Intelligence (A-I 801), Ethics of Artificial Intelligence (A-I 804), Machine Vision (A-I 879), Foundations in Finance (BA 831), Portfolio Management (BADM 834), Quantitative Methods in Finance (BUSAD 525), Data Collection and Cleaning (DAAN 822), Large-Scale Database and Warehouse (DAAN 825), Large-Scale Databases for Real-Time Analytics (DAAN 826), Analytics Programming in Python (DAAN 862), Enterprise Analytics Strategies (DAAN 897), Database Design Concepts (INSC 521), Regression Methods (STAT 501), Applied Time Series Analysis (STAT 510), Software Project Management (SWENG 805), and the culminating capstone experience (DAAN 888)."
+  },
+  {
+    "question": "What is the culminating capstone experience for this program?",
+    "answer": "Design and Implementation of Analytics Systems (DAAN 888)"
+  }
+]

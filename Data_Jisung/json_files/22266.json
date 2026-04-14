@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encoded by Cloudflare's protection mechanism."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It indicates that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, helping with troubleshooting and debugging issues."
+  },
+  {
+    "question": "How can I find my IP address as shown on the website?",
+    "answer": "Your IP address (8.46.37.141 in this case) is displayed when you click on 'Click to reveal' next to 'Performance & security by Cloudflare'."
+  },
+  {
+    "question": "What does the website mean by 'worldcampus.psu.edu' is protected by Cloudflare?",
+    "answer": "It means that the website 'worldcampus.psu.edu' has implemented Cloudflare's protection services to enhance its security and performance."
+  },
+  {
+    "question": "What happens if I try to access an email address on a Cloudflare-protected website without JavaScript enabled?",
+    "answer": "Without JavaScript, you will not be able to decode the email address as it is encoded by Cloudflare's protection mechanism."
+  },
+  {
+    "question": "What benefits does a website gain from using Cloudflare's services?",
+    "answer": "A website gains improved performance and enhanced security when using Cloudflare's services, which protect it from various threats and optimize its loading speed."
+  }
+]

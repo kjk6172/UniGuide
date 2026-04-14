@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the new $1 million, Penn State-led project funded by NASA?",
+    "answer": "The focus of the project is to improve the quality of information that states use to manage air pollution."
+  },
+  {
+    "question": "Who is the principal investigator on the project?",
+    "answer": "Ken Davis, professor of atmospheric and climate science at Penn State."
+  },
+  {
+    "question": "What are state implementation plans?",
+    "answer": "State implementation plans are plans that states create when they fail to meet National Ambient Air Quality Standards for pollutants like ozone or particulate matter."
+  },
+  {
+    "question": "Why are flaws in the models used by officials to create air pollution reduction plans problematic?",
+    "answer": "Flaws in the models have tangible health, environmental, and financial consequences. A flawed simulation of atmospheric winds and turbulence will lead to flawed air pollution estimates, which could cause a state to implement air pollution regulations that are either too strict or too lenient."
+  },
+  {
+    "question": "What is the NASA system for assimilating land surface data?",
+    "answer": "The NASA system is a modeling system that uses state-of-the-art NASA land surface data to improve air quality simulations."
+  },
+  {
+    "question": "Which two states will the scientists focus on in this project?",
+    "answer": "The scientists will focus on California and Pennsylvania."
+  },
+  {
+    "question": "What are some factors that impact atmospheric mixing, according to the scientists?",
+    "answer": "Dry or moist conditions and even the roughness or smoothness of the landscape can impact atmospheric mixing."
+  },
+  {
+    "question": "Who are some other Penn State investigators on this project?",
+    "answer": "Other Penn State investigators include Wei Peng, assistant professor in Civil & Environmental Engineering and the School of International Affairs, Scott Richardson, research professor in meteorology, Christopher Blaszczak-Boxe, associate research professor of geosciences, and Li Zhang, assistant research professor in meteorology."
+  },
+  {
+    "question": "What is the expected outcome of this project?",
+    "answer": "The scientists believe they can improve the quality of information states have by tapping into the NASA system for assimilating land surface data into weather models, which should result in more accurate air pollution estimates and better air quality management decisions."
+  },
+  {
+    "question": "What is the significance of this project for many states?",
+    "answer": "If the scientists can show that incorporating NASA land surface data helps with both California and Pennsylvania, they will have good evidence that many states should use this NASA remote sensing in their air quality simulations."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What should instructors consider when determining the severity of an alleged academic integrity violation?",
+    "answer": "Instructors may consider the student's intent (if possible), including their familiarity with academic integrity expectations and the amount of instruction the student has had on the alleged misbehavior, the percentage of the assignment/assessment affected by the alleged violation, the value of the affected assignment/assessment on the course grade, the impact of the violation on others, how long the student has been a Penn State/college student."
+  },
+  {
+    "question": "What is an 'Integrity Warning' in the context of academic integrity violations?",
+    "answer": "An Integrity Warning alerts the student that a procedural change is necessary to avoid future academic integrity violations and harsher consequences but has no impact on the student's academic progress. This recommendation is most appropriate when the alleged academic integrity violation is both minor and unintentional."
+  },
+  {
+    "question": "What happens if a student provides prohibited assistance without doing their own work honestly or receiving any academic benefit?",
+    "answer": "If a student providing prohibited assistance does their own work honestly or receives no academic benefit from assisting another, the instructor should recommend only a response from the Office of Student Accountability and Conflict Response on the Academic Integrity Form."
+  },
+  {
+    "question": "What is the recommended action for a student who submits another person's work as their own without attribution?",
+    "answer": "For a student who submits another person's work as their own without attribution, the recommended action is to redo and/or reduce the assessment or assignment grade with or without an integrity warning."
+  },
+  {
+    "question": "What is the recommended action for a student who uses false information in academic work?",
+    "answer": "For a student who uses false information in academic work, the recommended action is to redo and/or reduce the assessment or assignment grade with or without an integrity warning."
+  },
+  {
+    "question": "What happens if a student self-plagiarizes their own work for grading?",
+    "answer": "For a student who self-plagiarizes their own work, the recommended action is to redo and/or reduce the assessment or assignment grade with or without an integrity warning."
+  },
+  {
+    "question": "What is the recommended action for a student who records or shares instructional content without permission?",
+    "answer": "For a student who records or shares instructional content without permission, only a response from the Office of Student Accountability and Conflict Response should be recommended on the Academic Integrity form."
+  },
+  {
+    "question": "What is the grade 'XF' in the context of academic integrity violations?",
+    "answer": "The grade 'XF' reflects a failing course grade and indicates the failure is due to academic misconduct. Requests for the 'XF' are appropriate when the student has multiple academic integrity violations within the same course or the violation is egregious."
+  },
+  {
+    "question": "What happens if a student loses eligibility for the Dean's list due to an academic integrity violation?",
+    "answer": "If a student loses eligibility for the Dean's list due to an academic integrity violation, they lose the opportunity to elect a Pass/Fail for the course and the opportunity to apply the grade forgiveness policy to the course."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is BME 504: Numerical Methods for Chemists and Engineers?",
+    "answer": "A 3-credit graduate course designed to give students an overview of basic numerical techniques, with emphasis on numerical solutions of ordinary and partial differential equations relevant to chemical and biomedical research."
+  },
+  {
+    "question": "What are the recommended preparations for BME 504?",
+    "answer": "Working knowledge of calculus and familiarity with Matlab."
+  },
+  {
+    "question": "What is covered in BME 540: Biophysical Chemistry?",
+    "answer": "The key theories and experimental methods of contemporary biophysics and biophysical chemistry, including structures and dynamics of biomolecules, statistical mechanical models, protein folding/unfolding, biophysical structure determination, ligand binding, and various biophysical techniques."
+  },
+  {
+    "question": "What is the prerequisite for BME 540?",
+    "answer": "CHEM 450"
+  },
+  {
+    "question": "What are continuing seminars in BME 590: Colloquium?",
+    "answer": "A series of individual lectures by faculty, students, or outside speakers."
+  },
+  {
+    "question": "What does BME 591: Bioengineering Ethics and Professional Development cover?",
+    "answer": "Problem solving methods in ethical decision making, best practices in research communication, and strategies for professional development. It covers the main philosophical underpinnings of bioengineering ethics and assists in developing methods for ethical decision making in various areas of bioengineering professional practice."
+  },
+  {
+    "question": "What is the focus of BME 594: Research Topics?",
+    "answer": "Supervised student activities on research projects identified on an individual or small-group basis."
+  },
+  {
+    "question": "What are creative projects in BME 596: Individual Studies?",
+    "answer": "Nonthesis research, which are supervised on an individual basis and which fall outside the scope of formal courses."
+  },
+  {
+    "question": "What are formal courses given on a topical or special interest subject in BME 597: Special Topics?",
+    "answer": "Several different topics that may be offered infrequently."
+  }
+]

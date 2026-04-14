@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities of the website."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some parts of x.com may not function properly or at all, prompting a message to enable JavaScript or switch to a supported browser."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The Help Center on x.com lists the supported browsers, but specific details were not provided in the context."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may cause issues on x.com, potentially preventing some features from working correctly."
+  },
+  {
+    "question": "How can one resolve issues caused by privacy-related extensions on x.com?",
+    "answer": "Users can resolve issues caused by privacy-related extensions by disabling them and trying again to access x.com."
+  },
+  {
+    "question": "What is the copyright information for x.com?",
+    "answer": "The copyright information for x.com states that it belongs to X Corp., as indicated in the footer of their website."
+  },
+  {
+    "question": "What does the 'Something went wrong' message mean on x.com?",
+    "answer": "The 'Something went wrong' message is a generic error message displayed when an issue occurs while using x.com, encouraging users to try again."
+  },
+  {
+    "question": "How can one access the terms of service, privacy policy, cookie policy, imprint, ads info, and help center on x.com?",
+    "answer": "These resources can be accessed through direct links in the footer of x.com's website."
+  },
+  {
+    "question": "What is the purpose of the 'Try again' button on x.com?",
+    "answer": "The 'Try again' button allows users to attempt accessing x.com again after encountering an error or issue."
+  }
+]

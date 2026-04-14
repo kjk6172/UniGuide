@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the process to withdraw from the University at Penn State?",
+    "answer": "Undergraduate students, including degree-seeking provisional and nondegree undergraduate students may initiate a withdrawal by completing a Withdrawal Form. Graduate students must complete a withdrawal form. For more information regarding withdrawals, please see the Graduate Enrollment Services website."
+  },
+  {
+    "question": "What happens if an undergraduate degree student wants to return to Penn State after withdrawing?",
+    "answer": "An undergraduate degree student will need to apply for re-enrollment to the university if they choose to return."
+  },
+  {
+    "question": "How does a graduate student resume study at Penn State after withdrawal?",
+    "answer": "All graduate students must apply to resume study through Graduate Enrollment Services when they are ready to return."
+  },
+  {
+    "question": "What should athletes (varsity) do if they want to withdraw from Penn State?",
+    "answer": "Athletes (Varsity) should contact a representative from the Morgan Academic Center - Greenberg Complex, McKean Road."
+  },
+  {
+    "question": "Who should student aid recipients contact if they want to withdraw from Penn State?",
+    "answer": "Student Aid recipients should contact 314 Shields Building."
+  },
+  {
+    "question": "What should international students do if they want to withdraw from Penn State?",
+    "answer": "International students should contact 410 Boucke Building."
+  },
+  {
+    "question": "Where should undergraduate minority students go if they want to withdraw from Penn State?",
+    "answer": "Undergraduate Minority students should contact 220 Grange Building."
+  },
+  {
+    "question": "What should graduate minority students do if they want to withdraw from Penn State?",
+    "answer": "Graduate Minority students should contact the Office of Graduate Education Equity Programs - 111 Kern Building."
+  },
+  {
+    "question": "Who should veterans education benefits recipients contact if they want to withdraw from Penn State?",
+    "answer": "Veterans education benefits recipients should contact 146 Ritenour Building."
+  },
+  {
+    "question": "What is a 'Summer-only' withdrawal at Penn State?",
+    "answer": "Indicating 'Summer-only' as the effective semester on the withdrawal form will retain all courses a student has scheduled for the upcoming fall semester. Re-enrollment is not required following a summer-only withdrawal."
+  }
+]

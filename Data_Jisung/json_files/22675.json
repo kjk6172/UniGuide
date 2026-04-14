@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's security measures."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is protected and optimized for performance by Cloudflare."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "A Ray ID is a unique identifier assigned to each request that goes through Cloudflare's network, which can be used for troubleshooting and debugging."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "Your IP address as shown on the website is 8.46.37.141."
+  },
+  {
+    "question": "How does Cloudflare protect websites from malicious bots and spammers?",
+    "answer": "Cloudflare provides various security measures, including hiding email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What benefits does Cloudflare offer for website owners?",
+    "answer": "Cloudflare offers benefits such as improved performance, security, and protection against malicious bots and spammers."
+  },
+  {
+    "question": "Why do some email addresses appear hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses appear hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots and spammers."
+  }
+]

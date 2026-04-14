@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the estimated annual tuition for a full-time undergraduate PA resident at Penn State Altoona in the 2025-2026 academic year?",
+    "answer": "$16,006"
+  },
+  {
+    "question": "What is the estimated annual tuition for a full-time undergraduate non-PA resident at Penn State Altoona in the 2025-2026 academic year?",
+    "answer": "$27,256"
+  },
+  {
+    "question": "What is the estimated annual cost of housing (double room) for a full-time undergraduate at Penn State Altoona in the 2025-2026 academic year?",
+    "answer": "$8,896"
+  },
+  {
+    "question": "What is the estimated annual cost of food (level 3 meal plan) for a full-time undergraduate at Penn State Altoona in the 2025-2026 academic year?",
+    "answer": "$5,952"
+  },
+  {
+    "question": "What is the estimated annual total cost (tuition, housing, and food) for a full-time undergraduate PA resident at Penn State Altoona in the 2025-2026 academic year?",
+    "answer": "$30,854"
+  },
+  {
+    "question": "What is the estimated annual total cost (tuition, housing, and food) for a full-time undergraduate non-PA resident at Penn State Altoona in the 2025-2026 academic year?",
+    "answer": "$42,104"
+  },
+  {
+    "question": "What is the estimated tuition per credit hour for a part-time or summer student (lower division) at Penn State Altoona in the 2025-2026 academic year if they are a PA resident?",
+    "answer": "$641"
+  },
+  {
+    "question": "What is the estimated tuition per credit hour for a part-time or summer student (upper division - all other programs) at Penn State Altoona in the 2025-2026 academic year if they are a non-PA resident?",
+    "answer": "$1,179"
+  },
+  {
+    "question": "What is the estimated cost per semester for on-campus housing (double room in Spruce Hall) at Penn State Altoona in the Fall 2025–Spring 2026 academic year?",
+    "answer": "$4,663"
+  }
+]

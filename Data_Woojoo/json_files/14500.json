@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email address on the website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including email protection."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "How does Cloudflare work to protect websites?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including hiding email addresses to prevent access by malicious bots and spammers."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's website protection service?",
+    "answer": "Cloudflare's website protection service offers performance and security solutions, including hiding email addresses to prevent access by malicious bots and spammers."
+  },
+  {
+    "question": "Why does the website require Cloudflare for email protection?",
+    "answer": "The website requires Cloudflare for email protection to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare's email protection service?",
+    "answer": "The benefit of using Cloudflare's email protection service is that it keeps email addresses on websites from being accessed by malicious bots and spammers."
+  }
+]

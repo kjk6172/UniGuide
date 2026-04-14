@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP' refer to on the website?",
+    "answer": "On the website, 'Your IP' refers to the Internet Protocol (IP) address of the device you are using to access the internet."
+  },
+  {
+    "question": "What is the role of Cloudflare in website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including hiding email addresses from malicious bots and improving website speed and security."
+  },
+  {
+    "question": "What does 'Ray ID' represent on the website?",
+    "answer": "On the website, 'Ray ID' is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What service does 'Performance & security by Cloudflare' provide?",
+    "answer": "Performance & security by Cloudflare refers to the combined services provided by Cloudflare, including website speed optimization and security protection."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses may be hidden on websites to prevent them from being accessed by malicious bots and spammers."
+  }
+]

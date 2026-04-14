@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I create a matrix scatter plot in Minitab?",
+    "answer": "To create a matrix scatter plot in Minitab, follow these steps: Select 'Graph' >> 'Matrix plot', under Matrix of plots select the 'Simple' plot, specify the variables you want to include in your plot in the box labeled 'Graph variables', and select 'OK'. A new graph window should appear containing the scatter plot matrix."
+  },
+  {
+    "question": "What is a matrix scatter plot used for?",
+    "answer": "A matrix scatter plot is used to visualize the relationship between each pair of variables in a set."
+  },
+  {
+    "question": "How do I specify the variables for my matrix scatter plot in Minitab?",
+    "answer": "In Minitab, you can specify the variables you want to include in your plot by typing them into the box labeled 'Graph variables'."
+  },
+  {
+    "question": "What should appear after I create a matrix scatter plot in Minitab?",
+    "answer": "After creating a matrix scatter plot in Minitab, a new graph window should appear containing the scatter plot matrix."
+  },
+  {
+    "question": "Can I use any dataset to create a matrix scatter plot in Minitab?",
+    "answer": "Yes, you can use any dataset to create a matrix scatter plot in Minitab. An example provided is using the dataset 'iqsize.txt'."
+  },
+  {
+    "question": "How do I create a matrix scatter plot between each pair of four variables using the dataset 'iqsize.txt' in Minitab?",
+    "answer": "To create a matrix scatter plot between each pair of four variables using the dataset 'iqsize.txt' in Minitab, follow these steps: Select 'Graph' >> 'Matrix plot', under Matrix of plots select the 'Simple' plot, specify 'iqsize.txt' in the box labeled 'Graph variables', and select 'OK'."
+  },
+  {
+    "question": "What is the purpose of the 'Simple' plot option in Minitab's matrix scatter plot?",
+    "answer": "The 'Simple' plot option in Minitab's matrix scatter plot creates a simple scatter plot between each pair of variables."
+  },
+  {
+    "question": "Are there other options for the plot type in Minitab's matrix scatter plot?",
+    "answer": "Yes, there are other options for the plot type in Minitab's matrix scatter plot, but 'Simple' is one of them."
+  },
+  {
+    "question": "What other resources can I use to learn more about creating scatter plots in Minitab?",
+    "answer": "You can refer to Minitab's video review and documentation for more information on creating scatter plots in Minitab."
+  },
+  {
+    "question": "Where can I find the video review for creating scatter plots in Minitab?",
+    "answer": "The video review for creating scatter plots in Minitab can be found on Minitab's website, located under the 'Video Review' section."
+  }
+]

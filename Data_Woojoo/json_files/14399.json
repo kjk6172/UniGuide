@@ -1,0 +1,42 @@
+[
+  {
+    "question": "At which campus can the General Option for Computer Science be studied?",
+    "answer": "The General Option for Computer Science is available at Abington and Harrisburg campuses."
+  },
+  {
+    "question": "What is the minimum grade point average required to complete the Data Science Option in Computer Science?",
+    "answer": "A student must maintain a 2.5 or higher grade point average in the courses for the Data Science Option."
+  },
+  {
+    "question": "Which course covers Assembly Language Programming in the Computer Science program?",
+    "answer": "CMPSC 313 is the course that covers Assembly Language Programming."
+  },
+  {
+    "question": "What is the title of the course that introduces students to Operations Research in the Computer Science program?",
+    "answer": "MATH 425, Introduction to Operations Research."
+  },
+  {
+    "question": "Which course covers Compiler Construction in the Computer Science program?",
+    "answer": "CMPSC 470 covers Compiler Construction."
+  },
+  {
+    "question": "What is the title of the course that introduces students to Artificial Intelligence in the Computer Science program?",
+    "answer": "CMPSC 441, Artificial Intelligence."
+  },
+  {
+    "question": "Which course covers Data Mining in the Computer Science program?",
+    "answer": "CMPSC 446, Data Mining."
+  },
+  {
+    "question": "What is the title of the course that introduces students to Net-centric Computing in the Computer Science program?",
+    "answer": "CMPSC 421, Net-centric Computing."
+  },
+  {
+    "question": "Which course covers Secure Programming in the Computer Science program?",
+    "answer": "CMPSC 444, Secure Programming."
+  },
+  {
+    "question": "What is the title of the course that introduces students to Object Oriented Programming with Web-Based Applications in the Computer Science program?",
+    "answer": "CMPSC 221, Object Oriented Programming with Web-Based Applications."
+  }
+]

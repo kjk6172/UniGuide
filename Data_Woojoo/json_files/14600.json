@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the faculty members in the Biology and Biochemistry department?",
+    "answer": "The faculty members in the Biology and Biochemistry department are Jennifer Arnold, Justin DiAngelo, Maureen Dunbar, Tami Mysliwiec, and Shannon Nowotarski."
+  },
+  {
+    "question": "Who are the chemistry professors at this institution?",
+    "answer": "The chemistry professors are David Aurentz, James Karlinsey, Ike Shibley, Lorena Tribe."
+  },
+  {
+    "question": "Can you list the horticulture faculty members?",
+    "answer": "Michael Fidanza is the only faculty member listed in the Horticulture department."
+  },
+  {
+    "question": "Who are the kinesiology professors?",
+    "answer": "The kinesiology professors are Colleen English, Andrew Friesen, Ben Infantolino, Allison Singles, and Praveen Veerabhadrappa."
+  },
+  {
+    "question": "Who are the mathematics faculty members?",
+    "answer": "The mathematics faculty members are Ali Alikhani, Cesar Martinez-Garza, Jonah Smith."
+  },
+  {
+    "question": "Who are the physics professors at this institution?",
+    "answer": "The physics professors are Ruth Daly, Robert Forrey, Leonard Gamberg, Alexey Prokudin, and Jianbing Qi."
+  },
+  {
+    "question": "Is there a faculty member in the Biology and Biochemistry department named Maureen Dunbar?",
+    "answer": "Yes, Maureen Dunbar is a faculty member in the Biology and Biochemistry department."
+  },
+  {
+    "question": "Who are the chemistry professors with last names starting with 'A' or 'I'?",
+    "answer": "David Aurentz and Ike Shibley are the chemistry professors with last names starting with 'A' or 'I'."
+  },
+  {
+    "question": "Can you provide a list of horticulture, kinesiology, mathematics, and physics faculty members?",
+    "answer": "The horticulture faculty member is Michael Fidanza. The kinesiology professors are Colleen English, Andrew Friesen, Ben Infantolino, Allison Singles, and Praveen Veerabhadrappa. The mathematics faculty members are Ali Alikhani, Cesar Martinez-Garza, Jonah Smith. The physics professors are Ruth Daly, Robert Forrey, Leonard Gamberg, Alexey Prokudin, and Jianbing Qi."
+  },
+  {
+    "question": "Is there a faculty member named Allison Singles in the Kinesiology department?",
+    "answer": "Yes, Allison Singles is a faculty member in the Kinesiology department."
+  }
+]

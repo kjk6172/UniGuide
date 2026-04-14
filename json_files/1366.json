@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What academic information is included on undergraduate diplomas?",
+    "answer": "Undergraduate diplomas include the degree type, academic college, major, distinction (if applicable), Schreyer Honors College (if applicable), and date of degree conferral. A separate minor certificate or certificate is issued for undergraduate minors and certificates that are awarded."
+  },
+  {
+    "question": "What academic information is included on graduate diplomas?",
+    "answer": "Graduate diplomas include the degree type, major, option(s) (if applicable), and date of degree conferral."
+  },
+  {
+    "question": "What academic information is included on medical diplomas?",
+    "answer": "Medical diplomas include the degree type, College of Medicine, and date of degree conferral."
+  },
+  {
+    "question": "What academic information is included on law diplomas?",
+    "answer": "Law diplomas include the degree type, Law School, academic honors (if applicable), and date of degree conferral."
+  },
+  {
+    "question": "How does the SURETY LOCK feature authenticate diplomas?",
+    "answer": "The SURETY LOCK feature adds a discrete QR code watermark on the back of paper diplomas and certificates, enabling real-time authentication of the document's publishing details. When scanned, the QR code provides the following publishing information: Name of Institution, Name of Recipient, Conferral Date, and Publisher."
+  },
+  {
+    "question": "What is the size of current undergraduate diplomas?",
+    "answer": "The size of current undergraduate diplomas is 8 1/2 in. x 11 in."
+  },
+  {
+    "question": "What is the size of medical and law diplomas?",
+    "answer": "Medical diplomas are 14 in. x 17 in., while law diplomas are 17 in. x 14 in."
+  },
+  {
+    "question": "How can a diploma be reissued?",
+    "answer": "A diploma may be reissued if the alumnus sends a copy of the Reissued Diploma Form or a letter to the Registrar's office containing the complete legal name, social security number, date of graduation, major and degree received, address where the diploma is to be mailed, and signature. The fee is $40.00 for each undergraduate or graduate diploma."
+  },
+  {
+    "question": "How can a minor certificate be reissued?",
+    "answer": "A minor certificate may be reissued if the alumnus sends a copy of the Reissued Minor Certificate Form or a letter to the Registrar's office containing the complete legal name, social security number, date of graduation, major and degree received, minor received, address where the minor certificate is to be sent, and signature. The fee is $25.00 for each minor certificate."
+  },
+  {
+    "question": "How can a certificate be reissued?",
+    "answer": "A certificate may be reissued if the alumnus sends a copy of the Reissued Certificate Form or a letter to the Registrar's office containing the complete legal name, social security number, date of graduation, major and degree received, certificate received, address where the certificate is to be sent, and signature. The fee is $25.00 for each certificate."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What department focuses on the study of sound and its properties?",
+    "answer": "Acoustics"
+  },
+  {
+    "question": "Which department is concerned with the design, construction, and operation of aircraft and spacecraft?",
+    "answer": "Aerospace Engineering"
+  },
+  {
+    "question": "What department deals with the application of engineering principles to agriculture and biological systems?",
+    "answer": "Agricultural and Biological Engineering"
+  },
+  {
+    "question": "Which department is involved in designing buildings and structures?",
+    "answer": "Architectural Engineering"
+  },
+  {
+    "question": "What department specializes in the application of engineering principles to medical issues?",
+    "answer": "Biomedical Engineering"
+  },
+  {
+    "question": "Which department deals with the chemical processes involved in the production of materials and energy?",
+    "answer": "Chemical Engineering"
+  },
+  {
+    "question": "What department is concerned with infrastructure, transportation systems, and environmental issues?",
+    "answer": "Civil and Environmental Engineering"
+  },
+  {
+    "question": "Which department specializes in the study of electrical systems and related technologies?",
+    "answer": "Department of Electrical Engineering"
+  },
+  {
+    "question": "What department deals with computer science and software engineering?",
+    "answer": "Department of Computer Science"
+  },
+  {
+    "question": "Which department falls under the School of Engineering Design & Innovation?",
+    "answer": "Engineering Science and Mechanics"
+  }
+]

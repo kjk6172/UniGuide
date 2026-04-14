@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "Where can users find the LISTSERV home page?",
+    "answer": "Users can find the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What list is used to send various correspondence to HD FS Graduate Students?",
+    "answer": "The list used to send various correspondence to HD FS Graduate Students is L-HDFS-GRAD-STUDENTS@LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can owners of the L-HDFS-GRAD-STUDENTS list be updated?",
+    "answer": "Owners of the L-HDFS-GRAD-STUDENTS list can be updated by following a specific style, one owner per line, beginning with the Owner keyword, then their email address, a space, and their name in parenthesis."
+  },
+  {
+    "question": "What is the purpose of the L-HDFS-GRAD-STUDENTS list?",
+    "answer": "The purpose of the L-HDFS-GRAD-STUDENTS list is to send various correspondence to HD FS Graduate Students."
+  },
+  {
+    "question": "Is a login required to access certain features on the LISTSERV service?",
+    "answer": "Yes, a login is required to access certain features on the LISTSERV service."
+  },
+  {
+    "question": "What time does Penn State IT test systems every day?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who should users contact for comments and questions regarding the LISTSERV service?",
+    "answer": "Users should direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright year of the website content?",
+    "answer": "The copyright year of the website content is 2020."
+  },
+  {
+    "question": "Where can users find the privacy and legal statements for the LISTSERV service?",
+    "answer": "Users can find the privacy and legal statements for the LISTSERV service on the same page as the home page, under the 'Privacy and Legal Statements' section."
+  }
+]

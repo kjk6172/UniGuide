@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a website protected by Cloudflare?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the email address."
+  },
+  {
+    "question": "What does 'Email Protection' mean on the context provided?",
+    "answer": "Email Protection refers to the feature that hides email addresses on a website protected by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting a website?",
+    "answer": "Cloudflare provides performance and security for websites."
+  },
+  {
+    "question": "What is the purpose of the 'Performance & security by Cloudflare' statement on the context provided?",
+    "answer": "The statement indicates that the website is protected and optimized by Cloudflare."
+  },
+  {
+    "question": "What does the 'Your IP:' line in the context indicate?",
+    "answer": "The 'Your IP:' line shows the IP address of the user accessing the website."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' statement next to 'Your IP' in the context?",
+    "answer": "The 'Click to reveal' statement indicates that the IP address is hidden by default and can be revealed upon clicking."
+  },
+  {
+    "question": "What does the Cloudflare Ray ID represent in the context provided?",
+    "answer": "The Cloudflare Ray ID is a unique identifier for a request that passed through Cloudflare's network."
+  }
+]

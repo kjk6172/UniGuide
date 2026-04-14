@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done through a process that encrypts the email addresses, making it difficult for spammers to access and use them."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection is designed to keep email addresses on websites from being accessed by malicious bots, thereby preventing spamming and potential security threats."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' mean?",
+    "answer": "This phrase indicates that the website is protected and optimized for performance by Cloudflare, a service that provides various security features and improves website speed."
+  },
+  {
+    "question": "What happens if I disable JavaScript in my browser while visiting a website protected by Cloudflare?",
+    "answer": "If you disable JavaScript in your browser while visiting a website protected by Cloudflare, you may not be able to decode the email addresses that have been hidden for security reasons."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (Request Identifier) is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in troubleshooting and identifying issues related to the performance and security of the website."
+  },
+  {
+    "question": "What does the 'Your IP:' section reveal?",
+    "answer": "The 'Your IP:' section reveals your Internet Protocol (IP) address, which is a unique identifier for devices on a network. In this case, it shows the IP address from which you are accessing the website."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content (like images and scripts) closer to users, reducing load times. It also optimizes network routing, minimizing latency and improving overall speed."
+  },
+  {
+    "question": "What is the significance of the IP address shown in the 'Your IP:' section?",
+    "answer": "The IP address shown in the 'Your IP:' section is significant because it identifies your device on a network. It can be used to track and locate the origin of internet traffic, although privacy measures may mask this information."
+  }
+]

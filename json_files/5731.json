@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the Undergraduate Degree Explorer?",
+    "answer": "The Undergraduate Degree Explorer helps navigate options and compare various majors based on interests."
+  },
+  {
+    "question": "Which college does the Undergraduate Degree Explorer belong to?",
+    "answer": "The Undergraduate Degree Explorer is part of the College of Agricultural Sciences."
+  },
+  {
+    "question": "What are some filters available in the Undergraduate Degree Explorer?",
+    "answer": "Filters include more, less, active filters, remove all, close filters, view selections."
+  },
+  {
+    "question": "What is the purpose of the 'Active Filters' option?",
+    "answer": "The 'Active Filters' option shows the currently selected filters in the Undergraduate Degree Explorer."
+  },
+  {
+    "question": "What are some interest areas available in the Undergraduate Degree Explorer?",
+    "answer": "Interest areas include Animal, Business, Education, Engineering, Environment, Sustainability, Nature, Food, Health and Medicine, Plant, Policy and Regulatory Affairs, Science."
+  },
+  {
+    "question": "What is the purpose of the 'Interest Areas' option?",
+    "answer": "The 'Interest Areas' option allows users to check off their passions and discover majors that can help pursue those interests."
+  },
+  {
+    "question": "How many interest areas are available in total?",
+    "answer": "There are 12 interest areas available in total."
+  },
+  {
+    "question": "What is the purpose of the 'Remove All' option?",
+    "answer": "The 'Remove All' option clears all selected filters in the Undergraduate Degree Explorer."
+  },
+  {
+    "question": "What does the 'Close Filters' option do?",
+    "answer": "The 'Close Filters' option hides the filter options in the Undergraduate Degree Explorer."
+  },
+  {
+    "question": "What is the purpose of the 'View Selections' option?",
+    "answer": "The 'View Selections' option shows the currently selected majors or filters in the Undergraduate Degree Explorer."
+  }
+]

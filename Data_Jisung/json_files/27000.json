@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help: Poisson & Nonlinear Regression"
+  },
+  {
+    "question": "Where can I find the data sets used in this help section?",
+    "answer": "The data sets used in this help section are available in the files us_census.txt and poisson_simulated.txt."
+  },
+  {
+    "question": "What software is covered for Poisson & Nonlinear Regression procedures?",
+    "answer": "The procedures in this lesson cover Minitab and R commands."
+  },
+  {
+    "question": "Which example is being demonstrated in T.3.6?",
+    "answer": "T.3.6 demonstrates a Population Growth Example."
+  },
+  {
+    "question": "What are the previous and next topics on this page?",
+    "answer": "The previous topic is not specified, while the next topic is Minitab Help: Poisson & Nonlinear Regression."
+  },
+  {
+    "question": "How can I access the Minitab help for Poisson & Nonlinear Regression?",
+    "answer": "You can find the Minitab help for Poisson & Nonlinear Regression by clicking on the 'Next' button from this page."
+  },
+  {
+    "question": "What are the file names of the data sets used in this lesson?",
+    "answer": "The file names of the data sets used in this lesson are us_census.txt and poisson_simulated.txt."
+  },
+  {
+    "question": "Is there a specific example provided for R commands in this help section?",
+    "answer": "While the page does not specify a particular example for R commands, it is mentioned that the procedures covered also include R commands."
+  },
+  {
+    "question": "What is the purpose of the data sets us_census.txt and poisson_simulated.txt?",
+    "answer": "The purpose of the data sets us_census.txt and poisson_simulated.txt is to provide the data used in this help section for Poisson & Nonlinear Regression procedures."
+  },
+  {
+    "question": "What is the structure of the JSON array returned by this program?",
+    "answer": "The JSON array returned by this program consists of 10 objects, each with keys 'question' and 'answer', describing facts derived from the content on the given website."
+  }
+]

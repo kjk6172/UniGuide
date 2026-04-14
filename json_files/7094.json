@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is the website currently unavailable?",
+    "answer": "The website is currently unavailable due to an issue."
+  },
+  {
+    "question": "What can be done to resolve the problem?",
+    "answer": "Try again in a few minutes. If the problem persists, contact the IT Service Desk."
+  },
+  {
+    "question": "How can I contact the IT Service Desk?",
+    "answer": "Visit it.psu.edu/support or call 814-865-HELP (4357)."
+  },
+  {
+    "question": "Who owns The Pennsylvania State University website?",
+    "answer": "The Pennsylvania State University."
+  },
+  {
+    "question": "What is the copyright year for The Pennsylvania State University website?",
+    "answer": "2023"
+  },
+  {
+    "question": "Is there a privacy policy for The Pennsylvania State University website?",
+    "answer": "Yes, there is a Privacy section on the website."
+  },
+  {
+    "question": "Is there an accessibility section on The Pennsylvania State University website?",
+    "answer": "Yes, there is an Accessibility section on the website."
+  },
+  {
+    "question": "What should I do if I encounter issues other than a website unavailability?",
+    "answer": "Contact the IT Service Desk for assistance."
+  },
+  {
+    "question": "How can I find more information about The Pennsylvania State University?",
+    "answer": "Visit The Pennsylvania State University's official website."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named 'ACCTG 201: Introduction to Financial Accounting'."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the ACCTG department."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to introduce basic concepts of financial accounting and use financial accounting information for external decision making."
+  },
+  {
+    "question": "Which accounts are studied in this course?",
+    "answer": "Accounting theory of commonly used accounts such as cash, investments, receivables, inventory, fixed assets, payables, bonds, and stocks are studied in this course."
+  },
+  {
+    "question": "What is a prerequisite for enrolling in ACCTG 201?",
+    "answer": "MATH 21 or a higher math course, or a satisfactory score on the mathematics placement examination is required as a prerequisite for enrollment."
+  },
+  {
+    "question": "What course can students who successfully complete ACCTG 201 not schedule?",
+    "answer": "Students who successfully complete ACCTG 201 may not schedule ACCTG 211."
+  },
+  {
+    "question": "Which math course is a prerequisite for ACCTG 201?",
+    "answer": "MATH 21 is a prerequisite for enrollment in ACCTG 201."
+  },
+  {
+    "question": "Is there an alternative to MATH 21 as a prerequisite for ACCTG 201?",
+    "answer": "A higher math course or a satisfactory score on the mathematics placement examination can be considered as alternatives to MATH 21 as a prerequisite for enrollment in ACCTG 201."
+  },
+  {
+    "question": "What is the emphasis of this course?",
+    "answer": "The emphasis in the course is placed on using financial accounting information for external decision making."
+  }
+]

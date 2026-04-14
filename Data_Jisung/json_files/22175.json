@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security for websites by hiding email addresses, blocking malicious traffic, and optimizing site speed."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding hidden email addresses?",
+    "answer": "JavaScript is required to decode hidden email addresses on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP' refer to on the website?",
+    "answer": "The 'Your IP' section displays the Internet Protocol (IP) address of the device accessing the website."
+  },
+  {
+    "question": "Who provides performance and security for websites protected by Cloudflare?",
+    "answer": "Performance and security are provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "Why might a website require users to enable cookies?",
+    "answer": "Websites may require users to enable cookies for various reasons, such as storing user preferences or tracking site usage statistics."
+  },
+  {
+    "question": "What does 'Click to reveal' refer to on the website?",
+    "answer": "The 'Click to reveal' section hides sensitive information, such as IP addresses, and allows users to view it by clicking on the text."
+  }
+]

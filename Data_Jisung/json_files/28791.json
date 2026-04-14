@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I send my final college transcripts to Penn State?",
+    "answer": "Submit your final college transcript to Penn State. Any coursework that was not yet completed when you applied to Penn State must be submitted to the Undergraduate Admissions Office once the coursework is complete. Final college transcripts must be sent to the Undergraduate Admissions Office directly from the institution where you completed coursework to be considered official. Transcripts may be sent through mail, fax, Parchment, eScrip-Safe, or the National Student Clearinghouse. If your school requires an email address to send the transcript electronically, please use admissions@psu.edu. Otherwise, please have the transcripts mailed to the Undergraduate Admissions Office, 201 Shields Building, University Park, PA 16802."
+  },
+  {
+    "question": "What should I do if I want my AP, A-Level, IB, or CLEP scores considered for Penn State credit?",
+    "answer": "If you wish to have your Advanced Placement (AP) [Penn State code 2660], Advance Level (A-Level) International Baccalaureate (IB), or College-Level Examination Program (CLEP) considered for Penn State credit, you must have those scores sent directly to Penn State's Undergraduate Admissions Office (201 Shields Building, University Park, PA 16802)."
+  },
+  {
+    "question": "What should I do if I have previous military course work or experience?",
+    "answer": "If you have previous military course work or experience, you can send your Joint Services Transcript, Community College of the Air Force transcript, or ACE (American Council on Education) transcript to be considered for Penn State credit. Please send them directly to Penn State's Undergraduate Admissions Office (201 Shields Building, University Park, PA 16802)."
+  },
+  {
+    "question": "How can I understand how my credits will transfer to Penn State?",
+    "answer": "Before attending Transfer Student Orientation, please visit the Transferring Credits to Penn State webpage to evaluate how your courses may transfer to Penn State. Print the results of this web evaluation and bring it with you to orientation."
+  },
+  {
+    "question": "What does 'Direct Equivalent' mean in terms of credit transfer?",
+    "answer": "Credits that appear as the corresponding Penn State course on your degree audit are considered 'Direct Equivalent'. There is no further action required for these classes."
+  },
+  {
+    "question": "What do 'General Credits' mean in terms of credit transfer?",
+    "answer": "'General Credits' (GEN) do not directly correspond to a Penn State course (either due to differences in content or credits); therefore, they are listed as general credits."
+  },
+  {
+    "question": "What does 'Pending' mean in terms of credit transfer?",
+    "answer": "'Pending' (XFRPEN) credits require action on your part. If a course you completed at a previous institution is not found in the Transferring Credits to Penn State web tool, it will appear as pending on your credit evaluation in LionPATH. You must submit a syllabus for the course to crediteval@psu.edu for review."
+  },
+  {
+    "question": "What should I do if I have questions that aren't answered here?",
+    "answer": "If you have questions that aren't answered here, please contact Student Orientation and Transition Programs (814-865-4178 or orientation@psu.edu)."
+  },
+  {
+    "question": "When should I submit final transcripts if I've applied to Penn State for a future semester?",
+    "answer": "You must submit final transcripts. This means if you've applied to Penn State for a future semester and are currently enrolled at a different institution, you must sent a copy of final transcripts when your semester is finished and final grades have posted."
+  },
+  {
+    "question": "What should I do if I've attended multiple schools before Penn State?",
+    "answer": "If you've attended multiple schools before Penn State, be sure to send final transcripts from each of those institutions."
+  }
+]

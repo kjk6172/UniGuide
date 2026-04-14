@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is an eigenvector of a matrix?",
+    "answer": "An eigenvector of a matrix is a vector whose product when multiplied by the matrix is a scalar multiple of itself."
+  },
+  {
+    "question": "What is the corresponding multiplier for an eigenvector and how is it denoted?",
+    "answer": "The corresponding multiplier for an eigenvector is often denoted as lambda (\\lambda) and referred to as an eigenvalue."
+  },
+  {
+    "question": "How can we find the eigenvalues/vectors of a n x n square matrix?",
+    "answer": "To find the eigenvalues/vectors of a n x n square matrix, solve the characteristic equation of the matrix for the eigenvalues."
+  },
+  {
+    "question": "What is the characteristic equation of a matrix?",
+    "answer": "The characteristic equation of a matrix A is det(A - lambda I) = 0, where A is the matrix, lambda is the eigenvalue, and I is an n x n identity matrix."
+  },
+  {
+    "question": "What is the formula for finding the eigenvalues of a matrix?",
+    "answer": "The eigenvalues of a matrix can be found by solving the characteristic equation."
+  },
+  {
+    "question": "How do we find the corresponding eigenvector once we have an eigenvalue?",
+    "answer": "Once the eigenvalues are found, one can then find the corresponding eigenvectors from the definition of an eigenvector."
+  },
+  {
+    "question": "What is the formula for finding the eigenvector when we have an eigenvalue and a matrix?",
+    "answer": "For a given eigenvalue lambda, set up the equation (A - lambda I) * v = 0, where A is the matrix, I is an n x n identity matrix, and v is the unknown eigenvector."
+  },
+  {
+    "question": "What happens when we solve the system of linear equations for finding the eigenvector?",
+    "answer": "Upon solving the resulting system of linear equations, we get the eigenvector corresponding to the given eigenvalue."
+  },
+  {
+    "question": "Can a matrix have more than one eigenvalue?",
+    "answer": "Yes, a matrix can have multiple eigenvalues."
+  }
+]

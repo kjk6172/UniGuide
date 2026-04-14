@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the primary users of statistics?",
+    "answer": "The primary users of statistics include researchers, government agencies such as the Census Bureau and the Bureau of Labor Statistics, and companies like automakers and drug industry."
+  },
+  {
+    "question": "What is the role of computers in applying statistical methods?",
+    "answer": "Computers play an extensive role in applying statistical methods to problems. They are used by users of statistics to analyze data from a variety of areas."
+  },
+  {
+    "question": "Why is it important to have practice in analyzing data from various areas?",
+    "answer": "Practice in analyzing data from various areas helps individuals gain experience and be well prepared for problem-solving involving statistics in the rest of their college courses, as well as understanding the role of statistics in their daily life."
+  },
+  {
+    "question": "What is Sample Estimates about?",
+    "answer": "Sample Estimates refers to the process of using a subset of data from a larger population to make statistical inferences or predictions about the entire population."
+  },
+  {
+    "question": "What is Statistical Inference?",
+    "answer": "Statistical Inference is the process of making conclusions about a population based on a sample. It involves using probability theory and mathematical statistics to draw inferences from data."
+  },
+  {
+    "question": "What is Applied Statistics?",
+    "answer": "Applied Statistics refers to the practical application of statistical methods to real-world problems, such as business, engineering, medicine, and social sciences."
+  },
+  {
+    "question": "What are the main steps in an introductory statistics course?",
+    "answer": "An introductory statistics course typically covers Collecting Data, Summarizing Data, Sample Estimates, Statistical Inference, Applied Statistics."
+  },
+  {
+    "question": "Why is understanding the role of statistics important in daily life?",
+    "answer": "Understanding the role of statistics helps individuals make informed decisions based on data and evidence, which is essential in various aspects of daily life such as personal finance, health, and consumer choices."
+  },
+  {
+    "question": "What industries make extensive use of statistical methods?",
+    "answer": "Industries that make extensive use of statistical methods include automakers, drug industry, and government agencies like the Census Bureau and the Bureau of Labor Statistics."
+  },
+  {
+    "question": "Why is it important to be well prepared for problem-solving involving statistics in college courses?",
+    "answer": "Being well prepared for problem-solving involving statistics in college courses helps individuals develop critical thinking skills, improve their understanding of various subjects, and prepare for future careers that require statistical analysis."
+  }
+]

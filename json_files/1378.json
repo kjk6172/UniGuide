@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Canvas?",
+    "answer": "Canvas is the world's leader in learning and teaching software."
+  },
+  {
+    "question": "How can I log in to Canvas?",
+    "answer": "Log in"
+  },
+  {
+    "question": "What are the issues with the To-Do list in the Canvas mobile app following the recent 8.1 update?",
+    "answer": "The To-Do list is displaying outdated items. Items cannot be marked as complete."
+  },
+  {
+    "question": "Where can I find training resources for Canvas?",
+    "answer": "Training & Support"
+  },
+  {
+    "question": "What is Penn State Training & Resources?",
+    "answer": "Penn State's online, cloud-based system offering features and integrations for teaching and learning."
+  },
+  {
+    "question": "Who can I contact for IT support at Penn State?",
+    "answer": "Penn State IT Support"
+  },
+  {
+    "question": "What is the Canvas Advisory Group?",
+    "answer": "Canvas Advisory Group (CAG) informs the Canvas improvement program."
+  },
+  {
+    "question": "What are Learning Tools Integrations in Canvas?",
+    "answer": "Learning Tools Integrations enhances writing assessments, video communications, and more with Canvas."
+  },
+  {
+    "question": "Where can I learn more about Learning Tool Integrations?",
+    "answer": "Learn more about Learning Tool Integrations"
+  },
+  {
+    "question": "What does the LMS Operations Team coordinate and implement for Canvas Advisory Group?",
+    "answer": "The LMS Operations Team coordinates and implements technical solutions, documentation, communication, and support as appropriate."
+  }
+]

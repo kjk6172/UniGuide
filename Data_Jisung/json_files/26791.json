@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the power of the hypothesis test when η = 108, given a sample size of 64 and a standard deviation of 16, with a probability of committing a Type I error set to 0.05?",
+    "answer": "The power is 0.9907."
+  },
+  {
+    "question": "What is the power of the hypothesis test when η = 112, given a sample size of 64 and a standard deviation of 16, with a probability of committing a Type I error set to 0.05?",
+    "answer": "The power is greater than 0.9999."
+  },
+  {
+    "question": "What is the power of the hypothesis test when η = 116, given a sample size of 64 and a standard deviation of 16, with a probability of committing a Type I error set to 0.05?",
+    "answer": "The power is greater than 0.999999."
+  },
+  {
+    "question": "What is the threshold value c for a hypothesis test about a population mean η, given a sample size of 13 and a standard deviation of 6, with a probability of committing a Type I error set to 0.05 and a desired power of 0.90 when the alternative is η = 45?",
+    "answer": "The threshold value c is approximately 42.737."
+  },
+  {
+    "question": "What is the sample size n required to achieve a power of 0.80 at the alternative η = 0.55, given a probability of committing a Type I error set to 0.01 and a population proportion p = 0.5 for a hypothesis test about a population proportion?",
+    "answer": "The sample size is approximately 1001."
+  },
+  {
+    "question": "What is the threshold value c for a hypothesis test about a population proportion p, given a probability of committing a Type I error set to 0.01 and a desired power of 0.80 when the alternative is p = 0.55?",
+    "answer": "The threshold value c is approximately 0.5367."
+  },
+  {
+    "question": "What is the probability of committing a Type I error for a hypothesis test about a population proportion, given a sample size of 1001 and a threshold value of 0.5367 when testing against p = 0.5?",
+    "answer": "The probability of committing a Type I error is 0.01."
+  },
+  {
+    "question": "What is the probability of committing a Type II error for a hypothesis test about a population proportion, given a sample size of 1001 and a threshold value of 0.5367 when testing against p = 0.55?",
+    "answer": "The probability of committing a Type II error is approximately 0.199."
+  },
+  {
+    "question": "What is the relationship between the sample size and power in a hypothesis test about a population mean, given a fixed standard deviation and a fixed probability of committing a Type I error?",
+    "answer": "Increasing the sample size generally increases the power."
+  },
+  {
+    "question": "What is the relationship between the sample size and power in a hypothesis test about a population proportion, given a fixed standard deviation and a fixed probability of committing a Type I error?",
+    "answer": "Increasing the sample size generally increases the power."
+  }
+]

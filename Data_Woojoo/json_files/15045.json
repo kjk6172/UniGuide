@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on websites hidden from malicious bots to prevent spamming."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that has been hidden by Cloudflare's protection feature."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including protecting them from malicious bots and hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "How can I reveal my IP address on this page?",
+    "answer": "Your IP address is revealed as '2604:fa00:123:82:4d7c:147e:2082:b21e' on this page."
+  },
+  {
+    "question": "What does the Cloudflare Ray ID represent?",
+    "answer": "The Cloudflare Ray ID ('983a834588e98c54') is a unique identifier for a specific request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What service does the 'Performance & security by Cloudflare' statement refer to?",
+    "answer": "The statement 'Performance & security by Cloudflare' refers to the services provided by Cloudflare for improving website performance and enhancing security."
+  },
+  {
+    "question": "What is the significance of the website being protected by Cloudflare?",
+    "answer": "Being protected by Cloudflare means that the website has an additional layer of protection against malicious bots, including email addresses being hidden to prevent spamming."
+  },
+  {
+    "question": "What is the purpose of hiding email addresses on websites?",
+    "answer": "Hiding email addresses on websites prevents them from being accessed by malicious bots and helps protect them from spamming."
+  }
+]

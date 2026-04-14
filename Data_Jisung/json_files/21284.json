@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the main challenges cities worldwide are facing?",
+    "answer": "Cities around the world are dealing with compounding challenges of geohazards, aging infrastructure, and climate change, which manifest as issues such as leaky sewer pipes, storm flooding, and geotechnical failures like sinkholes and landslides."
+  },
+  {
+    "question": "What is the critical role of the subsurface environment for cities?",
+    "answer": "The subsurface environment plays many critical roles for cities, including space for water and energy supply, communication systems, sewers, and drainage."
+  },
+  {
+    "question": "Why is there a lack of real-time information about the subsurface environment?",
+    "answer": "There is a lack of real-time information about the subsurface environment due to a lack of monitoring systems."
+  },
+  {
+    "question": "Who are more exposed to environmental hazards in communities?",
+    "answer": "Communities that are socioeconomically disadvantaged and/or of racial minorities have been more exposed to these environmental hazards."
+  },
+  {
+    "question": "What is the project's funding source?",
+    "answer": "The project is funded by NSF CIVIC."
+  },
+  {
+    "question": "Where will the project be implemented?",
+    "answer": "The project will be implemented in Pittsburgh, PA."
+  },
+  {
+    "question": "What infrastructure will the project leverage for its goals?",
+    "answer": "The project will leverage existing telecommunication fiber-optic infrastructure that is nearly ubiquitous in cities."
+  },
+  {
+    "question": "What are the primary objectives of the project?",
+    "answer": "The goal of the project is to identify certain geohazards and/or infrastructure issues such as landslides, leaking sewer pipes, or poor drainage."
+  },
+  {
+    "question": "How will the fiber-optic cables be used in the project?",
+    "answer": "The fiber-optic cables will be used for geophysics sensing to identify geohazards and infrastructure issues."
+  },
+  {
+    "question": "What is the timeline for the project?",
+    "answer": "The project's duration is from 2022-24."
+  }
+]

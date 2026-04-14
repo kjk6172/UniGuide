@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What happens to in-person classes during a campus closure or early dismissal?",
+    "answer": "In-person classes are canceled during the designated closure time. Instructors may offer content asynchronously, such as recording a lecture for students to watch at another time."
+  },
+  {
+    "question": "Can in-person classes meet remotely synchronously during a campus closure or early dismissal?",
+    "answer": "No, per current University Faculty Senate policy, these classes may not meet remote synchronously."
+  },
+  {
+    "question": "What happens to in-person classes scheduled before 10:00 a.m. during a two-hour delay?",
+    "answer": "In-person classes scheduled to begin before 10:00 a.m. will be held at a later time according to the compressed schedule."
+  },
+  {
+    "question": "Can in-person classes meet remotely synchronously during a two-hour delay?",
+    "answer": "Yes, if the faculty member wishes and is safely able to do so. Classes will be held at a later time according to the compressed schedule."
+  },
+  {
+    "question": "What happens to remote synchronous classes during a campus closure or early dismissal?",
+    "answer": "Classes already scheduled as remote synchronous may continue to be taught remotely synchronously if the faculty member wishes and is safely able to do so. Alternatively, classes may be canceled or offered asynchronously."
+  },
+  {
+    "question": "Can remote synchronous classes meet in-person during a campus closure or early dismissal?",
+    "answer": "No, these classes may not meet in-person during a campus closure or early dismissal."
+  },
+  {
+    "question": "What happens to remote synchronous classes during a two-hour delay?",
+    "answer": "Classes already scheduled as remote synchronous may continue to be taught remotely synchronously if the faculty member wishes and is safely able to do so. Classes will be held at a later time according to the compressed schedule."
+  },
+  {
+    "question": "Do instructors have to communicate their plans for classes during an impacted period?",
+    "answer": "Yes, instructors should communicate directly with their students regarding their plans for their classes during the impacted period."
+  },
+  {
+    "question": "Can in-person classes be offered asynchronously during a campus closure or early dismissal?",
+    "answer": "Yes, if classes are canceled, instructors may offer content asynchronously, such as recording a lecture for students to watch at another time."
+  },
+  {
+    "question": "Can remote synchronous classes be offered asynchronously during a campus closure or early dismissal?",
+    "answer": "Yes, if the faculty member chooses to do so, classes may be canceled or offered asynchronously."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course with 3 credits in Network Security offered at Penn State?",
+    "answer": "IST 451: Network Security"
+  },
+  {
+    "question": "Which course is a part of the Option requirements for Information Technology, B.S. (Berks)?",
+    "answer": "CYBER 262"
+  },
+  {
+    "question": "What are some Option Courses for Information Technology, B.S.?",
+    "answer": "Application Development"
+  },
+  {
+    "question": "In which college is the Enterprise Technology Integration, B.S. program offered at Penn State?",
+    "answer": "Capital College"
+  },
+  {
+    "question": "What are some courses required for Artificial Intelligence Methods and Applications, B.S. (Capital)?",
+    "answer": "IST 451, IST 454, IST 456"
+  },
+  {
+    "question": "Which course is a part of the Security and Risk Analysis, B.S. program at Penn State Berks?",
+    "answer": "CYBER 451"
+  },
+  {
+    "question": "What is the name of the course offered in the Information Technology Ethics and Compliance, B.S. program?",
+    "answer": "IST 451 or IST 454 or IST 456"
+  },
+  {
+    "question": "Which courses are offered Spring Semester only in the Security and Risk Analysis, B.S. (Berks) program?",
+    "answer": "CYBER 451, CYBER 456, IST 210, PLSC 14, SRA 231"
+  },
+  {
+    "question": "What is the name of the course offered in the Data Sciences, B.S. (Abington) program?",
+    "answer": "DS 410 or DS 402 or IST 461 or CMPSC 442"
+  },
+  {
+    "question": "What is the name of the course offered in the Psychology, B.S. (Liberal Arts) program with the section A (Global View)?",
+    "answer": "ENGR 451"
+  }
+]

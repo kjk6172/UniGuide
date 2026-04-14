@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature is designed to keep email addresses on a website from being accessed by malicious bots, thereby preventing spamming."
+  },
+  {
+    "question": "What should be enabled in the browser to decode the e-mail address on a Cloudflare-protected website?",
+    "answer": "Javascript should be enabled in the browser to decode the email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' message indicate?",
+    "answer": "The message 'Performance & security by Cloudflare' indicates that the website is protected and optimized for performance by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "Cloudflare Ray ID appears to be a unique identifier assigned to a request, possibly used for troubleshooting or tracking purposes."
+  },
+  {
+    "question": "What can be inferred about the IP address 8.46.37.141?",
+    "answer": "The IP address 8.46.37.141 is the IP address from which the user accessed the Cloudflare-protected website."
+  },
+  {
+    "question": "What service does Cloudflare provide to websites?",
+    "answer": "Cloudflare provides a service that protects and optimizes websites for performance."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden on Cloudflare-protected websites to prevent them from being accessed by malicious bots, thereby protecting them from spamming."
+  },
+  {
+    "question": "What is the significance of the 'You must enable Javascript in your browser in order to decode the e-mail address' message?",
+    "answer": "The message indicates that JavaScript needs to be enabled in the user's browser to view the decoded email address on a Cloudflare-protected website."
+  }
+]

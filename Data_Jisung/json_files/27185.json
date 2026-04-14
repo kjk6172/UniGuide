@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the co-leaders of IRG2?",
+    "answer": "Jon-Paul Maria and Susan Sinnott"
+  },
+  {
+    "question": "What is the focus of IRG2's research?",
+    "answer": "IRG2 aims to identify and understand the rules of high-entropy crystal chemistry, with a particular interest in maximizing electronic and ionic transport, understanding local distortions and global symmetry, and exploring electron correlation and magnetism in high-entropy materials."
+  },
+  {
+    "question": "What are the four thrusts of IRG2's research?",
+    "answer": "The four thrusts are: 1) maximizing electronic and ionic transport in high-entropy perovskites and fluorites, 2) understanding local distortions and global symmetry in high-entropy perovskites with disorder on both cation sublattices, 3) exploring electron correlation and magnetism in high-entropy rock salts and pyrochlores, and 4) developing a multiscale theory and modeling effort coupled with machine learning to predict structure, defect chemistry, and properties."
+  },
+  {
+    "question": "What is the hypothesis driving IRG2's research?",
+    "answer": "The hypothesis is that high configurational entropy leads to high solubility for atoms in 'misfit' local environments, which produces a spectrum of local energies and disordered geometries that collectively generate new macroscopic responses."
+  },
+  {
+    "question": "What are the properties that IRG2 aims to understand in high-entropy perovskites and fluorites?",
+    "answer": "IRG2 aims to understand how electronic and ionic transport can be maximized in high-entropy perovskites and fluorites."
+  },
+  {
+    "question": "What is the significance of local distortions in high-entropy perovskites with disorder on both cation sublattices?",
+    "answer": "Local distortions can influence global symmetry and polar ordering in high-entropy perovskites with disorder on both cation sublattices."
+  },
+  {
+    "question": "What is the focus of IRG2's research on high-entropy rock salts and pyrochlores?",
+    "answer": "IRG2 explores electron correlation and magnetism manifest in high-entropy rock salts and pyrochlores."
+  },
+  {
+    "question": "What is the role of machine learning in IRG2's research?",
+    "answer": "Machine learning is used to predict structure, defect chemistry, and properties in all materials of interest as part of an overarching multiscale theory and modeling effort."
+  },
+  {
+    "question": "What are some recent publications related to IRG2's research?",
+    "answer": "Recent publications include: 1) Colossal room-temperature non-reciprocal Hall effect in Nature Materials, 2024, 2) Temperature-dependent dielectric behavior of A6B2O17 phases in Applied Physics Letters, 2024, 3) Untangling individual cation roles in rock salt high-entropy oxides in Acta Materialia, 2024, 4) Ternary oxides of s- and p-block metals for photocatalytic solar-to-hydrogen conversion in PRX Energy, 2024, 5) High-entropy oxides: Harnessing crystalline disorder for emergent functionality in Journal of the American Ceramic Society, 2023, 6) Strong room-temperature bulk nonlinear Hall effect in a spin-valley locked Dirac material in Nature Communications, 2023."
+  },
+  {
+    "question": "What is the acknowledgement for publications that report work supported by the MRSEC?",
+    "answer": "Publications that report work supported by the MRSEC should include an acknowledgement in the form 'ABC and XYZ acknowledge support from the Penn State Materials Research Science and Engineering Center Center for Nanoscale Science under National Science Foundation award DMR-2011839.' If all co-authors performed their work under MRSEC support, then the ABC/XYZ initials can be omitted."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should I do if I am experiencing a technical issue with one of the websites?",
+    "answer": "Contact our Website Administrator for assistance using this form."
+  },
+  {
+    "question": "Who should I contact for program or research support?",
+    "answer": "Contact our Technical Assistance team."
+  },
+  {
+    "question": "What information is required to report a website issue?",
+    "answer": "Name, Email, Website Issue, Website Name, and Website Address are required. An optional field for describing the issue is also available."
+  },
+  {
+    "question": "Where can I find the form to contact the Website Administrator?",
+    "answer": "Use this form provided on the website to contact our Website Administrator."
+  },
+  {
+    "question": "What happens if I don't provide a description of the issue when reporting it?",
+    "answer": "Although optional, providing a description of the issue can help the administrator better understand and address the problem."
+  },
+  {
+    "question": "Is there a specific email address to contact for website issues?",
+    "answer": "No, use the provided form on the website to contact our Website Administrator."
+  },
+  {
+    "question": "Can I report multiple website issues at once using the same form?",
+    "answer": "Yes, you can list all the issues in the 'Website Issue' field or submit separate forms for each issue."
+  },
+  {
+    "question": "What happens after I submit a website issue through the form?",
+    "answer": "Your submission will be reviewed by our Website Administrator and they will respond as soon as possible."
+  },
+  {
+    "question": "Is there a specific time frame for responding to website issues?",
+    "answer": "Response times may vary, but the administrator will strive to address your issue as quickly as possible."
+  },
+  {
+    "question": "What if I need help with a different type of technical support not related to websites?",
+    "answer": "Contact our Technical Assistance team for assistance with other types of technical issues or support."
+  }
+]

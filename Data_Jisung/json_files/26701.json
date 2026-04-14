@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can we ask Minitab to calculate a least squares regression line for height and weight data?",
+    "answer": "We can either create a fitted line plot or perform a regression analysis. In both cases, we first need to enter the data into two columns, then tell Minitab which variable is the Response (Y) and which variable is the Predictor (X)."
+  },
+  {
+    "question": "How do we create a fitted line plot in Minitab for height and weight data?",
+    "answer": "To create a fitted line plot, go to Stat > Regression > Fitted Line Plot..., select the Response variable (weight) and Predictor variable (height), then OK."
+  },
+  {
+    "question": "How do we perform a regression analysis in Minitab for height and weight data?",
+    "answer": "To perform a regression analysis, go to Stat > Regression > Regression..., select the Response variable (weight) and Predictor variable (height), then OK."
+  },
+  {
+    "question": "What is the default form of the regression equation that Minitab estimates?",
+    "answer": "Minitab, by default, estimates the regression equation of the form: \n\n`hat{y}_i=a_1+bx_i`"
+  },
+  {
+    "question": "How can we ask Minitab to estimate the regression equation in a different form?",
+    "answer": "We can first ask Minitab to calculate the mean height, then create a new variable called 'height*' that equals 'height' minus the mean height. After that, we can perform another regression analysis with the response as weight and the predictor as height*."
+  },
+  {
+    "question": "How does Minitab estimate the common variance σ²?",
+    "answer": "Minitab calculates an estimate of the variance σ², by default, every time it creates a fitted line plot or conducts a regression analysis. The estimate can be found in the fitted line plot."
+  },
+  {
+    "question": "How do we find the estimate of the population standard deviation σ in Minitab?",
+    "answer": "The estimate of the population standard deviation σ can be found by squaring the estimate S (which is displayed in the fitted line plot)."
+  },
+  {
+    "question": "Why is the estimate of the variance σ² the same regardless of whether we use height or height* as the predictor?",
+    "answer": "The estimate of the variance σ² should be the same regardless of whether we use height or height* as the predictor."
+  },
+  {
+    "question": "What is MSE in the context of a regression analysis in Minitab?",
+    "answer": "MSE stands for Mean Square Error, which is an estimate of the population variance σ² displayed by Minitab in the fitted line plot."
+  }
+]

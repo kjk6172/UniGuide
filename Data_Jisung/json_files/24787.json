@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a protected website?",
+    "answer": "Cloudflare protects websites by providing performance and security services, including hiding email addresses to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why can't I access an email address on the worldcampus.psu.edu website?",
+    "answer": "Email addresses on that page have been hidden by Cloudflare to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What must I do to decode an email address on a Cloudflare-protected website?",
+    "answer": "You must enable Javascript in your browser to decode the e-mail address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to performance and security."
+  },
+  {
+    "question": "What is my IP address as detected by the website?",
+    "answer": "Your IP address as detected by the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security services for the protected website?",
+    "answer": "Performance & security services for the protected website are provided by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses and providing other performance and security services."
+  },
+  {
+    "question": "How can I get the IP address of a website visitor?",
+    "answer": "The website's server, including Cloudflare, can detect and record the IP address of each visitor. However, for privacy reasons, it is not typically displayed to the user."
+  }
+]

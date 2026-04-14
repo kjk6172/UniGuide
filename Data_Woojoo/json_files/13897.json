@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is ECON 481: Business Forecasting Techniques."
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the ECON department."
+  },
+  {
+    "question": "What is the emphasis of the course?",
+    "answer": "The course emphasizes on smoothing, decomposition, and regression techniques in business forecasting."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisites for this course at enrollment are SCM 200 or STAT 200."
+  },
+  {
+    "question": "What is SCM 200?",
+    "answer": "SCM 200 is a prerequisite for ECON 481, but the specific content of this course isn't provided in the context."
+  },
+  {
+    "question": "What is STAT 200?",
+    "answer": "STAT 200 is a prerequisite for ECON 481, but the specific content of this course isn't provided in the context."
+  },
+  {
+    "question": "Is there a specific textbook required for this course?",
+    "answer": "The textbook requirement for this course isn't provided in the context."
+  },
+  {
+    "question": "What is the format of the course (e.g., online, in-person)?",
+    "answer": "The format of the course isn't provided in the context."
+  },
+  {
+    "question": "Is there a specific grading system for this course?",
+    "answer": "A specific grading system for this course isn't provided in the context."
+  }
+]

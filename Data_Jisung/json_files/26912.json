@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the significance of the coefficient that multiplies I4 in the infection risk model for hospitals?",
+    "answer": "The positive coefficient indicates that there is evidence of a difference in the infection risks for hospitals in region 4 (west) and hospitals in region 1 (north-east), assuming the same values for stay (X1) and X-rays (X2)."
+  },
+  {
+    "question": "What do the non-significant coefficients multiplying I2 and I3 indicate in the infection risk model?",
+    "answer": "The non-significance for the coefficients multiplying I2 and I3 indicates no observed difference between mean infection risks in region 2 (north-central) versus region 1 (north-east) nor between region 3 (south) versus region 1 (north-east), assuming the same values for stay (X1) and X-rays (X2)."
+  },
+  {
+    "question": "What is the interpretation of the coefficient that multiplies I5 in the infection risk model?",
+    "answer": "β_5 = difference in mean infection risk for region 4 (west) versus region 1 (north-east), assuming the same values for stay (X1) and X-rays (X2)."
+  },
+  {
+    "question": "What is the interpretation of the coefficient that multiplies I3 in the infection risk model?",
+    "answer": "β_4 = difference in mean infection risk for region 3 (south) versus region 1 (north-east), assuming the same values for stay (X1) and X-rays (X2)."
+  },
+  {
+    "question": "What is the interpretation of the coefficient that multiplies I2 in the infection risk model?",
+    "answer": "β_3 = difference in mean infection risk for region 2 (north-central) versus region 1 (north-east), assuming the same values for stay (X1) and X-rays (X2)."
+  },
+  {
+    "question": "What is the overall test of regional differences in the infection risk model?",
+    "answer": "The null hypothesis that makes this happen is H0 : β3 = β4 = β5 = 0. The reduced model is E(Y) = ΰ + α X1 + β X2, and the full model is E(Y) = ΰ + α X1 + β X2 + γ I2 + δ I3 + ε I4."
+  },
+  {
+    "question": "What is the test statistic for H0 : β3 = β4 = β5 = 0 in the infection risk model?",
+    "answer": "The test statistic for H0 : β3 = β4 = β5 = 0 is the general linear F-statistic calculated as F=(<frac{\text{SSE(reduced) - SSE(full)}}{\text{error df for reduced - error df for full}}){\text{MSE(full)}}=({<frac{123.56-112.71}{108-105}})({{<frac{112.71}{105}}})=3.369."
+  },
+  {
+    "question": "What is the degrees of freedom for the F-statistic in the infection risk model?",
+    "answer": "The degrees of freedom for this F-statistic are 3 and 105."
+  },
+  {
+    "question": "What is the p-value for the overall test of regional differences in the infection risk model?",
+    "answer": "We find that the probability of getting an F-statistic as extreme or more extreme than 3.369 under an F3,105 distribution is 0.021 (i.e., the p-value)."
+  },
+  {
+    "question": "What conclusion can be drawn from the overall test of regional differences in the infection risk model?",
+    "answer": "We reject the null hypothesis and conclude that at least one of β3, β4 , and β5 is not 0. Our previous look at the tests for individual coefficients showed us that it is β5 (measuring the difference between west and northeast) that we conclude is different from 0."
+  }
+]

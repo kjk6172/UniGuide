@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is SCIS 501: Business Analytics about?",
+    "answer": "SCIS 501: Business Analytics develops students' understanding of various business analytic tools and techniques to describe data, make predictions, and prescribe optimal solutions. Topics covered include Data Visualization, Exploring Data with R, Regression simple and multiple, Logistic regression, Classification trees, Machine learning for regression (data adaptive), Deterministic optimization (linear, integer, nonlinear), Monte Carlo Simulation, Decision Analysis."
+  },
+  {
+    "question": "What is the focus of SCIS 502: Supply Chain Strategy?",
+    "answer": "SCIS 502: Supply Chain Strategy focuses on understanding strategic decisions across the end-to-end supply chain, linking these decisions to the firm's business strategy and financial outcomes, and examining problems in supply chain management, connecting them to research, and exploring new research questions."
+  },
+  {
+    "question": "What is SCIS 505: Management Information Systems Research?",
+    "answer": "SCIS 505: Management Information Systems Research is a Ph.D. level course designed to familiarize students with information systems theories and research methodologies, with an emphasis on the design science paradigm and process modeling of information systems problems using techniques like UML, XML, and Petri-nets."
+  },
+  {
+    "question": "What is covered in SCIS 510: Introduction to Supply Chain and Information Systems?",
+    "answer": "SCIS 510: Introduction to Supply Chain and Information Systems introduces the strategic framework, managerial issues, and methodologies for integrating supply and demand management within and across companies. Both theoretical and quantitative perspectives are offered on these topics."
+  },
+  {
+    "question": "What is the prerequisite for SCIS 501: Business Analytics?",
+    "answer": "The prerequisite for SCIS 501: Business Analytics is BA 511."
+  },
+  {
+    "question": "What skills will students acquire from SCIS 502: Supply Chain Strategy?",
+    "answer": "Students will learn critical decisions in supply chain management, key concepts to understand these decisions, and the ability to formulate new research questions."
+  },
+  {
+    "question": "What is the maximum credit limit for SCIS 505: Management Information Systems Research?",
+    "answer": "The maximum credit limit for SCIS 505: Management Information Systems Research is 3 credits."
+  },
+  {
+    "question": "What topics are addressed in SCIS 510: Introduction to Supply Chain and Information Systems from strategic, financial, and research perspectives?",
+    "answer": "Supply chain theories, methodologies, trends, best practices, and research issues are addressed from strategic, financial, and research perspectives in SCIS 510: Introduction to Supply Chain and Information Systems."
+  },
+  {
+    "question": "What will students learn after completing SCIS 505: Management Information Systems Research?",
+    "answer": "After completing SCIS 505: Management Information Systems Research, students will have the knowledge, skills, and abilities to discuss and critically reflect on information system research paradigms, information system modeling techniques, coordination theory, workflow models, management and architectures, and information systems in supply chains."
+  },
+  {
+    "question": "What is the course offering for SCIS 505: Management Information Systems Research?",
+    "answer": "SCIS 505: Management Information Systems Research will be offered during Fall semester for 5-10 students."
+  }
+]

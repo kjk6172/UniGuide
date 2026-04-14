@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main website for Penn State?",
+    "answer": "The main website for Penn State is PSU.edu."
+  },
+  {
+    "question": "Can I search for people at Penn State?",
+    "answer": "Yes, you can search for people at Penn State using the 'PSU People' option."
+  },
+  {
+    "question": "What are the different categories available to search in Penn State's catalog?",
+    "answer": "The categories available to search in Penn State's catalog include This Site, Penn State, People, Departments, All bulletins, Undergraduate, Graduate, Penn State Law, Dickinson Law, College of Medicine, and Academic Calendar."
+  },
+  {
+    "question": "What is the 'Toggle catalog selector' option used for?",
+    "answer": "The 'Toggle catalog selector' option allows you to expand or collapse the categories in Penn State's search catalog."
+  },
+  {
+    "question": "Can I find academic bulletins on Penn State's website?",
+    "answer": "Yes, you can find all academic bulletins under the 'All bulletins' category in Penn State's search catalog."
+  },
+  {
+    "question": "What are the different levels of education available to search at Penn State?",
+    "answer": "The different levels of education available to search at Penn State include Undergraduate and Graduate."
+  },
+  {
+    "question": "Does Penn State have a law school?",
+    "answer": "Yes, Penn State has two law schools: Penn State Law and Dickinson Law."
+  },
+  {
+    "question": "Is there a medical school affiliated with Penn State?",
+    "answer": "Yes, the College of Medicine is affiliated with Penn State."
+  },
+  {
+    "question": "Can I find the academic calendar on Penn State's website?",
+    "answer": "Yes, you can find the academic calendar under the 'Academic Calendar' category in Penn State's search catalog."
+  },
+  {
+    "question": "What is the purpose of the 'This Site' option in Penn State's search catalog?",
+    "answer": "The 'This Site' option allows you to search only within the current website, excluding other Penn State sites."
+  }
+]

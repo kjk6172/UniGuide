@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the minimum operating system requirements for this program?",
+    "answer": "The minimum operating system requirement is Windows 10 or higher."
+  },
+  {
+    "question": "Are Mac or Linux operating systems supported in this program?",
+    "answer": "No, due to compatibility issues with the software used, Mac and Linux are not supported."
+  },
+  {
+    "question": "What is the recommended processor speed for this program?",
+    "answer": "A processor of 3 GHz or higher is recommended."
+  },
+  {
+    "question": "How much RAM is required for this program?",
+    "answer": "16 GB of RAM is required."
+  },
+  {
+    "question": "What is the minimum free disk space requirement for this program?",
+    "answer": "500 GB of free disk space is required."
+  },
+  {
+    "question": "Which browser is recommended for this program?",
+    "answer": "The latest Canvas-supported version of Firefox or Internet Explorer is recommended."
+  },
+  {
+    "question": "What plug-ins are required for this program?",
+    "answer": "Adobe Reader and the ability to install other web browser plugins as needed (i.e., Adobe connect browser plug-in)."
+  },
+  {
+    "question": "What additional software is required for this program?",
+    "answer": "Microsoft Office and iTunes are required."
+  },
+  {
+    "question": "What type of internet connection is required for this program?",
+    "answer": "A broadband (cable or DSL) connection is required."
+  },
+  {
+    "question": "What hardware is needed to submit handwritten homework and exams in mathematics-based courses?",
+    "answer": "Access to a document scanner that allows for the creation of PDF files is required."
+  }
+]

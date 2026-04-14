@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The Department of Materials Science and Engineering"
+  },
+  {
+    "question": "What are some degree programs offered by the department?",
+    "answer": "Bachelor of Science (B.S.), Masters of Science (M.S.), Accelerated M.S. in MatSE, Doctoral Degree (Ph.D.), Additive Manufacturing and Design (M.S. and M.Eng)"
+  },
+  {
+    "question": "What is the Materials Visualization Competition (MVC)?",
+    "answer": "A competition hosted by the department, details of which can be found on the website"
+  },
+  {
+    "question": "What are some research focus areas in the department?",
+    "answer": "Details about the research focus areas can be found under 'Research Focus Areas' in the 'About Our Research' section"
+  },
+  {
+    "question": "Who can find information about faculty members in the department?",
+    "answer": "Information about faculty members can be found under 'Find a Faculty Member' in the 'About Our Faculty' section"
+  },
+  {
+    "question": "What are some resources available for undergraduate students in the department?",
+    "answer": "Resources include, but are not limited to, advising, undergraduate lab facilities, clubs and organizations, diversity programs, honors, exhibitions, and award competitions"
+  },
+  {
+    "question": "What is the purpose of the 'Graduate Main Menu - Col 4' section?",
+    "answer": "It provides resources such as handbooks, comprehensive exam information, qualifying exam committee evaluation form, research seminars, and more"
+  },
+  {
+    "question": "What are some events hosted by the department?",
+    "answer": "Events include lectures in materials, DEI events and programs, MatSE Spring Awards Banquet, Materials Visualization Competition (MVC), Polymer Physics Seminar, among others"
+  },
+  {
+    "question": "What is the purpose of the 'News Main Menu - Col 4' section?",
+    "answer": "It provides information about news, calendar of events, publications, and resources for the media"
+  },
+  {
+    "question": "What is the purpose of the 'Careers Main Menu - Col 1' section?",
+    "answer": "It provides information about internships & career resources, job opportunities, and alumni information"
+  }
+]

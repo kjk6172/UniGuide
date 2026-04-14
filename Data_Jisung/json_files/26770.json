@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the new material developed by dental researchers for preventing cavities?",
+    "answer": "The new material developed by dental researchers for preventing cavities is a plastic sealant."
+  },
+  {
+    "question": "How was the effectiveness of the sealant tested?",
+    "answer": "The effectiveness of the sealant was tested by applying it to half of the teeth of each of 12 school-aged children. After two years, the number of cavities in the sealant-coated teeth and in the uncoated teeth were counted."
+  },
+  {
+    "question": "What is the null hypothesis being tested in this scenario?",
+    "answer": "The null hypothesis being tested is that there is no difference in the number of cavities between sealant-coated teeth and untreated teeth, denoted as H0: m = 0."
+  },
+  {
+    "question": "What is the alternative hypothesis in this scenario?",
+    "answer": "The alternative hypothesis in this scenario is that there is a difference in the number of cavities between sealant-coated teeth and untreated teeth, denoted as HA: m > 0."
+  },
+  {
+    "question": "What are the differences D = X - Y in this scenario?",
+    "answer": "In this scenario, D represents the differences between the number of cavities in uncoated teeth (X) and coated teeth (Y)."
+  },
+  {
+    "question": "How were tied observations handled in this analysis?",
+    "answer": "Tied observations were handled by assigning each set of tied observations the average of the corresponding ranks. For example, four 1s were assigned the average of the ranks 1, 2, 3, and 4."
+  },
+  {
+    "question": "What is the sum of positive ranks (W) in this analysis?",
+    "answer": "The sum of positive ranks (W) in this analysis is 44."
+  },
+  {
+    "question": "What is the P-value obtained from the statistical table for W?",
+    "answer": "The P-value obtained from the statistical table for W is 0.053."
+  },
+  {
+    "question": "Is there enough evidence, at the 0.05 level, to reject the null hypothesis in this scenario?",
+    "answer": "There is just barely not enough evidence, at the 0.05 level, to reject the null hypothesis."
+  },
+  {
+    "question": "What software was used to perform an alternative analysis of the data?",
+    "answer": "Minitab was used to perform an alternative analysis of the data."
+  }
+]

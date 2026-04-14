@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the Geoinformation and Big Data Research Laboratory located at Penn State?",
+    "answer": "The Geoinformation and Big Data Research Laboratory (GIBD) is located at Penn State."
+  },
+  {
+    "question": "In which department is the GIBD located?",
+    "answer": "The GIBD is located in the Department of Geography."
+  },
+  {
+    "question": "Which college houses the GIBD at Penn State?",
+    "answer": "The College of Earth and Mineral Sciences houses the GIBD at Penn State."
+  },
+  {
+    "question": "Who are some of the sponsors that support the research endeavors of the GIBD?",
+    "answer": "Some of the sponsors that support the research endeavors of the GIBD include the National Science Foundation (NSF), National Institutes of Health (NIH), Taylor Geospatial Institute, NOAA Sea Grant Consortium, NASA, and the South Carolina Department of Social Services."
+  },
+  {
+    "question": "As of 2024, how many doctoral students, master students, undergraduates, and postdocs have been trained by the GIBD?",
+    "answer": "As of 2024, the lab has trained 5 doctoral students, 5 master students, 7 undergraduates, and 1 postdoc."
+  },
+  {
+    "question": "What are the three main objectives of the GIBD's mission?",
+    "answer": "The three main objectives of the GIBD's mission are: 1) advancing knowledge discovery and decision making to address a broad range of geographic questions about hazards, public health, population, and environmental issues; 2) training the next generation of geospatial scientists and geographers with strong problem solving skills through the integration of spatial thinking and computational thinking; and 3) promoting spatial data science and geospatial data sharing in geography and a wide range of disciplines such as health science and social science."
+  },
+  {
+    "question": "What is Autonomous GIS, and what are its five autonomous objectives?",
+    "answer": "Autonomous GIS is an AI-powered GIS that leverages Large Language Models' general abilities in natural language understanding, reasoning, and coding for addressing spatial problems with automatic spatial data collection, analysis, and visualization. Its five autonomous objectives are: self-generating, self-organizing, self-verifying, self-executing, and self-growing."
+  },
+  {
+    "question": "Where can the GIS Copilot be downloaded from?",
+    "answer": "The GIS Copilot can be downloaded from the official QGIS plugin page at https://plugins.qgis.org/plugins/SpatialAnalysisAgent-master."
+  },
+  {
+    "question": "Where can one find more details about the design, implementation, and discussions of the GIS Copilot?",
+    "answer": "More details about the design, implementation, and discussions of the GIS Copilot can be found in the preprint paper."
+  }
+]

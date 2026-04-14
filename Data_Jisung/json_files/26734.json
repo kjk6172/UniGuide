@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of Lesson 12 in the development of hypothesis tests?",
+    "answer": "Lesson 12 focuses on hypothesis tests for population variances."
+  },
+  {
+    "question": "What specific hypothesis tests are developed in Lesson 12?",
+    "answer": "In Lesson 12, a hypothesis test for testing whether a single population variance equals a particular value and a hypothesis test for testing whether two population variances are equal are developed."
+  },
+  {
+    "question": "What is the first hypothesis test developed in Lesson 12?",
+    "answer": "The first hypothesis test developed in Lesson 12 is for testing whether a single population variance equals a particular value."
+  },
+  {
+    "question": "What is the second hypothesis test developed in Lesson 12?",
+    "answer": "The second hypothesis test developed in Lesson 12 is for testing whether two population variances are equal."
+  },
+  {
+    "question": "Can you explain the first hypothesis test for population variance?",
+    "answer": "The first hypothesis test for population variance tests whether a single population variance equals a particular value. This test helps determine if the variability in a given population matches a specified amount."
+  },
+  {
+    "question": "Can you explain the second hypothesis test for population variances?",
+    "answer": "The second hypothesis test for population variances tests whether two population variances are equal. This test helps determine if the variability in two different populations is similar or not."
+  },
+  {
+    "question": "What is covered before Lesson 12 in the course?",
+    "answer": "Before Lesson 12, topics such as using Minitab for hypothesis tests were covered."
+  },
+  {
+    "question": "What is covered after Lesson 12 in the course?",
+    "answer": "After Lesson 12, Lesson 11.3 - Using Minitab and Lesson 12.1 - One Variance are covered."
+  },
+  {
+    "question": "What is the title of the lesson that follows Lesson 12.1?",
+    "answer": "The title of the lesson that follows Lesson 12.1 is not provided in the context, but it is likely to be related to hypothesis tests for one variance."
+  }
+]

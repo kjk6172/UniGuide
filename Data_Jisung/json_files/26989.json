@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the model for a time series with a periodic component, according to spectral analysis?",
+    "answer": "The model for a time series with a periodic component is given by Yt = Rcos(ft + d) + et, where R is the amplitude of the variation, f is the frequency of periodic variation, and d is the phase. Using trigonometric identities, this can be rewritten as Yt = acos(ft) + bsin(ft) + et, where a = Rcos(d) and b = -Rsin(d)."
+  },
+  {
+    "question": "How is the multiple regression model with two predictors related to the periodic component model?",
+    "answer": "The periodic component model can be considered a multiple regression model with two predictors, where the predictors are cosine and sine functions of the frequency f."
+  },
+  {
+    "question": "How does the generalization of the periodic component model look like for k frequencies?",
+    "answer": "The generalization of the periodic component model as a sum of k frequencies is Yt = ∑j=1^k Rjcos(fjt + dj) + et, which can be rewritten as Yt = ∑j=1^k ajcos(fjt) + ∑j=1^k bjsin(fjt) + et."
+  },
+  {
+    "question": "What is the relationship between the frequency f and its corresponding wavelength?",
+    "answer": "If we take 2π/f, then this is called the wavelength."
+  },
+  {
+    "question": "What is the difference between Fourier analysis and spectral analysis?",
+    "answer": "Fourier analysis is the study of approximating functions using the sum of sine and cosine terms. Spectral analysis is identical to Fourier analysis, except that instead of approximating a function, the sum of sine and cosine terms approximates a time series that includes a random component."
+  },
+  {
+    "question": "What are periodograms in the context of spectral analysis?",
+    "answer": "Periodograms are histograms of the frequency (or wavelength) constructed from quantities associated with each frequency in the spectral analysis of a time series."
+  },
+  {
+    "question": "What is a smoothed version of the periodogram called?",
+    "answer": "A smoothed version of the periodogram is called a spectral density."
+  },
+  {
+    "question": "Why is the spectral density generally preferred over the periodogram?",
+    "answer": "The spectral density is generally preferred to the periodogram because it provides a smoother representation of the frequency content in the time series."
+  },
+  {
+    "question": "What is the purpose of partitioning the total sum of squares in spectral analysis?",
+    "answer": "Partitioning the total sum of squares in spectral analysis helps to associate quantities with each frequency, which can be used to construct periodograms."
+  },
+  {
+    "question": "What is the role of multiple regression techniques in harmonic regression?",
+    "answer": "Multiple regression techniques are used to estimate the coefficients (the a's and b's) in the harmonic regression."
+  }
+]

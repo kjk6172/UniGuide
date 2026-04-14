@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain?",
+    "answer": "The main domain of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service does the website provide and maintain?",
+    "answer": "The website provides and maintains the LISTSERV service."
+  },
+  {
+    "question": "Where can users log in to access the LISTSERV web interface?",
+    "answer": "Users can log in to access the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to access the LISTSERV web interface?",
+    "answer": "Login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What happens during Penn State IT's system tests?",
+    "answer": "During Penn State IT's system tests between 5:00 a.m. and 7:00 a.m., one or more services may not be available."
+  },
+  {
+    "question": "Where can users direct comments and questions?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright year of the website?",
+    "answer": "The copyright year of the website is 2020."
+  },
+  {
+    "question": "What is the purpose of the 'Register' section on the website?",
+    "answer": "The 'Register' section on the website is for subscribing or unsubscribing to LISTSERV."
+  },
+  {
+    "question": "Is there a way to recover a forgotten password on the website?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the website."
+  },
+  {
+    "question": "What statement indicates the website's accessibility compliance?",
+    "answer": "The statement 'PSU Accessibility' indicates the website's accessibility compliance."
+  }
+]

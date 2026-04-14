@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What kind of testing is done at the Testing Center?",
+    "answer": "The Testing Center is used for classroom testing only. No standardized tests, such as the GREs or GMATs are administered here."
+  },
+  {
+    "question": "Can I use my driver's license for identification if I don't have my Penn State ID Card with me?",
+    "answer": "Yes, some ID cards issued by the world campus do not have students photos on them. In the event that you don't have a Penn State ID with a photo included, or if you have not yet received your Penn State ID, a driver's license or government issued ID is acceptable."
+  },
+  {
+    "question": "How do I reschedule an exam?",
+    "answer": "When you initially set up your exam you created an account in our system. Please log on to reschedule your exam. You can now reschedule or cancel an exam without contacting our office."
+  },
+  {
+    "question": "Can I use the email and phone number provided for general inquiries?",
+    "answer": "[email protected] and 215-881-7576 are the email and phone number provided for any questions you may have."
+  },
+  {
+    "question": "Are calculators or notes allowed during exams?",
+    "answer": "Your instructor will tell you, in advance of the exam, if items such as calculators or notes are allowed to be used during your exam. If your instructor allows these, you must bring them with you."
+  },
+  {
+    "question": "Can I access my notes stored in an electronic file during the exam?",
+    "answer": "No outside files or accessories can be used during the exam."
+  },
+  {
+    "question": "How do I get my test results if the test does not automatically give a score at the end?",
+    "answer": "You will need to get the scores from your instructor."
+  },
+  {
+    "question": "Can I use the e-Testing Lab for general computing purposes?",
+    "answer": "The lab is reserved for testing only."
+  },
+  {
+    "question": "Where is the Testing Center located?",
+    "answer": "223 Sutherland Building"
+  }
+]

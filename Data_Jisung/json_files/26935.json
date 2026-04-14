@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is cross-validation in the context of regression modeling?",
+    "answer": "Cross-validation is a method used to evaluate the predictive ability of an estimated regression model when new independent data is not available. It involves partitioning the sample data into a training set and a validation set, and comparing the model fit to the training set with the model refit to the validation set."
+  },
+  {
+    "question": "How can we obtain the final selected model using cross-validation?",
+    "answer": "If multiple 'good' models are found that provide a satisfactory fit to the training data and satisfy the model (LINE) conditions, we can calculate the mean squared prediction error (MSPE) for each model on the validation set. The final selected model is the one with the smallest MSPE."
+  },
+  {
+    "question": "What is the simplest approach to cross-validation?",
+    "answer": "The simplest approach to cross-validation is to randomly partition the sample observations into two sets, each containing approximately 50% of the data. However, if there isn't enough data to have at least 6 observations per potential predictor variable in the training set, the partition can be adjusted."
+  },
+  {
+    "question": "What is K-fold cross-validation?",
+    "answer": "K-fold cross-validation partitions the sample dataset into K parts. For each part, we use the remaining K - 1 parts to estimate the model of interest and test its predictability with the remaining part. The process is repeated K times, and the estimates of prediction error are combined to produce a K-fold cross-validation estimate."
+  },
+  {
+    "question": "What happens when K equals 2 in K-fold cross-validation?",
+    "answer": "When K equals 2, this is a simple extension of the 50%/50% partition method described above. Each observation is used once as the validation set and the remaining observations are used as the training set."
+  },
+  {
+    "question": "What is leave-one-out cross-validation?",
+    "answer": "Leave-one-out cross-validation is a type of K-fold cross-validation where K equals n. That means that n separate data sets are trained on all the data except one point, and then a prediction is made for that one point."
+  },
+  {
+    "question": "What is the advantage of leave-one-out cross-validation?",
+    "answer": "The evaluation of leave-one-out cross-validation is very good, but it can be computationally expensive as n separate data sets need to be trained."
+  },
+  {
+    "question": "What is the relationship between K-fold cross-validation estimate of prediction error and PRESS statistic?",
+    "answer": "The K-fold cross-validation estimate of prediction error is identical to the PRESS statistic."
+  },
+  {
+    "question": "Why is cross-validation usually preferable to residual diagnostic methods?",
+    "answer": "Cross-validation is usually preferable to residual diagnostic methods because it provides a more robust evaluation of the model's predictive ability."
+  }
+]

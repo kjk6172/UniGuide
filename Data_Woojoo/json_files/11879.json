@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is LISTSERV?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  },
+  {
+    "question": "How can I subscribe or unsubscribe to a list using LISTSERV?",
+    "answer": "You can use the subscription management screen to subscribe or unsubscribe to a list. If all settings are not displayed, use the 'Show Advanced' button."
+  },
+  {
+    "question": "What information do I need to provide for my subscription?",
+    "answer": "You need to provide a List Name, Email Address, and either a first and last name or 'Anonymous'. You can also change your subscription name using the Name text box."
+  },
+  {
+    "question": "What are the different types of subscriptions available?",
+    "answer": "The available subscription types are Regular, Digest (Traditional), Digest (MIME Format), Digest (HTML Format), Index (Traditional), and Index (HTML Format)."
+  },
+  {
+    "question": "What is a digest subscription?",
+    "answer": "With a digest subscription, you receive larger messages at regular intervals, usually once per day or once per week. These digests are collections of individual list postings."
+  },
+  {
+    "question": "What is an index subscription?",
+    "answer": "An index subscription sends short index messages at regular intervals, showing what is being discussed on the list without including the text of the individual postings. You can then download messages of interest from the server."
+  },
+  {
+    "question": "What are my options for mail header style?",
+    "answer": "You can choose between Normal LISTSERV-Style Header, Full mail headers (containing Internet routing information, MIME headers, and so forth), or List Name in Subject."
+  },
+  {
+    "question": "What are the acknowledgement options?",
+    "answer": "Acknowledgement options include No Acknowledgements, Short Message Confirming Receipt, and Receive Copy of Own Postings."
+  },
+  {
+    "question": "Can I conceal my address from the REVIEW listing?",
+    "answer": "Yes, you can choose to conceal your address from the list of subscribers shown by the REVIEW command."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that provides an introduction to digital networking and telecommunications?",
+    "answer": "IST 220: Networking and Telecommunications"
+  },
+  {
+    "question": "How many credits does IST 220 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the recommended preparation for IST 220?",
+    "answer": "IST 110"
+  },
+  {
+    "question": "What topics does IST 220 cover in terms of telecommunications and networking?",
+    "answer": "It covers topics such as telecommunications history, transmission media, coding and modulation techniques, error characteristics, detection, and correction, local and wide area networking applications, the OSI models, industry standards, topologies, protocols, internetworking devices, communications management, security and recovery, information system applications, and the selection of telecommunications and networking systems."
+  },
+  {
+    "question": "What is the objective of IST 220?",
+    "answer": "The objective of IST 220 is to provide students with a basic understanding of the working of digital networks and the ability to apply this knowledge to specific applications and situations."
+  },
+  {
+    "question": "How will the knowledge objectives in IST 220 be evaluated?",
+    "answer": "Knowledge objectives will be evaluated by examination, while application objectives will be graded by grading of group and individual projects and case studies."
+  },
+  {
+    "question": "Where is IST 220 offered regularly?",
+    "answer": "IST 220 is offered every semester at University Park, and at other locations where the Associate and Baccalaureate degrees are offered, it will be offered 1-2 times annually depending on demand."
+  },
+  {
+    "question": "What is the ideal size of a class for IST 220?",
+    "answer": "Ideally, section size should not exceed 45 students per class."
+  },
+  {
+    "question": "Is IST 220 a hands-on course or a training course in particular equipment and/or applications?",
+    "answer": "IST 220 is not a 'hands on' course, or a training course in particular equipment and/or applications."
+  },
+  {
+    "question": "What courses overlap somewhat with IST 220 but do not cover exactly the same material?",
+    "answer": "IST 220 overlaps somewhat with CMPET 401-402, CSE 458, and COMP 421, but none of these courses cover exactly the same material."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the new class of ion-exchange membrane wafer assemblies invented by the Penn State-led research team?",
+    "answer": "The new class of ion-exchange membrane wafer assemblies significantly improves electrodeionizaton's ability to capture p-coumaric acid from liquid mixtures."
+  },
+  {
+    "question": "What was the previous adhesive used in industry for resin 'glue'?",
+    "answer": "The previous adhesive used in industry for resin 'glue' was polyethylene."
+  },
+  {
+    "question": "Why did the researchers substitute the polyethylene with imidazolium ionomer?",
+    "answer": "The researchers substituted the polyethylene with imidazolium ionomer to improve contact between the membrane and resin wafer."
+  },
+  {
+    "question": "How did the new design reduce interfacial resistance between the membrane and the wafer?",
+    "answer": "The new design reduced the interfacial resistance by gluing the same membrane and binder chemistries together rather than sitting on top and below the sponge with air gaps."
+  },
+  {
+    "question": "Why did reducing the resistance lead to an increased rate of capturing p-coumaric acid?",
+    "answer": "Reducing the resistance led to an increased rate of capturing p-coumaric acid because it allowed researchers to use a smaller unit."
+  },
+  {
+    "question": "What did Revati Kumar find through simulations?",
+    "answer": "Revati Kumar found that the imidazolium increases the solubility of the p-coumaric acid and spurs faster diffusion within the material."
+  },
+  {
+    "question": "How does permeability relate to the rate of travelers going through an airport security line?",
+    "answer": "Increased permeability is like adding more security checkpoints, allowing more people (or p-coumaric acid) to move through the line."
+  },
+  {
+    "question": "What are the benefits of using the new membrane configuration and materials?",
+    "answer": "The benefits include a sevenfold increase in p-courmaric acid capture while using 70% less energy, and significant cost savings due to decreased membrane usage."
+  },
+  {
+    "question": "Who filed for a patent for the novel membrane-wafer assembly technology?",
+    "answer": "The collaborators at Argonne National Laboratory filed for a patent for the novel membrane-wafer assembly technology."
+  }
+]

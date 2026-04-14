@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain name?",
+    "answer": "The main domain name of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can I find the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface by logging in at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service requires login to access?",
+    "answer": "The LISTSERV web interface requires login to access."
+  },
+  {
+    "question": "What is the purpose of the 'Login Required' message?",
+    "answer": "The 'Login Required' message indicates that you need to log in to access certain services on the website."
+  },
+  {
+    "question": "Where can I find the L-RESEARCH-NEWS home page?",
+    "answer": "You can find the L-RESEARCH-NEWS home page by navigating from the LISTSERV web interface."
+  },
+  {
+    "question": "What is the purpose of the 'Register' option?",
+    "answer": "The 'Register' option allows you to subscribe or unsubscribe to various lists on the website."
+  },
+  {
+    "question": "What information do I need to provide when registering?",
+    "answer": "When registering, you will need to provide an email address and a password."
+  },
+  {
+    "question": "Is there a way to recover a forgotten password?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the website."
+  },
+  {
+    "question": "Who maintains and tests the systems on this website?",
+    "answer": "The systems on this website are maintained by Information Technology at Penn State, and they test systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who should I contact for comments or questions about the website?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  }
+]

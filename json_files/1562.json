@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the website providing the context?",
+    "answer": "Penn State World Campus"
+  },
+  {
+    "question": "Where can one find the A-Z Index on the Penn State World Campus website?",
+    "answer": "The A-Z Index can be found in the primary menu."
+  },
+  {
+    "question": "What is the name of the center that focuses on student success at Penn State World Campus?",
+    "answer": "Chaiken Center for Student Success"
+  },
+  {
+    "question": "Where can one find information about tuition and costs on the Penn State World Campus website?",
+    "answer": "Under the Finances menu, select Tuition and Costs."
+  },
+  {
+    "question": "What is the purpose of the Scholarships section under the Finances menu on the Penn State World Campus website?",
+    "answer": "This section provides information about various scholarships available for students."
+  },
+  {
+    "question": "Where can one find information about disabilities and accommodations on the Penn State World Campus website?",
+    "answer": "Under the Inclusion and Wellness menu, select Disabilities and Accommodations."
+  },
+  {
+    "question": "What is the purpose of the Mental Health section under the Inclusion and Wellness menu on the Penn State World Campus website?",
+    "answer": "This section provides resources for mental health support, including self-service resources and case managers."
+  },
+  {
+    "question": "Where can one find information about enrollment and registration on the Penn State World Campus website?",
+    "answer": "Under the Enrollment and Registration menu."
+  },
+  {
+    "question": "What is the purpose of the Course Planning section under the Enrollment and Registration menu on the Penn State World Campus website?",
+    "answer": "This section provides information about finding courses, adding and dropping courses, and scheduling courses."
+  },
+  {
+    "question": "Where can one find information about academic advising on the Penn State World Campus website?",
+    "answer": "Under the Course Work and Success menu, select Academic Advising."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary for decoding the hidden email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It refers to the combined benefits of improved performance and enhanced security that websites receive when they use Cloudflare's services."
+  },
+  {
+    "question": "What is a Ray ID in the context of this website?",
+    "answer": "Ray ID is a unique identifier assigned by Cloudflare to each request, which can help with troubleshooting and understanding the routing of requests."
+  },
+  {
+    "question": "What does 'Your IP' refer to on this page?",
+    "answer": "On this page, 'Your IP' shows the Internet Protocol (IP) address of the device you are using to access the website."
+  },
+  {
+    "question": "Why might a website choose to protect its email addresses with Cloudflare?",
+    "answer": "A website may choose to protect its email addresses with Cloudflare to prevent them from being harvested by spammers and malicious bots."
+  },
+  {
+    "question": "What does the 'Click to reveal' button do on this page?",
+    "answer": "The 'Click to reveal' button, when clicked, shows the IP address of the device you are using to access the website."
+  }
+]

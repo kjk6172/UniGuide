@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is FORT 260: GIS for Natural Resources Management, offering 3 credits."
+  },
+  {
+    "question": "What is the maximum number of credits a student can earn from this course?",
+    "answer": "A student can earn a maximum of 3 credits from this course."
+  },
+  {
+    "question": "What topics does FORT 260 cover?",
+    "answer": "FORT 260 covers spatial data analysis using Geographic Information Systems technology, including data acquisition, database management, and result display for solving spatial analysis problems."
+  },
+  {
+    "question": "In what areas will the problems in FORT 260 primarily come from?",
+    "answer": "Problems in FORT 260 will largely come from natural resources sciences and forest management."
+  },
+  {
+    "question": "Why is GIS becoming a standard technology in many disciplines?",
+    "answer": "GIS is rapidly becoming a standard technology in many disciplines that use data having a spatial component."
+  },
+  {
+    "question": "What benefits can students gain from taking FORT 260?",
+    "answer": "Students with knowledge and experience in GIS may improve their job prospects significantly by taking FORT 260."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in FORT 260?",
+    "answer": "The enforced prerequisites for enrolling in FORT 260 are GEOG 160 and GEOG 161."
+  },
+  {
+    "question": "What skills will students acquire by the end of FORT 260?",
+    "answer": "By the end of FORT 260, students will have acquired the basics of spatial data analysis using Geographic Information Systems technology."
+  },
+  {
+    "question": "Why is GIS technology important for natural resource management?",
+    "answer": "GIS technology is crucial for natural resource management as it allows for efficient spatial data analysis and decision-making in this field."
+  },
+  {
+    "question": "What are some examples of problems that can be solved using the skills learned in FORT 260?",
+    "answer": "Examples of problems that can be solved using the skills learned in FORT 260 include spatial analysis problems related to natural resources sciences and forest management."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the expected area under a function f(x) when divided by n+1 order statistics?",
+    "answer": "Each of the n+1 areas equaling, on average, 1/(n+1)"
+  },
+  {
+    "question": "How is the (100p)th percentile of a sample defined formally?",
+    "answer": "(100p)th percentile of the sample is defined to be Y_r, the rth order statistic, where r=(n+1)p"
+  },
+  {
+    "question": "What happens when (n+1)p is not an integer in the definition of the sample percentile?",
+    "answer": "We use a weighted average of the two adjacent order statistics Y_r and Y_{r+1}"
+  },
+  {
+    "question": "How do we find the first quartile (25th percentile) in a sample of n=13 extra travel times?",
+    "answer": "δq_1 = y_3 + 0.5(y_4 - y_3) = 0.5y_3 + 0.5y_4"
+  },
+  {
+    "question": "How do we find the 40th percentile in a sample of n=13 extra travel times?",
+    "answer": "δχ_{0.40} = y_5 + 0.6(y_6 - y_5) = 0.4y_5 + 0.6y_6"
+  },
+  {
+    "question": "How do we find the median in a sample of n=13 extra travel times?",
+    "answer": "δm = y_7"
+  },
+  {
+    "question": "Which urban area has the highest extra travel time (due to traffic congestion) for commute travel per traveler per year in hours according to the Texas Transportation Institute report?",
+    "answer": "Los Angeles with 98 hours"
+  },
+  {
+    "question": "Which urban area has the lowest extra travel time (due to traffic congestion) for commute travel per traveler per year in hours according to the Texas Transportation Institute report?",
+    "answer": "Philadelphia with 40 hours"
+  },
+  {
+    "question": "What is the difference between the first quartile and the median in a sample of n=13 extra travel times?",
+    "answer": "The first quartile (25th percentile) is approximately 9.5 hours lower than the median"
+  },
+  {
+    "question": "What is the difference between the 40th percentile and the median in a sample of n=13 extra travel times?",
+    "answer": "The 40th percentile is approximately 1.6 hours higher than the median"
+  }
+]

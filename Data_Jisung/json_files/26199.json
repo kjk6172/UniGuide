@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a confidence interval?",
+    "answer": "A confidence interval is a range of values that we can be really confident contains the population mean. It is obtained by finding a lower value and an upper value such that the population mean falls within this range."
+  },
+  {
+    "question": "How do you find the limits of a confidence interval?",
+    "answer": "The lower limit L of the interval is obtained by subtracting the margin of error from the estimate, and the upper limit U is obtained by adding the margin of error to the estimate."
+  },
+  {
+    "question": "What is the general form of most confidence intervals?",
+    "answer": "The general form of most confidence intervals is Sample estimate ± margin of error."
+  },
+  {
+    "question": "What is the t-interval for a population mean and how is it calculated?",
+    "answer": "The t-interval for a population mean is calculated by the formula: Sample mean ± (t-multiplier × standard error). The t-multiplier depends on the sample size through n - 1 (called the degrees of freedom) and the confidence level (1 - α) × 100% through α/2. The standard error quantifies how much the sample means vary from sample to sample."
+  },
+  {
+    "question": "What is the margin of error in estimating a population mean?",
+    "answer": "The margin of error in estimating a population mean is calculated by multiplying the t-multiplier by the standard error of the sample mean."
+  },
+  {
+    "question": "Why are confidence levels typically very high?",
+    "answer": "Confidence levels are typically very high because we want to be as confident as possible when we estimate a population parameter."
+  },
+  {
+    "question": "What factors affect the width of the t-interval for the mean?",
+    "answer": "The width of the t-interval for the mean is affected by the sample size, confidence level, and sample standard deviation. As we increase the sample size or decrease the confidence level, the width of the interval decreases. As the sample standard deviation decreases, the width of the interval also decreases."
+  },
+  {
+    "question": "What is the Minitab Output of a one-sample t-interval output?",
+    "answer": "The Minitab Output of a one-sample t-interval output includes the sample size, mean, standard deviation, estimated standard error of the mean, and 95% confidence interval for the population mean."
+  },
+  {
+    "question": "What is the importance of narrow confidence intervals?",
+    "answer": "Narrower confidence intervals provide more information about the value of the population parameter. In general, we want all of our confidence intervals to be as narrow as possible."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the article?",
+    "answer": "Shining a light on molecules: L-shaped metamaterials can control light direction"
+  },
+  {
+    "question": "Who are the researchers involved in this study?",
+    "answer": "A team of electrical engineering researchers from Penn State and the University of Nebraska-Lincoln (UNL)"
+  },
+  {
+    "question": "What is the new control created by the researchers?",
+    "answer": "Control over the direction of polarized electromagnetic light waves"
+  },
+  {
+    "question": "How does this new control help in identifying molecules?",
+    "answer": "It allows researchers to not only direct the light's chirality, but also to identify the chirality of molecules by determining how polarized light interacts with them"
+  },
+  {
+    "question": "What is the significance of identifying the chirality of molecules?",
+    "answer": "It can reveal critical information about how they will interact with other systems, such as whether specific drugs will help heal diseased or damaged tissue without harming healthy cells"
+  },
+  {
+    "question": "What journal was the research published in?",
+    "answer": "Nature Communications"
+  },
+  {
+    "question": "What is chirality and how does it influence light waves?",
+    "answer": "Chirality refers to mirror images, like left and right hands joining in a handshake. In physics, among other responsibilities, chirality influences the direction that light waves spin"
+  },
+  {
+    "question": "What material was used to fabricate the optical element?",
+    "answer": "Silicon"
+  },
+  {
+    "question": "What are some potential impacts of this research in biomedicine?",
+    "answer": "It can have wide-ranging impacts, particularly in pharmaceutical drugs, where identifying the chirality of molecules can help understand drug behavior and prevent toxicity to healthy cells"
+  },
+  {
+    "question": "What is the significance of creating right- or left-handed electromagnetic waves?",
+    "answer": "They are necessary for the development and maintenance of classical and quantum communications systems, like encrypted Wi-Fi and cell phone service"
+  }
+]

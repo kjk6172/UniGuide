@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The Department of Geosciences"
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "Under 'About Main Menu - Col 1', you can find the department's mission and strategic plan."
+  },
+  {
+    "question": "How can I apply for undergraduate programs in Geosciences?",
+    "answer": "You can find information about how to apply under 'Undergraduate Main Menu - Col 3'."
+  },
+  {
+    "question": "What are some research focus areas within the Department of Geosciences?",
+    "answer": "Research focus areas include Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, among others. You can find more details under 'Research Main Menu - Col 2'."
+  },
+  {
+    "question": "Where can I find a list of faculty members in the Department of Geosciences?",
+    "answer": "You can find a faculty directory under 'Undergraduate Main Menu - Col 4' or 'Graduate Main Menu - Col 1'."
+  },
+  {
+    "question": "What are some graduate degree programs offered by the Department of Geosciences?",
+    "answer": "Graduate degree programs include Master of Science (M.S.) and Doctor of Philosophy (Ph.D.). You can find more details under 'Graduate Main Menu - Col 1'."
+  },
+  {
+    "question": "What resources are available for graduate students in the Department of Geosciences?",
+    "answer": "Resources include academic resources, student organizations, and office services. You can find more details under 'Graduate Main Menu - Col 3' and 'Graduate Main Menu - Col 4'."
+  },
+  {
+    "question": "What opportunities are available for undergraduate students beyond the classroom in the Department of Geosciences?",
+    "answer": "Opportunities include City Semester Pittsburgh, Clubs and Organizations, Field Camp, GeoPEERS REU, Honors, Exhibitions, and Award Competitions, Study Abroad, The Green Program, Undergraduate Research, among others. You can find more details under 'Undergraduate Main Menu - Col 4'."
+  },
+  {
+    "question": "How can alumni get involved with the Department of Geosciences?",
+    "answer": "Alumni can get involved by volunteering, participating in the mentoring program, making a gift, and more. You can find more details under 'Alumni Main Menu - Col 1'."
+  },
+  {
+    "question": "Where can I find news and events related to the Department of Geosciences?",
+    "answer": "You can find news and events under 'News & Events Main Menu - Col 1'."
+  }
+]

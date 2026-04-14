@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the program being discussed?",
+    "answer": "Data Sciences, B.S. (Science)"
+  },
+  {
+    "question": "At which Penn State campus can I study this program?",
+    "answer": "Any Penn State Campus, with a focus at University Park"
+  },
+  {
+    "question": "What is the purpose of the Data Sciences major?",
+    "answer": "The curriculum for the major is designed to equip students with the knowledge and skills needed to elicit, formulate, and solve data sciences problems using modern data science methods, tools, and best practices."
+  },
+  {
+    "question": "What are the three options available in the Data Sciences major?",
+    "answer": "Applied Data Sciences, Computational Data Sciences, and Statistical Modeling Data Sciences"
+  },
+  {
+    "question": "Which college offers the Applied DS option?",
+    "answer": "The College of Information Sciences and Technology and Penn State Abington"
+  },
+  {
+    "question": "What additional training does the Computational DS option provide?",
+    "answer": "Additional training in Computer Science to be able to design, analyze, implement, and deploy advanced algorithms, hardware and software architectures, and systems for data management and analyses."
+  },
+  {
+    "question": "What additional training does the Statistical modeling DS option provide?",
+    "answer": "Additional training in Statistics to be able to formulate, develop, and apply the proper statistical models and methods for data analyses."
+  },
+  {
+    "question": "What is the minimum number of credits required for the Bachelor of Science degree in Data Sciences?",
+    "answer": "123 credits"
+  },
+  {
+    "question": "Why should one consider studying Data Sciences?",
+    "answer": "One might be curious about analyzing information to discover new insights, want to apply data analytics to make strategic decisions, or want to understand how data can be used to visualize phenomena using AI and data science techniques."
+  },
+  {
+    "question": "What are the entrance requirements for the Data Sciences major?",
+    "answer": "The degree candidate must complete certain prerequisite courses such as CMPSC 121, MATH 140, MATH 141, STAT 200, and have a GPA of at least 2.0."
+  }
+]

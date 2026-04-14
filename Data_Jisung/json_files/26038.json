@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the novel approach to training AI visual systems that could help in exploring extreme environments or distant worlds?",
+    "answer": "The novel approach involves a human-inspired method that uses information about spatial position to train AI visual systems more efficiently. It was developed by an interdisciplinary team at Penn State."
+  },
+  {
+    "question": "What inspired the new machine learning approach?",
+    "answer": "The inspiration came from developmental psychology, which studies how children perceive the world. The approach is based on the fact that in the first two years of life, children experience a somewhat narrow set of objects and faces, but with many different viewpoints and under varying lighting conditions."
+  },
+  {
+    "question": "What did the researchers find when they compared AI models trained on the new method to base models?",
+    "answer": "They found that AI models trained on the new method outperformed base models by up to 14.99%."
+  },
+  {
+    "question": "Where were the experiments conducted for this research?",
+    "answer": "The scientists created three simulation environments — House14K, House100K and Apartment14K — using the ThreeDWorld platform, a high-fidelity, interactive, 3D physical simulation environment."
+  },
+  {
+    "question": "What is the purpose of the new contrastive learning algorithm?",
+    "answer": "The new contrastive learning algorithm is a type of self-supervised learning method that helps an AI system learn to detect visual patterns to identify when two images are derivations of the same base image, resulting in a positive pair."
+  },
+  {
+    "question": "What advantage does the new approach have over current AI methods?",
+    "answer": "The new approach allows the AI system to overcome challenges faced by current methods, such as treating images of the same object taken from different perspectives as separate entities. It can detect positive pairs regardless of changes in camera position or rotation, lighting angle or condition, and focal length or zoom."
+  },
+  {
+    "question": "Where are the new datasets created for this research available?",
+    "answer": "The new datasets are available for other scientists to use in training through www.child-view.com."
+  },
+  {
+    "question": "What are the implications of this research for future AI systems?",
+    "answer": "This approach would be particularly beneficial in situations where a team of autonomous robots with limited resources needs to learn how to navigate in a completely unfamiliar environment."
+  },
+  {
+    "question": "Who were the collaborators from Penn State for this study?",
+    "answer": "Collaborators from Penn State's Department of Psychology and Department of Computer Science and Engineering also contributed to this study."
+  },
+  {
+    "question": "What organizations provided support for this work?",
+    "answer": "This work was supported by the U.S. National Science Foundation, as well as the Institute for Computational and Data Sciences at Penn State."
+  }
+]

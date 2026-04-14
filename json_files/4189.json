@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the academic article?",
+    "answer": "Lobar necrosis from pulmonary embolism"
+  },
+  {
+    "question": "Who are the authors of the article?",
+    "answer": "Ramiro Fernandez, Jonathan M. Tomasko, Daphne Edgren, Ankit Bharat"
+  },
+  {
+    "question": "Which department do the authors belong to?",
+    "answer": "Department of Surgery"
+  },
+  {
+    "question": "In which journal was the article published?",
+    "answer": "American Journal of Respiratory and Critical Care Medicine"
+  },
+  {
+    "question": "What is the volume number of the journal?",
+    "answer": "195"
+  },
+  {
+    "question": "What is the issue number of the journal?",
+    "answer": "5"
+  },
+  {
+    "question": "On which date was the article published?",
+    "answer": "March 1, 2017"
+  },
+  {
+    "question": "What are the ASJC codes for this article?",
+    "answer": "Pulmonary and Respiratory Medicine, Critical Care and Intensive Care Medicine"
+  },
+  {
+    "question": "Where can the article be accessed?",
+    "answer": "<https://doi.org/10.1164/rccm.201608-1661IM>"
+  }
+]

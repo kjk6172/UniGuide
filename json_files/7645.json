@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the critical interface in batteries that the researchers focused on?",
+    "answer": "The electrode-electrolyte interface, where the solid electrode and liquid electrolyte meet."
+  },
+  {
+    "question": "What are the two types of electrodes in a battery?",
+    "answer": "Anodes, which are negative electrodes, and cathodes, which are positive ones."
+  },
+  {
+    "question": "What is the role of the electrode-electrolyte interface in battery performance?",
+    "answer": "It influences how ions and solvent molecules accumulate, deplete, and transfer charges, which is essential for designing more efficient and durable batteries."
+  },
+  {
+    "question": "What journal did the researchers publish their results in?",
+    "answer": "Journal of the American Chemical Society"
+  },
+  {
+    "question": "What technique did the researchers use to observe the electrode-electrolyte interface at a higher resolution?",
+    "answer": "An improved version of electrocapillarity."
+  },
+  {
+    "question": "How does the new approach in electrocapillarity improve data resolution?",
+    "answer": "It improves the data resolution 50 to 100 times."
+  },
+  {
+    "question": "What did the researchers find about zinc battery electrolytes using their advanced technique?",
+    "answer": "More zinc ions gather in the double layer, leading to batteries charging faster and more efficiently."
+  },
+  {
+    "question": "Who were the other authors of the study besides Jianwei Lai?",
+    "answer": "Feifei Shi (corresponding author, assistant professor of energy engineering), Hanrui Zhang (graduate research assistant in energy and mineral engineering), and Kang Xu (chief scientist from SES AI Corporation)."
+  },
+  {
+    "question": "Which organizations supported this research financially?",
+    "answer": "The U.S. Department of Energy and a U.S. National Science Foundation CAREER Award presented to Feifei Shi."
+  }
+]

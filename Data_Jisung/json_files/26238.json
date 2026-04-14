@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the guide provided on scanning and uploading work?",
+    "answer": "The guide helps individuals determine the best method to digitize their written or drawn work, whether for online assignments, study guides, or email submissions."
+  },
+  {
+    "question": "What are some options for purchasing a scanner?",
+    "answer": "All-in-One printers (devices that include print, copy, scan, and sometimes fax capabilities) can be found at many retailers. These printer/scanner combos are relatively affordable, starting around $100-$150. When purchasing a scanner, consider features like auto document feeder for scanning multiple pages."
+  },
+  {
+    "question": "What is the Scan-to-E-mail feature in some All-in-One printers?",
+    "answer": "This feature allows the scanner to send your document directly to your email address, saving a step in the process."
+  },
+  {
+    "question": "Why might getting an All-in-One laser printer be beneficial for frequent printing?",
+    "answer": "Black and white All-in-One laser printers typically start at around $200. The savings comes from not having to replace toner cartridges as often as ink cartridges, making it a cost-effective option for frequent printing."
+  },
+  {
+    "question": "Where can you use a scanner if you don't want to purchase one?",
+    "answer": "Scanners are available at many public places such as libraries, shipping stores (e.g., FedEx Kinkos, UPS Store), post offices, campus affiliated computer labs, etc. These locations may require payment for equipment use."
+  },
+  {
+    "question": "How can you digitize hand-drawn work using a graphics tablet?",
+    "answer": "Graphics tablets typically come with software that captures your drawings and allows saving the file as an image or other file format (i.e., Adobe PDF). Some graphic editing applications like Adobe Photoshop or Microsoft Paint also allow you to 'paint' or 'draw' with a mouse on the tablet."
+  },
+  {
+    "question": "What is the Ink feature in Microsoft Office products?",
+    "answer": "The Ink feature allows you to draw on a tablet surface and have the drawings appear on the screen. You can save your work as an image or PDF file."
+  },
+  {
+    "question": "How can you insert images into a Word document?",
+    "answer": "To insert an image in a Word document, locate the image on your computer or external device, open the Word document, move the cursor where you'd like the image to be, and click 'Picture' icon or 'Insert' menu > 'Photo' > 'Picture from File'. Select the image and click 'Insert'."
+  },
+  {
+    "question": "What are some guidelines for reasonable scans?",
+    "answer": "File sizes should meet the following guidelines: Quizzes (2-4 scanned pages) - less than 1 MB, Homework (4-6 scanned pages) - less than 1.5 MB, Exams (7-8 scanned pages) - less than 2 MB. Scans should be clear and legible with good contrast."
+  }
+]

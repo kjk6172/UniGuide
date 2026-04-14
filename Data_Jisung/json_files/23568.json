@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that is hidden on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in this context?",
+    "answer": "The Cloudflare Ray ID (9838d1bd8f0b9bd3) is a unique identifier for a specific request that helps with troubleshooting and performance analysis."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal?",
+    "answer": "The 'Your IP' section reveals your Internet Protocol (IP) address, which is a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content, optimizing image delivery, and minimizing latency."
+  },
+  {
+    "question": "How can I find out my IP address?",
+    "answer": "You can find out your IP address by visiting a website that displays it, such as 'whatismyip.com'."
+  }
+]

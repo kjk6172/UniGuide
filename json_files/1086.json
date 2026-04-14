@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who runs this website?",
+    "answer": "This website is run by Penn State."
+  },
+  {
+    "question": "What software can be used to navigate most of the website?",
+    "answer": "Most of the website can be navigated using a keyboard, speech recognition software, and screen readers like JAWS, NVDA, and VoiceOver."
+  },
+  {
+    "question": "Is the website text simple to understand?",
+    "answer": "The website text has been made as simple as possible to understand."
+  },
+  {
+    "question": "Where can I find advice on making my device easier to use if I have a disability?",
+    "answer": "AbilityNet provides advice on making your device easier to use if you have a disability."
+  },
+  {
+    "question": "How can accessibility problems with this website be reported?",
+    "answer": "Accessibility problems can be reported to Elsevier's Support Team via [email protected]."
+  },
+  {
+    "question": "Who is responsible for enforcing the accessibility regulations in the United Kingdom?",
+    "answer": "In the United Kingdom, the Equality and Human Rights Commission (EHRC) is responsible for enforcing the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018."
+  },
+  {
+    "question": "What standard does this website comply with regarding accessibility?",
+    "answer": "This website is partially compliant with the Web Content Accessibility Guidelines version 2.1 AA standard."
+  },
+  {
+    "question": "What are some non-accessible contents on this website?",
+    "answer": "The content listed below is non-accessible due to specific accessibility issues with the current version of the Portal interface."
+  },
+  {
+    "question": "Why can't Elsevier B.V. be held liable for the adherence to accessibility criteria of certain documents?",
+    "answer": "Elsevier B.V. has no control over the accessibility of uploaded content linked to from pages, such as datasets or pdf documents associated with research output. These documents are often provided in the format required by the respective publisher."
+  },
+  {
+    "question": "Where can I find details of known accessibility issues and the full accessibility test report?",
+    "answer": "Details of known accessibility issues and the full accessibility test report can be found in the Voluntary Product Accessibility Template (VPAT) report."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It indicates that the website you are visiting benefits from both performance and security enhancements provided by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID appears to be a unique identifier for a specific request handled by Cloudflare's network infrastructure."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' indicate?",
+    "answer": "It shows the IP address of the device from which the user is accessing the website, in this case, 8.46.37.141."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites?",
+    "answer": "Cloudflare provides performance and security enhancements for websites, including hiding email addresses from malicious bots and protecting against various online threats."
+  },
+  {
+    "question": "How can I find out my IP address while on a website protected by Cloudflare?",
+    "answer": "The 'Your IP: Click to reveal' message on the website will display your IP address, as shown in the example with 8.46.37.141."
+  },
+  {
+    "question": "What is the significance of the Cloudflare protection on a website?",
+    "answer": "The Cloudflare protection on a website ensures better performance and security, including hiding email addresses from malicious bots and protecting against various online threats."
+  }
+]

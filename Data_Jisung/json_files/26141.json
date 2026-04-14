@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Chi-square test of independence?",
+    "answer": "The Chi-square test of independence is used to determine if two categorical variables are independent or dependent."
+  },
+  {
+    "question": "How is a contingency table used in the Chi-square test of independence?",
+    "answer": "A contingency table, also known as an r x c table, is used to summarize two categorical variables. The number of rows (r) represents one variable, and the number of columns (c) represents another variable."
+  },
+  {
+    "question": "What are the null and alternative hypotheses in the Chi-square test of independence?",
+    "answer": "The null hypothesis states that the two categorical variables are independent, while the alternative hypothesis states that they are dependent."
+  },
+  {
+    "question": "How is the Chi-square test statistic calculated?",
+    "answer": "χ^2 = −>(O - E)^2/E, where O represents the observed frequency and E is the expected frequency under the null hypothesis."
+  },
+  {
+    "question": "How is the expected frequency calculated?",
+    "answer": "E = (row total × column total) / sample size"
+  },
+  {
+    "question": "What is the degree of freedom in the Chi-square test of independence?",
+    "answer": "The degree of freedom is (r - 1) (c - 1)"
+  },
+  {
+    "question": "How do you interpret the result of a Chi-square test of independence?",
+    "answer": "If the calculated value of χ^2 is greater than the critical value of χ^2 with the specified degree of freedom, then you reject the null hypothesis and conclude that the two variables are dependent."
+  },
+  {
+    "question": "What is an example problem for the Chi-square test of independence?",
+    "answer": "Is gender independent of education level? A random sample of 395 people was surveyed, and each person was asked to report the highest education level they obtained. The data that resulted from the survey are summarized in a contingency table."
+  },
+  {
+    "question": "What is the expected frequency for each cell in the example problem?",
+    "answer": "The expected frequency for each cell in the example problem can be calculated using E = (row total × column total) / sample size"
+  },
+  {
+    "question": "What is the conclusion of the example problem at a 5% level of significance?",
+    "answer": "Since 8.006 > 7.815, we reject the null hypothesis and conclude that the education level depends on gender at a 5% level of significance."
+  }
+]

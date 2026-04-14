@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does the IP address 8.46.37.141 represent?",
+    "answer": "The IP address 8.46.37.141 represents the user's IP address as it appears to the website you are visiting, which is protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare improves the performance and security of websites by acting as a reverse proxy, filtering malicious traffic, optimizing content delivery, and providing various other features."
+  },
+  {
+    "question": "How can I hide my email address on my website using Cloudflare?",
+    "answer": "To hide your email address on your website using Cloudflare, you need to sign up for an account, configure DNS settings, and enable email protection."
+  },
+  {
+    "question": "What is the advantage of having a hidden email address on my website?",
+    "answer": "Having a hidden email address on your website can help prevent spam and protect your email address from being harvested by malicious bots or scrapers."
+  }
+]

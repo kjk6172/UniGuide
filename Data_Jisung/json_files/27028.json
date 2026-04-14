@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What command in Minitab performs basic regression analysis?",
+    "answer": "The 'Regression' command"
+  },
+  {
+    "question": "What does the 'basic regression analysis' command output?",
+    "answer": "It outputs the estimated regression function, a table of estimated coefficients, standard errors of the coefficients, t-statistics and P-values for testing the parameters differ from 0, the coefficient of determination, the analysis of variance table, and a table of unusual observations."
+  },
+  {
+    "question": "How can you specify the response variable in Minitab's basic regression analysis?",
+    "answer": "In the box labeled 'Response', specify the desired response variable."
+  },
+  {
+    "question": "How can you specify the predictor variable in Minitab's basic regression analysis?",
+    "answer": "In the box labeled 'Predictors', specify the desired predictor variable."
+  },
+  {
+    "question": "What is Regression Through the Origin and how is it done in Minitab?",
+    "answer": "Regression Through the Origin (RTO) means fitting a regression line that passes through the origin. In Minitab, to fit an RTO model, click 'Model' in the regular regression window and uncheck 'Include the constant term in the model'."
+  },
+  {
+    "question": "What data set was used in the example of a study determining how well professional golfers putt?",
+    "answer": "The data set 'puttgolf.txt'"
+  },
+  {
+    "question": "Is there a significant linear relationship between the response y and the predictor x in the given example?",
+    "answer": "Yes, according to the Minitab Basic Regression Analysis output, there is a significant linear relationship."
+  },
+  {
+    "question": "What is the regression equation for success versus length in the given example?",
+    "answer": "success = 83.61 - 4.089 length"
+  },
+  {
+    "question": "What does 'S R-sq' in the Minitab Basic Regression Analysis output represent?",
+    "answer": "It represents the sample correlation coefficient squared."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the department where the research on Atomic, Molecular, and Optical Physics takes place?",
+    "answer": "The research on Atomic, Molecular, and Optical Physics takes place in the Department of Physics at Penn State."
+  },
+  {
+    "question": "What kind of problems does AMO physics at Penn State address in physics?",
+    "answer": "AMO physicists at Penn State address a wide range of problems in physics using exquisite experimental control over atoms and photons and their ability to theoretically model these systems. They study atoms and photons in all interaction regimes, from single particles to many-body systems."
+  },
+  {
+    "question": "What are some examples of experimental tools developed or frequently used by AMO physicists at Penn State?",
+    "answer": "Some examples of experimental tools developed or frequently used by AMO physicists at Penn State include laser cooling, optical lattices, atomic fountains, and photonic crystal structures."
+  },
+  {
+    "question": "What are some theoretical tools developed or frequently used by AMO physicists at Penn State?",
+    "answer": "Some theoretical tools developed or frequently used by AMO physicists at Penn State include analytical and computational techniques tailored to study many-body quantum systems, with a focus on the effects of low dimensionality and strong correlations."
+  },
+  {
+    "question": "What kind of experiments do Penn State researchers conduct with non-interacting particles?",
+    "answer": "Penn State experiments with non-interacting particles push the boundaries of precision. They make precise atomic measurements to develop laser-cooled atomic clocks, test fundamental symmetries, and precisely measure atomic properties."
+  },
+  {
+    "question": "What kind of experiments do Penn State researchers conduct with interacting particles?",
+    "answer": "Penn State experiments with interacting particles can also push the boundaries of precision, while providing a playground for studying many-body physics. They study quantum scattering of cold atoms as well as three-body collisions."
+  },
+  {
+    "question": "Who are some key researchers in theory at Penn State's AMO group?",
+    "answer": "Some key researchers in theory at Penn State's AMO group include Thomas Iadecola and Marcos Rigol."
+  },
+  {
+    "question": "Who are some key researchers in experiment at Penn State's AMO group?",
+    "answer": "Some key researchers in experiment at Penn State's AMO group include Bryce Gadway, Kurt Gibble, Mikael Rechtsman, and David Weiss."
+  },
+  {
+    "question": "What are some areas of study within AMO physics at Penn State?",
+    "answer": "Some areas of study within AMO physics at Penn State include Bose-Einstein condensation, superfluidity, topological physics of photons and atoms, nonlinear optics, quantum scattering of cold atoms, three-body collisions, and the creation and measurement of cluster states."
+  }
+]

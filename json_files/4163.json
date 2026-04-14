@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is the website currently unavailable?",
+    "answer": "The website could not be loaded due to an unknown issue."
+  },
+  {
+    "question": "What can I do if I continue to have this problem?",
+    "answer": "You can contact the IT Service Desk by visiting it.psu.edu/support or call 814-865-HELP (4357)."
+  },
+  {
+    "question": "How long should I wait before trying again?",
+    "answer": "It is recommended to try again in a few minutes."
+  },
+  {
+    "question": "Who operates The Pennsylvania State University's website?",
+    "answer": "The Pennsylvania State University operates its own website."
+  },
+  {
+    "question": "What year does The Pennsylvania State University claim the copyright for their website?",
+    "answer": "The Pennsylvania State University claims the copyright for their website in 2023."
+  },
+  {
+    "question": "Are there any other contact options available besides the IT Service Desk?",
+    "answer": "No, the provided context only mentions the IT Service Desk as a contact option."
+  },
+  {
+    "question": "What is the purpose of the 'Contact' section on The Pennsylvania State University's website?",
+    "answer": "The 'Contact' section likely provides information about how to get in touch with The Pennsylvania State University for various reasons, including technical support."
+  },
+  {
+    "question": "What is the purpose of the 'Privacy' section on The Pennsylvania State University's website?",
+    "answer": "The 'Privacy' section likely provides information about how The Pennsylvania State University handles user data and privacy concerns."
+  },
+  {
+    "question": "What is the purpose of the 'Accessibility' section on The Pennsylvania State University's website?",
+    "answer": "The 'Accessibility' section likely provides information about how The Pennsylvania State University ensures its website is accessible to users with disabilities."
+  }
+]

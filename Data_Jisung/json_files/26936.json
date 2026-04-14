@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the first step in building a regression model?",
+    "answer": "The first step is to decide on the type of model that is needed to achieve the goals of the study. The five reasons for building a regression model are predictive, theoretical, control, inferential, and data summary purposes."
+  },
+  {
+    "question": "What are the second and third steps in building a regression model?",
+    "answer": "The second step is to decide which predictor variables and response variables on which to collect the data. The third step is to explore the data, checking for outliers, gross data errors, missing values, studying bivariate relationships, and identifying possible multicollinearities."
+  },
+  {
+    "question": "How is the data divided in the fourth step of building a regression model?",
+    "answer": "The data is randomly divided into a training set and a validation set. The training set, with at least 15-20 error degrees of freedom, is used to estimate the model. The validation set is used for cross-validation of the fitted model."
+  },
+  {
+    "question": "What methods are used in the fifth step of building a regression model?",
+    "answer": "In the fifth step, several candidate models are identified using best subsets regression or stepwise regression (which yields one model unless different alpha-to-remove and alpha-to-enter values are specified)."
+  },
+  {
+    "question": "What criteria are used to select and evaluate a few 'good' models in the sixth step?",
+    "answer": "The selected models are evaluated based on the criteria learned, as well as the number and nature of the predictors. The models are also checked for violation of model conditions."
+  },
+  {
+    "question": "How are the competing models compared in the seventh step?",
+    "answer": "In the seventh step, the competing models are compared by cross-validating them against the validation data. The model with a smaller mean square prediction error (or larger cross-validation R²) is a better predictive model."
+  },
+  {
+    "question": "What should be considered when selecting the final model?",
+    "answer": "Residual plots, outliers, parsimony, relevance, and ease of measurement of predictors should be considered when selecting the final model. It's also important to remember that there might be a few equally satisfactory models."
+  },
+  {
+    "question": "What is cross-validation in the context of regression modeling?",
+    "answer": "Cross-validation is a technique used to evaluate the performance of a fitted model by using a portion of the data (the validation set) that was not used during the estimation process."
+  },
+  {
+    "question": "What are the potential reasons for building a regression model?",
+    "answer": "The potential reasons for building a regression model include predictive, theoretical, control, inferential, and data summary purposes."
+  }
+]

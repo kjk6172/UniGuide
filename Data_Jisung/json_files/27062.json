@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of data mining and statistical learning methods?",
+    "answer": "The main focus of data mining and statistical learning methods is understanding large, complex datasets. In some cases, the goal is to build models to predict a quantitative or qualitative output based on a collection of inputs. In others, the goal is simply to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What are the objectives that students completing the Multivariate Methods course should be able to achieve?",
+    "answer": "Students completing this course should be able to select appropriate methods of multivariate data analysis, given multivariate data and study objectives; write SAS and/or Minitab programs to carry out multivariate data analyses; interpret results of multivariate data analyses."
+  },
+  {
+    "question": "What is the approach of this course towards understanding methodology in the field of statistical modeling?",
+    "answer": "This course takes an applied approach to understand the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in the field of statistical modeling."
+  },
+  {
+    "question": "Which computational tools are used by data mining and statistical learning methods?",
+    "answer": "Data mining and statistical learning methods use a variety of computational tools for understanding large, complex datasets."
+  },
+  {
+    "question": "What is the role of SAS in this course?",
+    "answer": "SAS is one of the programming languages that students can use to carry out multivariate data analyses as part of this course."
+  },
+  {
+    "question": "What is the role of Minitab in this course?",
+    "answer": "Minitab is another programming language that students can use to carry out multivariate data analyses as part of this course."
+  },
+  {
+    "question": "What is the role of R in this course?",
+    "answer": "R is a programming language used for modeling with R, which is a part of this course. It's used to understand univariate linear modeling and other multivariate methods."
+  },
+  {
+    "question": "What is the goal of machine learning in the context of this course?",
+    "answer": "The goal of machine learning in the context of this course is not specified, but it's likely related to finding relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What is the purpose of the Univariate Linear Modeling section in this course?",
+    "answer": "The purpose of the Univariate Linear Modeling section in this course is not specified, but it's likely related to understanding linear modeling with a single variable."
+  },
+  {
+    "question": "What are some examples of output variables in data mining and statistical learning methods?",
+    "answer": "Examples of output variables in data mining and statistical learning methods include quantitative outputs (such as predicted values) and qualitative outputs (such as classifications)."
+  }
+]

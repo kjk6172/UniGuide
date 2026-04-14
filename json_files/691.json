@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What does Office 365 empower users to do?",
+    "answer": "Office 365 empowers users to create, collaborate, and innovate through a host of email, calendaring, and premier applications that can be accessed from anywhere, at any time, on any device."
+  },
+  {
+    "question": "How can I log in to Office 365?",
+    "answer": "You can log in to Office 365 by visiting the login page on their website."
+  },
+  {
+    "question": "Where can I find information about service status for Office 365?",
+    "answer": "For information on outages, disruptions, degradations, and planned maintenance, visit the Service Status website."
+  },
+  {
+    "question": "What happened to Microsoft Project for the web in August 2025?",
+    "answer": "As of August, Microsoft has retired Microsoft Project for the web and folded its functionality into Microsoft Planner. Project in Teams and Roadmap in Teams are affected similarly."
+  },
+  {
+    "question": "What changes have been made to the Grammarly application?",
+    "answer": "As changes have been made to the Grammarly application, we are updating our service offerings to reflect them. The Grammarly Add-In for Word has been deployed to only Mac users, while Grammarly has released a new standalone application."
+  },
+  {
+    "question": "What is AI Notes in Microsoft Teams?",
+    "answer": "AI Notes serves to generate real-time summaries of meetings and conversations as they are being had, automatically updating to reflect key decisions and updates."
+  },
+  {
+    "question": "How can I contact the IT Service Desk for help or questions?",
+    "answer": "You can contact an IT Service Desk by submitting an online help request."
+  },
+  {
+    "question": "Where can I find more news about Office 365 updates?",
+    "answer": "You can view more news on the Office 365 website."
+  },
+  {
+    "question": "What is the purpose of subscribing to IT Alerts for Office 365?",
+    "answer": "Subscribing to IT Alerts allows you to receive updates and notifications about Office 365 services."
+  }
+]

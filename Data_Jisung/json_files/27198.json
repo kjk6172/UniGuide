@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What has been achieved in the synthesis and measurement of epitaxial thin-film heterostructures?",
+    "answer": "The synthesis and measurement of epitaxial thin-film heterostructures containing high-entropy oxides with formulations tuned to support hopping conductivity that enables transient memristive behavior."
+  },
+  {
+    "question": "What are the charge hopping sites in these materials?",
+    "answer": "The charge hopping sites are equilibrium defect pairs that act as the charge hopping sites and can be tuned by modifying the cation ratios of this 5-component base oxide."
+  },
+  {
+    "question": "What kind of conductivity is revealed through pulsed measurement?",
+    "answer": "Transient conductivity that can be tuned by formulation and utilized in temporal data processing."
+  },
+  {
+    "question": "Why is smoothly tunable hopping conductivity desirable for neural network systems?",
+    "answer": "Smoothly tunable hopping conductivity in memristor elements is highly desirable for neural network systems because it allows for smooth adjustments in the conductivity, which can improve the performance of these systems."
+  },
+  {
+    "question": "What kind of conductivity transitions occur without physical filaments?",
+    "answer": "The conductivity transitions occur without physical filaments common in other actively investigated oxide systems that often lead to device-to-device non-uniformity, hysteresis, and drift."
+  },
+  {
+    "question": "What is one of the guiding high-entropy value propositions of IRG2?",
+    "answer": "One of the guiding high-entropy value propositions of IRG2 is that many-cation oxides with high solubility exhibit high crystalline fidelity while exhibiting a broad spectrum of local structures with great chemical diversity which is difficult or impossible to replicate in low-entropy systems."
+  },
+  {
+    "question": "What kind of local structures include electrically excitable defect states?",
+    "answer": "These different local structures include electrically excitable defect states whose energy states, and thus transport, are composition tunable."
+  },
+  {
+    "question": "Where were the findings published?",
+    "answer": "The findings were published in Nature Nanoelectronics."
+  },
+  {
+    "question": "Who are the authors of the publication?",
+    "answer": "Sangmin Yoo, Sieun Chae, Tony Chiang, Matthew Webb, Tao Ma, Hanjong Paik, Yongmo Park, Logan Williams, Kazuki Nomoto, Huili G. Xing, Susan Trolier-McKinstry, Emmanouil Kioupakis, John T. Heron, and Wei D. Lu."
+  },
+  {
+    "question": "What is the DOI of the publication?",
+    "answer": "10.1038/s41928-024-01169-1"
+  }
+]

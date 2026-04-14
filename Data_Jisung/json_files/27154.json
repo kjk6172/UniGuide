@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What department is the focal point of life science research at Penn State?",
+    "answer": "The Department of Biology"
+  },
+  {
+    "question": "Which departments have close ties with the Department of Biology in the Eberly College of Science?",
+    "answer": "Chemistry, Biochemistry and Molecular Biology, and Statistics"
+  },
+  {
+    "question": "What intercollege graduate programs does the Biology faculty participate in?",
+    "answer": "Ecology, genetics, physiology, and plant biology"
+  },
+  {
+    "question": "Which institutes are some Biology faculty members a part of?",
+    "answer": "The Huck Institute for Life Sciences, the Center for Gene Regulation, and the Penn State Institutes of the Environment"
+  },
+  {
+    "question": "What are the core areas of research in Plant Biology?",
+    "answer": "Plant physiology, signal transduction pathways regulating light and hormone responses, genetic control of flower development, dynamic control of the cytoskeleton of plant cells, structure and function of the plant cell wall, evolution and function of microRNAs, ecology and evolution of mating systems"
+  },
+  {
+    "question": "What are some applied questions related to plants that Plant Biology faculty are investigating?",
+    "answer": "Stress environment, invasive plant species, and developing plants as an energy resource"
+  },
+  {
+    "question": "What research topics does Ecology cover?",
+    "answer": "Population dynamics, community interactions, effect of climate change on species diversity, disease dynamics at the population and community level, dynamic relationship of species interactions and the impact on communities, symbiosis of deep sea organisms, the impact of viruses and parasites on the ecology and evolution of host species, response of marine organism to longterm and catastrophic habitat changes, and plant-insect interactions in shaping reproductive strategies"
+  },
+  {
+    "question": "What research topics does Neurobiology cover?",
+    "answer": "How neurons communicate with each other at the molecular and cellular level, synaptic transmission and synaptic plasticity, the development of neurons and the central nervous system, how memory is stored and retrieved, the cause and cure of neurological diseases including anxiety and depression, schizophrenia, epilepsy and Alzheimer's disease, aggressive behavior and species interactions, and pain perception in vertebrates"
+  },
+  {
+    "question": "What research topics does Evolution and Genomics cover?",
+    "answer": "Origin and dating of species, the birth and death of genes, chromosomal evolution, evolution of viruses, the role of mutation in evolution, human and mammalian population genomics, the evolution of major plant lineages, recent evolutionary and demographic history of mammalian species"
+  },
+  {
+    "question": "What is one state-of-the-art facility available to Penn State students and faculty for teaching, research, discovery, and exploration?",
+    "answer": "The Biology Greenhouse"
+  }
+]

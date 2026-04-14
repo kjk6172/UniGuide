@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the basic procedure for performing a hypothesis test?",
+    "answer": "The basic procedure involves stating an initial assumption (null hypothesis), collecting evidence or data, and deciding whether to reject or not reject the initial assumption."
+  },
+  {
+    "question": "What is the null hypothesis in the given example?",
+    "answer": "The null hypothesis is that the die is unbiased, denoted as H0: p=0.25."
+  },
+  {
+    "question": "What is the sample proportion in the given example?",
+    "answer": "σp=σy/n = 0.29"
+  },
+  {
+    "question": "What is the test statistic used in the given example?",
+    "answer": "The test statistic is Z = (σp - p0) / σ(p0(1-p0)/n)"
+  },
+  {
+    "question": "What is the critical region in the given example?",
+    "answer": "σp > 0.273 or equivalently if Z > 1.645"
+  },
+  {
+    "question": "What conclusion was reached in the given example?",
+    "answer": "There is sufficient evidence to conclude HA: p>0.25, that is, that the die is biased."
+  },
+  {
+    "question": "What type of test is performed in the given example?",
+    "answer": "The given example involves a one-tailed test, or more specifically, a right-tailed test."
+  },
+  {
+    "question": "What is the significance level of the test in the given example?",
+    "answer": "β(Type I error) = P(Type I error) is set to 0.05."
+  },
+  {
+    "question": "What is a Type II error?",
+    "answer": "A Type II error occurs when we fail to reject the null hypothesis when it is actually false."
+  },
+  {
+    "question": "What is the probability of a Type II error in the given example if the population proportion p is actually 0.27?",
+    "answer": "β(Type II Error) = P(Type II Error) = P(σp < 0.273 if p=0.27) = 0.5847"
+  }
+]

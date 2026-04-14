@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the online bachelor's IT degree program?",
+    "answer": "Bachelor of Science in Information Sciences and Technology"
+  },
+  {
+    "question": "Is the program offered 100% online?",
+    "answer": "Yes, the course work can be completed at the student's own pace and entirely online."
+  },
+  {
+    "question": "When is the application deadline for the program?",
+    "answer": "The application deadline is October 31 to start on January 12."
+  },
+  {
+    "question": "How many credits are required to earn the Bachelor of Science in Information Sciences and Technology degree?",
+    "answer": "A minimum of 125 credits is required."
+  },
+  {
+    "question": "What are some skills students will gain from this program?",
+    "answer": "Students will learn to design systems, architectures, business processes, components, and programs to meet needs defined by the human context of business and industry. They will also demonstrate problem-solving strategies using appropriate technologies and methods."
+  },
+  {
+    "question": "What are some prescribed courses in the program?",
+    "answer": "Examples include ETI 301, HCDD 331, IST 110, IST 210, IST 220, and STAT 200."
+  },
+  {
+    "question": "What are the entrance-to-major requirements for changing to the IST major?",
+    "answer": "Students must have earned at least 27.5 credits with a cumulative grade point average of 2.0 and a C or better in IST 110, IST 140 (or equivalent), IST 210, and IST 220."
+  },
+  {
+    "question": "What is the prerequisite for ETI 301?",
+    "answer": "The prerequisite for ETI 301 is IST 210 and IST 220."
+  },
+  {
+    "question": "How many credits are required for the Design and Development Option in the program?",
+    "answer": "A total of 24 credits are required for the Design and Development Option."
+  },
+  {
+    "question": "What is one of the studio courses for the Design and Development Option?",
+    "answer": "IST 261 - Application Development Design Studio I"
+  }
+]

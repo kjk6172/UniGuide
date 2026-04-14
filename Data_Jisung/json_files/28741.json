@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is MATH 141B: Calculus and Biology II"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 4 credits."
+  },
+  {
+    "question": "What are the techniques covered in this course?",
+    "answer": "The course covers techniques of integration and applications to biology."
+  },
+  {
+    "question": "What is the focus of the matrix theory section?",
+    "answer": "The focus of the matrix theory section is on elementary matrix theory, limits of matrices, and Markov chains."
+  },
+  {
+    "question": "What are some applications of the topics covered in this course to biology and natural sciences?",
+    "answer": "Applications to biology and the natural sciences include those related to Markov chains and the Lotka-Volterra equations."
+  },
+  {
+    "question": "Can a student take more than one course for credit from MATH 141, 141B, and 141H?",
+    "answer": "No, students may only take one course for credit from MATH 141, 141B, and 141H."
+  },
+  {
+    "question": "What is the prerequisite for enrollment in this course?",
+    "answer": "The enforced prerequisite for enrollment in this course is MATH 140 or its equivalent (MATH 140A, 140B, 140E, 140G, or 140H)."
+  },
+  {
+    "question": "What Bachelor of Arts program does this course fall under?",
+    "answer": "This course falls under the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Which GenEd Learning Objective is addressed by this course?",
+    "answer": "This course addresses the GenEd Learning Objective: Critical and Analytical Thinking."
+  },
+  {
+    "question": "What other GenEd Learning Objective is also addressed by this course?",
+    "answer": "The Key Literacies GenEd Learning Objective is also addressed by this course."
+  }
+]

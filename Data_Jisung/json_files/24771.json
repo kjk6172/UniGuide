@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses from being accessed by malicious bots and prevents spamming."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including protection against malicious bots and hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "How can I reveal my IP address on this page?",
+    "answer": "Your IP address (8.46.37.141) is revealed on this page."
+  },
+  {
+    "question": "What does Cloudflare Ray ID represent?",
+    "answer": "Cloudflare Ray ID (983986773a2a38ac) is a unique identifier for a specific request that passed through Cloudflare's network."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means the website you are on benefits from both performance and security enhancements provided by Cloudflare."
+  },
+  {
+    "question": "Why do email addresses need protection on websites?",
+    "answer": "Email addresses need protection on websites to prevent them from being accessed by malicious bots, which can lead to spamming and other cyber threats."
+  },
+  {
+    "question": "What is the significance of the website being protected by Cloudflare?",
+    "answer": "The website being protected by Cloudflare means it benefits from enhanced security measures against malicious bots, email address protection, and performance optimization."
+  }
+]

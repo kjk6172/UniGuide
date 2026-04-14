@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "CMPSC 122: Intermediate Programming"
+  },
+  {
+    "question": "How many credits does CMPSC 122 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the subject of CMPSC 122?",
+    "answer": "Intermediate Programming"
+  },
+  {
+    "question": "Which prerequisite is enforced for CMPSC 122 at enrollment?",
+    "answer": "CMPSC 121"
+  },
+  {
+    "question": "What are the topics covered in CMPSC 122?",
+    "answer": "Object-oriented programming, recursion, fundamental data structures (including stacks, queues, linked lists, hash tables, trees, and graphs), the basics of algorithmic analysis, and an introduction to the principles of language translation."
+  },
+  {
+    "question": "What is the focus of CMPSC 122 in terms of data structures?",
+    "answer": "fundamental data structures (including stacks, queues, linked lists, hash tables, trees, and graphs)"
+  },
+  {
+    "question": "What are some specific data structures mentioned in CMPSC 122?",
+    "answer": "stacks, queues, linked lists, hash tables, trees, and graphs"
+  },
+  {
+    "question": "What is the primary focus of the basics of algorithmic analysis in CMPSC 122?",
+    "answer": "an introduction to the principles of language translation"
+  },
+  {
+    "question": "What are some key concepts learned in CMPSC 122?",
+    "answer": "Object-oriented programming, recursion, fundamental data structures (including stacks, queues, linked lists, hash tables, trees, and graphs), the basics of algorithmic analysis, and an introduction to the principles of language translation."
+  },
+  {
+    "question": "What is the purpose of CMPSC 122 in terms of language translation?",
+    "answer": "an introduction to the principles of language translation"
+  }
+]

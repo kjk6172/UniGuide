@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is required to watch the Livestream video on this page?",
+    "answer": "To watch the Livestream video, JavaScript must be enabled in your browser and you should be using a computer or device that can play Livestream videos."
+  },
+  {
+    "question": "Can I watch the Livestream video without JavaScript?",
+    "answer": "No, JavaScript must be enabled to view the livestream."
+  },
+  {
+    "question": "What happens if JavaScript is not enabled in my browser?",
+    "answer": "You will not be able to watch the Livestream video."
+  },
+  {
+    "question": "Can I use any browser to watch the Livestream video?",
+    "answer": "As long as the browser has JavaScript enabled and can play Livestream videos, you should be able to watch the livestream."
+  },
+  {
+    "question": "What devices are compatible with Livestream videos?",
+    "answer": "Any computer or device that can play Livestream videos and has JavaScript enabled should be compatible."
+  },
+  {
+    "question": "How can I enable JavaScript in my browser?",
+    "answer": "Click here for instructions on how to enable JavaScript in your browser."
+  },
+  {
+    "question": "Is there a specific version of JavaScript required to watch the Livestream video?",
+    "answer": "The website does not specify any particular version of JavaScript required."
+  },
+  {
+    "question": "Can I watch the Livestream video on mobile devices?",
+    "answer": "Yes, as long as your mobile device has JavaScript enabled and can play Livestream videos."
+  },
+  {
+    "question": "What if my computer or device cannot play Livestream videos?",
+    "answer": "In that case, you will not be able to watch the Livestream video on this page."
+  },
+  {
+    "question": "Can I watch the Livestream video without installing any additional software?",
+    "answer": "Assuming your browser and device meet the requirements, no additional software should be necessary."
+  }
+]

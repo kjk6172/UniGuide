@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is REST 550: Contemporary Issues in Real Estate Markets, offering 2 credits."
+  },
+  {
+    "question": "What are some important issues covered in this course?",
+    "answer": "The course covers special characteristics of real estate markets, valuation of real properties, mortgage mechanics and calculations, valuing investment opportunities, financing corporate real estate, financing project development, and the secondary mortgage market."
+  },
+  {
+    "question": "What will students be able to do after taking this course?",
+    "answer": "Students will be able to demonstrate understanding of basic features of real estate markets, value real estate using the sales comparison approach and the income approach, conduct mortgage-related calculations and make mortgage-financing decisions, calculate before and after tax cash flows from income properties, make investment decisions for income properties, conduct sensitivity analysis, make real-estate-related decisions for non-real estate firms, understand the financing of project development, know cash-flow mechanics and risk-sharing attributes of some mortgage-backed securities, and demonstrate understanding of Real Estate Investment Trusts (REITs) and their role in real estate investment."
+  },
+  {
+    "question": "What is the sales comparison approach?",
+    "answer": "The sales comparison approach is a method used to value real estate by comparing the property in question with similar properties that have recently been sold."
+  },
+  {
+    "question": "What is the income approach?",
+    "answer": "The income approach is a method used to value real estate based on its expected future income, such as rental income or profits from a business located on the property."
+  },
+  {
+    "question": "What is the role of Real Estate Investment Trusts (REITs) in real estate investment?",
+    "answer": "Real Estate Investment Trusts (REITs) are companies that own, operate, or finance income-producing real estate. They allow individual investors to invest in large-scale real estate projects without the need for extensive capital."
+  },
+  {
+    "question": "What is the secondary mortgage market?",
+    "answer": "The secondary mortgage market refers to the buying and selling of mortgages after they have been originated by lenders. This allows lenders to free up funds to make more loans, and provides investors with a way to invest in mortgages."
+  },
+  {
+    "question": "What is the Internal Rate of Return (IRR)?",
+    "answer": "The Internal Rate of Return (IRR) is a financial metric used to measure the profitability of potential investments. It represents the discount rate that makes the net present value (NPV) of all cash flows from an investment equal to zero."
+  },
+  {
+    "question": "What are mortgage-backed securities?",
+    "answer": "Mortgage-backed securities are financial instruments backed by a pool of mortgages. They allow investors to purchase a share of the cash flows from a large number of mortgages, reducing risk compared to investing in individual mortgages."
+  }
+]

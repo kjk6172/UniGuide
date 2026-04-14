@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spam and potential cyber threats."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript is required to decode email addresses on Cloudflare-protected websites as it helps in revealing the hidden email addresses."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites protected by Cloudflare to prevent them from being accessed by malicious bots and potential spammers."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal in this context?",
+    "answer": "The 'Your IP' section reveals your Internet Protocol (IP) address, which is a unique identifier for devices connected to a computer network."
+  },
+  {
+    "question": "Who provides performance and security services mentioned on the website?",
+    "answer": "Performance and security services are provided by Cloudflare."
+  },
+  {
+    "question": "What is the significance of the 'Cloudflare Ray ID' displayed on the website?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a specific request or response that helps in troubleshooting and tracking issues related to Cloudflare."
+  },
+  {
+    "question": "What does the IP address '2604:fa00:123:82:4d7c:147e:2082:b21e' represent?",
+    "answer": "The IP address '2604:fa00:123:82:4d7c:147e:2082:b21e' represents the user's Internet Protocol (IP) address, which is a unique identifier for devices connected to a computer network."
+  }
+]

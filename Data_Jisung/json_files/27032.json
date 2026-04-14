@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can you split a worksheet in Minitab based on the value of a variable?",
+    "answer": "In Minitab, you can split a worksheet based on the value of a variable by selecting 'Data' >> 'Split Worksheet...'. In the dialog box that appears, specify the variable you want to use for splitting in the 'By variables' field and select 'OK.'"
+  },
+  {
+    "question": "What is the purpose of specifying the variable in the 'By' field when splitting a worksheet in Minitab?",
+    "answer": "Specifying the variable in the 'By' field tells Minitab to split the worksheet based on the values of that particular variable. This allows for separate analysis of different groups or subsets within the data."
+  },
+  {
+    "question": "What happens after you specify the variable and select 'OK' when splitting a worksheet in Minitab?",
+    "answer": "After selecting 'OK', new worksheets based on the original worksheet will appear, each representing a different group or subset of data based on the specified variable."
+  },
+  {
+    "question": "What is an example of data that could be split using Minitab's 'Split Worksheet' feature?",
+    "answer": "An example of data that could be split using Minitab's 'Split Worksheet' feature is the relationship between operating cost per mile and cruising speed for two different makes of truck tires, as described in Neter, Kutner, et al (1996)."
+  },
+  {
+    "question": "How can you access the Minitab dialog box to split a worksheet?",
+    "answer": "To access the Minitab dialog box for splitting a worksheet, select 'Data' from the main menu and then choose 'Split Worksheet...'. This will open the necessary dialog box."
+  },
+  {
+    "question": "What is the output of splitting a worksheet in Minitab based on a variable?",
+    "answer": "The output of splitting a worksheet in Minitab based on a variable is multiple new worksheets, each containing data for a different group or subset based on the specified variable."
+  },
+  {
+    "question": "What is the purpose of the 'make' variable in the example provided?",
+    "answer": "In the example provided, the 'make' variable is used to split the worksheet into two separate worksheets, one for each make of truck tire."
+  },
+  {
+    "question": "What are some other features related to data splitting in Minitab?",
+    "answer": "Some other features related to data splitting in Minitab include randomly sampling data with replacement from columns and storing residuals, leverages, and influence measures."
+  },
+  {
+    "question": "Is there a video review available for the 'Split Worksheet' feature in Minitab?",
+    "answer": "Yes, there is a video review available for the 'Split Worksheet' feature in Minitab. It can be accessed by clicking on the 'Video Review' button within the Minitab interface."
+  },
+  {
+    "question": "What is the source of the example data used in the context provided?",
+    "answer": "The example data used in the context provided is from Neter, Kutner, et al (1996), specifically on page 493."
+  }
+]

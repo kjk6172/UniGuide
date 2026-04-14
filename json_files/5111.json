@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What do researchers led by Penn State find about the impact of air pollutants on bees' foraging?",
+    "answer": "The researchers found that air pollutants interact with and break down plant-emitted scent molecules, which insect pollinators use to locate food. This pollution-modified plant odor can confuse bees, increasing their foraging time and decreasing pollination efficiency."
+  },
+  {
+    "question": "How do wind currents affect the detection of floral scent molecules by bees?",
+    "answer": "Wind currents can carry these scent molecules up to thousands of feet from their original source to where bees have their hives. Each insect has a detection threshold for certain kinds of scents and they find food by moving from areas of low concentrations of scents to areas of high concentrations."
+  },
+  {
+    "question": "What happens when plant-emitted hydrocarbons interact with ozone?",
+    "answer": "Plant-emitted hydrocarbons break down through chemical interactions with certain air pollutants such as ozone. This breakdown process results in the creation of more air pollutants, including hydroxyl and nitrate radicals, which further increase the breakdown rate of plant odors."
+  },
+  {
+    "question": "How did the researchers study the impact of air pollution on bees' ability to find food?",
+    "answer": "The researchers used a computer simulation to estimate changes in concentrations of flower scents as a result of air turbulence and chemical interactions. They then ran 90,000 simulations representing various bees' foraging and movement patterns amid differing scent levels modified by air pollution and diluted by wind speeds."
+  },
+  {
+    "question": "What is the impact of increased air pollution on the lifetime and travel distance of scent molecules?",
+    "answer": "As air pollution increases, hydrocarbons' lifetime and travel distance decreases. For example, at 60 parts per billion ozone levels, the researchers found that enough chemical changes took place to thoroughly confuse bees and hinder their ability to identify the plumes of floral scents they needed to locate food."
+  },
+  {
+    "question": "What is the effect of air pollution on the detection of scent molecules by bees?",
+    "answer": "In an ozone-polluted environment, it takes longer for bees to detect scent molecules. For instance, at 20 parts per billion ozone, it took 180 minutes for the same amount of bees to find the scent that would take only 10 minutes in an ozone-free environment."
+  },
+  {
+    "question": "What are the potential impacts of declines in pollination of wild plants due to air pollution?",
+    "answer": "Declines in the pollination of wild plants may lead to increases in the population of plants that do not rely on pollinators, and pollinator declines would lead to decreases in crop yields."
+  },
+  {
+    "question": "What factors are affecting the decline in bee populations?",
+    "answer": "Air pollution is one of many factors influencing the decline of the bee population. According to the U.S. Department of Agriculture, managed honeybee populations in the U.S. have declined between 25 and 45 percent per year since 2010."
+  },
+  {
+    "question": "Who collaborated on this research and who funded it?",
+    "answer": "Bicheng Chen and Kenneth Pratt from Penn State, Marcelo Chamecki from the University of California, Los Angeles, T'ai Roulston from the University of Virginia, and the National Science Foundation and the Penn State Institutes of Energy and the Environment supported this research."
+  }
+]

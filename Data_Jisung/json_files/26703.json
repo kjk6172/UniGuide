@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the formula for a /(1-\\alpha)100% confidence interval for the mean of Y?",
+    "answer": "The formula is: \n\n\\(\\hat{y} \\pm t_{\\alpha/2,n-2}\\sqrt{MSE} \\sqrt{\\dfrac{1}{n}+\\dfrac{(x-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}}\\)"
+  },
+  {
+    "question": "What is the proof for the formula of a /(1-\\alpha)100% confidence interval for the mean of Y?",
+    "answer": "The proof involves deriving the distribution of the point estimate of the mean, and then manipulating that distribution to find the confidence interval."
+  },
+  {
+    "question": "What is the role of t-distribution in finding a confidence interval for the mean of Y?",
+    "answer": "The t-distribution is used to determine the critical value (t-score) needed to find the confidence interval. The degree of freedom (n-2) is used in the t-distribution calculation."
+  },
+  {
+    "question": "What is the role of MSE (Mean Squared Error) in finding a confidence interval for the mean of Y?",
+    "answer": "MSE is used to calculate the standard error of the estimate, which is a key component in the formula for the confidence interval."
+  },
+  {
+    "question": "What is the role of n (sample size) in finding a confidence interval for the mean of Y?",
+    "answer": "n is used to calculate the standard error of the estimate, which is a key component in the formula for the confidence interval. Larger sample sizes lead to shorter confidence intervals."
+  },
+  {
+    "question": "What is the role of x (predictor variable) and \\bar{x} (mean of predictor variable) in finding a confidence interval for the mean of Y?",
+    "answer": "x and \\bar{x} are used to calculate the term that determines the width of the confidence interval. Choosing predictor values that are spread out can lead to narrower confidence intervals."
+  },
+  {
+    "question": "How can we get a narrower confidence interval for the mean of Y?",
+    "answer": "We can estimate the mean at the mean of the predictor values, decrease the confidence level, increase the sample size, choose predictor values that are quite spread out."
+  },
+  {
+    "question": "What is an example of using the formula for a confidence interval for the mean of Y?",
+    "answer": "The Old Faithful Geyser data was used as an example to calculate the 95% confidence interval for the mean time until the next eruption if the previous eruption lasted 4.8 minutes or 3.5 minutes."
+  },
+  {
+    "question": "What is the significance of the length of a confidence interval for the mean of Y?",
+    "answer": "The length of the confidence interval gives an idea of the uncertainty in the estimate of the mean. A shorter interval indicates more certainty, while a longer interval indicates more uncertainty."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Penn State's commitment regarding website accessibility?",
+    "answer": "Penn State is committed, through Policy AD69, to ensuring that people with disabilities have an opportunity equal to that of their nondisabled peers to participate in the University's programs, benefits, and services, including those delivered through electronic and information technology."
+  },
+  {
+    "question": "How can I report a web page or application that is not accessible at Penn State?",
+    "answer": "If you discover a web page or application that is not accessible or does not conform to Policy AD69, please contact the IT Accessibility Team by email at accessibility@psu.edu."
+  },
+  {
+    "question": "Where can Penn State students with disabilities find support?",
+    "answer": "Penn State students with disabilities are supported by Student Disability Resources (SDR). For appointments, call 814-863-1807."
+  },
+  {
+    "question": "What is Penn State's policy on accessibility of web pages?",
+    "answer": "Penn State implemented Policy AD69 Accessibility of Web Pages, and the College of Agricultural Sciences and Penn State Extension are committed to complying with the Web Content Accessibility Guidelines (WCAG) Version 2.0, AA conformance level."
+  },
+  {
+    "question": "What are some efforts Penn State is making to make its websites more accessible?",
+    "answer": "Penn State's efforts include converting PDF files to accessible web content, using proper heading tags and site structure, using the alt attribute on images, providing captions on videos, using descriptive text for links instead of generic words like 'click here.', providing proper contrast between text and background colors, providing online tutorials on best practices for its hundreds of content providers."
+  },
+  {
+    "question": "Where can I find a form to report accessibility issues at Penn State?",
+    "answer": "If you have any questions, or if you find a page on our site that does not meet accessibility requirements, please contact us via this form: [Your Name], [Your E-Mail Address], [Accessibility Issues], [Please describe any accessibility issues or problems that we need to address.]"
+  },
+  {
+    "question": "Who should Penn State students at commonwealth campuses contact for disability coordination?",
+    "answer": "If you are a Penn State student located at a commonwealth campus, please contact your local campus disability coordinator."
+  },
+  {
+    "question": "Where can I file a formal grievance based on disability discrimination at Penn State?",
+    "answer": "If you believe you are experiencing or witnessing discrimination based on disability, you may file a formal grievance with Penn State's Office of Equal Opportunity and Access."
+  },
+  {
+    "question": "What is the purpose of the accessibility statement on Penn State's website?",
+    "answer": "The College of Ag Sciences is committed to making its websites accessible to all users, and welcomes comments or suggestions on access improvements. The accessibility statement also provides information on how to report issues and seek support."
+  }
+]

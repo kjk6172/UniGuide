@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Digital Commons' commitment to web accessibility?",
+    "answer": "Digital Commons is committed to web accessibility for all, regardless of ability or disability. They work continually to improve the accessibility and usability of Digital Commons, informed by web accessibility standards."
+  },
+  {
+    "question": "What guidelines and standards does Digital Commons aim to meet?",
+    "answer": "Digital Commons endeavors to meet all guidelines and standards established by the World Wide Web Consortium's Web Content Accessibility Guidelines (WCAG) 2.1 at level AA conformance, and Section 508 of the Federal Rehabilitation Act."
+  },
+  {
+    "question": "What is the current level of WCAG 2.1 compliance for Digital Commons?",
+    "answer": "Digital Commons is partially compliant with WCAG 2.1 at level AA, and they make continual improvements with the aim of achieving full compliance."
+  },
+  {
+    "question": "Where can I find a detailed review of Digital Commons' conformance to WCAG 2.1 success criteria?",
+    "answer": "A detailed review can be found in the Voluntary Product Accessibility Template (VPAT) document produced by the members of the Elsevier and Digital Commons internal accessibility teams."
+  },
+  {
+    "question": "What is the role of the internal accessibility team at Digital Commons?",
+    "answer": "The dedicated internal accessibility team evaluates, supports, and improves web accessibility on Digital Commons platforms."
+  },
+  {
+    "question": "How can I contact Digital Commons for accessibility questions or to report issues?",
+    "answer": "You can contact Digital Commons Consulting Services via email at [email protected] or by phone at +1 (510) 665-1200 ext. 2."
+  },
+  {
+    "question": "What accessibility features are available for PDF files on Digital Commons?",
+    "answer": "PDF files may include tagged PDFs for users of assistive technology, searchable text or Optical Character Recognition (OCR), and a standard Digital Commons cover page with appropriate tags."
+  },
+  {
+    "question": "What is the structure of pages on Insight @ Dickinson Law?",
+    "answer": "Pages comprise a header bar, main content area, sidebar, and footer. When CSS is disabled or using assistive technology, the sections are read in the above order."
+  },
+  {
+    "question": "What are access keys and how can they be used on Insight @ Dickinson Law?",
+    "answer": "Access keys allow users to jump to specific elements of a web page using keyboard shortcuts. Access key modifiers differ between browsers and platforms, and all pages in Insight @ Dickinson Law define numeric access keys for navigation."
+  }
+]

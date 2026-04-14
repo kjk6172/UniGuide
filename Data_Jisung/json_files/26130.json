@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What mathematical operations are required for STAT 200?",
+    "answer": "STAT 200 requires knowledge of addition, subtraction, division, multiplication, radicals (i.e., square roots), exponents, summations (\\(\\sum\\)), factorials (!), and basic algebraic operations."
+  },
+  {
+    "question": "What do the review materials cover in terms of statistics?",
+    "answer": "The review materials provide a review of key statistical concepts and procedures, including populations and parameters, confidence intervals, hypothesis testing procedures, chi-square analysis, tests of proportion, and power analysis."
+  },
+  {
+    "question": "Is calculus important for the course?",
+    "answer": "Yes, it is imperative to have a working knowledge of multidimensional calculus as a prerequisite, including differentiation, integration, series, limits, and multivariate calculus."
+  },
+  {
+    "question": "What is the importance of matrix algebra in the course?",
+    "answer": "Students who do not have a foundation in matrix algebra or have not reviewed this material within the past couple of years may struggle with the concepts and methods that build on this foundation."
+  },
+  {
+    "question": "What mathematical operations are included in summations (\\(\\sum\\))?",
+    "answer": "Summations (\\(\\sum\\)) involve adding a sequence of terms, often indexed by integers."
+  },
+  {
+    "question": "What is the role of factorials (!) in mathematics?",
+    "answer": "Factorials are a mathematical function that represents the product of an integer and all the integers below it down to 1. For example, 5! (factorial of 5) equals 5*4*3*2*1."
+  },
+  {
+    "question": "What is multivariate calculus?",
+    "answer": "Multivariate calculus is a branch of mathematics that deals with functions of multiple variables and their derivatives, integrals, and limits."
+  },
+  {
+    "question": "What are confidence intervals and how are they interpreted?",
+    "answer": "Confidence intervals are ranges of values that estimate a population parameter with a specified level of certainty. The interpretation involves understanding the range within which the true population parameter is likely to fall."
+  },
+  {
+    "question": "What are hypothesis testing procedures?",
+    "answer": "Hypothesis testing procedures are statistical methods used to evaluate whether observed data support or contradict a proposed statement (hypothesis) about a population. They include the critical value approach and the P-value approach."
+  },
+  {
+    "question": "What is chi-square analysis?",
+    "answer": "Chi-square analysis is a statistical test used to determine whether there is a significant difference between observed frequencies and expected frequencies in a categorical data set."
+  }
+]

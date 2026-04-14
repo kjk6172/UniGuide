@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is William Noid and what is his professional position?",
+    "answer": "William Noid is a Professor of Chemistry at Pennsylvania State University. He specializes in Biological, Computational, Theoretical, Physical, Biophysical, Bio Structure and Function."
+  },
+  {
+    "question": "Where can William Noid's office be found?",
+    "answer": "William Noid's office is located at 528 Chemistry Building, University Park, PA 16802."
+  },
+  {
+    "question": "What are some of the key interests of William Noid's research group?",
+    "answer": "The primary focus of William Noid's research group is developing rigorous statistical mechanical theories and computational methodologies for multiscale modeling, particularly for soft materials like liquids, peptides, polymers, proteins, nucleic acids, etc."
+  },
+  {
+    "question": "What are coarse-grained (CG) models and why are they important?",
+    "answer": "Coarse-grained (CG) models represent each molecule with relatively few interaction sites that correspond to groups of one or more atoms. They provide the computational efficiency necessary for addressing physically relevant time- and length scales, and they eliminate unnecessary atomic details, focusing on essential system features."
+  },
+  {
+    "question": "What are some challenges associated with CG models?",
+    "answer": "The utility of CG models fundamentally depends upon their ability to accurately describe the 'correct physics' governing the phenomenon of interest. However, it remains challenging to determine the appropriate interactions between the CG sites, and a CG model optimized for a particular protein may not be transferable to other proteins."
+  },
+  {
+    "question": "What is the Yvon-Born-Green theory and how does it relate to William Noid's research?",
+    "answer": "William Noid's research group has generalized the Yvon-Born-Green theory, providing the first variational framework for directly determining the set of potentials that provide an optimal approximation to the many-body potential of mean force for complex molecular systems."
+  },
+  {
+    "question": "What are some collaborative projects William Noid's group has been involved in?",
+    "answer": "William Noid's group collaborates with experimentalists, most recently interpreting experimental measurements by the Cremer laboratory at PSU regarding osmolytes and their effects on protein thermodynamic stability."
+  },
+  {
+    "question": "What are some notable publications from William Noid's research group?",
+    "answer": "Notable publications include 'Exploring the landscape of model representations' (2020), 'Dual approach for effective potentials that accurately model structure and energetics' (2019), and 'Trimethylamino N-oxide (TMAO) stabilizes proteins via a distinct mechanism compared with betaine and glycine' (2017)."
+  },
+  {
+    "question": "How can one contact William Noid?",
+    "answer": "William Noid can be contacted via email at wgn1@psu.edu or by phone at (814) 867-2387."
+  }
+]

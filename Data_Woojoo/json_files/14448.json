@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is IST 432: Legal and Regulatory Environment of Information Science and Technology, offering 3 credits."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "Topics include the legal environment of information technology, constitutional/political issues, intellectual property, management, e-commerce, privacy, access, computer contracting, cyberspace regulation."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The course aims to examine the legal, regulatory, and political environment within which intellectual property rights and contracting issues, licensing of information and products, data protection, patents, cyberspace regulation, and implications for personal privacy are addressed."
+  },
+  {
+    "question": "What challenges does the course focus on regarding technology and regulation?",
+    "answer": "The course focuses on where technology is making regulation difficult by challenging previous concepts upon which our legal and regulatory systems depend."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in this course?",
+    "answer": "Enrolled students must have completed IST 301, ETI 301, or SRA 231 before taking IST 432."
+  },
+  {
+    "question": "What kind of economy is heavily dependent upon the new information technologies?",
+    "answer": "The global economy is heavily dependent upon networked information, hardware, software, and electronic commerce due to the new information technologies."
+  },
+  {
+    "question": "Why are new solutions elusive in the context of the new technologies and their legal environment?",
+    "answer": "New solutions are elusive because of the complexity of the environment created by the new technologies, which pose problems that existing laws or legislation are often inadequate to cope with."
+  },
+  {
+    "question": "What is the main focus of this course regarding personal privacy?",
+    "answer": "The course focuses on the implications for personal privacy within the legal and regulatory environment of information technology."
+  },
+  {
+    "question": "What does the course aim to achieve in terms of intellectual property rights?",
+    "answer": "The course aims to examine intellectual property rights within the legal, regulatory, and political environment."
+  },
+  {
+    "question": "What is the significance of licensing of information and products in this course?",
+    "answer": "Licensing of information and products is a significant topic covered in this course, focusing on contracting issues and data protection."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page on the website?",
+    "answer": "Reset your password"
+  },
+  {
+    "question": "What action requires JavaScript to be enabled on this page?",
+    "answer": "Using this form for password reset"
+  },
+  {
+    "question": "What information is needed to initiate the password reset process?",
+    "answer": "Username or email address associated with the account"
+  },
+  {
+    "question": "How will the password reset instructions be delivered?",
+    "answer": "Via email to the registered email address"
+  },
+  {
+    "question": "What action triggers the delivery of password reset instructions?",
+    "answer": "Submitting the form on the page"
+  },
+  {
+    "question": "Is there any content before or after the JSON array provided?",
+    "answer": "No, the context only includes the information within the breadcrumb and the password reset page"
+  },
+  {
+    "question": "What are the primary tabs on this page?",
+    "answer": "Log in and Reset your password"
+  },
+  {
+    "question": "Is there a way to log in from this page?",
+    "answer": "Yes, there is a 'Log in' tab available"
+  },
+  {
+    "question": "What happens if JavaScript is not enabled on the page?",
+    "answer": "The form for password reset cannot be used"
+  },
+  {
+    "question": "What action should be taken if the password reset instructions are not received after submitting the form?",
+    "answer": "Check the spam folder, ensure the email address is correct, and try again if necessary"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What do I need to enable to decode the email address on a website protected by Cloudflare?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What service does Cloudflare provide for website performance and security?",
+    "answer": "Cloudflare provides a service for website performance and security."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses and providing a service for website performance and security."
+  },
+  {
+    "question": "Why does the website indicate that I need to enable JavaScript to decode the email address?",
+    "answer": "The website indicates that you need to enable JavaScript to decode the email address because Cloudflare uses JavaScript to hide and reveal email addresses on its protected websites."
+  },
+  {
+    "question": "What is the purpose of the 'Click to reveal' feature on the website?",
+    "answer": "The 'Click to reveal' feature on the website allows users to view their IP address, which may be hidden by default for privacy reasons."
+  },
+  {
+    "question": "What does the 'Ray ID' represent in the context of this website?",
+    "answer": "The 'Ray ID' is a unique identifier assigned to each request that passes through Cloudflare's network. It helps with troubleshooting and identifying specific requests."
+  }
+]

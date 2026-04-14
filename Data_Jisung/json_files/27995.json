@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and what are its credits?",
+    "answer": "The course is PHYS 212 General Physics: Electricity and Magnetism, and it offers 4 credits."
+  },
+  {
+    "question": "What topics does the course cover?",
+    "answer": "The course covers electric charge and electric fields, Gauss's law, electric potential, capacitance, current, resistance, circuits, magnetic fields, fields due to currents, induction and inductance, magnetism of matter, Maxwell's equations, and electromagnetic oscillations."
+  },
+  {
+    "question": "What is the purpose of the course?",
+    "answer": "The course aims to provide students with a working knowledge of the elementary physics principles mentioned above, as well as their applications, and to enhance their conceptual understanding of physical laws."
+  },
+  {
+    "question": "How does the model of instruction vary at different campuses?",
+    "answer": "The exact model of instruction varies at different campuses due to different resources and class sizes."
+  },
+  {
+    "question": "What activities are expected in this course?",
+    "answer": "Students attend several class meetings including at least one lab or activity period per week. Use of a combination of computer-based and traditional lab exercises is expected, and collaborative learning exercises will be used in both small class settings."
+  },
+  {
+    "question": "What methods are stressed in the laboratory/activity period?",
+    "answer": "The introduction of data acquisition and analysis methods (often making use of modern computer tools) will be stressed in the laboratory/activity period."
+  },
+  {
+    "question": "How is the course evaluated?",
+    "answer": "Course evaluation is based on a combination of assessments such as homework, quizzes, lab reports, midterm and final exams, and other evaluative tools."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisites for this course at enrollment are MATH 140 and PHYS 211."
+  },
+  {
+    "question": "Which concurrent courses can be taken alongside PHYS 212?",
+    "answer": "MATH 141 can be taken concurrently with PHYS 212."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for this course?",
+    "answer": "The GenEd Learning Objectives for this course are Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  }
+]

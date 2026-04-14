@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How many microphones are available in the VO booths?",
+    "answer": "There are one microphone per booth, and there are 3 VO booths available."
+  },
+  {
+    "question": "How many microphones are available in the studios?",
+    "answer": "The studios contain 2-3 microphones each, and there are 2 studios available."
+  },
+  {
+    "question": "Who is eligible to use the facilities at the Bellisario College of Communications?",
+    "answer": "Only students in the Bellisario College of Communications can access these facilities."
+  },
+  {
+    "question": "What steps do you need to take before accessing the facilities for the first time?",
+    "answer": "Before access is granted, you must schedule a workshop on how to use the facility or have attended a class that had a workshop."
+  },
+  {
+    "question": "How can you record voice in these facilities?",
+    "answer": "Voice recording can be done on an SD card (32gb or less) or into the computer via Adobe Audition or Premiere. Prior registration for those programs is required."
+  },
+  {
+    "question": "How much time is granted in the facilities?",
+    "answer": "One hour of time is granted, and over one hour you may be booted due to availability."
+  },
+  {
+    "question": "What are the rules regarding food and drinks in the studios?",
+    "answer": "No food is allowed in the studios. Drinks must be capped."
+  },
+  {
+    "question": "Who should you contact if there's an equipment problem?",
+    "answer": "Equipment problems must be reported immediately."
+  },
+  {
+    "question": "Why is it beneficial to get trained early on the facility equipment?",
+    "answer": "The earlier you are trained on the facility equipment, the faster you can use them."
+  },
+  {
+    "question": "What are the requirements for non-class podcasts in multi mic studios?",
+    "answer": "Non-class podcasts in multi mic studios are set for 1 day 1 set hour per week, with no deviations."
+  }
+]

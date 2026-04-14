@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is MATH 220 Matrices, offering 2-3 credits."
+  },
+  {
+    "question": "What are the topics covered in MATH 220?",
+    "answer": "Topics include systems of linear equations, matrix algebra, eigenvalues and eigenvectors, and linear systems of differential equations."
+  },
+  {
+    "question": "Does MATH 220 meet the Bachelor of Arts degree requirements?",
+    "answer": "Yes, MATH 220 meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What is the initial focus of MATH 220?",
+    "answer": "The initial portion of the course teaches the fundamentals of solving linear systems, using matrices and fundamental techniques for working with matrices."
+  },
+  {
+    "question": "What is introduced in the course to test for invertibility?",
+    "answer": "The determinant of a matrix is introduced as a tool to test for invertibility."
+  },
+  {
+    "question": "What are eigenvectors and eigenvalues developed for in MATH 220?",
+    "answer": "Eigenvectors and eigenvalues are developed to analyze complicated matrix problems into simpler components."
+  },
+  {
+    "question": "What is the concept of a vector space introduced in MATH 220?",
+    "answer": "The concept of a vector space is introduced, which is crucial for future linear algebra courses."
+  },
+  {
+    "question": "Who are some examples of students that take MATH 220?",
+    "answer": "Students majoring in engineering programs, the sciences, and mathematics often take MATH 220, including those for whom it is a required course in their degree program."
+  },
+  {
+    "question": "What are the prerequisites enforced at enrollment for MATH 220?",
+    "answer": "The enforced prerequisites at enrollment for MATH 220 include MATH 110, MATH 140, MATH 140B, MATH 140E, MATH 140G, or MATH 140H."
+  },
+  {
+    "question": "What are the GenEd learning objectives for MATH 220?",
+    "answer": "The GenEd learning objectives for MATH 220 include critical and analytical thinking and key literacies."
+  }
+]

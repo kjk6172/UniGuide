@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the event name?",
+    "answer": "Virtual Open House (Afternoon Session)"
+  },
+  {
+    "question": "When does the event take place?",
+    "answer": "October 2, 2025 / 12:00 pm - 2:00 pm EDT"
+  },
+  {
+    "question": "What university is hosting this event?",
+    "answer": "Penn State World Campus"
+  },
+  {
+    "question": "What is the purpose of the event?",
+    "answer": "To connect with several Penn State World Campus departments and prospective students."
+  },
+  {
+    "question": "Is the event flexible?",
+    "answer": "Yes, the event is flexible and can be customized according to individual interests."
+  },
+  {
+    "question": "What are the modes of interaction during the open house?",
+    "answer": "One-on-one text-based chats with members of the team for up to 20 minutes or open discussions with other prospective students."
+  },
+  {
+    "question": "How can I register for the event?",
+    "answer": "By clicking on the 'Register' link provided in the context."
+  },
+  {
+    "question": "Where can I find a list of all events?",
+    "answer": "By clicking on the 'View all events' link provided in the context."
+  },
+  {
+    "question": "What is the duration of one-on-one chats during the open house?",
+    "answer": "Up to 20 minutes"
+  },
+  {
+    "question": "Can I join multiple one-on-one chats during the open house?",
+    "answer": "Yes, you can drop in throughout the open house to join multiple one-on-one chats."
+  }
+]

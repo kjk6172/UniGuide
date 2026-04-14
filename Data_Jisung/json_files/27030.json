@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can you perform a t-test for a population mean using Minitab?",
+    "answer": "You can perform a t-test for a population mean using Minitab by selecting 'Stat' >> 'Basic Statistics' >> '1 Sample t'. Then, select 'Samples in columns', choose the variable you want to analyze, enter the assumed value of the mean under the null hypothesis in the 'Test mean' box, select the direction of the alternative hypothesis from the 'Alternative' option, and finally click 'OK'."
+  },
+  {
+    "question": "What is the procedure for selecting the variable to analyze in Minitab's t-test?",
+    "answer": "To select the variable to analyze in Minitab's t-test, you should click or highlight the variable and then click once on 'Select'. The selected variable will appear in the box labeled 'Samples in columns'."
+  },
+  {
+    "question": "What is the purpose of the 'Test mean' box in Minitab's t-test?",
+    "answer": "The 'Test mean' box in Minitab's t-test is used to enter the assumed value of the mean under the null hypothesis."
+  },
+  {
+    "question": "What options should be selected for the alternative hypothesis in Minitab's t-test?",
+    "answer": "For the alternative hypothesis in Minitab's t-test, you should use the pull-down options to select the direction of the alternative hypothesis (less than, not equal, greater than)."
+  },
+  {
+    "question": "What is ignored in the 'Confidence level' box during the t-test in Minitab?",
+    "answer": "The 'Confidence level' box should be ignored during the t-test in Minitab."
+  },
+  {
+    "question": "How can you determine a 95% confidence interval for the mean iron intake of all women in a population using Minitab?",
+    "answer": "To determine a 95% confidence interval for the mean iron intake of all women in a population using Minitab, perform a one-sample t-test with the null hypothesis set as the recommended daily iron intake (15 mg), and the alternative hypothesis set against values less than 15. The 95% upper bound will be provided in the output."
+  },
+  {
+    "question": "What is the name of the dataset containing the iron intakes of a random sample of American females between the ages of 11 and 50?",
+    "answer": "The dataset containing the iron intakes of a random sample of American females between the ages of 11 and 50 is 'irondef.txt'."
+  },
+  {
+    "question": "What is the recommended daily iron intake for females between the ages of 11 and 50 according to the US National Research Council?",
+    "answer": "The US National Research Council currently recommends that females between the ages of 11 and 50 intake 15 milligrams of iron daily."
+  },
+  {
+    "question": "What is the output provided by Minitab after performing a t-test?",
+    "answer": "After performing a t-test in Minitab, the output will appear in the session window and includes information such as the variable, number of observations (N), mean, standard deviation (StDev), standard error of the mean (SE Mean), 95% upper bound, t-value, p-value, and whether to reject or fail to reject the null hypothesis."
+  },
+  {
+    "question": "What does the 'P' value in Minitab's t-test output represent?",
+    "answer": "The 'P' value in Minitab's t-test output represents the probability of observing a result as extreme or more extreme than the one obtained, given that the null hypothesis is true. A smaller 'P' value indicates stronger evidence against the null hypothesis."
+  }
+]

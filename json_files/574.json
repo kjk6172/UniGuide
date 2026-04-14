@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the course name for CMPSC 448?",
+    "answer": "Machine Learning and Algorithmic AI"
+  },
+  {
+    "question": "How many credits does CMPSC 448 offer?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What are the topics covered in CMPSC 448?",
+    "answer": "Evaluation and use of machine learning models; algorithmic elements of artificial intelligence."
+  },
+  {
+    "question": "What is the prerequisite for enrollment in CMPSC 448 regarding statistics courses?",
+    "answer": "(STAT 319 or STAT 415)"
+  },
+  {
+    "question": "What is the prerequisite for enrollment in CMPSC 448 regarding computer science courses?",
+    "answer": "(CMPSC 122 or CMPSC 132)"
+  },
+  {
+    "question": "Is there a specific prerequisite for enrolling in both statistics and computer science courses for CMPSC 448?",
+    "answer": "Yes, both prerequisites must be met."
+  },
+  {
+    "question": "What are the two possible prerequisites for CMPSC 122 or CMPSC 132 in CMPSC 448?",
+    "answer": "(CMPSC 122 or CMPSC 132)"
+  },
+  {
+    "question": "What are the two possible prerequisites for STAT 319 or STAT 415 in CMPSC 448?",
+    "answer": "(STAT 319 or STAT 415)"
+  },
+  {
+    "question": "What is the purpose of the prerequisites for CMPSC 448?",
+    "answer": "To ensure that students have the necessary background knowledge to succeed in the course."
+  }
+]

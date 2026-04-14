@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What new technique has been developed to reduce the cost barrier for mass producing proton exchange membrane-based fuels cells?",
+    "answer": "A team of researchers led by Penn State developed a method that replicates a process used in computer chip manufacturing."
+  },
+  {
+    "question": "Which journal did the researchers publish their results in?",
+    "answer": "They published their results in JACS Au, an open-access journal of the American Chemical Society."
+  },
+  {
+    "question": "Who is the corresponding author of the research paper?",
+    "answer": "The corresponding author is Christopher Arges, an associate professor in the Department of Chemical Engineering and a faculty member in the Institutes of Energy and the Environment."
+  },
+  {
+    "question": "What process did the team adopt for the first time to make electrodes with a very low loading of PGM?",
+    "answer": "They adopted block copolymer lithography, a bottom-up lithographic patterning process used to make dense patterns at feature sizes of 6 to 40 nanometers over large areas."
+  },
+  {
+    "question": "What is the advantage of fuel cell electric vehicles for heavy-duty vehicles and vehicles that constantly need to move goods and people?",
+    "answer": "Fuel cell electric vehicles offer high energy density when the vehicle is large and needs to travel a large distance."
+  },
+  {
+    "question": "What are the byproducts of the electrochemical reaction in fuel cells?",
+    "answer": "The only byproduct is water."
+  },
+  {
+    "question": "How many fuel cell electric vehicles have been sold in the U.S. since 2012 compared to battery electric vehicles?",
+    "answer": "Approximately 15,000 fuel cell electric vehicles have been sold in the U.S., compared to 2.5 million battery electric vehicles."
+  },
+  {
+    "question": "What is the team's new extended surface electrocatalyst being used for?",
+    "answer": "The team's new extended surface electrocatalyst can be used for other electrochemical processes involving water electrolysis for making green hydrogen."
+  },
+  {
+    "question": "Which department and institute does Christopher Arges belong to at Penn State?",
+    "answer": "Christopher Arges is an associate professor in the Department of Chemical Engineering and a faculty member in the Institutes of Energy and the Environment."
+  },
+  {
+    "question": "Who funded the work upon which this paper was based?",
+    "answer": "The U.S. Department of Energy's Advanced Materials & Manufacturing Technologies Office supported the work."
+  }
+]

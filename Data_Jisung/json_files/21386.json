@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The Department of Geosciences"
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "Under 'About', then 'Mission and Strategic Plan'"
+  },
+  {
+    "question": "How can I apply for undergraduate programs in Geosciences?",
+    "answer": "Under 'Undergraduate', then 'Admissions and Aid', then 'How to Apply'"
+  },
+  {
+    "question": "Where can I find a directory of the department's faculty members?",
+    "answer": "Under 'About Main Menu - Col 2', then 'Our People', then 'Faculty Directory'"
+  },
+  {
+    "question": "What are some research focus areas in the Department of Geosciences?",
+    "answer": "Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, Geochemistry, Geodynamics and Geophysics, Ice, Climate, and Hydrosphere, Landscape Dynamics, Paleobiology, Planetary Geology and Evolution, Remote Sensing and Geodesy, Structural Geology and Tectonics"
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions for the department?",
+    "answer": "Under 'News & Events', then 'Upcoming Recruitment Sessions'"
+  },
+  {
+    "question": "How can alumni get involved with the department?",
+    "answer": "Under 'Alumni Main Menu - Col 1', then 'Get Involved'"
+  },
+  {
+    "question": "Where can I find information about the department's research centers?",
+    "answer": "Under 'Research Main Menu - Col 4', then 'Research Centers'"
+  },
+  {
+    "question": "What is the name of the center that focuses on astrobiology research?",
+    "answer": "Astrobiology Research Center (ARC)"
+  },
+  {
+    "question": "Where can I find information about the department's diversity, equity, inclusion, and belonging initiatives?",
+    "answer": "Under 'About', then 'Diversity, Equity, Inclusion, and Belonging'"
+  }
+]

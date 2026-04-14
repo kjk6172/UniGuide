@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are researchers at Penn State looking into to improve energy storage?",
+    "answer": "Researchers at Penn State are exploring innovative ways to enhance energy storage in order to better utilize renewable energy technologies."
+  },
+  {
+    "question": "Why is it important for researchers to find a way to improve energy storage?",
+    "answer": "Ideally, they want to find some sort of energy storage technology that can complement renewables to help transition to a more sustainable energy infrastructure."
+  },
+  {
+    "question": "What are the primary obstacles stopping us from relying heavily on renewable energy systems?",
+    "answer": "One of the primary obstacles is that we can't regulate when they provide us power."
+  },
+  {
+    "question": "Which researchers at Penn State are using ligand chemistry to enhance battery chemistries?",
+    "answer": "Derek Hall, Christopher Gorski, and Serguei Lvov are using ligand chemistry to enhance the electrochemical performance of cheaper battery chemistries."
+  },
+  {
+    "question": "What is the goal of the research using ligand chemistry?",
+    "answer": "The goal is to try to find cheaper materials to make batteries with, as most cheap materials have small energy storage densities, which leads to poor battery performance."
+  },
+  {
+    "question": "Which metals are being used in the research along with ligands?",
+    "answer": "The researchers are using materials such as copper, iron, and chromium, which are cheaper than traditional materials like lithium, cobalt, and vanadium."
+  },
+  {
+    "question": "What is the title of the research project using ligand-enhanced redox flow batteries?",
+    "answer": "The project's title is ‘New Low-Cost Flow Battery Chemistries via Ligand-Enhanced Redox Reactions'."
+  },
+  {
+    "question": "What is the aim of another research project at Penn State?",
+    "answer": "The aim of this project is to enhance the performance and power output capabilities of flow batteries that are charged with waste heat rather than electricity."
+  },
+  {
+    "question": "Which software will be used for computational modeling in the waste heat research project?",
+    "answer": "COMSOL Multiphysics software will be used for computational modeling."
+  }
+]

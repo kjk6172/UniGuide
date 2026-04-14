@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should I do if I am experiencing a technical issue with one of the websites?",
+    "answer": "Contact our Website Administrator for assistance using this form."
+  },
+  {
+    "question": "Who should I contact for program or research support?",
+    "answer": "Contact our Technical Assistance team."
+  },
+  {
+    "question": "What information is required to report a website issue?",
+    "answer": "Name, Email, Website Issue, Website Name, and Website Address are required. An optional Describe the Issue field is also available."
+  },
+  {
+    "question": "Where can I find the form to contact the Website Administrator for assistance?",
+    "answer": "Use this form provided on the website."
+  },
+  {
+    "question": "Is it necessary to provide a detailed description of the issue when reporting it?",
+    "answer": "While not required, you can optionally describe the issue in more detail."
+  },
+  {
+    "question": "What happens if I don't have all the required information to report a website issue?",
+    "answer": "You may still submit the form with the available information. However, providing all requested details will help expedite the resolution process."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for website-related issues?",
+    "answer": "No, contact our Website Administrator for assistance with website issues."
+  },
+  {
+    "question": "Is there a specific email address to contact for technical support?",
+    "answer": "The form provided on the website is used to contact the Technical Assistance team and Website Administrator."
+  },
+  {
+    "question": "What should I do if I encounter an issue but don't know the name of the website?",
+    "answer": "Provide as much information as possible about the website, such as its address or a brief description, to help with identifying and addressing the issue."
+  },
+  {
+    "question": "Is there a specific deadline for reporting website issues?",
+    "answer": "There is no specified deadline for reporting website issues. However, it's recommended to report issues as soon as they occur to ensure prompt resolution."
+  }
+]

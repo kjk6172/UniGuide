@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the topic of Section 5 in the academic content?",
+    "answer": "Section 5 discusses more theory and practice, focusing on estimation and hypothesis testing, including finding sufficient statistics, defining the power of a hypothesis test, determining sample size for a powerful hypothesis test, investigating properties of a good hypothesis test, defining and deriving likelihood ratio tests, and choosing an appropriate statistical method."
+  },
+  {
+    "question": "What are sufficient statistics in the context of this academic content?",
+    "answer": "Sufficient statistics are statistics that contain all the information needed to estimate a parameter."
+  },
+  {
+    "question": "How is the power of a hypothesis test defined in this context?",
+    "answer": "The power of a hypothesis test is the probability that the test correctly rejects a false null hypothesis."
+  },
+  {
+    "question": "What factors determine the sample size necessary for conducting a 'powerful' hypothesis test according to the content?",
+    "answer": "The sample size necessary for conducting a powerful hypothesis test depends on factors such as the desired power, significance level, and effect size."
+  },
+  {
+    "question": "What properties should a good hypothesis test possess according to the content?",
+    "answer": "A good hypothesis test should have high power when the null hypothesis is false, low power when the null hypothesis is true, and be unbiased."
+  },
+  {
+    "question": "What are likelihood ratio tests as defined in this context?",
+    "answer": "Likelihood ratio tests are a method for testing hypotheses by comparing the likelihood of the observed data under the null and alternative hypotheses."
+  },
+  {
+    "question": "How does the content suggest choosing an appropriate statistical method for analyzing a given set of data?",
+    "answer": "The content suggests choosing an appropriate statistical method for analyzing a given set of data by considering the nature of the data and the research question."
+  },
+  {
+    "question": "What is the focus of Lesson 24 in the academic content?",
+    "answer": "Lesson 24 focuses on sufficient statistics."
+  },
+  {
+    "question": "Why are sufficient statistics important in statistical analysis according to the content?",
+    "answer": "Sufficient statistics are important because they contain all the information needed to estimate a parameter, making them useful for reducing the amount of data needed for analysis and simplifying computations."
+  },
+  {
+    "question": "What is the purpose of investigating the properties of a good hypothesis test according to the content?",
+    "answer": "Investigating the properties of a good hypothesis test helps ensure that the test is reliable and unbiased, and can correctly identify when the null hypothesis is false."
+  }
+]

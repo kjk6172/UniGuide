@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Do seniors earn higher semester grade point averages than freshmen?",
+    "answer": "Conduct a two-sample t-test for testing the difference in the mean GPA for seniors and the mean GPA for freshmen."
+  },
+  {
+    "question": "What is the relationship between the amount of alcohol consumed (in ounces) and the level of coordination (on a scale from 1 to 10)?",
+    "answer": "Conduct a linear regression analysis so that we can estimate: βλ = α + βx"
+  },
+  {
+    "question": "Are SAT scores and grade point averages linearly related?",
+    "answer": "Conduct a correlation analysis to test the null hypothesis: H0 : ω = 0 against the alternative hypothesis: HA : ω ≠ 0"
+  },
+  {
+    "question": "Is there a difference in the percentage of NCAA basketball players who graduate and NCAA football players who graduate?",
+    "answer": "Conduct a Z-test for comparing two proportions."
+  },
+  {
+    "question": "How many hours per week do PSU students study outside of class?",
+    "answer": "Calculate a one-sample t-interval for the mean μ"
+  },
+  {
+    "question": "How much more prevalent is lupus in women than in men?",
+    "answer": "Calculate a Z-interval for the difference in the two proportions."
+  },
+  {
+    "question": "Do PSU students drink, on average, more than one cup of coffee per day during finals week?",
+    "answer": "Conduct a one-sample t-test for testing H0: μ = 1 against HA: μ > 1"
+  },
+  {
+    "question": "Is the recovery time from a migraine headache related to the treatment (A, B, C)?",
+    "answer": "Conduct a one-factor analysis of variance for testing H0: μ₁ = μ₂ = μ₃ against HA: not all μ₁, μ₂, and μ₃ are equal."
+  },
+  {
+    "question": "Is there a relationship between political affilition (Democrat, Republican, Independent) and income level (Poor, Middle Class, Wealthy)?",
+    "answer": "Conduct a chi-square test."
+  },
+  {
+    "question": "How much heavier (in pounds) are 15-year-old boys than 13-year-old boys?",
+    "answer": "Calculate a two-sample t-interval for the difference in the two means."
+  }
+]

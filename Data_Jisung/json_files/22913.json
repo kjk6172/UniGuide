@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "EME 897 - Solar Energy Integration and Economics"
+  },
+  {
+    "question": "Who offers this course?",
+    "answer": "Penn State's World Campus and Distance Learning at the University of Freiburg"
+  },
+  {
+    "question": "What are the technical and economic aspects of the integration of solar energy into modern grid networks covered in this course?",
+    "answer": "The course covers topics such as generation patterns and forecasts, demand and supply matching, net load, grid parity, impact on electricity prices, frequency control, power quality, inverter control strategies, storage, investment appraisal, levelized cost of electricity, learning curves, value of solar generation/intermittency, market integration, optimal system sizing and design decisions, economic comparison of different PV technologies, business models, self-consumption, communities, off-grid solutions, microgrids."
+  },
+  {
+    "question": "What is the objective of this course?",
+    "answer": "The objective of this course is to facilitate comprehension of the implications, challenges, and possible solutions for a predominantly renewable energy grid system, specifically focusing on the role of solar PV power."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "The major assignments include a Model Project (50% of total course grade) and an exam after lesson 8 (50% of total course grade)."
+  },
+  {
+    "question": "How many hours per week should students expect to spend on class work?",
+    "answer": "Students can expect to spend an average of 8 - 10 hours per week on class work."
+  },
+  {
+    "question": "What is the course schedule like?",
+    "answer": "The course schedule includes weekly topics, discussions, assignments, and Zoom sessions. The schedule spans over 12 weeks, with an exam at week 8 and a final topic on week 12."
+  },
+  {
+    "question": "Are there any required materials for this course?",
+    "answer": "Typically, there are no required materials for this course. However, if there are changes, students will find a definitive list in the course syllabus or Canvas when the course begins."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "There are no prerequisites for this course."
+  },
+  {
+    "question": "What is the importance of policy and regulation in the solar industry, as covered in this course?",
+    "answer": "The importance of policy and regulation for the solar industry is a topic covered in week 9 of the course."
+  }
+]

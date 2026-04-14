@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Lack of Fit F-test used for in investigating new accounts data?",
+    "answer": "The Lack of Fit F-test is used to determine an objective way of deciding when too much of the error in a prediction is due to a lack of model fit."
+  },
+  {
+    "question": "How are the sums of squares (SS) calculated for the Lack of Fit F-test?",
+    "answer": "The total sum of squares (SSTO), residual error sum of squares (SSE), lack of fit sum of squares (SSLF), and pure error sum of squares (SSPE) are used to calculate the sums of squares for the Lack of Fit F-test."
+  },
+  {
+    "question": "What is the formula for the lack of fit mean square?",
+    "answer": "The lack of fit mean square (MSLF) is calculated as σ2 + δ(n1(μ1 - (β0+β1X1))^2)/(c-2), where σ2 is the variance, n is the number of data points, c is the number of distinct x values, and μ1 and β0+β1X1 are the expected y-values."
+  },
+  {
+    "question": "What is the formula for the pure error mean square?",
+    "answer": "The pure error mean square (MSPE) is calculated as δ(n-c)1(>< y><sub>ij</sub>->< y><bar><sub>i</sub>)^2, where δ is the variance and >< y><bar><sub>i</sub> is the mean of the y-values for group i."
+  },
+  {
+    "question": "How does the F-statistic help in testing hypotheses for the Lack of Fit F-test?",
+    "answer": "The F-statistic helps in testing hypotheses by comparing the ratio of MSLF/MSPE to an F-distribution with (c-2) numerator degrees of freedom and (n-c) denominator degrees of freedom."
+  },
+  {
+    "question": "What is the null hypothesis for the Lack of Fit F-test?",
+    "answer": "The null hypothesis for the Lack of Fit F-test is that the relationship assumed in the model is reasonable, i.e., there is no lack of fit."
+  },
+  {
+    "question": "What is the alternative hypothesis for the Lack of Fit F-test?",
+    "answer": "The alternative hypothesis for the Lack of Fit F-test is that the relationship assumed in the model is not reasonable, i.e., there is a lack of fit."
+  },
+  {
+    "question": "What is the expected value of MSLF if the null hypothesis is true?",
+    "answer": "If the null hypothesis is true, the expected value of MSLF is σ2 + δ(n1(μ1 - (β0+β1X1))^2)/(c-2)."
+  },
+  {
+    "question": "What is the expected value of MSPE?",
+    "answer": "The expected value of MSPE is always σ2."
+  }
+]

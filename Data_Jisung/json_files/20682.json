@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I assign a delegate for my unit?",
+    "answer": "Instructions on how to do this are included in the People, Delegates and Roster Members User Guide. You can download a copy by searching Penn State's Knowledge Portal using the search word, 'lionsafe'."
+  },
+  {
+    "question": "How can I upload a picture?",
+    "answer": "STEP-1: Click the Plus icon under the Upload Attachments or Photos area of the screen (Upload Attachment or Photo). RESULT: You are presented with an Open dialogue box to navigate to your file. STEP-2: Select your Attachment or Photo. STEP-3: Click Save. RESULT: Your file is added (without a name)."
+  },
+  {
+    "question": "What is a delegate?",
+    "answer": "If a User is a Delegate for another listed User in Salute, they will receive similar notifications that the listed User receives. For example, if the listed User is assigned a Finding in Salute, both the listed User AND the Delegate will receive notification of the assignment."
+  },
+  {
+    "question": "What is LionSafe, powered by Salute®?",
+    "answer": "LionSafe powered by Salute® is a new digital platform Environmental Health and Safety (EHS) is using to manage Incidents, Assessments, Inspections, Equipment, and Chemical Safety Inventories. The Salute platform will serve as a tool to help EHS with their responsibilities for the development and implementation of environmental, occupational health, and safety programs in partnership with the Penn State community."
+  },
+  {
+    "question": "Where can I find terminology definitions?",
+    "answer": "You can download a copy by searching Penn State's Knowledge Portal."
+  },
+  {
+    "question": "Why am I seeing numbers beside other options on my dashboard?",
+    "answer": "There are other functions/modules within LionSafe. To learn more about each module, visit LionSafe Resources and LionSafe Training."
+  },
+  {
+    "question": "Where should I go if I need special accommodation?",
+    "answer": "Penn State is committed to accessibility for employees with disabilities. To request a reasonable accommodation under the Americans with Disabilities Act (ADA) contact [email protected] or call 814-863-0471."
+  },
+  {
+    "question": "What is a finding?",
+    "answer": "When something on an assessment is found not to match expected conformance, a finding may be issued. Typically, a finding will require a corrective action to be taken within a specific timeframe to remedy the non-conformance."
+  },
+  {
+    "question": "What should I do if I am contacted about a finding?",
+    "answer": "Always do your best to respond to and provide requested information to the requestor for any finding follow-up. There are metrics to help measure and review time to finding resolution, for example."
+  },
+  {
+    "question": "How do I access the LionSafe Assessments Module?",
+    "answer": "LionSafe"
+  }
+]

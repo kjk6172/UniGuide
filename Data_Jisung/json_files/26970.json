@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is logistic regression and what does it model?",
+    "answer": "Logistic regression models the relationship between predictor variables and a categorical response variable. It estimates the probability of falling into a certain level of the categorical response given a set of predictors."
+  },
+  {
+    "question": "What are the two algebraically equivalent ways to write the logistic regression model?",
+    "answer": "The first is \n\n`π/(1 - π) = exp(β0 + β1X1 + … + βp-1Xp-1)`, which describes the odds of being in the current category of interest. The second is \n\n`log(π/(1 - π)) = β0 + β1X1 + … + βp-1Xp-1`, which states that the (natural) logarithm of the odds is a linear function of the X variables."
+  },
+  {
+    "question": "What is an odds ratio and how can it be used?",
+    "answer": "The odds ratio (θ) between the odds for two sets of predictors is given by \n\n`θ = (π/(1 - π))|X=X(1) / (π/(1 - π))|X=X(2)`. It can be used to determine the relationship between a predictor and the response. An odds ratio of 1 indicates no association, while values farther from 1 represent stronger degrees of association."
+  },
+  {
+    "question": "What is the likelihood ratio test and what does it test?",
+    "answer": "The likelihood ratio test is used to test the null hypothesis that any subset of the β's is equal to 0. It compares the full model with the reduced model, where the β's in the null hypothesis are set to 0."
+  },
+  {
+    "question": "What is a confidence interval and how can it be used?",
+    "answer": "A confidence interval is a range of values that is likely to contain an unknown population parameter. It can be constructed as \n\n`β ± z1-α/2 * se(β)`, where α is the level of significance, z1-α/2 is the z-score corresponding to the chosen confidence level, and se(β) is the standard error of the estimate."
+  },
+  {
+    "question": "What is a Wald test and what does it do?",
+    "answer": "A Wald test is used to test the significance of individual coefficients in a logistic regression model. It determines the p-value of the test using the standard normal curve, and confidence intervals can be constructed based on the test results."
+  },
+  {
+    "question": "What is a Binary Fitted Line Plot and what does it show?",
+    "answer": "A Binary Fitted Line Plot visualizes the sigmoidal shape of the fitted logistic regression curve. It shows how the estimated probability of success changes as the predictor variable(s) change."
+  },
+  {
+    "question": "What is the difference between odds and probability?",
+    "answer": "Odds represent the ratio of the probability of an event occurring to the probability of it not occurring, while probability represents the likelihood that an event will occur."
+  },
+  {
+    "question": "What is the logit transformation of the probability of success?",
+    "answer": "The logit transformation of the probability of success (π) is \n\n`log(π/(1 - π))`. It states that the (natural) logarithm of the odds is a linear function of the X variables."
+  },
+  {
+    "question": "What does it mean if the odds ratio is greater than 1?",
+    "answer": "If the odds ratio is greater than 1, then the odds of success are higher for higher levels of a continuous predictor (or for the indicated level of a factor). In particular, the odds increase multiplicatively by exp(βj) for every one-unit increase in Xj."
+  }
+]

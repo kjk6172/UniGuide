@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department where the provided web content is located?",
+    "answer": "The Department of Statistics"
+  },
+  {
+    "question": "Where can one find information about graduate programs in the Department of Statistics?",
+    "answer": "Information about graduate programs can be found under 'Graduate' > 'Curriculum' > 'Graduate Programs' on the website."
+  },
+  {
+    "question": "How can a prospective student apply for undergraduate programs in the Department of Statistics?",
+    "answer": "Prospective students can find information about how to apply for undergraduate programs under 'Undergraduate' > 'Prospective Students' on the website."
+  },
+  {
+    "question": "What is the name of the data science club associated with the Department of Statistics?",
+    "answer": "The Nittany Data Labs (Data Science Club) is associated with the Department of Statistics."
+  },
+  {
+    "question": "Where can students find a list of academic administrative policies in the Department of Statistics?",
+    "answer": "A list of academic administrative policies can be found under 'Academic Resources' > 'Academic Administrative Policies' on the website."
+  },
+  {
+    "question": "What is the name of the student council for ECoS (Engineering, Computing and Science) at Penn State?",
+    "answer": "The ECoS Student Council is mentioned on the website."
+  },
+  {
+    "question": "Where can students find a syllabus archive for courses offered by the Department of Statistics?",
+    "answer": "Students can find a syllabus archive under 'Student Resources' > 'Syllabus Archive' on the website."
+  },
+  {
+    "question": "What is the name of the organization that supports women in science and engineering at Penn State?",
+    "answer": "Women In the Sciences and Engineering is an organization mentioned on the website."
+  },
+  {
+    "question": "Where can students find information about career services at Penn State?",
+    "answer": "Information about career services can be found under 'Career Development' on the website."
+  },
+  {
+    "question": "What is the name of the organization that provides counseling services to students at Penn State?",
+    "answer": "Counseling Services is mentioned as one of the campus resources on the website."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services for websites, including email protection and hiding email addresses from malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to access an email address hidden behind Cloudflare protection?",
+    "answer": "You need to enable JavaScript in your browser to decode the hidden email address."
+  },
+  {
+    "question": "How does Cloudflare work with IP addresses?",
+    "answer": "Cloudflare assigns a unique Ray ID and IP address (8.46.37.141 in this case) to each request it receives."
+  },
+  {
+    "question": "What is the significance of the Ray ID provided by Cloudflare?",
+    "answer": "The Ray ID is a unique identifier assigned to each request that Cloudflare receives, and can be used for troubleshooting and debugging purposes."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is using Cloudflare to provide performance and security services, including email protection and hiding email addresses from malicious bots."
+  },
+  {
+    "question": "What happens if I disable JavaScript in my browser while visiting a website protected by Cloudflare?",
+    "answer": "You will not be able to access any hidden email addresses on the website, as JavaScript is required to decode them."
+  },
+  {
+    "question": "Can Cloudflare protect only email addresses or does it offer other security features?",
+    "answer": "Cloudflare offers a range of performance and security services for websites, including email protection, DDoS protection, SSL/TLS encryption, and more."
+  }
+]

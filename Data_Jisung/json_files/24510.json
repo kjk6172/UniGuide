@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I contact the Website Administrator for assistance with a technical issue on one of your websites?",
+    "answer": "You can contact the Website Administrator by using the provided form, which requires you to provide your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I need program or research support instead of website assistance?",
+    "answer": "In that case, you should contact the Technical Assistance team instead."
+  },
+  {
+    "question": "Is it mandatory to provide a description of the issue when contacting the Website Administrator?",
+    "answer": "While not explicitly stated, it is assumed that providing an optional description of the issue can help the administrator better understand and address your problem."
+  },
+  {
+    "question": "What information do I need to provide when contacting the Website Administrator for assistance?",
+    "answer": "You will need to provide your Name, Email, Website Issue, Website Name, and Website Address. An optional description of the issue can also be provided."
+  },
+  {
+    "question": "What happens if I don't have a specific website name or address for which I am experiencing issues?",
+    "answer": "It is assumed that you should provide details about the website where you are encountering the technical problem. If you are unsure, try to describe the website as accurately as possible."
+  },
+  {
+    "question": "Is there a specific format for describing the issue when contacting the Website Administrator?",
+    "answer": "The format for describing the issue is not specified, but providing clear and concise details about the problem can help expedite the resolution process."
+  },
+  {
+    "question": "What should I expect after submitting my request for website assistance to the Website Administrator?",
+    "answer": "After submitting your request, you can expect a response from the Website Administrator with further instructions or a solution to your problem."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for website-related issues?",
+    "answer": "No, the Technical Assistance team is for program or research support, not website assistance."
+  },
+  {
+    "question": "What should I do if I am unsure about which team to contact for my issue?",
+    "answer": "If you are unsure about whom to contact, it's best to start with the Website Administrator and provide as much detail as possible about your problem."
+  },
+  {
+    "question": "Is there a timeframe for when I can expect a response from the Website Administrator?",
+    "answer": "The provided information does not specify a timeframe for responses from the Website Administrator. However, you should receive a response as soon as possible."
+  }
+]

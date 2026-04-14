@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the performance of the website."
+  },
+  {
+    "question": "What IP address was used to access the page?",
+    "answer": "The IP address used to access the page is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What does enabling JavaScript in a browser do on this specific website?",
+    "answer": "Enabling JavaScript in a browser on this specific website allows you to decode the hidden email address."
+  },
+  {
+    "question": "Why were email addresses hidden on the website?",
+    "answer": "Email addresses were hidden on the website to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare protects websites by hiding email addresses, providing performance optimization, and enhancing security against various threats."
+  },
+  {
+    "question": "How can I access the hidden email address on the website?",
+    "answer": "You can access the hidden email address on the website by enabling JavaScript in your browser."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites safe from spammers and malicious bots by hiding them."
+  }
+]

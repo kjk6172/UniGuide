@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the research discussed in this article?",
+    "answer": "The research focuses on aggression-causing genes and their roles across different species, including wasps, bees, fruit flies, and mice."
+  },
+  {
+    "question": "Which university did Amy Toth work at as an assistant professor?",
+    "answer": "Amy Toth worked at Iowa State University as an assistant professor of ecology, evolution, and organismal biology."
+  },
+  {
+    "question": "What is the significance of the study's findings regarding aggression genes in wasps?",
+    "answer": "The study found that aggression genes control the establishment of dominance in paper wasps, which are primitively social insects."
+  },
+  {
+    "question": "Who is Christina Grozinger and what is her role at Penn State?",
+    "answer": "Christina Grozinger is a professor of entomology and the director of the Center for Pollinator Research at Penn State."
+  },
+  {
+    "question": "What did the team compare the wasp results to in their study?",
+    "answer": "The team compared the wasp results to gene expression data already available in honey bees, fruit flies, and mice."
+  },
+  {
+    "question": "What is the role of external factors in regulating the expression of genes in paper wasps' brains?",
+    "answer": "The most important influence on expression of genes in the brains of paper wasps was found to be external factors, such as the season and colony size."
+  },
+  {
+    "question": "What is the implication of the study's findings for the debate between nature and nurture?",
+    "answer": "The results suggest that the external environment plays a much greater role in regulating expression of genes in the brain, which ultimately regulates behavior, than physiology."
+  },
+  {
+    "question": "What is the funding source for this research?",
+    "answer": "This research was supported by the U.S. Department of Agriculture-Agriculture and Food Research Initiative and the National Science Foundation."
+  },
+  {
+    "question": "Who are some other authors on the paper besides Amy Toth and Christina Grozinger?",
+    "answer": "Other authors on the paper include John Tooker, Robert Minard, Srihari Radhakrishnan, and Michael Henshaw."
+  },
+  {
+    "question": "What is the purpose of the experiments the scientists plan to conduct in the future?",
+    "answer": "The scientists plan to manipulate the expression of single genes to see how they affect behavior, such as creating hyper-aggressive wasps and investigating their impact on wasp society."
+  }
+]

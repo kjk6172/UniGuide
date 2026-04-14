@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the section on the website?",
+    "answer": "9.0 Overview"
+  },
+  {
+    "question": "What is the first subsection within the 'Overview' section?",
+    "answer": "9.1. Base Load Energy Sustainability"
+  },
+  {
+    "question": "What is the second subsection within the 'Overview' section?",
+    "answer": "9.2. Smart Grid and Demand Response Technologies"
+  },
+  {
+    "question": "What is the third subsection within the 'Overview' section?",
+    "answer": "9.3. Examples of Demand Response Innovations"
+  },
+  {
+    "question": "What is the fourth subsection within the 'Overview' section?",
+    "answer": "9.4. Can Renewables Meet Global Energy Demand?"
+  },
+  {
+    "question": "What is the title of the section following the 'Overview' section?",
+    "answer": "Summary & Activities"
+  },
+  {
+    "question": "What are some examples of demand response innovations mentioned in the 'Overview' section?",
+    "answer": "Information about specific examples of demand response innovations is not provided, only that they are discussed within the 'Examples of Demand Response Innovations' subsection."
+  },
+  {
+    "question": "Does the website provide information on whether renewables can meet global energy demand?",
+    "answer": "Yes, this topic is covered in the 'Can Renewables Meet Global Energy Demand?' subsection within the 'Overview' section."
+  },
+  {
+    "question": "What kind of technologies are discussed in the 'Smart Grid and Demand Response Technologies' subsection?",
+    "answer": "The website does not provide specific details about the types of smart grid and demand response technologies discussed within this subsection."
+  },
+  {
+    "question": "Are there any activities mentioned in the 'Summary & Activities' section?",
+    "answer": "Information about activities is not provided, only that they are included within the 'Summary & Activities' section."
+  }
+]

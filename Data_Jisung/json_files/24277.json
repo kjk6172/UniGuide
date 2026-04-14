@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Where is Penn State Abington's Testing Center located?",
+    "answer": "Penn State Abington's Testing Center is located in Room 223 Sutherland."
+  },
+  {
+    "question": "How can students schedule their exams at the Testing Center?",
+    "answer": "Students must schedule their exams in advance using the online form. They will be asked to create an account, which allows them to log in to change or cancel their appointment."
+  },
+  {
+    "question": "What is the phone number for Penn State Abington's Testing Center?",
+    "answer": "The phone number for Penn State Abington's Testing Center is 215-881-7576."
+  },
+  {
+    "question": "Does the Testing Center provide makeup examination times for Abington instructors?",
+    "answer": "Yes, the Testing Center provides makeup examination times for Abington instructors."
+  },
+  {
+    "question": "What is the lab space at the Testing Center equipped with?",
+    "answer": "The lab space uses the latest technology to provide the most secure testing environment possible."
+  },
+  {
+    "question": "Do students living in Lion's Gate or using the shuttle bus need transportation to the Testing Center when classes are not in session?",
+    "answer": "Yes, students living in Lion's Gate or coming to campus using the shuttle bus will need to provide their own transportation to the Testing Center when classes are not in session."
+  },
+  {
+    "question": "Do students taking World Campus exams at Abington's Testing Center need to have their proctoring forms signed?",
+    "answer": "No, students who are taking World Campus exams at Abington's Testing Center will NOT need to have their proctoring forms signed. Simply writing 'Abington Testing Center' is sufficient information for the World Campus."
+  },
+  {
+    "question": "Where can faculty find the online instructor form for the Testing Center?",
+    "answer": "The testing center online instructor form can be found on the forms/resources page for faculty on the Intranet. Please note, that your PSU password is required for access."
+  },
+  {
+    "question": "Where should faculty submit their exam and other materials for proctoring?",
+    "answer": "Faculty may submit their exam and any other materials by filling out and submitting the online instructor form or by dropping the exam off in person at 223 Sutherland."
+  }
+]

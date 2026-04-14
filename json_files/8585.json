@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Penn State's aim with the new semiconductor lab?",
+    "answer": "Penn State aims to enhance its research and development capabilities in next-generation semiconductor technology."
+  },
+  {
+    "question": "How much funding did Penn State receive for the infrastructure of the new lab?",
+    "answer": "Penn State received $4.3 million in infrastructure funding."
+  },
+  {
+    "question": "Which consortium is supporting the infrastructure addition for the new lab?",
+    "answer": "The Microelectronics Consortium (MMEC) is supporting the infrastructure addition."
+  },
+  {
+    "question": "What is MMEC and what does it do?",
+    "answer": "MMEC is a non-profit consortium that unites industry, academia, and government to drive innovation in domestic microelectronics. It advances technologies for commercial and defense applications while strengthening the U.S. supply chain."
+  },
+  {
+    "question": "What will be at the heart of the new facility?",
+    "answer": "The metal-organic chemical vapor deposition (MOCVD) tool will be at the heart of the new facility."
+  },
+  {
+    "question": "What does the MOCVD tool do?",
+    "answer": "The MOCVD tool heats a chamber in a highly controlled manner where special chemical gases are introduced to deposit thin, even layers of material for high-quality materials used in advanced technologies like semiconductors."
+  },
+  {
+    "question": "What types of semiconductor thin films and devices can the new lab create?",
+    "answer": "The new lab can create semiconductor thin films on multiple wafers at a time, including wide bandgap semiconductors such as gallium nitride and two-dimensional (2D) materials."
+  },
+  {
+    "question": "What are some of the other specialized instruments in the lab?",
+    "answer": "The lab will house an Jupiter XR atomic force microscope from Oxford Instruments Asylum Research for fast scanning and full-wafer mapping, and an evaporator for deposition of specialized contact metal stacks."
+  },
+  {
+    "question": "Who will have access to the lab's capabilities?",
+    "answer": "The lab's capabilities will be available for use by researchers inside and outside Penn State as a user facility with shared process know-how."
+  }
+]

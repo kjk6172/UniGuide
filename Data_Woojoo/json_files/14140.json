@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does the Ray ID represent in the given context?",
+    "answer": "Ray ID is a unique identifier for a request that Cloudflare assigns to each request it processes. It can be used to troubleshoot issues with Cloudflare's services."
+  },
+  {
+    "question": "What is the IP address shown in the given context?",
+    "answer": "The IP address shown is 2604:fa00:123:82:4d7c:147e:2082:b21e, which is a unique identifier for a device on the internet."
+  },
+  {
+    "question": "What does Cloudflare offer in terms of performance and security?",
+    "answer": "Cloudflare offers performance and security services that help websites load faster and protect them from various threats, including malicious bots and spammers."
+  },
+  {
+    "question": "Why do email addresses need protection on websites?",
+    "answer": "Email addresses need protection on websites to prevent them from being accessed by malicious bots and spammers, who can use this information for unsolicited emails or other malicious activities."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' statement in the given context?",
+    "answer": "The 'Click to reveal' statement indicates that the IP address is hidden by default and can be revealed by clicking on it, as a security measure."
+  }
+]

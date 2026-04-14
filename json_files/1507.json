@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does the new data-driven budget model work?",
+    "answer": "The model dynamically connects the activity of a specific unit—such as student headcount, student credit hours, and research expenditures—to their base budget allocation. It also incorporates strategic funds to provide additional support for some units."
+  },
+  {
+    "question": "What revenue sources does the model use?",
+    "answer": "The Education and General Funds (E&G) Total Revenue includes student tuition, research facilities and administration (F&A) revenue, state appropriations, and investment income."
+  },
+  {
+    "question": "How will this revenue be distributed across the University?",
+    "answer": "The budget model distributes funds to campus administration and student supporting units, research, colleges and campuses, provost and commonwealth campus funds, president and strategic investment funds, contingency funds, and benefits increase."
+  },
+  {
+    "question": "What is the amount of revenue distributed to each budget?",
+    "answer": "At the University level, the budget is directed toward campus administration and student supporting units ($817 million), research ($139.5 million), colleges and campuses ($1.04 billion), provost and commonwealth campus funds ($40 million), president and strategic investment funds ($50 million), contingency fund ($10 million), benefits increase ($12 million)."
+  },
+  {
+    "question": "What is the Education and General Funds (E&G) Total Revenue composed of?",
+    "answer": "The E&G Total Revenue includes student tuition, research F&A revenue, state appropriations, and investment income."
+  },
+  {
+    "question": "What are strategic funds in the budget model?",
+    "answer": "Strategic funds are resources provided to a college, campus, administrative or student support unit by the provost, president or other senior leader for strategic needs or priorities and to provide resources for costs that aren't captured fully in the budget model."
+  },
+  {
+    "question": "What is the F&A Generating Research Allocation?",
+    "answer": "$28.5 million research allocation to colleges and campuses based on the three-year average of facilities and administration-producing research, instruction and outreach/public service."
+  },
+  {
+    "question": "What is a subvention in the context of this budget model?",
+    "answer": "An operating subsidy provided to a college or campus at the discretion of University leadership to provide resources for costs that aren't captured fully in the budget model."
+  },
+  {
+    "question": "What is the difference between student credit hours and student headcount?",
+    "answer": "Student credit hours refer to the amount of classwork credits that are being earned in each college or campus each year. Student headcount refers to the number of degree-seeking students enrolled in a college or campus."
+  }
+]

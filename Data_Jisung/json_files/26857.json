@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can one perform a basic regression analysis in Minitab using student heights and weights?",
+    "answer": "Create a fitted line plot by performing a basic regression analysis with y = wt and x = ht."
+  },
+  {
+    "question": "What is the process to create a horizontal reference line at the mean weight in Minitab?",
+    "answer": "Use Editor > Add > Reference Lines to add a horizontal line at the mean weight."
+  },
+  {
+    "question": "How can one find a confidence interval and a prediction interval for the response to predict weight for height = 64 in Minitab?",
+    "answer": "Find a confidence interval and a prediction interval for the response to predict weight for height = 64."
+  },
+  {
+    "question": "What is the procedure to perform a basic regression analysis using skin cancer mortality data and latitude in Minitab?",
+    "answer": "Perform a basic regression analysis with y = Mort and x = Lat."
+  },
+  {
+    "question": "How can one find 95% confidence intervals for E(Mort) at Lat = 40 and 28 in Minitab?",
+    "answer": "Find a confidence interval for the response to calculate 95% confidence intervals for E(Mort) at Lat = 40 and 28."
+  },
+  {
+    "question": "What is the process to find the mean of latitude in Minitab?",
+    "answer": "Find the mean(Lat)."
+  },
+  {
+    "question": "How can one calculate a 95% prediction interval for Mort at Lat = 40 in Minitab?",
+    "answer": "Find a prediction interval for the response to calculate a 95% prediction interval for Mort at Lat = 40."
+  },
+  {
+    "question": "What is the process to create a fitted line plot with confidence bands and prediction bands in Minitab?",
+    "answer": "Create a fitted line plot with confidence bands and prediction bands."
+  },
+  {
+    "question": "How can one select only hospitals in regions 1 or 2 for analysis in Minitab?",
+    "answer": "Use Data > Subset Worksheet to select only hospitals in regions 1 or 2."
+  },
+  {
+    "question": "What is the process to remove extreme values of Stay from the dataset in Minitab?",
+    "answer": "Use Data > Subset Worksheet to select only hospitals with Stay < 16 (i.e., remove the two hospitals with extreme values of Stay)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What new testing protocol was developed by Penn State researchers?",
+    "answer": "Penn State researchers developed a testing protocol that uses existing, affordable water chemistry tests to detect sites showing evidence of new methane gas leaks caused by oil and gas drilling."
+  },
+  {
+    "question": "Where did the researchers apply the testing protocol to a larger dataset?",
+    "answer": "The researchers applied the testing protocol to a larger dataset of domestic water wells in three regions of Pennsylvania impacted by the fossil fuel industry."
+  },
+  {
+    "question": "What journal did the researchers publish their findings in?",
+    "answer": "The researchers published their findings in the journal Environmental Science & Technology."
+  },
+  {
+    "question": "How many samples, out of a total of 20,751, showed possible signs of methane contamination?",
+    "answer": "17 out of 20,751 samples, or about 0.08%, showed possible signs of methane contamination."
+  },
+  {
+    "question": "Where did most of the positive samples for new methane come from?",
+    "answer": "13 of the 17 samples that came back positive for new methane came from the northeast."
+  },
+  {
+    "question": "Did any samples come from sites within 2,500 feet of known problematic gas wells?",
+    "answer": "None of the samples came from sites within 2,500 feet of known problematic gas wells."
+  },
+  {
+    "question": "What potential benefits does the testing protocol have for other shale plays and countries?",
+    "answer": "The testing protocol has the potential to be applied to other shale plays in the United States and other countries, benefiting the global community."
+  },
+  {
+    "question": "Who contributed to the study aside from Tao Wen?",
+    "answer": "Recent master's degree graduate Josh Woda, current doctoral student Virginia Macron, Xianzeng Niu, Zhenhui Li, and Susan Brantley, distinguished professor of geosciences and director of the Earth and Environmental Systems Institute, contributed to the study."
+  },
+  {
+    "question": "Who funded this research?",
+    "answer": "The National Science Foundation and U.S. Geological Survey funded this research."
+  },
+  {
+    "question": "What is the significance of the testing protocol as a screening tool for methane contamination?",
+    "answer": "The testing protocol can act as an effective screening tool for methane contamination and narrow the window for a more in-depth analysis, such as using carbon-stable or noble gas isotopes."
+  }
+]

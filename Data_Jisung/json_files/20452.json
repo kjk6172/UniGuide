@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who should take the 'Biosafety Program' training?",
+    "answer": "The 'Biosafety Program' training is required for anyone working in a research or clinical laboratory that handles human blood, blood products, body fluids, tissues, and/or cell lines. It is also recommended for laboratory and research personnel who generate, handle, or dispose of regulated medical waste at Penn State."
+  },
+  {
+    "question": "Is the 'Biosafety Program - Bloodborne Pathogens' training required?",
+    "answer": "Yes, the 'Biosafety Program - Bloodborne Pathogens' training is required for anyone working in a research or clinical laboratory that handles human blood, blood products, body fluids, tissues, and/or cell lines. It must be taken at the beginning of employment and annually thereafter."
+  },
+  {
+    "question": "Where can I find the 'Biosafety Program - Bloodborne Pathogens' training?",
+    "answer": "The 'Biosafety Program - Bloodborne Pathogens' training is available online through CITI."
+  },
+  {
+    "question": "Who should take the 'Yearly Biosafety Training'?",
+    "answer": "The 'Yearly Biosafety Training' is required annually by the Office for Research Protections for those working with Infectious agents that require handling above BSL-1, Research using recombinant DNA technology, Biohazardous agents, carcinogens, toxins, or toxicants in live animals, Select agents and toxins."
+  },
+  {
+    "question": "Where can I find the 'Yearly Biosafety Training'?",
+    "answer": "The 'Yearly Biosafety Training' is available online through CITI."
+  },
+  {
+    "question": "What is the format of the 'Autoclave Safety' training?",
+    "answer": "The 'Autoclave Safety' training is an optional, but strongly recommended training for laboratory and research personnel who need to operate autoclaves. The format of the training is an online presentation. Additional hands-on training must also be provided by the supervisor or a knowledgeable person."
+  },
+  {
+    "question": "What is regulated medical waste at Penn State?",
+    "answer": "Regulated medical waste at Penn State includes lab generated waste that has been or could have been in contact with disease causing organisms or recombinant nucleic acids. This includes cultures or stocks of disease causing organisms including bacteria, viruses, fungi, and parasites, and items that have been in contact with human blood or other potentially infectious materials."
+  },
+  {
+    "question": "What is the 'Theater Rigging Equipment Inspection Program'?",
+    "answer": "The 'Theater Rigging Equipment Inspection Program' is a training program that focuses on the inspection of theater rigging equipment."
+  },
+  {
+    "question": "What is the 'Spotted Lanternfly Quarantine Implementation'?",
+    "answer": "The 'Spotted Lanternfly Quarantine Implementation' is a training program that focuses on the implementation of quarantine measures for the Spotted Lanternfly."
+  },
+  {
+    "question": "What is the 'Trench-Excavations' training?",
+    "answer": "The 'Trench-Excavations' training is a safety training program that focuses on the safe excavation of trenches."
+  }
+]

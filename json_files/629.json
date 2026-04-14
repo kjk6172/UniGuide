@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the emerging form of surveillance that researchers at Penn State are exploring?",
+    "answer": "Wireless-tapping, which explores the possibility of remotely deciphering conversations from the tiny vibrations produced by a cellphone's earpiece."
+  },
+  {
+    "question": "What technology did the researchers use to collect conversations from smartphones?",
+    "answer": "A millimeter-wave radar sensor."
+  },
+  {
+    "question": "Which conference did the researchers publish their research in?",
+    "answer": "Proceedings of WiSec 2025: 18th ACM Conference on Security and Privacy in Wireless and Mobile Networks"
+  },
+  {
+    "question": "What was the goal of the researchers' work on wireless-tapping?",
+    "answer": "To protect users' privacy from potential bad actors."
+  },
+  {
+    "question": "How accurate are the transcriptions of phone calls generated from radar measurements?",
+    "answer": "Around 60% for a vocabulary of up to 10,000."
+  },
+  {
+    "question": "What model did the researchers adapt to decode the vibrations into recognizable speech transcriptions?",
+    "answer": "Whisper, an open-source, large-scale speech recognition model powered by artificial intelligence (AI)."
+  },
+  {
+    "question": "Which organization supported this research?",
+    "answer": "The U.S. National Science Foundation."
+  },
+  {
+    "question": "What is the potential application of compact, radar-based devices that could be miniaturized to fit inside everyday objects like pens?",
+    "answer": "Potential for wireless-tapping by bad actors to eavesdrop on phone conversations from a distance."
+  },
+  {
+    "question": "What method did the researchers use to specialize their model to radar data?",
+    "answer": "Low-rank adaptation, which let them retrain just 1% of Whisper's model parameters."
+  },
+  {
+    "question": "How does the output of the researchers' model combined with contextual information help in inferring parts of a phone conversation?",
+    "answer": "It allows to infer parts of a phone conversation from a few meters away, similar to how lip readers can use limited information to interpret conversations."
+  }
+]

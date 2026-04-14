@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the main finding of the study led by researchers at Penn State regarding interactive mobile apps and AI chatbots?",
+    "answer": "The study found that interactive mobile apps and AI chatbots increase a sense of playfulness and reduce users' vigilance toward privacy risks."
+  },
+  {
+    "question": "What does the study suggest about user privacy in an era dominated by mobile apps and AI chatbots?",
+    "answer": "The findings have implications for user privacy, as interactivity motivates users to engage with the app by fostering a heightened sense of playfulness and lowering their privacy concerns."
+  },
+  {
+    "question": "What did the researchers study in this study?",
+    "answer": "The researchers studied the effect of mobile app interactivity on users' vigilance toward privacy risks during the sign-up process, and how this shapes their attitudes toward the app and their willingness to keep using it."
+  },
+  {
+    "question": "What are the two types of interactivity that were studied in the experiment?",
+    "answer": "The two types of interactivity studied were 'message interactivity' (ranging from simple questions and answers to highly inter-connected chats) and 'modality interactivity' (referring to options such as clicking and zooming in on images)."
+  },
+  {
+    "question": "What was the result of message interactivity on user perceptions, according to the study?",
+    "answer": "Message interactivity distracted users from thinking about the personal information they may be sharing with the system, making individuals less likely to think about sensitive information."
+  },
+  {
+    "question": "What did the researchers find about the effect of both type and extent of interactivity on user perceptions of the app?",
+    "answer": "They found that interactivity enhanced perceived playfulness and users' intention to engage with an app, which was accompanied by a decrease in privacy concerns."
+  },
+  {
+    "question": "What did the study suggest about designing interfaces to make sure users are aware of their information disclosure?",
+    "answer": "The study suggested that if both message interactivity and modality interactivity are designed to operate in tandem, it could cause users to pause and reflect, helping them make informed choices."
+  },
+  {
+    "question": "What is the responsibility of AI platforms according to the study co-author Yongnam Jung?",
+    "answer": "AI platforms' responsibility goes beyond simply giving users the option to share or not share personal information via conversation. It's about helping them make informed choices, which is the responsible way for building trust between platforms and users."
+  },
+  {
+    "question": "What does S. Shyam Sundar say about the study's finding challenging current thinking among designers?",
+    "answer": "S. Shyam Sundar says that this study's finding challenges current thinking among designers, as conversation-based tools are turning out to be a playful exercise."
+  }
+]

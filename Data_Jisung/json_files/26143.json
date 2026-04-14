@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of a test of proportion?",
+    "answer": "A test of proportion assesses whether or not a sample from a population represents the true proportion of the entire population."
+  },
+  {
+    "question": "What are the steps to perform a test of proportion using the critical value approach?",
+    "answer": "1. State the null hypothesis, 2. Calculate the test statistic, 3. Determine the critical region, 4. Make a decision."
+  },
+  {
+    "question": "What is the formula for the test statistic in a test of proportion using the critical value approach?",
+    "answer": "\\[z = \frac{\\hat{p} - p_0}{\\sqrt{\\frac{p_0(1-p_0)}{n}}}\\]"
+  },
+  {
+    "question": "What does p_0 represent in the formula for the test statistic?",
+    "answer": "p_0 is the null hypothesized proportion, i.e., when H_0: p = p_0."
+  },
+  {
+    "question": "In the given example S.6.1, what are the null and alternative hypotheses?",
+    "answer": "H_0: p = 0.5\nH_A: p > 0.5"
+  },
+  {
+    "question": "What is the conclusion of the example S.6.1 using the critical value approach?",
+    "answer": "There is sufficient evidence to conclude boys are more common than girls in the entire population."
+  },
+  {
+    "question": "What is the p-value approach for a test of proportion?",
+    "answer": "The basic procedure is: State the null hypothesis, set the level of significance, calculate the test statistic, calculate the p-value, and make a decision."
+  },
+  {
+    "question": "What is the difference between the critical value approach and the p-value approach?",
+    "answer": "The critical value approach involves determining a critical region (or rejection region) and making a decision based on whether or not the test statistic falls within that region. The p-value approach involves comparing the calculated p-value to the level of significance to make a decision."
+  },
+  {
+    "question": "What does it mean if the p-value is smaller than the significance level in a test of proportion using the p-value approach?",
+    "answer": "If the p-value is smaller than the significance level, we can reject the null hypothesis."
+  }
+]

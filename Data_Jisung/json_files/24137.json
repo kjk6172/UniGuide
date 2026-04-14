@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does SARS-CoV-2, the virus that causes COVID-19, spread?",
+    "answer": "SARS-CoV-2 spreads from person to person through respiratory droplets produced when an infected person talks, coughs, or sneezes within close proximity (about six feet). These infected droplets can land in the mouths or noses of people who are nearby and may be inhaled into their lungs."
+  },
+  {
+    "question": "What is physical distancing and why is it important?",
+    "answer": "Physical distancing, or social distancing, is the practice of maintaining six feet between all individuals. It is important to prevent exposure to and reduce the spread of COVID-19."
+  },
+  {
+    "question": "What should be done when coughing or sneezing in public?",
+    "answer": "Always cover your mouth and nose – either with a tissue or inside your elbow – when you cough or sneeze, and immediately throw used tissues in the trash and wash your hands (or use hand sanitizer)."
+  },
+  {
+    "question": "What are cloth face coverings and why should they be worn in public settings?",
+    "answer": "Cloth face coverings have been found to be a simple, economic, and sustainable alternative to surgical masks as a means of source control of SARS-CoV-2 in the general community. They could be beneficial particularly where transmission may be pre-symptomatic and should be worn in public settings and when around people who do not live in your household."
+  },
+  {
+    "question": "Who should not wear cloth face coverings?",
+    "answer": "Children, under the age of 2, should not wear cloth face coverings. In addition, anyone who has trouble breathing or is unconscious, incapacitated, or otherwise unable to remove the mask without assistance should not wear a cloth face covering."
+  },
+  {
+    "question": "What should be done to clean and disinfect frequently touched surfaces?",
+    "answer": "Clean and disinfect frequently touched services, such as tables, doorknobs, light switches, countertops, handles, desks, phones, keyboards, toilets, faucets, and sinks, with a household disinfectant on a daily basis."
+  },
+  {
+    "question": "Who is at higher risk of getting very sick from COVID-19?",
+    "answer": "Generally speaking, your risk of getting and spreading COVID-19 increases depending on the more people you come in contact with, the more closely you interact with them, and the longer that interaction lasts. Older adults and people with underlying medical conditions like weakened immune system, Type 2 diabetes, chronic kidney disease are at higher risk."
+  },
+  {
+    "question": "What should be done to monitor family members' health daily?",
+    "answer": "Monitor yourself and family members to watch for symptoms of COVID-19 especially if you are running errands, going into an office or workplace, or visiting settings where it may be difficult to keep a physical distance of six feet. Common symptoms include fever, cough, shortness of breath, fatigue, muscle or body aches, headache, new loss of taste or smell, sore throat, congestion or runny nose, nausea or vomiting, and diarrhea."
+  },
+  {
+    "question": "What should be done if someone experiences distress due to COVID-19?",
+    "answer": "If someone is experiencing distress (e.g., trouble breathing, persistent pain or pressure in the chest, new confusion, inability to wake or stay awake, bluish lips or face), get emergency medical care immediately."
+  },
+  {
+    "question": "Where can I find more information about COVID-19?",
+    "answer": "For more information about COVID-19, you can visit the Centers for Disease Control and Prevention (CDC) website at <https://www.cdc.gov/coronavirus/2019-ncov/>."
+  }
+]

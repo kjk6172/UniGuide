@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the required courses for the Master of Applied Statistics degree that provide theoretical and mathematical foundations?",
+    "answer": "STAT 414 and STAT 415"
+  },
+  {
+    "question": "Why are these courses considered very challenging?",
+    "answer": "The regularity of work and the rigorous nature of the concepts and methods can be daunting."
+  },
+  {
+    "question": "What prerequisite is considered imperative for taking STAT 414?",
+    "answer": "A working knowledge of multidimensional calculus"
+  },
+  {
+    "question": "Why is it expected that students can implement the techniques learned in their previous calculus courses?",
+    "answer": "Because these skills are essential for success in STAT 414 and STAT 415."
+  },
+  {
+    "question": "What topics are frequently used in STAT 414 and should be reviewed before taking the course?",
+    "answer": "differentiation, integration, series, limits, and multivariate calculus"
+  },
+  {
+    "question": "What is the purpose of the online program's review materials for students preparing for STAT 414?",
+    "answer": "To help students assess their prerequisite knowledge and determine if they are ready to apply these concepts in STAT 414."
+  },
+  {
+    "question": "What should students understand about the self-assessment questions in the review materials?",
+    "answer": "Successfully completing the self-assessment does not guarantee success in STAT 414, but it can serve as an 'early warning signal' for areas they may need to focus on."
+  },
+  {
+    "question": "Are the review materials a complete treatment of multidimensional calculus?",
+    "answer": "No, the materials are intended only as a simple guide and review of key concepts."
+  },
+  {
+    "question": "Why is it important for students to have a working knowledge of these topics before taking STAT 414?",
+    "answer": "Students that do not possess a working knowledge of these topics will struggle to participate successfully in STAT 414."
+  },
+  {
+    "question": "What is the analogy used to explain the importance of having a working knowledge of calculus before taking STAT 414?",
+    "answer": "The analogy compares learning and applying calculus techniques to playing a musical instrument that has not been played for a long time."
+  }
+]

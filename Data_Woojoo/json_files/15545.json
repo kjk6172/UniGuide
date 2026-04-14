@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MKTG 330: Consumer Behavior"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the MKTG department."
+  },
+  {
+    "question": "What is the name of the subject this course focuses on?",
+    "answer": "The subject this course focuses on is Consumer Behavior."
+  },
+  {
+    "question": "How many credits are required for BA 303 or MKTG 301 as prerequisites?",
+    "answer": "Both BA 303 and MKTG 301 have 3 credits."
+  },
+  {
+    "question": "Is there an enforced prerequisite for this course at enrollment?",
+    "answer": "Yes, there is an enforced prerequisite at enrollment: either BA 303 or MKTG 301."
+  },
+  {
+    "question": "What is the main objective of this course?",
+    "answer": "The main objective of this course is to apply behavioral science concepts to understand buyer behavior as a basis for marketing management decision making."
+  },
+  {
+    "question": "Can you explain what 'behavioral science' refers to in this context?",
+    "answer": "In this context, 'behavioral science' refers to the scientific study of human behavior and its underlying mental processes."
+  },
+  {
+    "question": "What is the expected outcome for students who complete this course?",
+    "answer": "The expected outcome for students who complete this course is an understanding of buyer behavior, which can be used as a basis for marketing management decision making."
+  },
+  {
+    "question": "Why is it important to understand consumer behavior in marketing management?",
+    "answer": "Understanding consumer behavior is important in marketing management because it helps marketers make informed decisions about product development, pricing, promotion, and distribution strategies."
+  }
+]

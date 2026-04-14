@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "MATSE 219: Introduction to Materials Informatics"
+  },
+  {
+    "question": "How many credits does MATSE 219 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What department is MATSE 219 associated with?",
+    "answer": "MATSE"
+  },
+  {
+    "question": "How many modules does MATSE 219 have?",
+    "answer": "5 Modules"
+  },
+  {
+    "question": "What is the purpose of the first module in MATSE 219?",
+    "answer": "The concepts of materials informatics are presented through spreadsheet software (e.g., Microsoft Excel) to enable students practice with the content in a familiar environment."
+  },
+  {
+    "question": "What programming language is introduced in the second module of MATSE 219?",
+    "answer": "Python"
+  },
+  {
+    "question": "In which module are various flavors of regression introduced in MATSE 219?",
+    "answer": "Third Module"
+  },
+  {
+    "question": "What is the focus of the fourth module in MATSE 219?",
+    "answer": "Students learn to access publicly available materials data such as from published literature and online databases using simple APIs."
+  },
+  {
+    "question": "What is the final module of MATSE 219 about?",
+    "answer": "The concepts are linked to design and analysis of materials experiments including factorial design of experiments, outlier detection, and hypothesis testing."
+  },
+  {
+    "question": "What are the prerequisites for MATSE 219?",
+    "answer": "MATH 141"
+  }
+]

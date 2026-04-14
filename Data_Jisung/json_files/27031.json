@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is random sampling with replacement?",
+    "answer": "Random sampling with replacement from a data set allows one to analyze a subset of the data rather than the entire data set. In this method, the same data point can be selected more than once."
+  },
+  {
+    "question": "How do you perform random sampling with replacement in Minitab?",
+    "answer": "In Minitab, you can perform random sampling with replacement by using the 'Sample from columns' function under 'Calc' > 'Random data'. You specify the number of data points to sample, the columns from which to sample, and unused columns to store the selected data points. Additionally, you must select the box labeled 'Sample with replacement'."
+  },
+  {
+    "question": "What is the purpose of sampling with replacement?",
+    "answer": "Sampling with replacement helps to ensure that the selected data points are independent and can be used for various statistical analyses."
+  },
+  {
+    "question": "How do you specify the number of data points to sample in Minitab?",
+    "answer": "In the box labeled 'From columns:', you specify the number of data points you want to sample."
+  },
+  {
+    "question": "Where do you specify from which columns to sample in Minitab?",
+    "answer": "In the larger box under the 'Sample ... rows from columns' label, you specify the columns from which you want to sample."
+  },
+  {
+    "question": "What should you do after selecting the columns to sample in Minitab?",
+    "answer": "You then specify two unused columns to store your selected data points."
+  },
+  {
+    "question": "Where do you find the option to sample with replacement in Minitab?",
+    "answer": "You select (put a checkmark in) the box labeled 'Sample with replacement'."
+  },
+  {
+    "question": "What happens after you perform random sampling with replacement in Minitab?",
+    "answer": "The randomly sampled data points will appear in the worksheet."
+  },
+  {
+    "question": "What is an example of a dataset that could be used for random sampling with replacement?",
+    "answer": "The 'puttgolf.txt' dataset, which contains data on the lengths of putts and the percentage of successful putts made by professional golfers during 15 tournaments."
+  },
+  {
+    "question": "How many golfers would be randomly sampled (with replacement) from the 'puttgolf.txt' dataset in an example provided?",
+    "answer": "Five golfers would be randomly sampled (with replacement) from the 'puttgolf.txt' dataset."
+  }
+]

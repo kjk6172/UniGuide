@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of mass emails in a college setting?",
+    "answer": "Mass emails are used to keep students, faculty, staff, and alumni connected by sharing updates, deadlines, and events, fostering engagement and a sense of community within the college."
+  },
+  {
+    "question": "Which email marketing platforms does the college use for communication?",
+    "answer": "The college uses Mailchimp to communicate with current students and alumni. For internal communication, Penn State Listservs can be used."
+  },
+  {
+    "question": "What is sent through the Undergrad Newswire in Mailchimp?",
+    "answer": "The Undergrad Newswire in Mailchimp includes details about upcoming events and deadlines, internship and full-time job postings, student and alumni spotlights."
+  },
+  {
+    "question": "What are the best practices for using email marketing platforms?",
+    "answer": "Best practices include maintaining a clean and updated email list, personalizing content, tailoring the tone and style for the intended recipients, ensuring compliance with relevant regulations like GDPR, and regularly monitoring campaign performance."
+  },
+  {
+    "question": "Why do we need to submit newsletters less frequently than biweekly for University Brand Review?",
+    "answer": "Newsletters being sent less frequently than biweekly need to be submitted for University Brand Review (UBR) to ensure compliance with Penn State guidelines and the CAN-SPAM Act."
+  },
+  {
+    "question": "What are the advantages of using Mailchimp?",
+    "answer": "Advantages of using Mailchimp include tracking open rate, click rate, and link clicks according to a click map, making emails visual while still being accessible, easily adding photos, and simplifying the UBR process."
+  },
+  {
+    "question": "What are the disadvantages of using Mailchimp?",
+    "answer": "Disadvantages of using Mailchimp include payment required if you need more than one audience or have more than 500 contacts, and once the user has clicked the Send button, no edits can be made."
+  },
+  {
+    "question": "What are the advantages of using Microsoft Sway?",
+    "answer": "Advantages of using Microsoft Sway include it being free for Penn State (included with Microsoft Office suite), tracking total views, average time spent, average completion percentage, analytics breakdown total views into glances, quick reads, and deep reads, making emails visual while still being accessible, and the ability to edit content/typos after it's been shared."
+  },
+  {
+    "question": "What are the disadvantages of using Microsoft Sway?",
+    "answer": "Disadvantages of using Microsoft Sway include it doesn't send the newsletter, so that must be done manually through email, embedded as a visual link to share on social media or in the body of an email, and must be viewed through a web browser via a shareable link."
+  }
+]

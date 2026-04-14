@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who developed H2O-Pal, a device and app that helps people track their water intake?",
+    "answer": "H2O-Pal was developed by Matej Marjanovich, a junior in electrical engineering at Penn State."
+  },
+  {
+    "question": "What inspired Matej Marjanovich to develop H2O-Pal?",
+    "answer": "Matej Marjanovich was inspired to develop H2O-Pal after his mother suffered from dehydration and was rushed to the hospital."
+  },
+  {
+    "question": "What is cystinuria, a hereditary disorder that Sophia Anger suffers from?",
+    "answer": "Cystinuria is a recessive hereditary disorder that causes frequent and severe kidney stones. Part of Anger's prescription is to drink more water."
+  },
+  {
+    "question": "How much water does Sophia Anger need to drink daily to stay healthy?",
+    "answer": "Sophia Anger needs to drink about 100 ounces of water per day to stay healthy and avoid surgery."
+  },
+  {
+    "question": "What is H2O-Pal and how does it work?",
+    "answer": "H2O-Pal is an app and digital device that attaches to a variety of water bottles and automatically keeps track of how much water a person drinks throughout the day. It sends reminders to help people reach their goals."
+  },
+  {
+    "question": "How does H2O-Pal calculate a person's daily water need?",
+    "answer": "H2O-Pal calculates a person's daily water need based on his or her activity level, gender, age, height and weight, as well as outside weather conditions like humidity and temperature."
+  },
+  {
+    "question": "What technologies does H2O-Pal use to communicate and send data to the app?",
+    "answer": "H2O-Pal uses energy-efficient Bluetooth Smart technology to help the attachment communicate and send data to the app."
+  },
+  {
+    "question": "What benefits has Sophia Anger experienced since using H2O-Pal?",
+    "answer": "Since starting to use H2O-Pal three months ago, Sophia Anger hasn't had a kidney stone and has also lost weight."
+  },
+  {
+    "question": "What is Matej Marjanovich's vision for the future of his company and product?",
+    "answer": "Matej Marjanovich has a clear vision for the future of his company, which includes an upcoming Android app that will be released later this summer."
+  },
+  {
+    "question": "Where is Matej Marjanovich planning to devote himself full-time after graduation?",
+    "answer": "After graduation, Matej Marjanovich plans to devote himself full-time to H2O-Pal."
+  }
+]

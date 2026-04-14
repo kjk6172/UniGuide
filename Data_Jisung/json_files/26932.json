@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the best subsets regression procedure?",
+    "answer": "The best subsets regression procedure is a method used to select the subset of predictors that do the best at meeting some well-defined objective criterion, such as having the largest R²-value or the smallest MSE. The goal is to end up with a reasonable and useful regression model."
+  },
+  {
+    "question": "What are the steps involved in a regression analysis using the best subsets regression procedure?",
+    "answer": "Step 1: Identify all possible regression models derived from all combinations of the candidate predictors. Step 2: From the possible models identified, determine the one-predictor models with the largest R²-values, followed by the two-predictor models with the largest R²-values, and so on. Step 3: Evaluate the models based on various criteria such as R²-value, adjusted R²-value, or MSE to determine the best model."
+  },
+  {
+    "question": "What is the role of the R²-value in the best subsets regression procedure?",
+    "answer": "The R²-value is used as a criterion to evaluate the models. The goal is to find the model with the largest R²-value, indicating that the model explains a higher proportion of the variance in the response variable."
+  },
+  {
+    "question": "What is the role of the adjusted R²-value in the best subsets regression procedure?",
+    "answer": "The adjusted R²-value penalizes models with more predictors, encouraging the selection of simpler models that still explain a significant proportion of the variance in the response variable."
+  },
+  {
+    "question": "What is the role of MSE in the best subsets regression procedure?",
+    "answer": "MSE quantifies how far away the predicted responses are from the observed responses. The goal is to find the model with the smallest MSE, indicating that the model's predictions are closer to the observed values."
+  },
+  {
+    "question": "What is Mallows' Cp-statistic in the best subsets regression procedure?",
+    "answer": "Mallows' Cp-statistic is a criterion used to evaluate models in the best subsets regression procedure. It measures the goodness of fit and the complexity of the model, with smaller values indicating better models."
+  },
+  {
+    "question": "How does Mallows' Cp-statistic help in selecting the best model?",
+    "answer": "Mallows' Cp-statistic helps in selecting the best model by balancing the tradeoff between a good fit and model complexity. Models with smaller Cp-values are preferred over those with larger values."
+  },
+  {
+    "question": "What is an underspecified model in the context of the best subsets regression procedure?",
+    "answer": "An underspecified model is a model that does not include all relevant predictors, resulting in a poor fit to the data and inaccurate predictions."
+  },
+  {
+    "question": "What are some potential issues with using the best subsets regression procedure?",
+    "answer": "Potential issues with using the best subsets regression procedure include overfitting, where the model is too complex and fits the noise in the data instead of the underlying pattern, and underfitting, where the model is too simple and fails to capture the important relationships in the data."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the section on the website?",
+    "answer": "7.0 Overview"
+  },
+  {
+    "question": "What does the 'Overview' section introduce?",
+    "answer": "It introduces Sustainable Building Concepts."
+  },
+  {
+    "question": "What are some of the topics covered under Sustainable Building Concepts?",
+    "answer": "Topics include Assessment Tools for Sustainable Buildings, Building Energy Use Intensity, Sustainable Building Materials, Energy and Use of Sun, Use of Land, Indoor Air Quality, Building Hydrology Systems."
+  },
+  {
+    "question": "What is the purpose of Assessment Tools for Sustainable Buildings?",
+    "answer": "Their purpose is to evaluate the sustainability of buildings."
+  },
+  {
+    "question": "What is Building Energy Use Intensity?",
+    "answer": "It refers to the measure of energy consumption in a building per unit of floor area and time."
+  },
+  {
+    "question": "What is the focus of Sustainable Building Materials?",
+    "answer": "The focus is on materials that are environmentally friendly and efficient."
+  },
+  {
+    "question": "What is the topic related to in Energy and Use of Sun?",
+    "answer": "It discusses the use of solar energy in buildings."
+  },
+  {
+    "question": "What does Use of Land cover?",
+    "answer": "It covers how land is used in sustainable building practices."
+  },
+  {
+    "question": "What is Indoor Air Quality about?",
+    "answer": "It discusses the quality of air inside buildings."
+  },
+  {
+    "question": "What are Building Hydrology Systems about?",
+    "answer": "They deal with water management systems in buildings."
+  }
+]

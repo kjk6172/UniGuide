@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is electrospinning and how does it relate to the new material for self-powered wearable sensors?",
+    "answer": "Electrospinning is a technique that uses electric force to stretch a polymer solution into extremely thin fibers. The new material for self-powered wearable sensors is created through this process."
+  },
+  {
+    "question": "What polymer is the new material based on and what properties make it suitable for use in electronics?",
+    "answer": "The new material is based on poly(vinylidene fluoride-trifluoroethylene), or PVDF-TrFE. Its strong ferroelectric, piezoelectric, and pyroelectric properties make it suitable for use in electronics that convert motion into energy or signals."
+  },
+  {
+    "question": "How does the new electrospinning approach improve the performance of electronic applications?",
+    "answer": "The new electrospinning approach optimizes the internal structure of electrospun fibers to improve their performance in electronic applications, making them more efficient, flexible, and scalable."
+  },
+  {
+    "question": "What is the first intended application of the material and who funded the research for this application?",
+    "answer": "The first intended application of the material was for face masks, with funding from the National Institutes of Health (NIH)."
+  },
+  {
+    "question": "How does the material work to attract and trap bacteria or viruses in a mask?",
+    "answer": "When electrospun into a mask, the material holds a charge that can attract and trap bacteria or viruses."
+  },
+  {
+    "question": "What could be the broader uses of the material beyond sensors and energy harvesters?",
+    "answer": "The material's cloth-like texture could make it more comfortable than traditional plastic-based sensors, and it could even be directly incorporated into clothing or used in bandages."
+  },
+  {
+    "question": "What equipment is needed to scale the electrospinning process for wide-area sheets?",
+    "answer": "The equipment exists, but we'd need to pair it with an electrode manufacturing process to scale the electrospinning process for wide-area sheets."
+  },
+  {
+    "question": "What are some potential next steps for improving the material's performance?",
+    "answer": "One potential next step is densification, which could be achieved by compacting the electrospun sheets after electrospinning to boost their performance for certain applications."
+  },
+  {
+    "question": "Who are some of the key researchers involved in this study and what departments do they belong to?",
+    "answer": "The co-lead authors of the study are Guanchun Rui (Department of Electrical Engineering and Materials Research Institute), Qiming Zhang (Electrical Engineering and Harvey F. Brush Chair in the College of Engineering), and Patrick Mather (Chemical Engineering and Dean of the Schreyer Honors College)."
+  },
+  {
+    "question": "What federal agencies supported this research?",
+    "answer": "The U.S. National Institutes of Health and U.S. National Science Foundation supported this research."
+  }
+]

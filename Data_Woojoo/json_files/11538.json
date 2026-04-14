@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "How can users access the archives of L-ERIE-WIRE, a newsletter from Penn State Erie?",
+    "answer": "Users can access the archives of L-ERIE-WIRE by visiting LISTS.PSU.EDU and logging in."
+  },
+  {
+    "question": "What are the different ways to subscribe or unsubscribe from L-ERIE-WIRE?",
+    "answer": "Users can subscribe or unsubscribe from L-ERIE-WIRE by visiting LISTS.PSU.EDU and using the 'Subscribe or Unsubscribe' option."
+  },
+  {
+    "question": "What are the different formats available for accessing LISTSERV Archives?",
+    "answer": "The different formats available for accessing LISTSERV Archives are ATOM, RSS1, and RSS2."
+  },
+  {
+    "question": "Where can users find the latest messages from L-ERIE-WIRE?",
+    "answer": "Users can find the latest messages from L-ERIE-WIRE by selecting 'Show Latest Messages' from the options provided on LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the email address to which comments and questions about LISTSERV should be directed?",
+    "answer": "Comments and questions about LISTSERV should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "When does Penn State IT test systems, during which one or more services may not be available?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What is the copyright year for the Pennsylvania State University's LISTSERV service?",
+    "answer": "The copyright year for the Pennsylvania State University's LISTSERV service is 2020."
+  },
+  {
+    "question": "How can users access the home page of the LISTSERV service?",
+    "answer": "Users can access the home page of the LISTSERV service by visiting LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the purpose of the 'Search Archives' option on the LISTSERV service?",
+    "answer": "The 'Search Archives' option allows users to search through past messages and archives on the LISTSERV service."
+  }
+]

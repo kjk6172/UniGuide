@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the framework proposed by researchers in the Penn State School of Hospitality Management for using AI in the hospitality industry?",
+    "answer": "The framework explores ways to improve customer service through AI, while balancing it with needs like catalyzing efficiency, saving costs, and maintaining a personalized, human touch. The research was published in the Journal of Hospitality and Tourism Management."
+  },
+  {
+    "question": "Who led the research team that proposed this framework?",
+    "answer": "The research was led by Marriott Professor of Lodging Management Anna Mattila."
+  },
+  {
+    "question": "What is the service gap model and how does it relate to AI in hospitality?",
+    "answer": "The service gap model explores ways to improve customer service. The researchers used this model to understand how AI can help improve customer service to narrow the service gap."
+  },
+  {
+    "question": "What is the listening gap and how can AI help bridge it in the hospitality industry?",
+    "answer": "The listening gap is the difference between customer expectations and the company's understanding of those expectations. AI can help bridge this gap by processing large amounts of data to understand customer feedback, but only if the AI can properly interpret human emotions."
+  },
+  {
+    "question": "How can AI affect the service performance gap in the hospitality industry?",
+    "answer": "AI could free employees from routine work but could decrease the human connection during service with customers. This gap arises when there is a difference between the designed standards of service and the actual delivered service."
+  },
+  {
+    "question": "How can AI help improve the service design and standards gap in the hospitality industry?",
+    "answer": "AI can make the system more seamless by forecasting customer demand in real time, helping to accommodate customers with the correct rooms and offerings."
+  },
+  {
+    "question": "How can AI help reduce the communication gap in the hospitality industry?",
+    "answer": "AI-tailored communication can be used to quickly answer customer complaints or requests, and personalized AI can be leveraged in messaging for each customer."
+  },
+  {
+    "question": "What is the challenge companies face when it comes to finding the right balance between using AI and maintaining a human touch in the hospitality industry?",
+    "answer": "Companies are currently struggling with finding the right balance between using AI while not losing the human touch. The sweet spot for this balance may depend on the level of service."
+  },
+  {
+    "question": "Who collaborated on this research alongside Anna Mattila?",
+    "answer": "Laurie Wu and Peihao Wang of Temple University collaborated on this research."
+  }
+]

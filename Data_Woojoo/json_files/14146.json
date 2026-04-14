@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that has been hidden by Cloudflare's protection feature."
+  },
+  {
+    "question": "What does 'Cloudflare Ray ID: 9839d534fcb693b6' represent?",
+    "answer": "The 'Ray ID' is a unique identifier for the request that was processed by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP: 2604:fa00:123:82:4d7c:147e:2082:b21e' represent?",
+    "answer": "The displayed IP address represents the user's IP address that was used to access the website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It is a statement indicating that the performance and security of the website are provided by Cloudflare."
+  },
+  {
+    "question": "How can I access the email address psu.edu without protection?",
+    "answer": "The email address psu.edu is protected by Cloudflare, so it cannot be accessed directly without decoding."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser when accessing a website protected by Cloudflare?",
+    "answer": "Without enabling JavaScript, you will not be able to decode the email addresses hidden by Cloudflare's protection feature."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer for my website?",
+    "answer": "Signing up for Cloudflare offers performance and security improvements for your website, including protection against malicious bots and spammers."
+  }
+]

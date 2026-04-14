@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who can receive U.S. Postal mail and package deliveries while living in University Housing?",
+    "answer": "Residential students can receive U.S. Postal mail and package deliveries from major delivery agents (USPS, UPS, FedEx, DHL, Amazon) while living in University Housing."
+  },
+  {
+    "question": "Where do residents pick up their mail and packages?",
+    "answer": "Residents pick up their mail and packages at Bowman Hall."
+  },
+  {
+    "question": "What are the mail and package pickup hours at Bowman Hall?",
+    "answer": "Mail and package pickup hours at Bowman Hall are Monday through Friday from 1:00 p.m. until 5:00 p.m., and Saturday from 11:00 a.m. until 2:00 p.m. The mailroom is closed on Sunday."
+  },
+  {
+    "question": "What should residents do when they receive a notification for mail or package pickup?",
+    "answer": "Residents should wait until they receive an email and/or text via eLiving before picking up a letter or package. Additional processing time is required once packages are dropped off from the shipper."
+  },
+  {
+    "question": "What identification do residents need to show when picking up mail or packages?",
+    "answer": "Residents should be prepared to show their id+ Card or mobile credential when picking up mail or packages."
+  },
+  {
+    "question": "What items should never be mailed in an envelope?",
+    "answer": "Cash, check, gift cards, candy, room key, or liquids should not be mailed in an envelope."
+  },
+  {
+    "question": "What prohibited items per the HFS Contract will not be released and will be returned to the sender?",
+    "answer": "Prohibited items such as air conditioners, alcohol, escooters, etc., will not be released and will be returned to the sender."
+  },
+  {
+    "question": "What deliveries from third-party companies are NOT accepted as mail for students?",
+    "answer": "Items delivered from restaurants, retail or grocery stores, or third-party companies such as Instacart, GoPuff, DoorDash, etc., are NOT accepted as mail and students are responsible for meeting the driver to receive those deliveries."
+  },
+  {
+    "question": "What is the mailing address format for residential students in Bowman Hall?",
+    "answer": "The mailing address format for residential students in Bowman Hall is: Building, Student name, Bowman <room#>, 3500 Clary Dr, Wyomissing PA  19610"
+  },
+  {
+    "question": "What is the mailing address format for residential students in other housing buildings?",
+    "answer": "The mailing address format for residential students in other housing buildings (Cedar, Greenbrier, Laurel, Oakmoss, Sage, Sweetwood, Woods Houses) is similar to that of Bowman Hall, with the building and room number specified."
+  }
+]

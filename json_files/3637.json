@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What chronic disease affects approximately 200 million people worldwide, including children?",
+    "answer": "Endometriosis"
+  },
+  {
+    "question": "In what way does the lining of the uterus grow outside of the uterus in endometriosis?",
+    "answer": "The lining of the uterus grows outside of the uterus in endometriosis, a condition known as ectopic growth."
+  },
+  {
+    "question": "What is the proof-of-concept device capable of detecting in menstrual blood?",
+    "answer": "The proof-of-concept device can detect HMGB1, a protein implicated in endometriosis development and progression."
+  },
+  {
+    "question": "How does the new device compare to existing laboratory approaches in terms of sensitivity for detecting HMGB1?",
+    "answer": "The new device has 500% more sensitivity than existing laboratory approaches for detecting HMGB1."
+  },
+  {
+    "question": "What material is the proof-of-concept device based on, and how does it operate?",
+    "answer": "The proof-of-concept device is based on borophene, a 2D material, and operates much like a pregnancy test in detecting proteins."
+  },
+  {
+    "question": "What advantages does borophene have over graphene?",
+    "answer": "Borophene boasts an advantage over graphene as it is highly biocompatible, biodegradable, and easier to fabricate."
+  },
+  {
+    "question": "What imaging and chemical analysis techniques were used to validate the device?",
+    "answer": "Multiple imaging and chemical analysis techniques were used to validate that the antibodies correctly caught and bound to HMGB1."
+  },
+  {
+    "question": "How does the new test compare to existing laboratory tests in terms of sensitivity for detecting low concentrations of HMGB1?",
+    "answer": "The new test successfully detected the protein at low concentrations with five times more sensitivity compared to existing laboratory tests."
+  },
+  {
+    "question": "What is the potential impact of the new test on endometriosis screening, especially in rural areas or settings without expansive medical resources?",
+    "answer": "The new test could enable decentralized platform monitoring of HMGB1 levels at home and empower patients with facilitating widespread use in more rural areas or settings without expansive medical resources."
+  },
+  {
+    "question": "What are the future plans for the researchers regarding this project?",
+    "answer": "The researchers plan to scale up their approach for clinical studies, improve the device's sensitivity even further, and expand the test to detect additional disease biomarkers such as HPV and cervical cancer."
+  }
+]

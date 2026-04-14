@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What academic department focuses on the study of American culture, history, and society?",
+    "answer": "American Studies"
+  },
+  {
+    "question": "Which department offers programs in visual arts, art history, and design?",
+    "answer": "Art"
+  },
+  {
+    "question": "Where can one find courses related to biology, including cellular biology, genetics, and ecology?",
+    "answer": "Biology"
+  },
+  {
+    "question": "What department provides education in business administration, management, and entrepreneurship?",
+    "answer": "Business"
+  },
+  {
+    "question": "Where can students study chemistry, including organic, inorganic, and physical chemistry?",
+    "answer": "Chemistry"
+  },
+  {
+    "question": "Which department offers programs in computer programming, software engineering, and data science?",
+    "answer": "Computer Science"
+  },
+  {
+    "question": "Where can one find courses related to corporate communication, public relations, and advertising?",
+    "answer": "Corporate Communication"
+  },
+  {
+    "question": "What department investigates criminal behavior, justice systems, and forensic science?",
+    "answer": "Criminal Justice"
+  },
+  {
+    "question": "Which center focuses on research related to cybersecurity, analytics, and operations?",
+    "answer": "The Greater Philadelphia Office, Criminal Justice Research Center - Cybersecurity Analytics and Operations"
+  },
+  {
+    "question": "Where can students find programs in data analysis, machine learning, and artificial intelligence?",
+    "answer": "Data Sciences"
+  }
+]

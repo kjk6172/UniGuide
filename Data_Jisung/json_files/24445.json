@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I contact the Website Administrator for assistance with a technical issue on one of your websites?",
+    "answer": "You can contact the Website Administrator by using the provided form, which requires you to provide your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I need program or research support instead of website assistance?",
+    "answer": "In that case, you should contact the Technical Assistance team instead of the Website Administrator."
+  },
+  {
+    "question": "Is it necessary to provide a description of the issue when contacting the Website Administrator?",
+    "answer": "While not explicitly stated, it is likely beneficial to include an optional description of the issue to help the administrator better understand and address your concern."
+  },
+  {
+    "question": "What information do I need to provide when contacting the Website Administrator for assistance?",
+    "answer": "You will need to provide your Name, Email, Website Issue, Website Name, and Website Address. An optional description of the issue can also be included."
+  },
+  {
+    "question": "What happens if I don't have a specific website name or address for which I am experiencing issues?",
+    "answer": "It is assumed that you should provide information about the website where you are encountering the technical issue. If you are unsure, try to describe the website as accurately as possible."
+  },
+  {
+    "question": "Is there a specific format for describing the issue when contacting the Website Administrator?",
+    "answer": "The format for describing the issue is not specified, but providing clear and concise details about the problem can help expedite resolution."
+  },
+  {
+    "question": "What should I do if I am unsure whether my issue is a website or program/research concern?",
+    "answer": "In such cases, it's best to contact the Technical Assistance team for comprehensive support."
+  },
+  {
+    "question": "Can I still contact the Website Administrator without filling out the provided form?",
+    "answer": "It is not specified whether other methods of contacting the Website Administrator are available, so it's recommended to use the provided form for assistance."
+  },
+  {
+    "question": "What happens after I submit the form to the Website Administrator?",
+    "answer": "After submitting the form, the Website Administrator will review your request and respond with appropriate assistance or guidance."
+  },
+  {
+    "question": "Is there a timeframe for when I can expect a response from the Website Administrator after submitting the form?",
+    "answer": "The provided content does not specify a timeframe for when you can expect a response from the Website Administrator. However, it is recommended to allow some reasonable time for them to review and respond to your request."
+  }
+]

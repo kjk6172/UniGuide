@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who won the $10,000 prize in phase three of the competition?",
+    "answer": "Nyansapo, for increasing literacy rates in African countries"
+  },
+  {
+    "question": "Which team received $5,000 for using AI to help the visually impaired navigate indoors and find objects?",
+    "answer": "AIGuide"
+  },
+  {
+    "question": "What did Cyclone win $5,000 for in phase three of the competition?",
+    "answer": "Using smart technology to reduce large-scale energy waste in buildings"
+  },
+  {
+    "question": "Which team received $5,000 for building 3-D vascular network models to detect tumors and advance artificial tissue growth?",
+    "answer": "OpenVessel"
+  },
+  {
+    "question": "What are the phase two winners in the AI for Good competition divided into?",
+    "answer": "Health, Education, Sustainability and Climate Change, and Humanitarianism"
+  },
+  {
+    "question": "Which team is working on using AI to help the visually impaired navigate indoors and find objects in the Health category of phase two winners?",
+    "answer": "AIGuide"
+  },
+  {
+    "question": "Who is creating genetic and AI-based diagnoses and medical cost estimation in the Health category of phase two winners?",
+    "answer": "MedArmor"
+  },
+  {
+    "question": "Which team is increasing literacy rates in African countries in the Education category of phase two winners?",
+    "answer": "Nyansapo"
+  },
+  {
+    "question": "Who is using smart technology to reduce large-scale energy waste in buildings in the Sustainability and Climate Change category of phase two winners?",
+    "answer": "Cyclone"
+  },
+  {
+    "question": "Which team is using AI to assist nonprofits in volunteer outreach in the Humanitarianism category of phase two winners?",
+    "answer": "Aidly"
+  }
+]

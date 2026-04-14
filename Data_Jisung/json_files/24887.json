@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including protecting them from malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on a website?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID: 983996d8881c38ac?",
+    "answer": "The Cloudflare Ray ID (983996d8881c38ac) is a unique identifier for a specific request that helps in troubleshooting and debugging issues related to the performance and security of the website."
+  },
+  {
+    "question": "What does the IP: Click to reveal 8.46.37.141 mean?",
+    "answer": "The IP: Click to reveal 8.46.37.141 indicates the user's current IP address, which is being used by Cloudflare for security purposes."
+  },
+  {
+    "question": "What does Performance & security by Cloudflare mean?",
+    "answer": "Performance & security by Cloudflare refers to the combined benefits of using Cloudflare's services, including improved website performance and enhanced security features."
+  }
+]

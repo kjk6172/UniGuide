@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of Lesson 14 in the given context?",
+    "answer": "Lesson 14 focuses on conducting a two-factor analysis of variance to learn whether two or more factors are associated with observed responses."
+  },
+  {
+    "question": "What is an example of a scenario where a two-factor analysis of variance might be used?",
+    "answer": "An example of a scenario where a two-factor analysis of variance might be used is learning whether smoking history and type of stress test are associated with the time until maximum oxygen uptake."
+  },
+  {
+    "question": "What kind of data does the lesson aim to analyze?",
+    "answer": "The lesson aims to analyze continuous response data."
+  },
+  {
+    "question": "What is the purpose of conducting a two-factor analysis of variance?",
+    "answer": "The purpose of conducting a two-factor analysis of variance is to test whether either of the two factors or their interaction are associated with some continuous response."
+  },
+  {
+    "question": "Why is it necessary to refer to the textbook chapter on Two-Factor Analysis of Variance?",
+    "answer": "It is necessary to refer to the textbook chapter on Two-Factor Analysis of Variance for the theoretical development of the method."
+  },
+  {
+    "question": "What is unique about the pedagogical approach in this online lesson?",
+    "answer": "The pedagogical approach in this online lesson provides practice at learning a new statistical method solely from the formal presentation of a statistical textbook."
+  },
+  {
+    "question": "What was covered in the previous lesson regarding analysis of variance?",
+    "answer": "In the previous lesson, they learned how to conduct an analysis of variance to learn whether one factor played a role in observed responses."
+  },
+  {
+    "question": "What is an example of a single-factor analysis of variance scenario?",
+    "answer": "An example of a single-factor analysis of variance scenario is investigating whether the learning method influenced a student's exam score or whether tire brand influenced a car's stopping distance."
+  },
+  {
+    "question": "What is the next section in the given context?",
+    "answer": "The next section is '14.1 - An Example'."
+  },
+  {
+    "question": "What is the previous section in the given context?",
+    "answer": "The previous section is '13.4 - Another Example'."
+  }
+]

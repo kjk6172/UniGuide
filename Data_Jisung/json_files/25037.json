@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spam and potential cyber threats."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript must be enabled in your browser to decode the hidden email addresses on Cloudflare-protected websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on Cloudflare-protected websites to prevent them from being accessed by malicious bots, which could lead to spam and potential cyber threats."
+  },
+  {
+    "question": "What service does Cloudflare provide for website performance and security?",
+    "answer": "Cloudflare offers a service that enhances both the performance and security of websites by providing various features such as content delivery network (CDN), DDoS protection, and email protection."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through the Cloudflare network. It helps in tracking and troubleshooting issues related to performance and security."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal on the Cloudflare-protected website?",
+    "answer": "The 'Your IP' section reveals your public IP address, which is assigned by your Internet Service Provider (ISP) and can be used to identify your location and online activities."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' statement indicate?",
+    "answer": "The statement 'Performance & security by Cloudflare' indicates that the website is protected and optimized for performance by Cloudflare, a popular web performance and security company."
+  },
+  {
+    "question": "What happens if I disable JavaScript on a Cloudflare-protected website?",
+    "answer": "If you disable JavaScript on a Cloudflare-protected website, you will not be able to view or interact with the hidden email addresses, as they require JavaScript for decoding."
+  }
+]

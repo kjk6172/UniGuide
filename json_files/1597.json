@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the amount of University-paid basic term life insurance for regular full-time faculty and staff?",
+    "answer": "$50,000"
+  },
+  {
+    "question": "What is the group policy number for University-paid basic term life insurance for regular full-time faculty and staff?",
+    "answer": "605923 202"
+  },
+  {
+    "question": "What is the amount of University-paid basic term life insurance for Technical Service Union members?",
+    "answer": "$25,000"
+  },
+  {
+    "question": "What is the group policy number for University-paid basic term life insurance for Technical Service Union members?",
+    "answer": "605923 204"
+  },
+  {
+    "question": "What are the coverage options for University Police under PSUPOA Agreement starting January 1, 2025?",
+    "answer": "Coverage options include $50,000 (employer paid, no imputed income tax owed) and $200,000 (employer paid, with imputed income tax owed on the amount over $50,000)"
+  },
+  {
+    "question": "What is the maximum amount of age-graded optional employee term life insurance coverage during the first calendar year?",
+    "answer": "$300,000"
+  },
+  {
+    "question": "Can dependent children's life insurance coverage require proof of good health?",
+    "answer": "No"
+  },
+  {
+    "question": "What is the maximum amount of spousal age-graded dependent term life insurance coverage?",
+    "answer": "$250,000"
+  },
+  {
+    "question": "How can an employee enroll or make changes to their age-graded life insurance?",
+    "answer": "Through Workday"
+  }
+]

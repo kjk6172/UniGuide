@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the tuition rate for Pennsylvania residents at University Park in the Fall/Spring semester of 2025-26?",
+    "answer": "The tuition rate for Pennsylvania residents at University Park in the Fall/Spring semester of 2025-26 is PA."
+  },
+  {
+    "question": "What is the tuition rate for non-Pennsylvania residents at University Park in the Fall/Spring semester of 2025-26?",
+    "answer": "The tuition rate for non-Pennsylvania residents at University Park in the Fall/Spring semester of 2025-26 is Non-PA."
+  },
+  {
+    "question": "What is the tuition rate for Pennsylvania residents at University Park in the Fall/Spring semester of 2026-27?",
+    "answer": "The tuition rate for Pennsylvania residents at University Park in the Fall/Spring semester of 2026-27 is PA."
+  },
+  {
+    "question": "What is the tuition rate for non-Pennsylvania residents at University Park in the Fall/Spring semester of 2026-27?",
+    "answer": "The tuition rate for non-Pennsylvania residents at University Park in the Fall/Spring semester of 2026-27 is Non-PA."
+  },
+  {
+    "question": "What is the tuition rate for students taking World Campus courses during the Summer of 2025?",
+    "answer": "The tuition rate for students taking World Campus courses during the Summer of 2025 will be billed on a per credit basis, up to 12 credits. The cost of the course will depend on various factors such as course location, student residency, student level, and program college."
+  },
+  {
+    "question": "Are there any mandatory fees for students at Penn State?",
+    "answer": "Yes, all students (including those in student teaching, co-op programs, etc.) are charged a Student Initiated Fee."
+  },
+  {
+    "question": "Beginning from which academic year do graduate students enrolled in courses numbered 601, 610, or 611 at Penn State have to pay the Student Initiated Fee?",
+    "answer": "Beginning in Fall 2019."
+  },
+  {
+    "question": "Do World Campus students taking courses through other Penn State campuses get assessed the Student Fee?",
+    "answer": "Yes, World Campus students who take courses through other Penn State campuses will be assessed the Student Fee based on the total number of credits enrolled."
+  },
+  {
+    "question": "Do World Campus students taking all World Campus courses get assessed the Student Fee?",
+    "answer": "No, World Campus students taking ALL World Campus courses will not be assessed the Student Fee."
+  }
+]

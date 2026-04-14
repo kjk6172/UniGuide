@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in this context?",
+    "answer": "The Cloudflare Ray ID (9838551d6e962051) is a unique identifier for a specific request that passed through Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown in this context?",
+    "answer": "The IP address shown (8.46.37.141) is the user's IP address at the time of accessing the website protected by Cloudflare."
+  },
+  {
+    "question": "Who provides the performance and security services mentioned in this context?",
+    "answer": "Performance and security services are provided by Cloudflare."
+  },
+  {
+    "question": "What does the 'Click to reveal' option refer to in this context?",
+    "answer": "The 'Click to reveal' option refers to the user's IP address, which is hidden by default and can be revealed upon clicking it."
+  },
+  {
+    "question": "Why are email addresses on certain websites hidden?",
+    "answer": "Email addresses on certain websites are hidden to keep them from being accessed by malicious bots."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How many native bee species are there in the United States?",
+    "answer": "There are nearly 4,000 native bee species in the United States."
+  },
+  {
+    "question": "Are honey bees native to the U.S.?",
+    "answer": "Honey bees are not native to the U.S."
+  },
+  {
+    "question": "What did the study find about the impact of managed honey bee populations on wild bees?",
+    "answer": "The study found that only a small number of native bee genera seemed to be negatively affected by the presence of honey bees."
+  },
+  {
+    "question": "Which six bee genera were most negatively impacted by the presence of managed honey bee apiaries and/or urban land?",
+    "answer": "The six bee genera showed different responses to these two factors, with apiary density having the greatest negative impact on the long-horned bees in the genus Svastra, while abundance of Florilegus, which is also a long-horned bee, was associated most negatively with urbanization. The others included green bees in the genera Agapostemon and Augochlora, sweat bees in the genus Lasioglossum and long-horned bees in the genus Melissodes."
+  },
+  {
+    "question": "What factors tend to affect the genera most affected by apiaries and land development?",
+    "answer": "The genera most affected by apiaries and land development tend to nest in the ground, forage later in the season and, in some cases, specialize on specific types of seasonal flowering plants."
+  },
+  {
+    "question": "What challenges do urban environments pose for ground-nesting bees?",
+    "answer": "Urban environments can be especially challenging for ground-nesting bees because the hardscaping — asphalt and concrete — can make it difficult to find bare ground for nesting."
+  },
+  {
+    "question": "What can people do to help both wild and managed bees?",
+    "answer": "People can help both wild and managed bees by adding more flowering plants to the landscape, including city streets and backyards. Native flowering trees and shrubs in particular provide a bonanza of resources for bees."
+  },
+  {
+    "question": "What is Penn State's Beescape decision-support tool?",
+    "answer": "Penn State's Beescape decision-support tool helps people learn more about the resources available to bees in their area, and the risks posed by pesticide use and weather conditions."
+  },
+  {
+    "question": "Who co-authored this study along with researchers at Penn State?",
+    "answer": "Jeffrey Doser, of Michigan State University, and Melanie Kammerer, senior geospatial data scientist at EcoData Technology and Penn State doctoral alumna in ecology, also co-authored this study."
+  }
+]

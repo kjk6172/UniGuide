@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the model developed by an interdisciplinary team of researchers from Penn State and the University of Pittsburgh?",
+    "answer": "The model's name is not explicitly mentioned in the context provided."
+  },
+  {
+    "question": "What does the model determine for coastal cities?",
+    "answer": "The model determines the likelihood of multiple climate scenarios and recommends strategic infrastructure adaptation actions over time."
+  },
+  {
+    "question": "Why is it important to consider dynamic actions in time according to the model?",
+    "answer": "Dynamic actions allow the model to respond to the actual evolving climate while considering possible future scenarios, potentially leading to significant savings for municipalities."
+  },
+  {
+    "question": "What are some examples of infrastructure options that coastal cities typically follow in response to rising sea levels?",
+    "answer": "Examples include seawalls and other protective infrastructure based on the latest climate projections."
+  },
+  {
+    "question": "Why is it a problem for communities to overbuild or underbuild protective infrastructure?",
+    "answer": "Overbuilding can lead to excessive flood-related damages and costly repairs, while underbuilding can result in insufficient protection against rising sea levels."
+  },
+  {
+    "question": "What mathematical and computational techniques does the model use?",
+    "answer": "The model uses Partially Observable Markov Decision Processes (POMDPs) to represent nature's unpredictability, and dynamic programming to optimally evaluate decision-tree like formations."
+  },
+  {
+    "question": "What are some examples of nature-based solutions that the model considers?",
+    "answer": "Examples include oyster reefs and salt marshes, which can help lessen the impact of incoming waves at a lower carbon footprint."
+  },
+  {
+    "question": "How does the model account for environmental impacts of potential infrastructure actions?",
+    "answer": "The model ties such actions as concrete seawall construction to the U.S. Environmental Protection Agency's estimates of the social cost of carbon."
+  },
+  {
+    "question": "What are the forthcoming efforts of the research team regarding the model?",
+    "answer": "The team's forthcoming efforts center on scaling up the model and testing it against increasingly detailed scenarios and different coastal contexts."
+  },
+  {
+    "question": "Which eight cities are among the world's 10 largest cities located along coastlines according to the U.N. Atlas of the Oceans?",
+    "answer": "The context does not provide specific information about which eight cities are among the world's 10 largest coastal cities according to the U.N. Atlas of the Oceans."
+  }
+]

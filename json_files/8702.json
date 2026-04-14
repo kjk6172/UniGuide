@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the recommended operating system for first semester students in Architecture?",
+    "answer": "Windows 11 (64-bit)"
+  },
+  {
+    "question": "What is the minimum CPU requirement for first year students in Digital Arts?",
+    "answer": "Intel Core Ultra or Intel Core i5 or higher (10th Gen or higher); AMD equivalent; Apple M-series"
+  },
+  {
+    "question": "What is the recommended GPU for Graphic Design?",
+    "answer": "Nvidia or AMD, 8GB of VRAM, DirectX11 or DirectX12, OpenGL 4.3 (dedicated graphics – not shared/integrated)"
+  },
+  {
+    "question": "What is the minimum RAM requirement for Landscape Architecture?",
+    "answer": "16GB RAM"
+  },
+  {
+    "question": "What is the recommended storage for a laptop in Penn State's computing resources?",
+    "answer": "500GB SSD"
+  },
+  {
+    "question": "What kind of devices are recommended for Digital Drawing, Painting, Sculpting, Illustration and Animation?",
+    "answer": "Small to medium sized devices by Wacom, Huion, Xp Pen, Monoprice, iPad Pro, etc."
+  },
+  {
+    "question": "What is the recommended laptop for Apple users in Digital Arts?",
+    "answer": "MacBook Pro 14 or 16 (M-series)"
+  },
+  {
+    "question": "What is the minimum GPU requirement for Twinmotion?",
+    "answer": "Nvidia or AMD, 8GB of VRAM"
+  },
+  {
+    "question": "What kind of laptops are recommended for mobility purposes in Digital Arts?",
+    "answer": "Alienware m16 w/Intel® Core™ Ultra 9 w/NVIDEA GeForce RTX 4060 or higher"
+  },
+  {
+    "question": "What is the official all-in-one mobile app for Penn State?",
+    "answer": "Penn State Go"
+  }
+]

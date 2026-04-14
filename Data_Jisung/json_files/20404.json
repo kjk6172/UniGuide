@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are pesticides?",
+    "answer": "Pesticides are substances or mixtures of substances intended for preventing, destroying, repelling, or mitigating any pest. This includes rodents, insects, weeds, bacteria, and other organisms."
+  },
+  {
+    "question": "Who can apply pesticides?",
+    "answer": "The application of pesticides is regulated by law, and only certified applicators or those under their supervision are allowed to do so. The specific qualifications may vary depending on the type and location of the pesticide application."
+  },
+  {
+    "question": "What is the Worker Protection Standard (WPS)?",
+    "answer": "The WPS is a regulation that aims to reduce the risks associated with agricultural pesticide applications for workers and handlers. It sets requirements for notifications, decontamination sites, personal protective equipment, and training."
+  },
+  {
+    "question": "Does the Worker Protection Standard (WPS) apply to me?",
+    "answer": "Whether the WPS applies to you depends on your role in agricultural operations involving pesticides. If you are a worker or handler, you should familiarize yourself with the requirements."
+  },
+  {
+    "question": "Where can I find resources related to pesticide management?",
+    "answer": "Resources for pesticide management can be found on the Penn State University Pesticide Management Program website. The site offers information, training, forms, and additional resources."
+  },
+  {
+    "question": "How can I contact the Penn State University Pesticide Management Program?",
+    "answer": "You can contact Jason Haney at [email protected] or 814-865-6391 for more information about the Penn State University Pesticide Management Program."
+  },
+  {
+    "question": "What is Integrated Pest Management (IPM)?",
+    "answer": "IPM is an environmentally friendly approach to pest management that emphasizes prevention, monitoring, and using the least harmful methods to control pests. It aims to minimize the use of pesticides while maintaining effective pest control."
+  },
+  {
+    "question": "What is refrigerant management?",
+    "answer": "Refrigerant management refers to the proper handling, storage, and disposal of refrigerants used in air conditioning and refrigeration systems. It is important for environmental and safety reasons."
+  },
+  {
+    "question": "What is the Spotted Lanternfly Quarantine Implementation?",
+    "answer": "The Spotted Lanternfly Quarantine Implementation is a measure aimed at controlling the spread of the invasive Spotted Lanternfly, an insect that can cause significant damage to trees and crops. The quarantine restricts the movement of certain materials from infested areas."
+  },
+  {
+    "question": "What is Storage Tank Management?",
+    "answer": "Storage tank management involves the proper operation, maintenance, and inspection of storage tanks to ensure their safety and efficiency. It includes tasks such as monitoring for leaks, cleaning, and repairing tanks."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What should I do if I cannot access an email address on a website protected by Cloudflare?",
+    "answer": "Enable JavaScript in your browser to decode the email address."
+  },
+  {
+    "question": "How can I reveal my IP address while using a website protected by Cloudflare?",
+    "answer": "The provided example shows how to reveal your IP address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What is the significance of the 'Ray ID' displayed on websites protected by Cloudflare?",
+    "answer": "The Ray ID is a unique identifier for a specific request that helps with troubleshooting and debugging issues."
+  },
+  {
+    "question": "Why does Cloudflare require JavaScript to be enabled in the browser?",
+    "answer": "JavaScript is required to decode email addresses hidden on websites protected by Cloudflare."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer for website owners?",
+    "answer": "Signing up for Cloudflare offers performance and security enhancements for website owners."
+  },
+  {
+    "question": "How can I find out my IP address while using a website protected by Cloudflare?",
+    "answer": "The provided example shows how to find out your IP address on a website protected by Cloudflare."
+  }
+]

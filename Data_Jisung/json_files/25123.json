@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature hides email addresses on websites to keep them from being accessed by malicious bots, primarily to prevent spamming."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript must be enabled in your browser to decode the hidden email addresses on Cloudflare-protected websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites protected by Cloudflare to keep them from being accessed by malicious bots, primarily to prevent spamming."
+  },
+  {
+    "question": "What service does Cloudflare provide for website performance and security?",
+    "answer": "Cloudflare provides a service for website performance and security, as stated on the 'Performance & security by Cloudflare' message."
+  },
+  {
+    "question": "What is the purpose of the IP address shown on the page?",
+    "answer": "The IP address shown on the page represents your current Internet Protocol (IP) address, which can be used to identify your device on a network."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of this webpage?",
+    "answer": "Ray ID is a unique identifier assigned by Cloudflare to each request that passes through its network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does 'Click to reveal' refer to in the context of this webpage?",
+    "answer": "The 'Click to reveal' message on the page indicates that clicking on it will show additional information, such as your IP address."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State's Information Technology?",
+    "answer": "The service provided and maintained by Penn State's Information Technology is LISTSERV."
+  },
+  {
+    "question": "How can one access the LISTSERV home page?",
+    "answer": "The LISTSERV home page can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the purpose of the L-BMBFAC mailing list?",
+    "answer": "The L-BMBFAC mailing list is for the Biochemistry and Molecular Biology Faculty at Penn State."
+  },
+  {
+    "question": "How can one subscribe or unsubscribe from the L-BMBFAC mailing list?",
+    "answer": "One can subscribe or unsubscribe from the L-BMBFAC mailing list by sending an email to L-BMBFAC@LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access certain features of the LISTSERV service?",
+    "answer": "Yes, some features of the LISTSERV service require a login."
+  },
+  {
+    "question": "What is the email address to which comments and questions about the LISTSERV service should be directed?",
+    "answer": "Comments and questions about the LISTSERV service should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "When does Penn State IT test systems, which may affect the availability of one or more services?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can one find privacy and legal statements related to the LISTSERV service?",
+    "answer": "Privacy and Legal Statements for the LISTSERV service can be found on the LISTS.PSU.EDU home page."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  },
+  {
+    "question": "What is PSU Accessibility and what does it relate to?",
+    "answer": "PSU Accessibility is a term related to ensuring that digital content and services are accessible to all users, including those with disabilities."
+  }
+]

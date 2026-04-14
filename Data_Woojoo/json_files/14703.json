@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the median Pennsylvania earnings for graduates of Penn State Altoona's Accounting program one year after graduation?",
+    "answer": "$43K"
+  },
+  {
+    "question": "What are the top five industries in Pennsylvania that employ graduates of Penn State Altoona's Biology program one year after graduation?",
+    "answer": "Retail Trade (21%), Health Care and Social Assistance (23%), Manufacturing (13%), Other Services (except Public Administration) (12%), Professional, Scientific, and Technical Services (12%)"
+  },
+  {
+    "question": "What is the median Pennsylvania earnings for graduates of Penn State Altoona's Business program five years after graduation?",
+    "answer": "$50K"
+  },
+  {
+    "question": "What are the top five industries in Pennsylvania that employ graduates of Penn State Altoona's Communications program one year after graduation?",
+    "answer": "Retail Trade (19%), Retail Trade (21%), Educational Services (13%), Information (12%), Educational Services (15%)"
+  },
+  {
+    "question": "What is the median Pennsylvania earnings for graduates of Penn State Altoona's Criminal Justice programs five years after graduation?",
+    "answer": "$46K"
+  },
+  {
+    "question": "What are the top five industries in Pennsylvania that employ graduates of Penn State Altoona's Cybersecurity Analytics and Operations program one year after graduation?",
+    "answer": "Accommodation and Food Services (21%), Retail Trade (22%), Educational Services (19%), Professional, Scientific, and Technical Services (14%), Retail Trade (10%)"
+  },
+  {
+    "question": "What is the median Pennsylvania earnings for graduates of Penn State Altoona's Electro-Mechanical Engineering Technology program five years after graduation?",
+    "answer": "Not provided in the context"
+  },
+  {
+    "question": "What are the top five industries in Pennsylvania that employ graduates of Penn State Altoona's Elementary and Early Childhood Education program one year after graduation?",
+    "answer": "Not provided in the context"
+  },
+  {
+    "question": "What is the median Pennsylvania earnings for graduates of Penn State Altoona's English program five years after graduation?",
+    "answer": "Not provided in the context"
+  },
+  {
+    "question": "What are the top five industries in Pennsylvania that employ graduates of Penn State Altoona's Environmental Studies program one year after graduation?",
+    "answer": "Not provided in the context"
+  }
+]

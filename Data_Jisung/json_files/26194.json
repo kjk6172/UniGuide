@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the order of operations in mathematics?",
+    "answer": "The order of operations in mathematics is to begin with those inside parentheses or brackets, then calculate any exponents or square roots, followed by multiplication and division, and finally addition and subtraction."
+  },
+  {
+    "question": "How do you simplify a mathematical expression that includes parentheses?",
+    "answer": "First, calculate the operations inside the parentheses before moving on to other operations."
+  },
+  {
+    "question": "What is the first step in calculating an exponent or square root?",
+    "answer": "The first step in calculating an exponent or square root is to perform the operation itself."
+  },
+  {
+    "question": "How do you simplify a mathematical expression that includes multiplication and division?",
+    "answer": "Perform multiplication and division from left to right, moving from the first operation encountered to the last."
+  },
+  {
+    "question": "What is the final step in calculating a mathematical expression with addition or subtraction?",
+    "answer": "The final step in calculating a mathematical expression with addition or subtraction is to perform these operations from left to right."
+  },
+  {
+    "question": "How do you simplify the expression $(5+\frac{9}{3})^{2}$?",
+    "answer": "(5 + 3)^2 = 64"
+  },
+  {
+    "question": "What is the result of simplifying $\frac{5+6+7}{3}$?",
+    "answer": "The result is 6."
+  },
+  {
+    "question": "How do you simplify the expression $\frac{2^{2}+3^{2}+4^{2}}{3-1}$?",
+    "answer": "The result is 14.5"
+  },
+  {
+    "question": "What is the purpose of the order of operations in mathematics?",
+    "answer": "The purpose of the order of operations is to ensure consistency and clarity when performing complex mathematical calculations."
+  }
+]

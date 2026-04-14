@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is SCM 416: Warehousing and Terminal Management"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the SCM (Supply Chain Management) department."
+  },
+  {
+    "question": "What is the main focus of this course?",
+    "answer": "The main focus of this course is on the administration of warehouse and terminal functions in logistics systems, with an analysis of customer service, forecasting, inventory, investment, design, and operation."
+  },
+  {
+    "question": "Who cannot enroll in this course?",
+    "answer": "Baccalaureate business students in Smeal cannot enroll in this course."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in this course at enrollment?",
+    "answer": "The enforced prerequisite for enrolling in this course at enrollment is SCM 301."
+  },
+  {
+    "question": "Can a student with a bachelor's degree in business from Smeal enroll in this course?",
+    "answer": "No, a student with a bachelor's degree in business from Smeal cannot enroll in this course."
+  },
+  {
+    "question": "What topics are covered in the course SCM 416?",
+    "answer": "Topics covered in the course SCM 416 include customer service, forecasting, inventory, investment, design, and operation of warehouse and terminal functions in logistics systems."
+  },
+  {
+    "question": "What is the purpose of the prerequisite SCM 301 for enrolling in SCM 416?",
+    "answer": "The purpose of the prerequisite SCM 301 for enrolling in SCM 416 is to ensure that students have a foundational understanding necessary for the advanced topics covered in SCM 416."
+  },
+  {
+    "question": "What are some examples of functions covered in this course?",
+    "answer": "Examples of functions covered in this course include warehouse management, terminal operations, and logistics system administration."
+  }
+]

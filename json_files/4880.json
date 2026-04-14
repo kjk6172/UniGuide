@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the current parameters on using Generative AI at Penn State?",
+    "answer": "Penn State encourages safe exploration and use of generative AI tools to further our teaching, research, and service mission. The guidelines include following applicable state and federal laws, learning how to prompt AI for useful output, determining if disclosure is necessary, verifying the accuracy and reliability of AI output, checking for bias and discrimination, avoiding confidential information, and conducting an accessibility review for group use."
+  },
+  {
+    "question": "What are the guidelines specific to researchers using Generative AI at Penn State?",
+    "answer": "Researchers should follow applicable state and federal laws, learn how to prompt AI for useful output, determine if disclosure is necessary, verify the accuracy and reliability of AI output, check for bias and discrimination, avoid confidential information, and submit an EEAAP for their specific group use of reviewed tools."
+  },
+  {
+    "question": "What are the writing guidelines for using Generative AI tools?",
+    "answer": "When using AI tools in your writing, you should verify the accuracy and reliability of the output, check for bias and discrimination, avoid confidential information, and ensure that the tool is approved for the information being put into the system."
+  },
+  {
+    "question": "What are the FAQs specific to GenAI for instructional faculty?",
+    "answer": "The GenAI Use Icons is a framework to assist Penn State instructors in communicating their policies regarding GenAI utilization in coursework. It enables instructors to clearly articulate whether GenAI tools are or are not allowed for specific assignments."
+  },
+  {
+    "question": "What are the accessibility considerations when using AI tools at Penn State?",
+    "answer": "When using an AI tool for more than one user such as in a class or an administrative office, an accessibility review is needed prior to use to comply with policy AD69. To initiate your review, send an email to accessibility@psu.edu with the name of the tool, your intended use, and the expected number of users."
+  },
+  {
+    "question": "What are the EEAAP templates for AI tools that have already been reviewed at Penn State?",
+    "answer": "The EEAAP templates for AI tools that have already been reviewed include ChatGPT (free version), Microsoft Copilot (free version), and Copilot (paid version)."
+  },
+  {
+    "question": "What is the Generative AI Icons Course for University Instructors?",
+    "answer": "The Generative AI Icons Course is a framework to assist Penn State instructors in communicating their policies regarding GenAI utilization in coursework. It enables instructors to clearly articulate whether GenAI tools are or are not allowed for specific assignments."
+  },
+  {
+    "question": "What are the general use AI tools available at Penn State?",
+    "answer": "General use AI tools include Microsoft Copilot (formerly Bing Chat Enterprise), other general AI tools like ChatGPT, Claude, and Gemini, and platforms for building with AI."
+  },
+  {
+    "question": "What are the platforms for building with AI available at Penn State?",
+    "answer": "Platforms for building with AI include Azure AI, Amazon Bedrock, Google Vertex AI, and other platforms. Access to these platforms requires a cloud provider account via ServiceNow or a request via the Software Request Form."
+  }
+]

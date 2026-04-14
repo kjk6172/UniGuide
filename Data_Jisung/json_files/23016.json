@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "GEOG 589 - Emerging Trends in Remote Sensing"
+  },
+  {
+    "question": "What is the focus of GEOG 589?",
+    "answer": "The course focuses on geospatial technologies and tools to exploit remote sensing data."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Topics change based on emerging trends in the profession as well as interests expressed by students in the program."
+  },
+  {
+    "question": "What are the objectives of GEOG 589?",
+    "answer": "Students who excel in this course are able to identify and describe the connections between core remote sensing theories and the design and operating specifications for a wide variety of civilian/commercial remote sensing systems, evaluate the advantages and disadvantages of these systems, perform image analysis and data fusion tasks, share research findings, present analysis results, apply emerging trends in remote sensing to real-world scenarios, and more."
+  },
+  {
+    "question": "What are the required materials for this course?",
+    "answer": "Typically, there are no required materials for this course. If this changes, students will find a definitive list in the course syllabus, in Canvas, when the course begins."
+  },
+  {
+    "question": "What are the prerequisites for GEOG 589?",
+    "answer": "GEOG 480: Exploring Imagery and Elevation Data in GIS Applications, GEOG 481: Topographic Mapping with Lidar, and GEOG 883: Remote Sensing Image Analysis and Applications."
+  },
+  {
+    "question": "What are the expectations for students in GEOG 589?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work. GEOG 589 will also require attending one webinar presentation each week using Zoom. Sessions will be recorded for those who cannot attend live."
+  },
+  {
+    "question": "What methods are used to assess and evaluate student learning in GEOG 589?",
+    "answer": "This course will rely on a variety of methods to assess and evaluate student learning, including weekly lesson deliverables and semester project submissions."
+  },
+  {
+    "question": "What is the schedule for GEOG 589?",
+    "answer": "The course schedule includes topics such as Orientation and Introduction to the GEE Platform, GEE: Resources and Organizations; Semester Project Prospectus, GEE Filtering, GEE and Land Surface Phenology 1, GEE and Land Surface Phenology 2, Change Detection 1, Change Detection 2, Image Classification, PlanetScope, and Semester Project Work and Submission."
+  }
+]

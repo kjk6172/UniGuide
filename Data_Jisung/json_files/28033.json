@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named MATH 455: Introduction to Numerical Analysis I"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "The course covers floating point computation, numerical rootfinding, interpolation, numerical quadrature, and direct methods for linear systems."
+  },
+  {
+    "question": "Can a student take more than one course from MATH 451 and MATH 455 for credit?",
+    "answer": "Students may take only one course for credit from MATH 451 and MATH 455."
+  },
+  {
+    "question": "What are the prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisite at enrollment is (CMPSC 201 or CMPSC 202 or CMPSC 121 or CMPSC 131) and MATH 220 and (MATH 230 or MATH 231)."
+  },
+  {
+    "question": "Is this course cross-listed with any other courses?",
+    "answer": "Yes, this course is cross-listed with CMPSC 455."
+  },
+  {
+    "question": "What degree program is this course associated with?",
+    "answer": "This course is associated with the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Are there any other courses that students can take for credit instead of MATH 455?",
+    "answer": "Yes, students may take MATH 451 instead of MATH 455 for credit."
+  },
+  {
+    "question": "What are the alternatives to CMPSC 201 and CMPSC 202 as prerequisites?",
+    "answer": "Alternatives to CMPSC 201 and CMPSC 202 as prerequisites are CMPSC 121 or CMPSC 131."
+  },
+  {
+    "question": "What are the alternatives to MATH 230 as a prerequisite?",
+    "answer": "An alternative to MATH 230 as a prerequisite is MATH 231."
+  }
+]

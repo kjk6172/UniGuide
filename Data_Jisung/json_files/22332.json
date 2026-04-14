@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the error message 'Could not retrieve the oEmbed resource'?",
+    "answer": "This error message indicates that there was a problem loading an embedded resource, such as a video or image, on a webpage."
+  },
+  {
+    "question": "What is the context of this information?",
+    "answer": "The information is from an academic website about online learning tips for busy students."
+  },
+  {
+    "question": "What are some essentials for staying productive and organized as a busy online student?",
+    "answer": "Study-friendly space, calendar tools, quick action, reasonable goals and a smart plan, support resources and cheerleaders."
+  },
+  {
+    "question": "Why is it important to have a dedicated study-friendly space for online learners?",
+    "answer": "A dedicated study-friendly space helps online learners focus without distractions, which is crucial for academic success."
+  },
+  {
+    "question": "What are some benefits of using an online calendar system like Office 365 or Canvas?",
+    "answer": "Benefits include electronic alerts and reminders that help online learners stay on top of deadlines and due dates."
+  },
+  {
+    "question": "Why is it important to divide large projects or assignments up into smaller pieces for online learners?",
+    "answer": "Dividing large projects or assignments helps online learners avoid procrastination that can lead to a last-minute scramble."
+  },
+  {
+    "question": "What should you do if you suspect time management will be a challenge for you as an online learner?",
+    "answer": "Make changes in your routine right away to become more organized and get back on track."
+  },
+  {
+    "question": "Why is it important not to set unrealistic goals as an online learner?",
+    "answer": "Setting unrealistic goals can lead to burnout and frustration, making it harder for the student to succeed."
+  },
+  {
+    "question": "What resources are available at Penn State to help online learners succeed?",
+    "answer": "Penn State offers tutoring services and advisers who can provide advice or assistance to online learners."
+  },
+  {
+    "question": "Why is it important for online learners to have support from people around them?",
+    "answer": "Support from people around them can help provide help or motivation when needed, making it easier for the student to succeed."
+  }
+]

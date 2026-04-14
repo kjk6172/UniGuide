@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What service does the Penn State Honey and Pollen Diagnostic Lab offer?",
+    "answer": "The lab offers pollen identification service for researchers and beekeepers."
+  },
+  {
+    "question": "How does the lab identify the plants from which honeybees are collecting nectar and pollen?",
+    "answer": "The lab uses DNA metabarcoding to analyze samples of pollen or honey."
+  },
+  {
+    "question": "What is the purpose of identifying the plants that bees forage on?",
+    "answer": "Identifying the plants helps in designing pollinator gardens, marketing specialty honey, and understanding the nutritional needs of different pollinator species."
+  },
+  {
+    "question": "How many samples can the lab process at a time using DNA metabarcoding?",
+    "answer": "The lab can process about 200 samples at a time."
+  },
+  {
+    "question": "What is involved in the DNA metabarcoding process?",
+    "answer": "The process involves concentrating and homogenizing the pollen, extracting DNA, performing PCR amplification, and analyzing the samples using next generation sequencing."
+  },
+  {
+    "question": "What information can be obtained from the data analysis of the samples?",
+    "answer": "The data analysis platform creates reports for each sample, where each plant source is identified along with the proportion it contributes to the total floral resources in the sample."
+  },
+  {
+    "question": "What types of samples can be submitted for analysis?",
+    "answer": "Beekeepers can submit samples of their honey, and pollen samples can be collected from colonies of honeybees, nests of wild bees, or bodies of insects captured in the field."
+  },
+  {
+    "question": "When will spotted lanternfly identification in honey be available?",
+    "answer": "Spotted lanternfly identification in honey will be available in 2024."
+  },
+  {
+    "question": "Where can more information about the Penn State Honey and Pollen Diagnostic Services be found?",
+    "answer": "More information can be found on the lab's website."
+  },
+  {
+    "question": "Who should be contacted for additional sample submission information or questions?",
+    "answer": "Contact Michele Mansfield at man203@psu.edu"
+  }
+]

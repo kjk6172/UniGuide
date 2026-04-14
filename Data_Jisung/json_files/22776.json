@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What kind of web application is Bluesky?",
+    "answer": "Bluesky is a heavily interactive web application that requires JavaScript for its functionality. It goes beyond simple HTML interfaces."
+  },
+  {
+    "question": "Where can I find more information about Bluesky?",
+    "answer": "You can learn more about Bluesky at bsky.social and atproto.com."
+  },
+  {
+    "question": "What makes Bluesky different from other web applications?",
+    "answer": "Bluesky is unique due to its heavy interaction requirements, which necessitate the use of JavaScript. This sets it apart from simpler HTML interfaces."
+  },
+  {
+    "question": "Is JavaScript essential for using Bluesky?",
+    "answer": "Yes, JavaScript is required for using Bluesky due to its interactive nature. Simple HTML interfaces are not sufficient for this application."
+  },
+  {
+    "question": "What websites provide information about Bluesky?",
+    "answer": "Information about Bluesky can be found at bsky.social and atproto.com."
+  },
+  {
+    "question": "Why is JavaScript necessary for the functionality of Bluesky?",
+    "answer": "JavaScript is necessary for the functionality of Bluesky because it is a heavily interactive web application that goes beyond simple HTML interfaces."
+  },
+  {
+    "question": "What can I expect from the user interface of Bluesky?",
+    "answer": "The user interface of Bluesky is expected to be heavily interactive, requiring JavaScript for its operation. It goes beyond simple HTML interfaces."
+  },
+  {
+    "question": "Can I use Bluesky with only HTML?",
+    "answer": "No, Bluesky cannot be used with only HTML due to its heavy interaction requirements that necessitate the use of JavaScript."
+  },
+  {
+    "question": "What is the relationship between Bluesky and Atproto?",
+    "answer": "At this point, it's not clear what the specific relationship is between Bluesky and Atproto, but both websites provide information about Bluesky."
+  },
+  {
+    "question": "How can I access the interactive features of Bluesky?",
+    "answer": "To access the interactive features of Bluesky, you need to use JavaScript. Simple HTML interfaces are not sufficient for this application."
+  }
+]

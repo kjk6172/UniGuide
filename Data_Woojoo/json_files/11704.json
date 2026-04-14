@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service that provides and maintains LISTSERV?",
+    "answer": "Information Technology at Penn State"
+  },
+  {
+    "question": "Where can one find the home page for LISTSERV?",
+    "answer": "LISTS.PSU.EDU"
+  },
+  {
+    "question": "What are the options available in the LISTSERV Archives?",
+    "answer": "Show Latest Messages, L-STUDENT-AFFAIRS, Student Affairs News, Subscribe or Unsubscribe, Search Archives"
+  },
+  {
+    "question": "What is the email address for L-STUDENT-AFFAIRS list?",
+    "answer": "L-STUDENT-AFFAIRS@LISTS.PSU.EDU"
+  },
+  {
+    "question": "When does Penn State IT test systems every day?",
+    "answer": "Between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "During the system tests, which services might not be available?",
+    "answer": "One or more services may not be available"
+  },
+  {
+    "question": "Where should comments and questions about LISTSERV be directed?",
+    "answer": "lsvmaint@psu.edu"
+  },
+  {
+    "question": "What are the different RSS formats supported by LISTSERV?",
+    "answer": "ATOM, RSS1, RSS2"
+  },
+  {
+    "question": "Which month does the provided copyright apply to?",
+    "answer": "Copyright 2020"
+  },
+  {
+    "question": "What is the name of the institution that owns the copyright for LISTSERV?",
+    "answer": "The Pennsylvania State University"
+  }
+]

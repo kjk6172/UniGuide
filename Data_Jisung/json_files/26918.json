@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the nature of the association between time since memorization and the effectiveness of recall in the memory retention experiment?",
+    "answer": "The proportion of correctly recalled words is negatively linearly related to the natural log of the time since the words were memorized."
+  },
+  {
+    "question": "Is there an association between time since memorization and the effectiveness of recall in the memory retention experiment?",
+    "answer": "Yes, there is significant evidence at the 0.05 level to conclude that there is a linear association between the proportion of words recalled and the natural log of the time since memorization."
+  },
+  {
+    "question": "What proportion of words can we expect a randomly selected person to recall after 1000 minutes in the memory retention experiment?",
+    "answer": "We can be 95% confident that, after 1000 minutes, a randomly selected person will recall between 24.5% and 35.3% of the words."
+  },
+  {
+    "question": "How much does the expected recall change if time increases tenfold in the memory retention experiment?",
+    "answer": "A ten-fold increase in time is associated with a -0.0792 change in the mean proportion of recalled words."
+  },
+  {
+    "question": "What transformation was used to correct the non-linear trend in the memory retention data?",
+    "answer": "The natural logarithm transformation was used to correct the non-linear trend in the memory retention data."
+  },
+  {
+    "question": "Why is transforming only the predictor values appropriate for the memory retention data?",
+    "answer": "Transforming only the predictor values is appropriate for the memory retention data because non-linearity is the only major problem, and the independence, normality, and equal variance conditions are met."
+  },
+  {
+    "question": "What is the general effect of taking the natural logarithmic transformation on data values?",
+    "answer": "Small values that are close together are spread further out, while large values that are spread out are brought closer together."
+  },
+  {
+    "question": "Can we conclude that the error terms in the memory retention experiment are normally distributed after transforming only the predictor values?",
+    "answer": "Yes, the Ryan-Joiner P-value is large, so we cannot reject the null hypothesis of normal error terms."
+  },
+  {
+    "question": "What happens when we transform the response variable instead of the predictor variable in the memory retention data?",
+    "answer": "Transforming the response variable instead of the predictor variable can change the error terms into badly behaved non-normal distributions."
+  }
+]

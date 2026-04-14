@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How to identify an observation that is not influential in Minitab?",
+    "answer": "An observation is considered not influential if it has a DFFITS and Cook's distance close to zero. To check this, perform a linear regression analysis for all the data, calculate leverages, standardized residuals, studentized (deleted) residuals, DFFITS, and Cook's distances, and look for values near zero."
+  },
+  {
+    "question": "What steps are required to identify an outlier with high leverage in Minitab?",
+    "answer": "To find an outlier with high leverage in Minitab, create a basic scatterplot, perform a linear regression analysis for all the data, calculate leverages, DFFITS, and Cook's distances, and look for observations with both high leverage (leverage value greater than 2) and large DFFITS or Cook's distance values."
+  },
+  {
+    "question": "How to add a regression line based on the fitted equation for a subsetted worksheet in Minitab?",
+    "answer": "Return to the scatterplot, select Editor > Calc > Calculated Line with y=FITX and x=x to add a regression line based on the fitted equation for the subsetted worksheet."
+  },
+  {
+    "question": "What is the process of excluding an observation from a worksheet in Minitab?",
+    "answer": "To exclude an observation from a worksheet in Minitab, select Data > Subset Worksheet and choose the observations you want to exclude."
+  },
+  {
+    "question": "How to calculate fitted values based on the fitted equation for a subsetted worksheet in Minitab?",
+    "answer": "Return to the original worksheet and select Calc > Calculator to calculate fitted values based on the fitted equation for the subsetted worksheet, e.g., FITX = 1.73+5.117*x."
+  },
+  {
+    "question": "What is the role of Cook's distance in identifying influential points in Minitab?",
+    "answer": "Cook's distance measures the influence of an observation on the regression coefficients and can help identify observations that have a significant impact on the results. In Minitab, you can calculate Cook's distances by clicking 'Storage' in the regression dialog."
+  },
+  {
+    "question": "How to create a fitted line plot in Minitab?",
+    "answer": "To create a fitted line plot in Minitab, perform a linear regression analysis and select Graph > Linear Regression Plot."
+  },
+  {
+    "question": "What is the significance of DFFITS in identifying influential points in Minitab?",
+    "answer": "DFFITS measures the change in the fitted values when an observation is deleted, and can help identify observations that have a significant impact on the regression line. In Minitab, you can calculate DFFITS by clicking 'Storage' in the regression dialog."
+  },
+  {
+    "question": "What is the role of leverage in identifying influential points in Minitab?",
+    "answer": "Leverage measures the distance of an observation from the center of the data and can help identify observations that have a large influence on the regression line. In Minitab, you can calculate leverages by clicking 'Storage' in the regression dialog."
+  },
+  {
+    "question": "What is the process of identifying influential points in Minitab for foot length and height data?",
+    "answer": "To identify influential points in Minitab for foot length and height data, create a basic scatterplot, perform a linear regression analysis, calculate DFFITS and Cook's distances, exclude observation #28, perform another linear regression analysis, and compare the results."
+  }
+]

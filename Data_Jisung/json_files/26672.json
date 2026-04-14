@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the definitions of theoretical moments and sample moments in the method of moments?",
+    "answer": "Theoretical moments are defined as E(X^k), where k is a positive integer, for both about the origin and about the mean. Sample moments are defined as M_k = 1/n * sum(X_i^k) for the origin and M_k* = 1/n * sum((X_i - bar(X))^k) for the mean."
+  },
+  {
+    "question": "How does the basic idea behind the method of moments work?",
+    "answer": "The basic idea behind the method of moments is to equate sample moments with theoretical moments until there are as many equations as parameters, and then solve for the parameters. The resulting values are called method of moments estimators."
+  },
+  {
+    "question": "What is the method of moments estimator of p in Bernoulli random variables?",
+    "answer": "σ_MM = 1/n * sum(X_i)"
+  },
+  {
+    "question": "What are the method of moments estimators of mean and variance for normal random variables?",
+    "answer": "The method of moments estimator for the mean is σ_MM = 1/n * sum(X_i), and the method of moments estimator for the variance is γ^2_MM = 1/n * sum(X_i^2) - bar(X)^2"
+  },
+  {
+    "question": "How does the alternative form of the method of moments work?",
+    "answer": "The basic idea behind this form is to equate the first sample moment about the origin with the first theoretical moment, and the second sample moment about the mean with the second theoretical moment about the mean. Continue equating sample moments about the mean with the corresponding theoretical moments until you have as many equations as you have parameters."
+  },
+  {
+    "question": "What are the method of moments estimators for gamma random variables?",
+    "answer": "β_MM = nσ^2_MM / sum((X_i - σ_MM)^2), and δ_MM = 1/(nσ_MM) * sum((X_i - σ_MM)^2)"
+  },
+  {
+    "question": "What are the method of moments estimators for normal random variables again?",
+    "answer": "σ_MM = σ, and γ^2_MM = 1/n * sum((X_i - σ)^2)"
+  },
+  {
+    "question": "Why is the method of moments estimator for the mean unbiased?",
+    "answer": "σ_MM (the sample mean) is an unbiased estimator because E(σ_MM) = σ"
+  },
+  {
+    "question": "Why is the method of moments estimator for the variance biased?",
+    "answer": "γ^2_MM (the sample variance) is a biased estimator because E(γ^2_MM) = γ^2(1 - 1/(2n))"
+  }
+]

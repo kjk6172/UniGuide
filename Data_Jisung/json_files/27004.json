@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the procedure to calculate a T-Interval for a Population Mean in Minitab?",
+    "answer": "To calculate a T-Interval for a Population Mean in Minitab, you can use the 'Calculate T-Interval' option under 'Stat' > 'Basic Statistics' > 'T-Interval'. This procedure requires the sample mean, standard deviation, and sample size."
+  },
+  {
+    "question": "How do I code a text variable into a numeric variable in Minitab?",
+    "answer": "To code a text variable into a numeric variable in Minitab, you can use the 'Convert to Numeric' option under 'Data' > 'Format Categorical Variable'. This will convert the text data into numeric values based on the order of the categories."
+  },
+  {
+    "question": "What is the procedure for coding numeric to numeric data in Minitab?",
+    "answer": "There is no need to code numeric to numeric data in Minitab as it already handles numerical data. However, if you have non-numeric characters in your data, you can use 'Edit' > 'Replace' to remove them."
+  },
+  {
+    "question": "What is a Lack of Fit test in Minitab and how is it performed?",
+    "answer": "A Lack of Fit test in Minitab is used to determine if the fitted model is appropriate for the data. It can be performed under 'Stat' > 'Regression' > 'Lack of Fit Test'. The test compares the residuals of the fitted model with those that would be expected from a perfect fit."
+  },
+  {
+    "question": "What is Best subsets regression in Minitab and how is it performed?",
+    "answer": "Best Subsets Regression in Minitab is a technique used to find the best subset of predictor variables for a multiple regression model. It can be performed under 'Stat' > 'Regression' > 'Regression Model'. The method uses stepwise regression to select the best subset."
+  },
+  {
+    "question": "What are Regression Error Normality tests in Minitab and how are they performed?",
+    "answer": "Regression Error Normality tests in Minitab are used to check if the residuals of a regression model follow a normal distribution. This is important as many statistical tests assume normality. Tests can be performed under 'Stat' > 'Regression' > 'Residual Plots' or 'Stat' > 'Regression' > 'Normality Test'."
+  },
+  {
+    "question": "What is Stepwise regression in Minitab and how is it performed?",
+    "answer": "Stepwise Regression in Minitab is a technique used to find the best subset of predictor variables for a multiple regression model. It can be performed under 'Stat' > 'Regression' > 'Regression Model'. The method adds or removes variables based on statistical significance."
+  },
+  {
+    "question": "What is Hypothesis test: population correlation coefficient ρ in Minitab and how is it performed?",
+    "answer": "Hypothesis test for the population correlation coefficient (ρ) in Minitab tests whether there is a significant relationship between two variables. It can be performed under 'Stat' > 'Basic Statistics' > 'Correlation'. The test calculates the t-statistic and associated p-value."
+  },
+  {
+    "question": "What is Basic scatter plot in Minitab and how is it created?",
+    "answer": "A Basic Scatter Plot in Minitab displays the relationship between two variables. It can be created by selecting 'Graph' > 'Scatterplot' > 'Simple Scatter'. You can choose the variables to plot and customize the graph as needed."
+  },
+  {
+    "question": "What is Random normally distributed data in Minitab and how is it generated?",
+    "answer": "Random Normally Distributed Data in Minitab are values generated from a normal distribution. They can be generated under 'Calc' > 'Random Data' > 'Normal'. You specify the mean, standard deviation, and sample size."
+  }
+]

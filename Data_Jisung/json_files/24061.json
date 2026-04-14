@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I request materials not available on the website?",
+    "answer": "You can email the 5210 Development Team with your special requests. They will respond within 48 hours."
+  },
+  {
+    "question": "What information should be included in my email for material requests?",
+    "answer": "Include your name, email, subject, and message detailing the specific materials you need."
+  },
+  {
+    "question": "Are simple-text versions of materials available on the website?",
+    "answer": "If not, you can request them via email to the 5210 Development Team."
+  },
+  {
+    "question": "How long will it take for the team to respond to my material request?",
+    "answer": "The team promises to respond within 48 hours."
+  },
+  {
+    "question": "Is there a specific format for sending material requests via email?",
+    "answer": "Yes, include your name, email, subject, and message detailing the materials you need."
+  },
+  {
+    "question": "What happens if I don't see a material I need specifically for my installation or community?",
+    "answer": "You can request it via email to the 5210 Development Team, who will respond within 48 hours."
+  },
+  {
+    "question": "Is there an option to check a box when sending a material request via email?",
+    "answer": "Yes, there is a [mc4wp_checkbox] option available."
+  },
+  {
+    "question": "What should I do if I encounter any issues or have questions about the material request process?",
+    "answer": "You can reach out to the 5210 Development Team via email with your concerns."
+  },
+  {
+    "question": "Is there a specific email address for sending material requests to the 5210 Development Team?",
+    "answer": "The provided context does not specify a particular email address, but it mentions that you should email the team directly."
+  },
+  {
+    "question": "What is the purpose of the [mc4wp_checkbox] option in the material request process?",
+    "answer": "The provided context does not specify the purpose of the [mc4wp_checkbox] option, but it seems to be related to email form submission."
+  }
+]

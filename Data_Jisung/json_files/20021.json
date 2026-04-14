@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is H2OSolutions app and who developed it?",
+    "answer": "H2OSolutions is a mobile app designed to help Pennsylvania homeowners manage private water systems, such as wells, springs, or cisterns not managed by a public water supplier. It was developed by a group of water specialists and educators from Penn State Extension."
+  },
+  {
+    "question": "Who funded the development of H2OSolutions app?",
+    "answer": "H2OSolutions was funded through the water-focused Sea Grant network."
+  },
+  {
+    "question": "What platforms is H2OSolutions available on?",
+    "answer": "H2OSolutions was initially released for the iPhone, and an Android version is on the horizon."
+  },
+  {
+    "question": "Why was H2OSolutions app created?",
+    "answer": "H2OSolutions was created to help homeowners, real estate agents, and home inspectors identify water issues, access county water data, determine what tests might be necessary, and connect with Extension educators across the state."
+  },
+  {
+    "question": "What is the significance of H2OSolutions for Pennsylvania's large rural population?",
+    "answer": "Extension has become one of the few unbiased, research-based resources to help meet the water needs of Pennsylvania's large, rural population."
+  },
+  {
+    "question": "Why is it important for homeowners in Pennsylvania to test their water regularly?",
+    "answer": "Homeowners should test annually for bacteria and every few years for a sampling of common contaminants in a particular area or county. This is crucial because half of the wells tested have at least one water quality problem."
+  },
+  {
+    "question": "What are some common contaminants found in Pennsylvania's water samples?",
+    "answer": "E. coli and coliform are some of the most common contaminants found in Pennsylvania's water samples."
+  },
+  {
+    "question": "What regions in Pennsylvania have specific water issues?",
+    "answer": "Centre County sees its share of calcium-rich hard water and bacteria, while the northern part of the state can have iron and manganese issues. In western Pennsylvania, questions about how Marcellus Shale drilling can affect private water supplies are common."
+  },
+  {
+    "question": "What additional resources does Penn State Extension offer related to water?",
+    "answer": "Penn State Extension offers a variety of workshops, webinars, and online fact sheets that help thousands of Pennsylvanians each year."
+  }
+]

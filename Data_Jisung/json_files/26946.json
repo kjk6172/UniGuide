@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of deleted residuals in identifying outliers?",
+    "answer": "Deleted residuals offer an alternative criterion for identifying outliers. They are used to detect observations that significantly influence the regression model, pulling it towards themselves, and may not be flagged as outliers using standardized residual criteria."
+  },
+  {
+    "question": "How is the i-th (unstandardized) deleted residual defined?",
+    "answer": "The i-th (unstandardized) deleted residual is defined as: d_i = y_i - δω_{(i)}, where y_i denotes the observed response for the i-th observation, and δω_{(i)} denotes the predicted response for the i-th observation based on the estimated model with the i-th observation deleted."
+  },
+  {
+    "question": "Why does a large deleted residual suggest that a data point is influential?",
+    "answer": "A data point having a large deleted residual suggests that the data point is influential because, if removed from the dataset, the estimated regression line would 'bounce back' away from the observed response, resulting in a larger deleted residual."
+  },
+  {
+    "question": "What are studentized deleted residuals and how are they calculated?",
+    "answer": "Studentized deleted (or externally studentized) residuals are unstandardized deleted residuals divided by their estimated standard deviation. They can be calculated using the formula: t_i = d_i / s(d_i) or t_i = r_i * ( (n-p-1) / (n-p-r^2_i) )^(1/2), where n is the number of observations, p is the number of regression parameters including the intercept, and r_i is the i-th internally studentized residual."
+  },
+  {
+    "question": "Why are externally studentized residuals more effective for detecting outlying Y observations than internally studentized residuals?",
+    "answer": "Externally studentized residuals are going to be more effective for detecting outlying Y observations because they use the mean square error based on the estimated model with the i-th observation deleted, which provides a better estimate of the variability in the data when that particular observation is removed."
+  },
+  {
+    "question": "What is the general rule for determining if an observation is an outlier based on studentized deleted residuals?",
+    "answer": "An observation with an externally studentized residual that is larger than 3 (in absolute value) can be called an outlier."
+  },
+  {
+    "question": "What distribution do studentized deleted residuals follow and how does this help in determining if an observation is influential?",
+    "answer": "Studentized deleted residuals follow a t-distribution with ((n-1)-p) degrees of freedom. This allows us to compare the studentized deleted residuals to the t-distribution with the appropriate degrees of freedom, and determine if a data point's studentized deleted residual is extreme (sticking out like a sore thumb), indicating that it is influential."
+  },
+  {
+    "question": "What is the difference between internally and externally studentized residuals?",
+    "answer": "The only difference between internally and externally studentized residuals is that internally studentized residuals use the mean square error for the model based on all observations, while externally studentized residuals use the mean square error based on the estimated model with the i-th observation deleted."
+  },
+  {
+    "question": "Why might one want to treat an influential data point as such even if it does not affect the estimated regression equation significantly?",
+    "answer": "One might want to treat an influential data point as such because, although it may not significantly affect the estimated regression equation, it can substantially inflate the mean square error."
+  },
+  {
+    "question": "Why are studentized deleted residuals useful in identifying influential data points?",
+    "answer": "Studentized deleted residuals are useful in identifying influential data points because they provide a standardized measure of how much an observation deviates from the regression line when that observation is removed, allowing us to determine if the observation significantly affects the regression model."
+  }
+]

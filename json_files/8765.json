@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the cost of parking at an event if reserved in advance?",
+    "answer": "Parking costs $5.50 per vehicle when reserved in advance."
+  },
+  {
+    "question": "What happens to the parking cost starting at midnight on the day of the performance?",
+    "answer": "The parking cost starts at $10 starting at midnight on the day of the performance."
+  },
+  {
+    "question": "Until what time can reservations for parking be made?",
+    "answer": "Reservations can be made until 10 a.m. the day of the performance or until reservations have sold out."
+  },
+  {
+    "question": "How is parking assigned when reserved?",
+    "answer": "Parking is assigned for a deck near the event and will be searchable by that event."
+  },
+  {
+    "question": "What information must be entered at the time of purchase for parking reservations?",
+    "answer": "License plate information must be entered at the time of purchase for parking reservations."
+  },
+  {
+    "question": "Can a different vehicle be driven to campus on the reservation date?",
+    "answer": "If a different vehicle must be driven, users must contact ParkMobile Member Support through the ParkMobile website or app (Settings -- Chat Support) to request a vehicle change for that reservation."
+  },
+  {
+    "question": "Where can patrons with limited mobility be dropped off at Eisenhower Auditorium?",
+    "answer": "Patrons with limited mobility may be dropped off at the Delivery Loading Zone adjacent to the Eisenhower patio along Eisenhower Road."
+  },
+  {
+    "question": "Where can ADA-accessible parking spaces be found for presentations at Recital Hall?",
+    "answer": "ADA-accessible parking spaces are available in the East and Nittany decks for presentations at Recital Hall."
+  },
+  {
+    "question": "What is required to access ADA-accessible parking spaces?",
+    "answer": "State-issued disability parking placards are required for access to the ADA-accessible parking spaces."
+  }
+]

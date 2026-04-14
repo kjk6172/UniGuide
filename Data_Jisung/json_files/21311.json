@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "Department of Geosciences"
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "Under 'About Main Menu - Col 1', you can find the department's mission and strategic plan."
+  },
+  {
+    "question": "How can I apply for undergraduate programs in Geosciences?",
+    "answer": "You can find information about how to apply for undergraduate programs under 'Undergraduate Main Menu - Col 3'."
+  },
+  {
+    "question": "What are some research focus areas within the Department of Geosciences?",
+    "answer": "Some research focus areas include Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, among others. You can find more details under 'Research Main Menu - Col 2'."
+  },
+  {
+    "question": "Where can I find information about graduate degree programs in Geosciences?",
+    "answer": "You can find information about graduate degree programs under 'Graduate Main Menu - Col 1'."
+  },
+  {
+    "question": "What resources are available for graduate students within the Department of Geosciences?",
+    "answer": "Resources for graduate students include academic resources, student organizations, and office services. You can find more details under 'Graduate Main Menu - Col 3' and 'Graduate Main Menu - Col 4'."
+  },
+  {
+    "question": "Where can I find information about faculty members in the Department of Geosciences?",
+    "answer": "You can find a directory of faculty members under 'Research Main Menu - Col 1'."
+  },
+  {
+    "question": "What opportunities are available for alumni to get involved with the Department of Geosciences?",
+    "answer": "Alumni can get involved through volunteering, mentoring programs, making gifts, and more. You can find more details under 'Alumni Main Menu - Col 1'."
+  },
+  {
+    "question": "How can I contact the Department of Geosciences for further information or questions?",
+    "answer": "You can find contact information under 'Visit / Contact Us' in the main menu."
+  },
+  {
+    "question": "Where can I find a calendar of events related to the Department of Geosciences?",
+    "answer": "You can find a calendar of events under 'News / Events Main Menu - Col 2'."
+  }
+]

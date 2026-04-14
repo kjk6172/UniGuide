@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What services might not be available during certain hours at Penn State IT?",
+    "answer": "During the testing period between 5:00 a.m. and 7:00 a.m., one or more services may not be available."
+  },
+  {
+    "question": "How can I register for access to the LISTSERV web interface?",
+    "answer": "To register, you need to visit the LISTSERV home page at LISTS.PSU.EDU and follow the 'Register' link."
+  },
+  {
+    "question": "What information is required for registration on the LISTSERV web interface?",
+    "answer": "During registration, you will need to provide an email address and a password."
+  },
+  {
+    "question": "Is there a way to recover a forgotten password on the LISTSERV web interface?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the registration page."
+  },
+  {
+    "question": "Who maintains and provides this service at Penn State?",
+    "answer": "The service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I direct comments or questions about the LISTSERV web interface?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the LISTSERV web interface?",
+    "answer": "The copyright for the LISTSERV web interface is ©Copyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "Is there any focus on accessibility for the LISTSERV web interface?",
+    "answer": "Yes, there is a focus on accessibility as indicated by the 'PSU Accessibility' link on the website."
+  }
+]

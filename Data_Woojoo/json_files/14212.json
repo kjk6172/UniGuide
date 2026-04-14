@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access the FAQ section on the website?",
+    "answer": "You can find the FAQ section under the 'About' tab on the website."
+  },
+  {
+    "question": "Where is the login option for My Account located?",
+    "answer": "The login option for My Account is located at the top right corner of the website."
+  },
+  {
+    "question": "What should I do if I forget my password?",
+    "answer": "Click on 'Forget your password?' to reset your password."
+  },
+  {
+    "question": "How can I create a new account on the website?",
+    "answer": "You can create a new account by clicking on 'Create new account' or 'Sign up'."
+  },
+  {
+    "question": "Where can I update my contact information or customize my password?",
+    "answer": "You can do this by choosing 'Edit Profile' on your 'My Account' page."
+  },
+  {
+    "question": "What is the purpose of the Advanced Search option?",
+    "answer": "The Advanced Search option allows you to refine your search criteria for more specific results."
+  },
+  {
+    "question": "What does 'across all repositories' mean in the search context?",
+    "answer": "Searching across all repositories means that your search terms will be applied to all available collections on the network, not just the current repository."
+  },
+  {
+    "question": "What is the 'Author Corner' section for?",
+    "answer": "The 'Author Corner' section provides resources and information specifically for authors who contribute to the Digital Commons Network™."
+  },
+  {
+    "question": "What are the Dickinson Law Links?",
+    "answer": "Dickinson Law Links are links to various resources related to Penn State Dickinson Law, such as the Law Faculty and Montague Law Library."
+  },
+  {
+    "question": "What is the Pennsylvania Research Commons?",
+    "answer": "The Pennsylvania Research Commons is a collaborative platform that allows researchers from different institutions in Pennsylvania to share their work."
+  }
+]

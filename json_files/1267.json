@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Form 1098-T?",
+    "answer": "This is a tax document that is used to report qualified tuition and related expenses in a given tax year and is provided as a guide in the preparation of your taxes. Its purpose is to assist you in determining your eligibility for an education tax credit on your federal income tax return."
+  },
+  {
+    "question": "When do I receive my Form 1098-T?",
+    "answer": "Penn State releases 1098-T forms to students by January 31st, as federally required."
+  },
+  {
+    "question": "How will I receive my Form 1098-T?",
+    "answer": "Students will receive the Form 1098-T by electronic delivery. As a current student, you can have immediate access to your 1098-T form online by logging into your Student Home Base in LionPATH and selecting ‘My Finances' in the 'My Finances', and then 'Access Form 1098-T'."
+  },
+  {
+    "question": "I am a former student, how will I receive my Form 1098-T?",
+    "answer": "As a former student you have access to your student account in LionPATH with your PSU Access ID (i.e. 'xyz123') and password. Go to LionPATH and once logged in to your Student Home Base, select 'My Finances' and then select 'Access Form 1098-T'."
+  },
+  {
+    "question": "I am an International Student; will I receive my Form 1098-T?",
+    "answer": "Penn State will issue a 1098-T for all students, including international students who may or may not be eligible for an education tax benefit."
+  },
+  {
+    "question": "Where do I find my Form 1098-T for previous years?",
+    "answer": "Forms 1098-T for 2016 and beyond will be available electronically through LionPATH for domestic students. Form 1098-T for years 2016 – 2018 cannot be issued for International students since those reporting years are now completed."
+  },
+  {
+    "question": "What information is reported on the Form 1098-T?",
+    "answer": "Box 1 reports payments received for qualified tuition and related expenses for the tax year ending December 31, 2024. Box 5 shows the total of all scholarships or grants administered and processed by the eligible educational institution."
+  },
+  {
+    "question": "Why is my post 9/11 GI Bill® reported in Box 5 of the 1098-T?",
+    "answer": "Veteran's educational benefits are not taxable. However, they can be reported as a grant on Box 5 of the Form 1098-T. Reporting veteran benefits on the Form 1098-T does not indicate that such benefits are taxable."
+  },
+  {
+    "question": "Whom do I contact if I have questions regarding my eligibility to receive the American Opportunity Tax Credit or the Lifetime Learning Tax Credit?",
+    "answer": "Penn State cannot provide individual tax advice and shall not be liable for damages of any kind in connection with this information. Accordingly, you should consult your tax advisor about your specific circumstances."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What role do flies play in pollination?",
+    "answer": "Flies serve as some of the Earth's most prolific pollinators, second only to bees. They are crucial for pollinating a variety of crops and wild ecosystems."
+  },
+  {
+    "question": "Which journal published the study on heat tolerance of bees and flies?",
+    "answer": "The study was published in the Journal of Melittology."
+  },
+  {
+    "question": "What is the critical thermal maximum (CTMax) and why is it important for this study?",
+    "answer": "CTMax is the maximum temperature that a species can withstand before losing the ability to move. It was studied to understand how different pollinator species might cope with rising global temperatures."
+  },
+  {
+    "question": "What was the average CTMax for bees compared to flies?",
+    "answer": "On average, the CTMax for bees was 2.3 degrees Celsius higher than for flies."
+  },
+  {
+    "question": "How did the time of day affect heat tolerance in bees?",
+    "answer": "Bees foraging in the cooler morning hours had a higher CTMax than those active in the warmer afternoons."
+  },
+  {
+    "question": "Which regions showed insects with lower CTMax values in this study?",
+    "answer": "Insects in high-elevation tropical areas like Cajicá, Colombia, had lower CTMax values than their counterparts in subtropical regions."
+  },
+  {
+    "question": "Which universities were involved in the research and what was the funding source?",
+    "answer": "Penn State, San Diego State University, University of Texas at El Paso, California State University, Pontificia Universidad Católica del Perú, Universidad Militar Nueva Granada, Bogotá, Colombia, and the University of Kansas were involved. The research was supported by a grant from the U.S. National Science Foundation."
+  },
+  {
+    "question": "What is the economic value of crops that benefit from pollinators?",
+    "answer": "The 105 most widely planted crops that benefit from pollinators have a gross economic value greater than $800 billion and include many popular and nutritious fruit, vegetable, and nut commodities."
+  },
+  {
+    "question": "Which insects are the primary pollinators in alpine and subarctic environments?",
+    "answer": "Flies are the primary pollinators in alpine and subarctic environments."
+  },
+  {
+    "question": "What is the significance of this study for ecosystems as the climate warms?",
+    "answer": "This study suggests that entire regions could lose their primary pollinator as the climate warms, which could be catastrophic for those ecosystems."
+  }
+]

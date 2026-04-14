@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How do I access OneDrive at Penn State?",
+    "answer": "Log in with your WebAccess credentials at Office 365 at Penn State."
+  },
+  {
+    "question": "Where can I find training on OneDrive?",
+    "answer": "Training on OneDrive can be found on the Office 365 Training page."
+  },
+  {
+    "question": "What other cloud storage service do Penn State members have access to?",
+    "answer": "In addition to Office 365, all Penn State members have access to Google's G Suite for Education."
+  },
+  {
+    "question": "How do I access G Suite at Penn State?",
+    "answer": "Log in with your WebAccess credentials at Penn State's G Suite for Education."
+  },
+  {
+    "question": "Where can I find training on G Suite?",
+    "answer": "Training on G Suite can be found on the G Suite for Education Learning Path."
+  },
+  {
+    "question": "Is cloud storage integrated with Canvas at Penn State?",
+    "answer": "Yes, Office 365 is integrated with Canvas which allows easy access to OneDrive files within Canvas."
+  },
+  {
+    "question": "Who has access to the cloud storage services at Penn State?",
+    "answer": "All Penn State faculty, staff, and students have access to a complete suite of apps in Office 365 and Google's G Suite for Education."
+  },
+  {
+    "question": "Why is OneDrive encouraged at Penn State for students?",
+    "answer": "We encourage our students to make use of One Drive at Penn State to store coursework files."
+  },
+  {
+    "question": "What happens if I forget my WebAccess credentials?",
+    "answer": "For assistance with your WebAccess credentials, please contact the IT Service Desk."
+  },
+  {
+    "question": "Can I access both Office 365 and G Suite from the same login page at Penn State?",
+    "answer": "No, you will need to log in separately for each service using your WebAccess credentials."
+  }
+]

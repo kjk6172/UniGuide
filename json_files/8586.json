@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What property has been harnessed to create a new type of computer memory?",
+    "answer": "Incipient ferroelectricity"
+  },
+  {
+    "question": "Which journal published the work focusing on multifunctional two-dimensional field-effect transistors (FETs)?",
+    "answer": "Nature Communications"
+  },
+  {
+    "question": "What are FETs and what do they offer in terms of functions?",
+    "answer": "FETs are advanced electronic devices that use ultra-thin layers of materials to control electrical signals, offering multiple functions like switching, sensing or memory in a compact form."
+  },
+  {
+    "question": "What is the ferroelectric-like property of FETs essential for in computing?",
+    "answer": "The ability to shift signals"
+  },
+  {
+    "question": "Why are traditional computing systems energy-hungry, especially AI handling image recognition?",
+    "answer": "Traditional computing systems consume significant energy due to the ferroelectric transistors' low power requirements presenting a sustainable alternative."
+  },
+  {
+    "question": "What is incipient ferroelectricity and how does it affect devices at different temperatures?",
+    "answer": "Incipient ferroelectricity refers to materials that show signs of temporary, scattered polarization. At colder temperatures, the incipient ferroelectricity becomes less incipient and more traditional, while at room temperature, it has a relaxor nature."
+  },
+  {
+    "question": "What is relaxor behavior and how does it contrast with traditional ferroelectrics?",
+    "answer": "Relaxor behavior refers to a more disordered, short-range polarization response. This type of behavior is less predictable and more fluid, which contrasts with the stable, long-range order seen in traditional ferroelectrics."
+  },
+  {
+    "question": "What potential applications could neuromorphic computing have?",
+    "answer": "Neuromorphic computing aims to imitate how the human brain processes information using neurons and uses much less energy than traditional computers. It could be used for image identification and classification or pattern recognition."
+  },
+  {
+    "question": "Which materials were combined to create advanced materials for low-power, high-performance electronic and sensing devices?",
+    "answer": "Ultra-thin molybdenum disulfide with flexible strontium titanate nanomembranes"
+  },
+  {
+    "question": "Which organizations supported the research work on incipient ferroelectricity and FETs?",
+    "answer": "The U.S. National Science Foundation and the Army Research Office"
+  }
+]

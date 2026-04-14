@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the research question that the data in the example was used to answer?",
+    "answer": "The research question is whether there is a positive relationship between sales of leaded gasoline and the lead burden in the bodies of newborn infants."
+  },
+  {
+    "question": "What source did the researchers use for their data?",
+    "answer": "They compiled data on monthly gasoline lead sales (in metric tons) in Massachusetts and mean lead concentrations (µl/dl) in umbilical-cord blood of babies born at a major Boston hospital over 14 months in 1980-1981."
+  },
+  {
+    "question": "What is the P-value for testing H0: β1 = 0 against the alternative hypothesis HA: β1 ≠ 0?",
+    "answer": "The P-value is 0.008."
+  },
+  {
+    "question": "What is the P-value for testing H0: β1= 0 against the alternative hypothesis HA: β1 > 0, given that the test statistic is positive?",
+    "answer": "The P-value is 0.004."
+  },
+  {
+    "question": "Is there sufficient statistical evidence, at the 0.05 level, to conclude that β1 > 0?",
+    "answer": "Yes, there is sufficient statistical evidence."
+  },
+  {
+    "question": "What is a 95% confidence interval for β1?",
+    "answer": "(0.0046, 0.0252)."
+  },
+  {
+    "question": "How do the researchers interpret the 95% confidence interval for β1?",
+    "answer": "They can be 95% confident that the mean lead concentrations in the umbilical-cord blood of Massachusetts babies increase between 0.0046 and 0.0252 µl/dl for every one-metric ton increase in monthly gasoline lead sales in Massachusetts."
+  },
+  {
+    "question": "What is the regression equation provided by Minitab?",
+    "answer": "Cord = 4.11 + 0.0149 Sold"
+  },
+  {
+    "question": "What is the 95% t-multiplier for 12 degrees of freedom?",
+    "answer": "2.1788"
+  }
+]

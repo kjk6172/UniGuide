@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What statistical methods are available when we have one categorical (or binary) variable?",
+    "answer": "When we have one categorical (or binary) variable, the available statistical methods include Chi-square goodness-of-fit tests and contingency tables."
+  },
+  {
+    "question": "What is the method used to calculate a point estimate or a confidence interval when the research question asks 'what is it'?",
+    "answer": "When the research question asks 'what is it', we need to calculate a point estimate or a confidence interval, and the appropriate statistical methods include various point estimation techniques like maximum likelihood estimation, method of moments, and sufficiency, as well as confidence intervals for means, proportions, and differences in two proportions."
+  },
+  {
+    "question": "What statistical methods are used to determine whether or not a higher percentage of Alaskans commit suicide than non-Alaskans?",
+    "answer": "To determine whether or not a higher percentage of Alaskans commit suicide than non-Alaskans, we can use hypothesis tests for proportions or Chi-square goodness-of-fit tests."
+  },
+  {
+    "question": "What statistical methods are used when we have one continuous response variable?",
+    "answer": "When we have one continuous response variable, the available statistical methods include various point estimation techniques like maximum likelihood estimation, method of moments, and sufficiency, as well as confidence intervals for means, variances, and linear regression."
+  },
+  {
+    "question": "What is the method used to test for the equality of three or more population means?",
+    "answer": "One-factor analysis of variance is used to test for the equality of three or more population means."
+  },
+  {
+    "question": "What statistical methods are used when we have two continuous measurements?",
+    "answer": "When we have two continuous measurements, the available statistical methods include linear regression, hypothesis tests for means, and one-factor analysis of variance."
+  },
+  {
+    "question": "What is the method used to test for the effect of one or more qualitative factors on a continuous variable?",
+    "answer": "Two-factor analysis of variance is used to test for the effect of one or more qualitative factors on a continuous variable."
+  },
+  {
+    "question": "What statistical methods are used when we want to learn how many times each semester Penn State students go 'home'?",
+    "answer": "To learn how many times each semester Penn State students go 'home', we can use various point estimation techniques like maximum likelihood estimation, method of moments, and sufficiency, as well as hypothesis tests for means or surveys."
+  },
+  {
+    "question": "What statistical methods are used to test for the equality of a particular distribution function F0(x) ?",
+    "answer": "The Kolmogorov-Smirnov test statistic is used to test for the equality of a particular distribution function F0(x)."
+  },
+  {
+    "question": "What are Bayesian methods and when are they used?",
+    "answer": "Bayesian methods are statistical techniques that update our beliefs about a parameter based on observed data. They can be used in various situations where we want to incorporate prior knowledge or beliefs into our analysis."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website for accessing the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What service provides and maintains the LISTSERV system?",
+    "answer": "The service that provides and maintains the LISTSERV system is Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I find the SMEALADV-L home page on the LISTSERV website?",
+    "answer": "You can find the SMEALADV-L home page by navigating to the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the purpose of the 'Register' option on the LISTSERV website?",
+    "answer": "The 'Register' option on the LISTSERV website allows you to subscribe or unsubscribe from a listserv."
+  },
+  {
+    "question": "What information do I need to provide when registering for a listserv?",
+    "answer": "When registering for a listserv, you will need to provide an email address and password."
+  },
+  {
+    "question": "Is there a way to recover my password if I forget it?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the LISTSERV website."
+  },
+  {
+    "question": "What happens during the daily system tests at Penn State IT?",
+    "answer": "During the daily system tests at Penn State IT, one or more services may not be available between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who should I contact for comments and questions about the LISTSERV service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is LISTSERV?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  },
+  {
+    "question": "How can I subscribe or unsubscribe to a list using LISTSERV?",
+    "answer": "You can use the subscription management screen to subscribe or unsubscribe to a list. If all settings are not displayed, use the 'Show Advanced' button."
+  },
+  {
+    "question": "What information do I need to provide for my subscription?",
+    "answer": "You will need to provide a List Name, Email Address, and either a first and last name or 'Anonymous'. You can also change your name for your subscription using the 'Name' text box."
+  },
+  {
+    "question": "What are the different types of subscriptions available?",
+    "answer": "The available subscription types are Regular, Digest (Traditional), Digest (MIME Format), Digest (HTML Format), Index (Traditional), and Index (HTML Format)."
+  },
+  {
+    "question": "What is a digest subscription?",
+    "answer": "With a digest subscription, you receive larger messages at regular intervals, usually once per day or once per week. These digests are collections of individual list postings."
+  },
+  {
+    "question": "What is an index subscription?",
+    "answer": "With an index subscription, you receive short index messages at regular intervals, usually once per day or once per week. These indexes show you what is being discussed on the list without including the text of the individual postings."
+  },
+  {
+    "question": "What are the mail header styles available?",
+    "answer": "The available mail header styles are Normal LISTSERV-Style Header, Full mail headers (normally the default), containing Internet routing information, MIME headers, and so forth. The 'To' header contains the address of the list. There is also an option for List Name in Subject."
+  },
+  {
+    "question": "What are acknowledgements?",
+    "answer": "Acknowledgements are messages sent by LISTSERV when you post to the list, confirming the distribution of your message and telling you how many people it was sent to. You can choose to have no acknowledgements, a short message confirming receipt, or receive a copy of your own postings."
+  },
+  {
+    "question": "What is the 'Address Concealed from REVIEW Listing' option?",
+    "answer": "This option conceals you from the list of subscribers shown by the REVIEW command. Note that the list owner and the LISTSERV administrator can always get the complete list of subscribers, regardless of this setting."
+  }
+]

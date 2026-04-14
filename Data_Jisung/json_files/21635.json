@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done through a process that keeps the email addresses from being directly accessible."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to websites. It helps protect websites from various threats such as DDoS attacks, malicious traffic, and spam."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing decoded email addresses on a Cloudflare-protected website?",
+    "answer": "JavaScript must be enabled in your browser to decode the email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots, which can lead to spamming or other unwanted activities."
+  },
+  {
+    "question": "What does the 'Ray ID' represent in the given context?",
+    "answer": "The 'Ray ID' is a unique identifier for a specific request that Cloudflare processes. It helps with troubleshooting and identifying issues related to the request."
+  },
+  {
+    "question": "What is the IP address shown in the given context?",
+    "answer": "The IP address shown, '8.46.37.141', represents the user's IP address at the time of accessing the Cloudflare-protected website."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "This phrase indicates that the website is benefiting from both performance and security improvements provided by Cloudflare."
+  },
+  {
+    "question": "Why might a user be unable to access an email address on a website?",
+    "answer": "A user may be unable to access an email address on a website if the website is protected by Cloudflare and the user has JavaScript disabled in their browser."
+  },
+  {
+    "question": "What happens when a user clicks 'Click to reveal' in the given context?",
+    "answer": "When a user clicks 'Click to reveal', they will see the actual IP address associated with their connection at the time of accessing the Cloudflare-protected website."
+  }
+]

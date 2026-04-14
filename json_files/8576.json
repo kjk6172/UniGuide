@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What allows power to travel without any resistance, meaning no energy is lost?",
+    "answer": "Superconductors enable electrons to flow through without any resistance."
+  },
+  {
+    "question": "Why are superconductor materials limited in how they can be used in everyday life?",
+    "answer": "Superconductivity requires extreme temperatures too low for things like next-generation energy or advanced electronic devices."
+  },
+  {
+    "question": "What is the goal of scientists working on superconductors at Penn State?",
+    "answer": "The goal has always been to raise the temperature at which superconductivity persists."
+  },
+  {
+    "question": "How does the Bardeen-Cooper-Schrieffer (BCS) theory explain conventional superconductors?",
+    "answer": "The BCS theory says the ability to conduct electricity with absolutely no resistance relies on electron-phonon interactions enabling electrons pairing up — called Cooper pairs — and moving through the material in a coordinated way that avoids collisions with atoms."
+  },
+  {
+    "question": "What is zentropy theory and how does it help explain superconductivity?",
+    "answer": "Zentropy theory combines ideas from statistical mechanics, which is the study of how large groups of particles behave, with quantum physics and modern computer modeling. It helps explain how the electronic structures of a material affect its properties as temperature changes, which in turn affects when it changes from a superconductor to a non-superconductor."
+  },
+  {
+    "question": "What did Liu's team find that connects BCS theory and DFT predictions?",
+    "answer": "The key to the discovery, the researchers said, is a concept closely related to what is called zentropy theory. They found a way to connect BCS theory based on the formation of Cooper pairs and DFT predictions based on quantum mechanics."
+  },
+  {
+    "question": "What materials did Liu's team successfully predict signs of superconductivity in?",
+    "answer": "The team used this method to successfully predict signs of superconductivity in materials including both conventional superconductors explainable by the BCS theory and a high temperature superconductor which is believed to be unexplainable by the BCS theory."
+  },
+  {
+    "question": "What are the next steps for Liu's team in their research on superconductors?",
+    "answer": "The team would like to identify potential candidates with the right properties for superconductivity and work with experimental scientists to test the most promising ones."
+  },
+  {
+    "question": "What could be the impact of discovering high-temperature superconductors that work in practical settings?",
+    "answer": "If successful, the approach could lead to the discovery of high-temperature superconductors that work in practical settings, potentially even at room temperature if they exist. That kind of breakthrough could have an enormous impact on modern technology and energy systems."
+  }
+]

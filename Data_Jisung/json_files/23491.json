@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides functionalities that are not available without it."
+  },
+  {
+    "question": "Which browsers support x.com?",
+    "answer": "The website's Help Center lists the supported browsers, but specific details were not provided in the context."
+  },
+  {
+    "question": "What issues may privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may cause issues on x.com, although the nature of these issues was not specified in the context."
+  },
+  {
+    "question": "How can I enable JavaScript to use x.com?",
+    "answer": "The exact method for enabling JavaScript varies depending on your browser, but you should be able to find instructions in your browser's settings or help section."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message appears when there are issues with JavaScript or other parts of the website, prompting users to try again."
+  },
+  {
+    "question": "Is it possible to use x.com without JavaScript?",
+    "answer": "Based on the provided context, using x.com without JavaScript is not possible."
+  },
+  {
+    "question": "What information can be found in the Terms of Service, Privacy Policy, Cookie Policy, Imprint, and Ads info sections on x.com?",
+    "answer": "The content of these sections was not specified in the context, but they typically contain legal and policy-related information."
+  },
+  {
+    "question": "What is the copyright year for X Corp?",
+    "answer": "The copyright year for X Corp is 2025, as stated on their website."
+  },
+  {
+    "question": "What should I do if I encounter issues while using x.com?",
+    "answer": "If you encounter issues while using x.com, the 'Try again' button can be used to attempt resolving the problem."
+  },
+  {
+    "question": "Why does disabling privacy-related extensions help with issues on x.com?",
+    "answer": "Privacy-related extensions may interfere with the functioning of x.com, so disabling them can potentially resolve the issues encountered."
+  }
+]

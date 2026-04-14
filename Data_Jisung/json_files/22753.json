@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary function of the website?",
+    "answer": "The primary function of the website is to provide content related to various topics, such as easy dinners and fashion."
+  },
+  {
+    "question": "How can users search for specific content on the website?",
+    "answer": "Users can search for specific content by typing their query into the search bar. Autocomplete results are available to help guide the user's search."
+  },
+  {
+    "question": "What are the navigation options for keyboard users on the website?",
+    "answer": "For keyboard users, the navigation options include using the up and down arrows to review autocomplete results and enter to select a result. For touch device users, exploration can be done by touch or swipe gestures."
+  },
+  {
+    "question": "What are some examples of content that can be found on the website?",
+    "answer": "Examples of content that can be found on the website include easy dinners and fashion-related topics."
+  },
+  {
+    "question": "Is there a login or signup feature available on the website?",
+    "answer": "Yes, there are options for users to log in and sign up on the website."
+  },
+  {
+    "question": "What is the Pin Builder feature on the website?",
+    "answer": "The Pin Builder feature on the website is not explicitly defined in the provided context, but it may be a tool or service that allows users to create and save content of interest."
+  },
+  {
+    "question": "How can users access the search bar on the website?",
+    "answer": "The search bar is located at the top of the website. Users can type their query into the search bar to find relevant content."
+  },
+  {
+    "question": "What are some potential uses for the autocomplete feature on the website?",
+    "answer": "The autocomplete feature on the website can help users quickly find relevant content by suggesting possible queries based on their initial input."
+  },
+  {
+    "question": "How can touch device users navigate the website's content?",
+    "answer": "Touch device users can explore the website's content by using touch or swipe gestures, similar to navigating other websites on mobile devices."
+  },
+  {
+    "question": "What information is provided about the website's design and layout?",
+    "answer": "The context does not provide specific details about the website's design and layout. However, it is clear that the website has a search bar at the top and navigation options for both keyboard and touch device users."
+  }
+]

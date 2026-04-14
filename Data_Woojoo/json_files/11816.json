@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's name?",
+    "answer": "The website's name is LISTSERV, provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I access the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface at LISTS.PSU.EDU after logging in."
+  },
+  {
+    "question": "What is required to access the LISTSERV web interface?",
+    "answer": "Login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the website, and you can also search them directly."
+  },
+  {
+    "question": "How do I register for the LISTSERV service?",
+    "answer": "You can register by providing an Email Address and Password on the Register page."
+  },
+  {
+    "question": "What should I do if I forget my password?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option available."
+  },
+  {
+    "question": "Where can I find information about subscribing or unsubscribing to a listserv?",
+    "answer": "You can find information about subscribing or unsubscribing on the SPANCLUB-L Home page."
+  },
+  {
+    "question": "When is system maintenance performed on the website?",
+    "answer": "System maintenance is performed daily between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Who should I contact for comments, questions, or issues regarding the website?",
+    "answer": "You can direct comments, questions, or issues to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the website?",
+    "answer": "The copyright for the website is held by The Pennsylvania State University in 2020."
+  }
+]

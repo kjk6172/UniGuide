@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What Content Management System does this site use?",
+    "answer": "This site uses the open source Content Management System Plone."
+  },
+  {
+    "question": "What level of Web Content Accessibility Guidelines (WCAG) does this site meet?",
+    "answer": "This site meets WCAG v2.1 level 'AA'."
+  },
+  {
+    "question": "Who does the site accommodate for in terms of accessibility?",
+    "answer": "The site accommodates people with disabilities, including blindness and low vision, deafness and hearing loss, learning disabilities, cognitive limitations, limited movement, speech disabilities, photosensitivity, and combinations of these."
+  },
+  {
+    "question": "Is the site also accessible to content authors with disabilities?",
+    "answer": "Yes, the site is also accessible to content authors with disabilities per the level 'AA' Authoring Tool Accessibility Guidelines (ATAG) 2.0."
+  },
+  {
+    "question": "What assistive technology does the site use?",
+    "answer": "The site uses assistive technology like WAI-ARIA roles to the current best practices."
+  },
+  {
+    "question": "Are there instances where interpretations of accessibility guidelines may vary?",
+    "answer": "Yes, a number of checkpoints in WCAG 2.1 and ATAG 2.0 guidelines are subjective; there may be instances where interpretations vary."
+  },
+  {
+    "question": "How can one view Plone's Voluntary Product Accessibility Template (VPAT)?",
+    "answer": "View Plone's VPAT at the provided link."
+  },
+  {
+    "question": "What is a VPAT?",
+    "answer": "A VPAT (Voluntary Product Accessibility Template) provides a description of a product's conformance with accessibility standards."
+  },
+  {
+    "question": "Why should one contact the site administration if the web site does not validate correctly?",
+    "answer": "One should contact the site administration if this web site does not validate correctly."
+  },
+  {
+    "question": "How do standards and content on the site vary over time?",
+    "answer": "Site standards and content vary over time."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the eight general topic areas addressed by the American Statistical Association's Ethical Guidelines for Statistical Practice?",
+    "answer": "The eight general topic areas are Professionalism, Responsibilities to Funders, Clients, and Employers, Responsibilities in Publications and Testimony, Responsibilities to Research Subjects, Responsibilities to Research Team Colleagues, Responsibilities to Other Statisticians or Statistical Practitioners, Responsibilities Regarding Allegations of Misconduct, and Responsibilities of Employers."
+  },
+  {
+    "question": "What does the guideline on Professionalism emphasize?",
+    "answer": "The guideline on Professionalism highlights the need for competence, judgment, diligence, self-respect, and worthiness of the respect of other people."
+  },
+  {
+    "question": "What are the responsibilities of a practitioner towards funders, clients, and employers according to the guidelines?",
+    "answer": "The practitioner is responsible for ensuring that statistical work is suitable to the needs and resources of those who are paying for it, making sure funders understand the capabilities and limitations of statistics in addressing their problem, and protecting the funder's confidential information."
+  },
+  {
+    "question": "What does the guideline on Responsibilities in Publications and Testimony address?",
+    "answer": "The guideline addresses the need to report sufficient information to give readers, including other practitioners, a clear understanding of the intent of the work, how and by whom it was performed, and any limitations on its validity."
+  },
+  {
+    "question": "What are the requirements for protecting the interests of human and animal subjects of research according to the guidelines?",
+    "answer": "The requirements include protection not only during data collection but also in the analysis, interpretation, and publication of the resulting findings."
+  },
+  {
+    "question": "What do the guidelines say about the mutual responsibilities of professionals participating in multidisciplinary research teams?",
+    "answer": "The guidelines address the mutual responsibilities of professionals participating in multidisciplinary research teams, such as sharing nonproprietary data and methods, participating in peer review, and respecting differing professional opinions."
+  },
+  {
+    "question": "What does the guideline on Responsibilities Regarding Allegations of Misconduct address?",
+    "answer": "The guideline addresses the sometimes painful process of investigating potential ethical violations and treating those involved with both justice and respect."
+  },
+  {
+    "question": "What is encouraged for employers and clients according to the guidelines?",
+    "answer": "Employers and clients are encouraged to recognize the highly interdependent nature of statistical ethics and statistical validity, not to pressure practitioners to produce a particular 'result,' regardless of its statistical validity, and to avoid the potential social harm that can result from the dissemination of false or misleading statistical work."
+  },
+  {
+    "question": "What other entities are included in the Responsibilities of Employers section?",
+    "answer": "The Responsibilities of Employers section includes Organizations, Individuals, Attorneys, or Other Clients Employing Statistical Practitioners."
+  }
+]

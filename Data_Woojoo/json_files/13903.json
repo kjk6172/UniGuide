@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MGMT 471W: Strategic Management and Business Policy"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does MGMT 471W belong to?",
+    "answer": "MGMT 471W belongs to the Management department."
+  },
+  {
+    "question": "What is the course about?",
+    "answer": "The course is about the study of strategic management and business policy formulation and implementation processes."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisites for this course at enrollment are MGMT 301, MKTG 301, FIN 301, SCM 301, and Writing Across the Curriculum."
+  },
+  {
+    "question": "What is the prerequisite for MGMT 471W in terms of Management?",
+    "answer": "The prerequisite for MGMT 471W in terms of Management is MGMT 301."
+  },
+  {
+    "question": "What is the prerequisite for MGMT 471W in terms of Marketing?",
+    "answer": "The prerequisite for MGMT 471W in terms of Marketing is MKTG 301."
+  },
+  {
+    "question": "What is the prerequisite for MGMT 471W in terms of Finance?",
+    "answer": "The prerequisite for MGMT 471W in terms of Finance is FIN 301."
+  },
+  {
+    "question": "What is the prerequisite for MGMT 471W in terms of Supply Chain Management?",
+    "answer": "The prerequisite for MGMT 471W in terms of Supply Chain Management is SCM 301."
+  },
+  {
+    "question": "What is the Writing Across the Curriculum requirement for MGMT 471W?",
+    "answer": "Writing Across the Curriculum is also a prerequisite for MGMT 471W."
+  }
+]

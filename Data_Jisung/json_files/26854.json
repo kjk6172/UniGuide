@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the formula for the prediction interval for a new response, y_new, when the predictor's value is x_h?",
+    "answer": "ᾱy_h ± t_{(1-φ/2, n-2)} × σMSE × ± ± ; (1+ 1/n + (x_h-δx)^2/ȡ(x_i-δx)^2)"
+  },
+  {
+    "question": "What is the meaning of ᾱy_h in the prediction interval formula?",
+    "answer": "ᾱy_h represents the 'fitted value' or 'predicted value' of the response when the predictor is x_h"
+  },
+  {
+    "question": "What does t_(1-φ/2, n-2) represent in the prediction interval formula?",
+    "answer": "t_(1-φ/2, n-2) is the 't-multiplier' with (n-2) degrees of freedom"
+  },
+  {
+    "question": "What does MSE stand for in the prediction interval formula?",
+    "answer": "MSE stands for Mean Square Error"
+  },
+  {
+    "question": "Why is there an extra MSE term in the prediction interval formula compared to the confidence interval formula?",
+    "answer": "The extra MSE term is due to the variation in the prediction of a new response, which depends on both the variation due to estimating the mean μY with ᾱy_h and the variation in the responses y"
+  },
+  {
+    "question": "Why is the prediction interval formula more restrictive than the confidence interval formula?",
+    "answer": "The prediction interval formula is more restrictive because it depends strongly on the condition that the error terms are normally distributed"
+  },
+  {
+    "question": "What are the practical implications of the difference between the confidence interval and the prediction interval?",
+    "answer": "A (1-φ)100% confidence interval for μY at x_h will always be narrower than the corresponding (1-φ)100% prediction interval for y_new at x_h. The prediction interval's standard error cannot get close to 0, while the confidence interval's standard error can approach 0 as n increases and x_h approaches the mean of the predictor values"
+  },
+  {
+    "question": "Why is the prediction interval always wider than the confidence interval?",
+    "answer": "The prediction interval is always wider than the confidence interval because it includes an extra MSE term, which accounts for the variation in the prediction of a new response"
+  },
+  {
+    "question": "What does the plot show about the difference between the prediction interval and the confidence interval?",
+    "answer": "The plot shows that the prediction interval (95% PI, in purple) is always wider than the confidence interval (95% CI, in green). Furthermore, both intervals are narrowest at the mean of the predictor values (about 39.5)"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the method for calculating a confidence interval for a population median?",
+    "answer": "The method involves calculating the probability P(Y_1 < m < Y_5), where Y_1 and Y_5 are the first and fifth order statistics of a random sample, and m is the population median. This probability can be calculated using a binomial distribution."
+  },
+  {
+    "question": "What does the event P(Y_1 < m < Y_5) represent in terms of the order statistics?",
+    "answer": "The event P(Y_1 < m < Y_5) represents the probability that the population median m is sandwiched between the first and fifth order statistics, with the conditions specified in the text."
+  },
+  {
+    "question": "What is W in this context?",
+    "answer": "W denotes the number of X_i < m, where X_i are the sample data points. In other words, W is the number of sample values less than the population median."
+  },
+  {
+    "question": "What is the confidence coefficient for the interval (Y_1, Y_5) in a sample of size 5?",
+    "answer": "The confidence coefficient for the interval (Y_1, Y_5) in a sample of size 5 is 0.9376."
+  },
+  {
+    "question": "What is the confidence coefficient for the interval (Y_2, Y_4) in a sample of size 5?",
+    "answer": "The confidence coefficient for the interval (Y_2, Y_4) in a sample of size 5 is 0.6250."
+  },
+  {
+    "question": "What is the role of the binomial p.m.f. or table in calculating the probability P(Y_1 < m < Y_5)?",
+    "answer": "The binomial p.m.f. (or table) is used to calculate the probability P(Y_1 < m < Y_5) by summing the probabilities of each event as described in the text."
+  },
+  {
+    "question": "What is an example of using this method to find a confidence interval for the median?",
+    "answer": "An example is given in the text where 19 sugar maple tree distances are used to find a reasonable confidence interval for the population median. The confidence coefficient associated with the interval (Y_6, Y_{14}) is calculated to be 0.9364."
+  },
+  {
+    "question": "What is the normal approximation to the binomial distribution and why is it useful?",
+    "answer": "The normal approximation to the binomial distribution is a method used when the sample size n is larger than 20. It approximates the binomial distribution with the standard normal distribution, making calculations easier."
+  },
+  {
+    "question": "How can we use the normal approximation to find the approximate confidence coefficient for an interval in a large sample?",
+    "answer": "In a large sample, we can use the normal approximation to find the approximate confidence coefficient for an interval by calculating P(a < W < b), where W follows a binomial distribution with mean and variance as described in the text, and a and b are the lower and upper bounds of the interval."
+  }
+]

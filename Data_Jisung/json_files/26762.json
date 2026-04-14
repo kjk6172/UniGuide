@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the probability density function (PDF) of the rth order statistic for n independent observations from a continuous distribution?",
+    "answer": "The PDF of the rth order statistic is given by: g_r(y) = n!/(r-1)!(n-r)![F(y)]^(r-1)[1-F(y)]^(n-r)f(y), where F(x) is the cumulative distribution function, f(x) is the probability density function, and 0 < F(x) < 1 over the support a < x < b."
+  },
+  {
+    "question": "What is the strategy to find the PDF of the rth order statistic?",
+    "answer": "The strategy involves first finding the cumulative distribution function G_r(y) of the rth order statistic, and then differentiating it with respect to y to get the probability density function g_r(y)."
+  },
+  {
+    "question": "What is the event Z considered in the proof for finding the PDF of the rth order statistic?",
+    "answer": "The event Z is defined as the number of successes (i.e., observations less than or equal to y) in n mutually independent trials, where the probability of success is F(y)."
+  },
+  {
+    "question": "What is the expression for G_r(y), the cumulative distribution function of the rth order statistic?",
+    "answer": "G_r(y) = P(Y_r ≤ y) = P(Z=r)+P(Z=r+1)+ ... + P(Z=n), which can be written using summation notation as: G_r(y) = ∑k=r^n P(Z=k)."
+  },
+  {
+    "question": "What is the probability mass function of a binomial random variable with parameters n and p=F(y)?",
+    "answer": "The probability mass function of a binomial random variable with parameters n and p=F(y) is given by: P(Z=k) = (n choose k)[F(y)]^k[1-F(y)]^(n-k)."
+  },
+  {
+    "question": "What is the expression for the PDF of the first order statistic Y_1?",
+    "answer": "The PDF of the first order statistic Y_1 can be found by applying the theorem with n=6 and r=1: g_1(y) = 6!/0!(6-1)![F(y)]^(1-1)[1-F(y)]^(6-1)f(y), which can be simplified to: g_1(y) = 3y*(1-y^2/4)^5."
+  },
+  {
+    "question": "What is the expression for the PDF of the fourth order statistic Y_4?",
+    "answer": "The PDF of the fourth order statistic Y_4 can be found by applying the theorem with n=6 and r=4: g_4(y) = 6!/3!(6-4)![F(y)]^(4-1)[1-F(y)]^(6-4)f(y), which can be simplified to: g_4(y) = 15/32*y^7*(1-y^2/4)^2."
+  },
+  {
+    "question": "What is the expression for the PDF of the sixth order statistic Y_6?",
+    "answer": "The PDF of the sixth order statistic Y_6 can be found by applying the theorem with n=6 and r=6: g_6(y) = 6!/5!(6-6)![F(y)]^(6-1)[1-F(y)]^(6-6)f(y), which can be simplified to: g_6(y) = 3/1024*y^11."
+  },
+  {
+    "question": "What does the graph of the three PDFs (r=1, r=4, and r=6) show?",
+    "answer": "The graph shows that as we increase the number of the order statistic, the PDF 'moves to the right' on the support interval."
+  }
+]

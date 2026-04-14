@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What department organizes Statistics Events?",
+    "answer": "The Department of Statistics"
+  },
+  {
+    "question": "Where can I find a list of College Events?",
+    "answer": "Under the 'College Events' section"
+  },
+  {
+    "question": "What type of events are included in Public Events?",
+    "answer": "Events open to the public"
+  },
+  {
+    "question": "Where can I find information about Diversity and Inclusion Events?",
+    "answer": "Under the 'Diversity and Inclusion Events' section"
+  },
+  {
+    "question": "What kind of events are specific to Graduate Students?",
+    "answer": "Events targeted at graduate students can be found under 'Graduate Student Events'"
+  },
+  {
+    "question": "Where can I find events for Undergraduate Students?",
+    "answer": "Under the 'Undergraduate Student Events' section"
+  },
+  {
+    "question": "What type of events are organized by the Grove Center?",
+    "answer": "Events related to the Grove Center can be found under 'Grove Center Events'"
+  },
+  {
+    "question": "Where can I find Astronomy and Astrophysics Events?",
+    "answer": "Under the 'Astronomy and Astrophysics Events' section"
+  },
+  {
+    "question": "What kind of events are related to Biochemistry And Molecular Biology?",
+    "answer": "Events related to Biochemistry And Molecular Biology can be found under that specific section"
+  },
+  {
+    "question": "Where can I find Biology Events?",
+    "answer": "Under the 'Biology Events' section"
+  }
+]

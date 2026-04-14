@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course STAT 415 about?",
+    "answer": "STAT 415: Introduction to Mathematical Statistics is a course offered by Penn State's Department of Statistics as part of the Online Master of Applied Statistics program. The course aims to help students answer research questions using statistical tools and methods."
+  },
+  {
+    "question": "Who can access the course notes for STAT 415?",
+    "answer": "The course notes for STAT 415 are free to use under Creative Commons license CC BY-NC 4.0."
+  },
+  {
+    "question": "Where can current students find their syllabus, assignments, lesson videos, and communication from the instructor?",
+    "answer": "Current students in STAT 415 should see Canvas for their syllabus, assignments, lesson videos, and communication from the instructor."
+  },
+  {
+    "question": "How can one enroll in STAT 415?",
+    "answer": "To enroll in STAT 415, please see 'How to enroll in a course' on the World Campus website."
+  },
+  {
+    "question": "What is the purpose of taking a random sample in statistics?",
+    "answer": "Taking a random sample in statistics allows researchers to draw conclusions about a larger population using measurements taken on a smaller subset. Probability calculations are used to help draw these conclusions."
+  },
+  {
+    "question": "What is p-hat and what does it represent?",
+    "answer": "p-hat (pronounced 'pee hat') is a sample proportion with a particular characteristic, such as being addicted to the internet in a given population. It is used to estimate the unknown population proportion."
+  },
+  {
+    "question": "What are point estimates and confidence intervals used for in statistics?",
+    "answer": "Point estimates and confidence intervals are used in statistics to make statements about population parameters based on sample statistics. They help quantify the value of a population parameter and provide a range of values that is likely to contain the true unknown population parameter."
+  },
+  {
+    "question": "What research question is addressed in Example 1?",
+    "answer": "In Example 1, the researcher is interested in determining what proportion of American internet users are addicted to the internet."
+  },
+  {
+    "question": "What research question is addressed in Example 2?",
+    "answer": "In Example 2, the researchers are interested in determining whether eating nuts regularly lowers the risk of heart attacks in women."
+  },
+  {
+    "question": "What topics are covered in Section 6 of STAT 415?",
+    "answer": "Section 6 of STAT 415 focuses on deriving good point estimates and confidence intervals for population parameters such as the population mean, variance, proportion, and differences between means or proportions."
+  }
+]

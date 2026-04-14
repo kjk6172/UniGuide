@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I pay my tuition with an eCheck at Penn State?",
+    "answer": "You can pay your tuition online with an eCheck (electronic check) by logging in to LionPATH (Students) or the Student Account (Authorized Payers). Penn State has contracted with CASHNet to securely process online eCheck payments. Payments with an eCheck must be made from a personal checking account drawn on a US bank."
+  },
+  {
+    "question": "What happens if I enter incorrect values or have insufficient funds when paying with an eCheck at Penn State?",
+    "answer": "If you enter incorrect values, have insufficient funds, or attempt to use a check that is not from a regular U.S. domestic bank checking account, CASHNet will return the transaction. All returned checking and savings payments are subject to a $25 returned item fee."
+  },
+  {
+    "question": "Can I pay my tuition by credit card/debit card at Penn State?",
+    "answer": "Yes, you can pay your tuition online by credit card/debit card. Payments by credit card can be made online by logging in to LionPATH (Students) or the Student Account (Authorized Payers). A 2.25% service fee applies to each payment made by credit card/debit card."
+  },
+  {
+    "question": "What are the accepted credit cards for paying tuition at Penn State?",
+    "answer": "Penn State accepts Visa, MasterCard, Discover, and American Express for credit card payments."
+  },
+  {
+    "question": "Can I pay my tuition by check or money order at Penn State?",
+    "answer": "Yes, you can mail a check or money order to Penn State. If mailing a check or money order, print the Student Account Statement's remittance stub and mail it with your check or money order made payable to Penn State to the specified address."
+  },
+  {
+    "question": "What is Flywire and how can I use it to make international payments for my tuition at Penn State?",
+    "answer": "Flywire has been a partner of Penn State since 2012, which is why they are the only trusted option for sending international wire payments. To pay your tuition via Flywire, log in to your Student Account in LionPATH and follow the specified steps."
+  },
+  {
+    "question": "What are the benefits of paying through Flywire at Penn State?",
+    "answer": "Paying through Flywire offers secure, flexible options to pay from 240 countries and territories, in 140+ currencies. It also saves students/families a significant amount of money compared to traditional banks by offering excellent foreign exchange rates."
+  },
+  {
+    "question": "What is the Installment Payment Plan at Penn State?",
+    "answer": "The Installment Payment Plan allows you to pay your tuition in installments over four months in fall and spring and three months in summer. A $45 non-refundable administrative fee applies every semester you choose to enroll in the Installment Payment Plan."
+  },
+  {
+    "question": "What are the due dates for the Installment Payment Plan at Penn State?",
+    "answer": "For the fall semester, the first installment payment is due on September 2nd, the second on September 22nd, the third on October 22nd, and the fourth on November 22nd. For the spring semester, the first installment payment is due on January 22nd, the second on February 22nd, the third on March 22nd, and the fourth on April 22nd."
+  },
+  {
+    "question": "What happens if I do not comply with the Installment Payment Plan Agreement at Penn State?",
+    "answer": "Non-compliance with the Installment Payment Plan Agreement (non-payment, returned payments, etc.) will result in the removal from the Installment Payment Plan, which will restrict the ability to continue to enroll in the Installment Payment Plan for future semesters."
+  }
+]

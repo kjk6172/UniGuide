@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing decoded email addresses on a website protected by Cloudflare?",
+    "answer": "JavaScript must be enabled in your browser to decode the email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "How can I reveal my IP address while using a website protected by Cloudflare?",
+    "answer": "While using a website protected by Cloudflare, you can click on 'Your IP' to reveal your IP address."
+  },
+  {
+    "question": "What is the significance of the 'Ray ID' displayed on websites protected by Cloudflare?",
+    "answer": "The 'Ray ID' displayed on websites protected by Cloudflare is a unique identifier for each request that helps in debugging and troubleshooting issues."
+  },
+  {
+    "question": "Who provides performance and security for websites protected by Cloudflare?",
+    "answer": "Performance and security for websites protected by Cloudflare are provided by Cloudflare."
+  },
+  {
+    "question": "What does the 'Click to reveal' feature do on a website protected by Cloudflare?",
+    "answer": "The 'Click to reveal' feature on a website protected by Cloudflare allows users to view their IP address."
+  }
+]

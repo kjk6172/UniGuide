@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the prerequisites for taking STAT 414 in the online programs offered by the Department of Statistics?",
+    "answer": "STAT 414 requires that you have already successfully completed a standard three-course calculus sequence (for example, MATH 140, MATH 141 and MATH 230) and knowledge of Matrix Algebra (see Review). If these courses were taken more than a few years ago, students are strongly encouraged to review their calculus knowledge. Also, MAS students are also strongly encouraged to complete application courses STAT 500 and STAT 501 before taking STAT 414."
+  },
+  {
+    "question": "What statistical software is involved in STAT 480?",
+    "answer": "STAT 480 requires SAS."
+  },
+  {
+    "question": "What are the prerequisites for taking STAT 501?",
+    "answer": "STAT 501 requires STAT 500 and Matrix Algebra (see Review)."
+  },
+  {
+    "question": "What statistical software is involved in STAT 502?",
+    "answer": "STAT 502 involves SAS and Minitab."
+  },
+  {
+    "question": "What are the prerequisites for taking STAT 508?",
+    "answer": "STAT 508 requires STAT 501 or a similar course that covers analysis of research data through simple and multiple regression and correlation; polynomial models; indicator variables; step-wise, piece-wise, and logistic regression."
+  },
+  {
+    "question": "What statistical software is involved in STAT 509?",
+    "answer": "STAT 509 requires SAS."
+  },
+  {
+    "question": "What are the prerequisites for taking STAT 580?",
+    "answer": "STAT 580 requires STAT 502, one course from STAT 505, 508, one course from STAT 503, STAT 504, 506, 510."
+  },
+  {
+    "question": "What statistical software is involved in STAT 581?",
+    "answer": "STAT 581 involves SAS, R, Minitab, or SPSS."
+  },
+  {
+    "question": "Which courses require programming skills in SAS and/or R?",
+    "answer": "STAT 502, STAT 503, STAT 504, STAT 505, STAT 510, or STAT508 that plan on using either SAS or R, should already feel comfortable using these software packages at a basic level, be a quick learner of software packages, or able to figure out how to do the required analyses in another package of their choice."
+  },
+  {
+    "question": "What should students who have no experience with programming or are anxious about being able to manipulate software code do?",
+    "answer": "Students who have no experience with programming or are anxious about being able to manipulate software code are strongly encouraged to take the one-credit courses in either SAS or R in order to establish this foundation before taking courses that rely on this software."
+  }
+]

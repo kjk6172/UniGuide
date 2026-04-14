@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Enrollment Information page about?",
+    "answer": "It provides information related to enrollment at the university."
+  },
+  {
+    "question": "Where can I find information about adding, dropping, and auditing courses?",
+    "answer": "You can find this information under 'Adding, Dropping, and Auditing Courses' section."
+  },
+  {
+    "question": "How do I affirm my identity for university purposes?",
+    "answer": "The process is detailed under 'Affirming Identity' section."
+  },
+  {
+    "question": "What is Dual Credit and where can I find more information about it?",
+    "answer": "Dual Credit is a program that allows high school students to earn college credit. More information can be found under 'Dual Credit' section."
+  },
+  {
+    "question": "How do I log in to LionPath?",
+    "answer": "You can find the login link for LionPath on the homepage."
+  },
+  {
+    "question": "Can non-degree students enroll during summer sessions?",
+    "answer": "Yes, information about Non-Degree Summer enrollment is available."
+  },
+  {
+    "question": "What should I do if I want to enroll as a non-degree student during Fall and Spring semesters?",
+    "answer": "Information about Non-Degree Fall and Spring enrollment is also provided."
+  },
+  {
+    "question": "Where can I search for classes offered by the university?",
+    "answer": "You can search for classes under 'Search for Classes' section."
+  },
+  {
+    "question": "What resources are available for veterans at the university?",
+    "answer": "Information about services for veterans is found under 'Veterans' section."
+  },
+  {
+    "question": "If I decide to leave the university, what should I do to re-enroll later?",
+    "answer": "Re-enrollment information can be found under 'Leaving the University' and 'Re-Enrollment' sections."
+  }
+]

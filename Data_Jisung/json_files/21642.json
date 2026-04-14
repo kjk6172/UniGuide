@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses on their protected websites."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting is using Cloudflare for both performance optimization and security enhancement."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in tracking and troubleshooting issues related to the request."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' mean?",
+    "answer": "It means that your current IP address is 8.46.37.141, which can be seen when you click on the text."
+  },
+  {
+    "question": "What service does Cloudflare provide for websites?",
+    "answer": "Cloudflare provides performance and security services for websites, including protection against DDoS attacks, content delivery network (CDN) services, and email protection."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to prevent them from being accessed by malicious bots and spammers, as a part of Cloudflare's email protection feature."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare for a website?",
+    "answer": "The benefits of using Cloudflare for a website include improved performance, enhanced security, and protection against spammers and malicious bots."
+  }
+]

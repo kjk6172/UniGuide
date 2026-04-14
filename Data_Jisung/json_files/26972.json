@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 13"
+  },
+  {
+    "question": "What does this page cover?",
+    "answer": "It covers Minitab and R commands for the procedures in Lesson 13."
+  },
+  {
+    "question": "What is provided in the zip file mentioned on the page?",
+    "answer": "The zip file contains all the data sets used in Lesson 13, including files like STAT501_Lesson13.zip, ca_learning.txt, DiseaseOutbreak, home_price.txt, leukemia_remission.txt, market_share.txt, quality_measure.txt, toxicity.txt."
+  },
+  {
+    "question": "What is the next topic in this lesson after this page?",
+    "answer": "The next topic is Minitab Help 13: Weighted Least Squares & Logistic Regressions."
+  },
+  {
+    "question": "What is the previous topic in this lesson before this page?",
+    "answer": "The previous topic is not explicitly mentioned on the page, but it seems to be related to the procedures covered in Lesson 13."
+  },
+  {
+    "question": "What is the purpose of the data sets provided in the zip file?",
+    "answer": "The data sets are used for the procedures covered in Lesson 13."
+  },
+  {
+    "question": "Which software programs are covered in this lesson and the next?",
+    "answer": "This lesson covers Minitab and R, while the next topic is specifically about Minitab."
+  },
+  {
+    "question": "What is the title of the next page after this one?",
+    "answer": "Minitab Help 13: Weighted Least Squares & Logistic Regressions"
+  },
+  {
+    "question": "Is there a specific data set mentioned as being used in the examples on this page?",
+    "answer": "No, the page does not mention a specific data set being used in the examples."
+  },
+  {
+    "question": "What is the title of the previous page before this one?",
+    "answer": "The title of the previous page is not explicitly mentioned on the page."
+  }
+]

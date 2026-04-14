@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that analyzes architectural precedents from antiquity to the turn of the twentieth century?",
+    "answer": "ARCH 501: Analysis of Architectural Precedents: Ancient Industrial Revolution"
+  },
+  {
+    "question": "How many credits does ARCH 501 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of ARCH 501 in terms of architectural history?",
+    "answer": "The course focuses on ten selected buildings from antiquity to the turn of the twentieth century, and emphasizes research and critical inquiry."
+  },
+  {
+    "question": "Who is Manfredo Tafuri, and what role does he play in ARCH 501?",
+    "answer": "Manfredo Tafuri was an Italian architectural historian and theorist. In ARCH 501, his arguments about architecture's forward-looking and utopian nature, as well as the importance of understanding architectural history, are discussed."
+  },
+  {
+    "question": "What is the concurrent course for ARCH 501?",
+    "answer": "ARCH 531"
+  },
+  {
+    "question": "What is the name of the course that analyzes architectural precedents of modernism from its multiple, disputed points of origin through the late twentieth century?",
+    "answer": "ARCH 502: Analysis of Architectural Precedents: Modernism"
+  },
+  {
+    "question": "How many credits does ARCH 502 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of ARCH 502 in terms of architectural history?",
+    "answer": "ARCH 502 introduces the theory of modern architecture from its multiple, disputed points of origin through the late twentieth century. The course will examine buildings from early modernism to today."
+  },
+  {
+    "question": "What is the prerequisite for ARCH 502?",
+    "answer": "ARCH 501"
+  },
+  {
+    "question": "What is the name of the course that continues the examination of fundamental and advanced building materials, systems and construction technologies associated with their architectural use?",
+    "answer": "ARCH 504: Materials and Building Construction II"
+  }
+]

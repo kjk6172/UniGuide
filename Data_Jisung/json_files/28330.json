@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is PLSC 309: Quantitative Political Analysis."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does this course belong to?",
+    "answer": "This course belongs to the PLSC (Political Science) department."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to introduce students to basic statistical techniques used in political research."
+  },
+  {
+    "question": "Can this course be taken alone or as part of a sequence?",
+    "answer": "This course can be taken by itself or as the second course in a two-course sequence with PLSC 308."
+  },
+  {
+    "question": "Who is required to take this course?",
+    "answer": "All Liberal Arts Fellows are required to take this course."
+  },
+  {
+    "question": "What topics does the course cover?",
+    "answer": "The course covers developing questions suited to empirical research, constructing hypotheses, measuring political concepts, and conducting basic univariate and multivariate analyses. It also includes sections on probability, sampling, and statistical inference."
+  },
+  {
+    "question": "What is the prerequisite for this course?",
+    "answer": "The prerequisite for this course is any 3 credits in political science."
+  },
+  {
+    "question": "What degree program does this course belong to?",
+    "answer": "This course belongs to the Bachelor of Arts: Social and Behavioral Sciences."
+  },
+  {
+    "question": "What kind of exercises are included in this course?",
+    "answer": "The course includes both in-class and out-of-class exercises that require students to engage with and apply various social science concepts, and to undertake quantitative analyses of political and policy-relevant data."
+  }
+]

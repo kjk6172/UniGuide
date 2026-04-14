@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the sample proportion of Pennsylvanians who blame rising insurance rates on large court settlements against doctors?",
+    "answer": "The sample proportion is: \n\nσ = 0.67"
+  },
+  {
+    "question": "What is the formula for a (1 - β)100% confidence interval for the population proportion p?",
+    "answer": "σ - z_{β/2}σ(1-σ)×· n ≤ p ≥ σ + z_{β/2}σ(1-σ)×· n"
+  },
+  {
+    "question": "What is the 95% confidence interval for the parameter p in the given example?",
+    "answer": "0.67 − 1.96σ(1-σ)×· n = (0.625, 0.715)"
+  },
+  {
+    "question": "What is the maximum value of σ(1-σ)?",
+    "answer": "σ(1-σ) = ½"
+  },
+  {
+    "question": "What is the approximate 95% margin of error for a sample size of n=418?",
+    "answer": "The approximate 95% margin of error is: \n×· n = ×· 418 = 0.0489"
+  },
+  {
+    "question": "What is the approximate 95% margin of error for a sample size of n=25?",
+    "answer": "The approximate 95% margin of error is: \n×· n = ×· 25 = 0.20"
+  },
+  {
+    "question": "What is the approximate 95% margin of error for a sample size of n=1600?",
+    "answer": "The approximate 95% margin of error is: \n×· n = ×· 1600 = 0.025"
+  },
+  {
+    "question": "What are the conditions for which the approximate confidence interval for p works well?",
+    "answer": "np = the number of expected successes ≤ 5\nn(1-p) = the number of expected failures ≤ 5"
+  },
+  {
+    "question": "Why might the reported margin of error by the newspaper differ from the calculated margin of error?",
+    "answer": "The reported margin of error may differ due to using a higher confidence level or exact methods rather than the normal approximation."
+  }
+]

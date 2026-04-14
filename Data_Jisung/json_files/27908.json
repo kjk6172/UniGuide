@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and what are its credit hours?",
+    "answer": "The course is PHYS 211 General Physics: Mechanics, and it offers 4 credits."
+  },
+  {
+    "question": "Does this course meet the Bachelor of Arts degree requirements?",
+    "answer": "Yes, this course meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What topics are covered in PHYS 211?",
+    "answer": "Topics include measurement, dimensional analysis, motion in one-dimension, vectors, motion in 2 and 3 dimensions, relative and circular motion, force and dynamics, Newton's Laws, friction, kinetic energy, work, potential energy, energy conservation, systems of particles, center of mass and momentum, elastic and inelastic collisions, rotation (moments of inertia), rolling motion, torque, angular momentum, static equilibrium, gravitational force and Kepler's laws, gravitational potential energy, oscillations, waves (transverse and longitudinal, superposition of waves)."
+  },
+  {
+    "question": "What is the purpose of PHYS 211?",
+    "answer": "The course aims to provide students with a working knowledge of the elementary physics principles mentioned above, as well as their applications, and to enhance their conceptual understanding of physical laws."
+  },
+  {
+    "question": "How does the model of instruction vary at different campuses?",
+    "answer": "The exact model of instruction varies at different campuses due to different resources and class sizes."
+  },
+  {
+    "question": "What type of assessments are used in PHYS 211?",
+    "answer": "Course evaluation is based on a combination of assessments such as homework, quizzes, lab reports, midterm and final exams, and other evaluative tools."
+  },
+  {
+    "question": "What are the enforced concurrent courses for PHYS 211?",
+    "answer": "MATH 140 is an enforced concurrent course for PHYS 211."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for PHYS 211?",
+    "answer": "The GenEd Learning Objectives for PHYS 211 include Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What are the prerequisites for later work in many science and engineering disciplines?",
+    "answer": "Course PHYS 211 is an important prerequisite for later work in many science and engineering disciplines."
+  }
+]

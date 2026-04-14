@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What were the first steps in creating intelligent communicating systems involving active particles?",
+    "answer": "The first steps in creating intelligent communicating systems involving active particles, sometimes called nanobots, were demonstrated in new experiments at Penn State. The experiment involved a group of tiny particles following a different group of particles."
+  },
+  {
+    "question": "What is the inspiration behind the design of particle populations with multiple functionalities?",
+    "answer": "The design of particle populations with multiple functionalities is inspired by social insects like ants, where some ants are soldiers, others are foragers, etc. Similarly, the design of particle populations with multiple functionalities will be greatly simplified by having different groups of communicating particles, each having its own functional response."
+  },
+  {
+    "question": "How do the particles move directionally based on the presence of a chemical gradient?",
+    "answer": "The particles move directionally based on the presence of a chemical gradient through a process called 'chemotaxis.' This behavior, moving toward higher concentrations of a nutrient or away from a toxin, is seen from bacterial cells to higher organisms and specialized proteins called enzymes."
+  },
+  {
+    "question": "What is the function of acid phosphatase coated particles in the experiment?",
+    "answer": "Acid phosphatase coated particles follow a gradient of the chemical glucose-6-phosphate and convert it into glucose."
+  },
+  {
+    "question": "What is the function of glucose oxidase coated particles in the experiment?",
+    "answer": "Glucose oxidase coated particles follow the trail left behind by acid phosphatase coated particles, as they use glucose as their substrate."
+  },
+  {
+    "question": "What is the purpose of the new microfluidic device developed by researchers at Penn State?",
+    "answer": "The purpose of the new microfluidic device developed by researchers at Penn State is to observe particle movement in tiny channels etched into a polymer block for minutes at a time using a fluorescent microscope."
+  },
+  {
+    "question": "What is an example of non-reciprocal interaction observed in the experiment?",
+    "answer": "One particle following another, like a predator chasing its prey, is an example of non-reciprocal interaction. It is an apparent violation of Newton's third law of equal and opposite interactions and generally only observed in living matter."
+  },
+  {
+    "question": "What are the potential applications of these principles in the future?",
+    "answer": "Eventually, these principles could help lead to advances where a cancer drug could be delivered directly to a tumor, as opposed to current chemotherapy drugs that impact the entire body."
+  },
+  {
+    "question": "Who funded the research at Penn State?",
+    "answer": "The Air Force Office of Scientific Research and the Sloan Foundation funded the research at Penn State."
+  }
+]

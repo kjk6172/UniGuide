@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who should I contact if I have questions about using LionPATH or university policies and procedures?",
+    "answer": "You should talk to a department adviser."
+  },
+  {
+    "question": "Which majors are advised by Joanna Matta?",
+    "answer": "Joanna Matta advises Energy Engineering (ENENG) majors, Environmental Systems Engineering (ENVSE) majors, and Mining Engineering (MNGE) majors."
+  },
+  {
+    "question": "What is Joanna Matta's email address?",
+    "answer": "Joanna Matta's email address is jum27@psu.edu"
+  },
+  {
+    "question": "Which majors are advised by Molly Hanna?",
+    "answer": "Molly Hanna advises Energy Business and Finance (EBF) and Petroleum and Natural Gas Engineering (PNGE) majors."
+  },
+  {
+    "question": "What is Molly Hanna's email address?",
+    "answer": "Molly Hanna's email address is mkn6@psu.edu"
+  },
+  {
+    "question": "Where can I find my faculty adviser in LionPATH?",
+    "answer": "You can find your faculty adviser in LionPATH."
+  },
+  {
+    "question": "Can I search for faculty in the department using a directory?",
+    "answer": "Yes, you can search our Faculty Directory to find faculty in the department."
+  },
+  {
+    "question": "How can I change my faculty adviser?",
+    "answer": "A student is allowed to change their faculty adviser one time while they are in an EME major. The adviser will be changed to whichever faculty advisor for the student's major currently has the fewest advisees; the student does not get to choose the new adviser."
+  },
+  {
+    "question": "How can I request to change my faculty adviser?",
+    "answer": "If you understand these policies and still want to change your faculty adviser, you can email your request to Joanna or Molly (see contact information listed above)."
+  },
+  {
+    "question": "Can I choose my new faculty adviser if I decide to change?",
+    "answer": "No, the student does not get to choose the new adviser when changing."
+  }
+]

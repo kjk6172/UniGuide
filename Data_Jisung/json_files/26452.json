@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I insert symbols in Microsoft Word for Windows?",
+    "answer": "Select the document where you would like to add a symbol. Select the 'Insert' tab on the ribbon, then select 'Symbols'. If you do not see the symbol you want, click on 'More Symbols' and choose 'Insert'."
+  },
+  {
+    "question": "How can I insert symbols in Microsoft Word for Mac or Office 365?",
+    "answer": "Select the document where you would like to add a symbol. Select the 'Insert' tab on the ribbon, then select 'Advanced Symbols'. Find the symbol you want and choose 'Insert'."
+  },
+  {
+    "question": "How do I insert superscript text in Microsoft Word?",
+    "answer": "On the 'Home' tab, select 'Superscript'."
+  },
+  {
+    "question": "How do I insert subscript text in Microsoft Word?",
+    "answer": "On the 'Home' tab, select 'Subscript'."
+  },
+  {
+    "question": "How can I insert equations in Microsoft Word for Windows, Mac, or Office 365?",
+    "answer": "Select the 'Insert' tab on the ribbon, then select 'Equation'."
+  },
+  {
+    "question": "Where can I find common mathematical characters and operators in Microsoft Word equation editor?",
+    "answer": "Use the 'Math Symbols' section to browse common mathematical characters and operators."
+  },
+  {
+    "question": "How can I view the drop-down menu of objects in a specific group in Microsoft Word equation editor?",
+    "answer": "Select a category (i.e. 'Accent') to view the drop-down menu of objects in that group."
+  },
+  {
+    "question": "Where can I find resources on using the Math Editor in Canvas's Rich Content Editor?",
+    "answer": "View 'How do I use the Math Editor in the Rich Content Editor' in the Canvas guides."
+  },
+  {
+    "question": "Can equations be added to discussion posts, quizzes and assignments in Canvas?",
+    "answer": "Yes, equations can be added to discussion posts, quizzes, and assignments in Canvas."
+  },
+  {
+    "question": "Where can I find a video demonstration on how to use the Canvas equation editor?",
+    "answer": "A video by Instructional Production Specialist, Kerri Weitzel, will demonstrate how to use the Canvas equation editor."
+  }
+]

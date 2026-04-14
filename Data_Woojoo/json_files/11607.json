@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain?",
+    "answer": "The main domain of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service does this website provide and maintain?",
+    "answer": "This website provides and maintains a LISTSERV service."
+  },
+  {
+    "question": "Who tests the systems on this website every day?",
+    "answer": "The systems on this website are tested by Penn State IT."
+  },
+  {
+    "question": "What is the testing schedule for the systems on this website?",
+    "answer": "The systems on this website are tested daily between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "During what time might one or more services not be available?",
+    "answer": "One or more services may not be available during the testing period, between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can comments and questions about this service be directed?",
+    "answer": "Comments and questions about this service should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright year for the website's content?",
+    "answer": "The copyright year for the website's content is 2020."
+  },
+  {
+    "question": "Who owns the copyright for the website's content?",
+    "answer": "The Pennsylvania State University owns the copyright for the website's content."
+  },
+  {
+    "question": "What accessibility statement is associated with this website?",
+    "answer": "PSU Accessibility is the associated accessibility statement for this website."
+  },
+  {
+    "question": "Who maintains the LISTSERV home page at LISTS.PSU.EDU?",
+    "answer": "The LISTSERV home page at LISTS.PSU.EDU is maintained by Information Technology at Penn State."
+  }
+]

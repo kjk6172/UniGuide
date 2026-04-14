@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Penn State Research Portal?",
+    "answer": "The Penn State Research Portal is a public-facing interface that captures research output at the university."
+  },
+  {
+    "question": "How can I search for collaborators using the portal?",
+    "answer": "You can search for collaborators by topic by entering a keyword into the search. You can also analyze a block of text and find researchers with related work by entering the text into the search box."
+  },
+  {
+    "question": "Who is included in the Research Portal?",
+    "answer": "The database includes researchers at Penn State who are active in research, either publishing or as scientists. It also includes academic appointments such as Professors, Research Associates, Research Assistants, Scientists, librarians, and additional staff when appropriate."
+  },
+  {
+    "question": "Who will be able to add themselves into the portal in the future?",
+    "answer": "In the future, Post-docs and Graduate students will be able to add themselves into the portal if they choose."
+  },
+  {
+    "question": "How can I edit my profile on the Research Portal?",
+    "answer": "Starting in the summer of 2017, researchers can edit or add information into various fields such as name, titles, organizational affiliations, ORCID, Scopus ID, Mendeley Profile ID, profile photo, links to Researcher Pages, curriculum and research descriptions, personal profile, research interests, teaching, education /academic/professional qualifications, fingerprints, curricula vitae, additional research output, and personal profile."
+  },
+  {
+    "question": "How are the tags under my profile determined?",
+    "answer": "The tags are determined by Elsevier's Fingerprint Engine which mines the text of scientific documents to create an index of weighted terms that defines the text, known as a Fingerprint."
+  },
+  {
+    "question": "How often is this information updated?",
+    "answer": "Publication information from SCOPUS is updated weekly. Data originating from Penn State is updated on a semi-annual basis. The media analytics are updated daily."
+  },
+  {
+    "question": "Who is in charge of the Research Portal project?",
+    "answer": "The portal is maintained by the Office of the Senior Vice President for Research's Analytics office. Decisions and strategy regarding the information are overseen by a committee that includes various departments and offices."
+  },
+  {
+    "question": "How can I get help or correct information about the portal?",
+    "answer": "You can email PSUPureSupport@psu.edu for any help using Pure or SciVal."
+  },
+  {
+    "question": "Can I add new tags to my profile?",
+    "answer": "No, you cannot add new tags to your profile. However, you can remove tags that are no longer relevant to your current work."
+  }
+]

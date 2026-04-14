@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the main topic discussed in this section?",
+    "answer": "The main topic discussed in this section is dealing with dependent errors, particularly autocorrelated or serially correlated error terms, in linear regression models."
+  },
+  {
+    "question": "What are the problems that arise when using ordinary least squares with autocorrelated error terms?",
+    "answer": "The problems that arise when using ordinary least squares with autocorrelated error terms include: 1) Estimated regression coefficients no longer have the minimum variance property, 2) The MSE may seriously underestimate the true variance of the errors, 3) The standard error of the regression coefficients may seriously underestimate the true standard deviation of the estimated regression coefficients, 4) Statistical intervals and inference procedures are no longer strictly applicable."
+  },
+  {
+    "question": "What is an autoregressive model applied to?",
+    "answer": "An autoregressive model is applied to time series data."
+  },
+  {
+    "question": "What does a partial autocorrelation function interpret?",
+    "answer": "A partial autocorrelation function interprets the correlation between a time series and its lagged values, after accounting for the effects of all intermediate lags."
+  },
+  {
+    "question": "What is regression with autoregressive errors?",
+    "answer": "Regression with autoregressive errors refers to a linear regression model where the error terms are autocorrelated."
+  },
+  {
+    "question": "How can one test for first-order autocorrelation of the regression errors?",
+    "answer": "One can test for first-order autocorrelation of the regression errors by using Durbin-Watson statistic."
+  },
+  {
+    "question": "What transformation methods can be applied to deal with autoregressive errors?",
+    "answer": "Transformation methods such as Box-Cox, logarithmic, and square root transformations can be applied to deal with autoregressive errors."
+  },
+  {
+    "question": "What is the purpose of advanced time series methods?",
+    "answer": "The purpose of advanced time series methods is to handle complex patterns in data that are not easily addressed by traditional statistical models, such as seasonality, trends, and non-stationarity."
+  },
+  {
+    "question": "Where can you find the data sets used in this lesson?",
+    "answer": "The data sets used in this lesson can be found in the provided zip file: STAT501_Topic2.zip"
+  }
+]

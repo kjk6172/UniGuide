@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the home page title on the academic website?",
+    "answer": "Home"
+  },
+  {
+    "question": "What is the main topic of the section 'Lead-Based Paint'?",
+    "answer": "This section provides information about lead-based paint."
+  },
+  {
+    "question": "What are some subtopics under 'Asbestos Management'?",
+    "answer": "Subtopics under Asbestos Management include Environmental Emergency Plans, Environmental Site Assessments, and others."
+  },
+  {
+    "question": "What is the focus of 'Environmental Site Assessments'?",
+    "answer": "Environmental Site Assessments focus on evaluating properties for contamination."
+  },
+  {
+    "question": "What are the requirements and guidelines for lead-based paint?",
+    "answer": "The requirements and guidelines for lead-based paint are not explicitly stated in the provided context, but they can be found under the 'Requirements/Guidelines' section."
+  },
+  {
+    "question": "What resources are available on the website related to paint handling and disposal?",
+    "answer": "Resources related to paint handling and disposal can be found under 'Resources'."
+  },
+  {
+    "question": "Who is Brett Eddinger and how can I contact him?",
+    "answer": "Brett Eddinger is a contact on the website. You can reach him via email at [email protected] or by phone at 814-865-6391."
+  },
+  {
+    "question": "What are some quick links available on the website?",
+    "answer": "Quick links on the website include In Case of Emergency, Report a Safety Issue, Training Satisfaction Survey, Program Snapshots, Safety Data Sheets, and Contact."
+  },
+  {
+    "question": "What is the purpose of the 'Spotted Lanternfly Quarantine Implementation'?",
+    "answer": "The purpose of the 'Spotted Lanternfly Quarantine Implementation' is not explicitly stated in the provided context, but it can be inferred that it relates to managing or controlling the spread of the Spotted Lanternfly."
+  },
+  {
+    "question": "What are some other management topics related to buildings and environment on the website?",
+    "answer": "Other management topics related to buildings and environment include PCB-Containing Building Material Management, Pesticide Management, Refrigerant Management, Storage Tank Management, and others."
+  }
+]

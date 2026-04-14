@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I access the FAQ section?",
+    "answer": "The FAQ section can be accessed by navigating to the 'About' page on the website."
+  },
+  {
+    "question": "What is the process for creating a new account?",
+    "answer": "To create a new account, you need to click on the 'Sign up' button and follow the instructions provided."
+  },
+  {
+    "question": "Where can I update my contact information or customize my password?",
+    "answer": "You can update your contact information or customize your password by logging into your account and choosing the 'Edit Profile' option."
+  },
+  {
+    "question": "What is the purpose of the 'Search' feature on the website?",
+    "answer": "The 'Search' feature allows users to search for content within specific series, repositories, or across all repositories."
+  },
+  {
+    "question": "What are the available options in the 'Advanced Search' feature?",
+    "answer": "In the 'Advanced Search' feature, you can select to search within a specific context (in this series, in this repository, or across all repositories)."
+  },
+  {
+    "question": "What is the 'Collections' section used for?",
+    "answer": "The 'Collections' section allows users to browse various collections based on disciplines, authors, and more."
+  },
+  {
+    "question": "Who are the authors featured in the 'Author Corner'?",
+    "answer": "The 'Author Corner' features authors from Penn State Dickinson Law."
+  },
+  {
+    "question": "What is the purpose of the 'Accessibility Statement', 'Privacy', and 'Copyright' sections?",
+    "answer": "These sections provide information about the website's accessibility, privacy policy, and copyright information respectively."
+  },
+  {
+    "question": "What organizations are associated with the Digital Commons Network™?",
+    "answer": "The Digital Commons Network™ is associated with Penn State Dickinson Law, Montague Law Library, Pennsylvania Research Commons, and Elsevier."
+  }
+]

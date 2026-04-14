@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the search function on the academic website?",
+    "answer": "The search function on the academic website allows users to find specific content within the site."
+  },
+  {
+    "question": "Why did my search yield no results?",
+    "answer": "Your search may have yielded no results because the requested information was not found on the website."
+  },
+  {
+    "question": "What is an alternative to using the search function on the academic website?",
+    "answer": "An alternative to using the search function on the academic website is to view the results at Google or enable JavaScript to view them here."
+  },
+  {
+    "question": "Can I search for content across all Penn State sites, departments, or people?",
+    "answer": "Yes, you can use the Penn State Search to search all Penn State Sites, Departments, or People."
+  },
+  {
+    "question": "What happens if I don't find what I was looking for using the search function on the academic website?",
+    "answer": "If you don't find what you were looking for using the search function on the academic website, you can try the Penn State Search to broaden your search."
+  },
+  {
+    "question": "What is the difference between the search function and the Penn State Search?",
+    "answer": "The search function on the academic website allows users to find specific content within that particular site. The Penn State Search, on the other hand, allows users to search all Penn State Sites, Departments, or People."
+  },
+  {
+    "question": "Why is JavaScript required to view search results on the academic website?",
+    "answer": "JavaScript is required to view search results on the academic website because it enhances the functionality and presentation of the search results."
+  },
+  {
+    "question": "Can I use Google to search for content on the academic website?",
+    "answer": "Yes, you can use Google to search for content on the academic website by entering your keywords followed by 'site:[academic website URL]' in the search bar."
+  },
+  {
+    "question": "What is the advantage of using the Penn State Search over Google?",
+    "answer": "The advantage of using the Penn State Search over Google is that it allows users to search all Penn State Sites, Departments, or People in one place."
+  },
+  {
+    "question": "Can I use the Penn State Search to find specific content within a particular site?",
+    "answer": "No, the Penn State Search does not allow users to find specific content within a particular site. For that, you should use the search function on the respective site."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What department at Penn State received a grant from the National Park Service?",
+    "answer": "The Department of Recreation, Park, and Tourism Management in the Penn State College of Health and Human Development"
+  },
+  {
+    "question": "What is the purpose of the Protected Areas Research Collaborative (PARC) Listening Lab?",
+    "answer": "To inventory and monitor sounds collected in national parks across the United States"
+  },
+  {
+    "question": "Who are the principal investigators for the PARC Listening Lab?",
+    "answer": "Peter Newman, Martin Professor of Recreation, Park, and Tourism Management and head of the Department of Recreation, Park, and Tourism Management; Derrick Taff, associate professor in the Department of Recreation, Park, and Tourism Management; and Andrew Barnard, director of the Graduate Program in Acoustics and professor in the College of Engineering"
+  },
+  {
+    "question": "What could increased levels of human-made sound impact in national parks?",
+    "answer": "The mating, habitat patterns, and feeding habits of wildlife"
+  },
+  {
+    "question": "What partnership does the PARC Listening Lab have for analyses?",
+    "answer": "Run in partnership with the Graduate Program in Acoustics in the Penn State College of Engineering"
+  },
+  {
+    "question": "How do scientists understand how changes in natural or human-made sound affect visitor experiences and ecosystems?",
+    "answer": "Through analyses from the PARC Listening Lab"
+  },
+  {
+    "question": "What is the role of the data and analyses stemming from the lab for park officials?",
+    "answer": "To inform management decisions about how best to protect natural quiet and preserve resources"
+  },
+  {
+    "question": "Who oversees the soundscape analyses at the PARC Listening Lab?",
+    "answer": "Morgan Crump, a dual-degree doctoral student in Recreation, Park, and Tourism Management and Social Data Analytics"
+  },
+  {
+    "question": "What is the goal of the algorithm being developed by Carter Paprocki for the PARC Listening Lab?",
+    "answer": "To inform the inventorying and monitoring of sound clips over time using machine learning and artificial intelligence"
+  },
+  {
+    "question": "What could be the long-term benefit of this work for national parks?",
+    "answer": "Better conservation decisions and understanding of the future of the parks"
+  }
+]

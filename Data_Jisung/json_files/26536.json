@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who were the statisticians and astronomers who began collaborating in the 1980s to bring cutting-edge statistical methods to astronomy?",
+    "answer": "Jogesh Babu from the Department of Statistics and Eric Feigelson from the Department of Astronomy."
+  },
+  {
+    "question": "When was the cross-disciplinary Center for Astrostatistics (CASt) established?",
+    "answer": "The CASt was established in 2003."
+  },
+  {
+    "question": "Who are some of the current faculty members at Penn State who are actively engaged in astrostatistics research?",
+    "answer": "Hyungsuk Tak, Eric Ford, Joel Leja, Derek Fox, David Hunter, Donghui Jeong, and Chad Hanna."
+  },
+  {
+    "question": "Who is Jogesh Babu's email address at Penn State?",
+    "answer": "gjb6@psu.edu"
+  },
+  {
+    "question": "What are Eric Feigelson's areas of interest?",
+    "answer": "X-ray astronomy, Astrostatistics, Star & planet formation, Education and promulgation of statistical methodology."
+  },
+  {
+    "question": "Who is Hyungsuk Tak's email address at Penn State?",
+    "answer": "tak@psu.edu"
+  },
+  {
+    "question": "What are the interests of Joel Leja, the Dr. Keiko Miwa Ross Early Career Associate Professor and ICDS Co-Hire?",
+    "answer": "galaxy formation and evolution; data science and astrostatistics."
+  },
+  {
+    "question": "Who is Derek Fox's email address at Penn State?",
+    "answer": "dbf11@psu.edu"
+  },
+  {
+    "question": "What are Donghui Jeong's areas of interest?",
+    "answer": "Theoretical Astrophysics and Cosmology, Nature of cosmic accelerations (cosmic inflation and dark energy) and dark matter, Large-scale structure (high-z galaxy surveys, CMB, dissipative dark matter), HETDEX (Hobby-Eberly Telescope Dark Energy Experiment)."
+  },
+  {
+    "question": "What is the goal of the collaboration between Assistant Professor Hyungsuk Tak and graduate student Sarah Shy?",
+    "answer": "Their goal is to scale up a new data analytic tool so that it can be applied to even larger rectangular data sets with billions of lines (astronomical objects) with hundreds of columns (properties) in the near future because the Rubin Observatory Legacy Survey of Space and Time (known as LSST) will start monitoring the entire sky in a few years, producing terabytes of data per day."
+  }
+]

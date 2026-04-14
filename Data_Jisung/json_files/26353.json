@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Statistical Consulting Center (SCC) at Penn State?",
+    "answer": "The SCC is a team of faculty, staff, and graduate students in the Department of Statistics that provides statistical advice and support to Penn State researchers and external clients in industry and government."
+  },
+  {
+    "question": "Where are the meetings held for the SCC?",
+    "answer": "Meetings can be held either remotely via Zoom or in their office 323A Thomas."
+  },
+  {
+    "question": "What kind of support does the SCC offer?",
+    "answer": "The SCC offers support in research planning, design of experiments and survey sampling, statistical modeling and analysis, analysis results interpretation, and advice on appropriate software for data analysis."
+  },
+  {
+    "question": "How can a member of the PSU community schedule a one-hour appointment with the SCC?",
+    "answer": "By completing the Consulting Request Form and following the link that appears on the next page to pick a time."
+  },
+  {
+    "question": "What is the limit for follow-up appointments in STAT-ON-CALL service?",
+    "answer": "There is a limit of 2 follow-up appointments in the STAT-ON-CALL service."
+  },
+  {
+    "question": "What is the fee structure for projects requiring further collaboration after the initial consultation?",
+    "answer": "There is an approved fee structure for such projects. You can ask for an estimate."
+  },
+  {
+    "question": "How can a long-term collaboration be requested with the SCC?",
+    "answer": "By filling out the Collaboration Request Form."
+  },
+  {
+    "question": "Who is the Director of the Statistical Consulting Center at Penn State?",
+    "answer": "Xiaoyue Maggie Niu is the Director."
+  },
+  {
+    "question": "What happens after submitting a Collaboration Request Form for long-term collaboration?",
+    "answer": "A faculty consultant will respond to your request and schedule a meeting with you. These projects are a fee for service."
+  }
+]

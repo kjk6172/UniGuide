@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is SRA 268: Visual Analytics"
+  },
+  {
+    "question": "How many credits does SRA 268 have?",
+    "answer": "SRA 268 has 3 credits."
+  },
+  {
+    "question": "What is the purpose of SRA 268?",
+    "answer": "The course introduces fundamental principles, methods, and tools of visual analytics to help security and risk analysts synthesize information and derive insight from massive, dynamic, ambiguous, and often conflicting data."
+  },
+  {
+    "question": "Why is Visual Analytics important in decision making for risk and security management?",
+    "answer": "Visual Analytics offers an effective solution for making sense of massive datasets by exploiting interactive visualization technologies to extend human cognitive abilities. It helps analysts in detecting the expected and discover the unexpected, providing timely, defensible, and in communicating findings and assessment effectively for action."
+  },
+  {
+    "question": "What does SRA 268 cover?",
+    "answer": "SRA 268 provides students with a quick overview of the current state of the art in visual analytics and their applications in data-driven security investigation and risk assessment. It prepares students with advanced data analytic skills and critical thinking with data."
+  },
+  {
+    "question": "What are some examples of applications of visual analytics covered in SRA 268?",
+    "answer": "Cases studies and projects showcase the applications of visual analytics in cyber security and intelligence analysis, emergency and crisis management, and business intelligence."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for SRA 268?",
+    "answer": "The enforced prerequisite at enrollment for SRA 268 is SRA 111."
+  },
+  {
+    "question": "Why is situation awareness significant in risk and security management?",
+    "answer": "Due to the continuously growing set of data originated from a wide range of sources and in a wide variety of formats, analysts face significant information overload which prevents them from developing good situation awareness."
+  },
+  {
+    "question": "How does SRA 268 help in communicating findings and assessment effectively for action?",
+    "answer": "Visual Analytics helps analysts in communicating findings and assessment effectively for action by providing timely, defensible, and in communicating findings and assessment effectively for action."
+  },
+  {
+    "question": "What skills does SRA 268 prepare students with?",
+    "answer": "SRA 268 prepares students with advanced data analytic skills and critical thinking with data."
+  }
+]

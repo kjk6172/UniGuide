@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is IST 226: Networking Essentials, offering 3 credits."
+  },
+  {
+    "question": "What concepts are covered in IST 226?",
+    "answer": "IST 226 covers basic networking concepts such as network types, cable types, wireless technologies, network adapters, network models (including the ISO-OSI reference model and all industry standard network architectures), peer-to-peer and server-based commercial network operating systems, internetworking/enterprise networking devices and architectures, network troubleshooting, performance monitoring, and optimization."
+  },
+  {
+    "question": "What is the purpose of IST 226 in the Associate degree of Information Sciences and Technology (IST)?",
+    "answer": "IST 226 is one of four courses required for the Networking Option in the Associate degree of Information Sciences and Technology (IST). It aims to provide students with an understanding of both cabled and wireless media types, industry standards, roles of drivers and protocols, network architectures, installation, configuration, and administration of basic server-based networking, as well as, an understanding of wide area/enterprise networking, performance monitoring, and network troubleshooting."
+  },
+  {
+    "question": "How are the knowledge objectives in IST 226 evaluated?",
+    "answer": "The achievement of knowledge objectives will be evaluated by examinations. Ability to perform hands-on network administration and support activities will be evaluated by grading appropriate group and individual hands-on laboratory projects, scenarios, and case studies."
+  },
+  {
+    "question": "What skills will students learn in IST 226?",
+    "answer": "Students will learn how to understand both cabled and wireless media types, select appropriate media, understand the ISO-OSI and IEEE models and other industry standards, the roles of drivers and protocols and network architectures, install, configure, and administer basic server-based networking, understand wide area/enterprise networking, perform network troubleshooting, monitor network performance, and foster communications, interpersonal, and group interaction skills."
+  },
+  {
+    "question": "What is the enrollment size for IST 226 in most campuses offering the Associate degree in Information Sciences and Technology?",
+    "answer": "The majority of campuses offering the Associate degree in Information Sciences and Technology will have 20-30 students enrolled in the course."
+  },
+  {
+    "question": "When is IST 226 offered?",
+    "answer": "IST 226 is offered one semester each academic year."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in IST 226?",
+    "answer": "The enforced prerequisite at enrollment for IST 226 is IST 220."
+  },
+  {
+    "question": "What are some collaborative and active learning projects, laboratory exercises, and related experiences students will encounter in IST 226?",
+    "answer": "Students will learn through appropriate collaborative and active learning projects, laboratory exercises, and related experiences that foster communications, interpersonal, and group interaction skills."
+  },
+  {
+    "question": "What is the Networking Option in the Associate degree of Information Sciences and Technology (IST)?",
+    "answer": "The Networking Option in the Associate degree of Information Sciences and Technology (IST) is a set of four courses that provide students with an understanding of networking concepts, including network types, cable types, wireless technologies, network adapters, network models, peer-to-peer and server-based commercial network operating systems, internetworking/enterprise networking devices and architectures, network troubleshooting, performance monitoring, and optimization."
+  }
+]

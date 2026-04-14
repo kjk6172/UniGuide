@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should I do if I am experiencing a technical issue with one of the websites?",
+    "answer": "Contact our Website Administrator for assistance using this form."
+  },
+  {
+    "question": "Who should I contact for program or research support?",
+    "answer": "Contact our Technical Assistance team."
+  },
+  {
+    "question": "What information is required to contact the Website Administrator?",
+    "answer": "Name, Email, Website Issue, Website Name, and Website Address are required. An optional field for describing the issue is also available."
+  },
+  {
+    "question": "Where can I find the form to contact the Website Administrator?",
+    "answer": "Use this form provided on the website to contact our Website Administrator."
+  },
+  {
+    "question": "What happens if I don't provide a description of the issue?",
+    "answer": "Although it is optional, providing a description of the issue can help the Website Administrator better understand and address your concern."
+  },
+  {
+    "question": "Is there a specific email address to contact for website assistance?",
+    "answer": "No, use the provided form on the website to contact our Website Administrator."
+  },
+  {
+    "question": "What should I do if I need help with a program or research but not a technical issue with a website?",
+    "answer": "Contact our Technical Assistance team for program or research support."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team through the same form used to contact the Website Administrator?",
+    "answer": "No, contact our Technical Assistance team separately if you need program or research support."
+  },
+  {
+    "question": "What information is needed when contacting the Technical Assistance team?",
+    "answer": "Although not specified in the provided context, it's likely that similar information such as name and email would be required when contacting the Technical Assistance team."
+  },
+  {
+    "question": "Is there a specific deadline for contacting the Website Administrator or Technical Assistance team?",
+    "answer": "The provided context does not specify any deadlines for contacting either team. It is recommended to reach out as soon as possible to ensure a timely response."
+  }
+]

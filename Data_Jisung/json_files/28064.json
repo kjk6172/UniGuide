@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities of the website."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some parts of x.com may not function properly or at all."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The Help Center on x.com lists the supported browsers, but specific details were not provided in the context."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may potentially cause issues on x.com, leading to problems with accessing or using certain features."
+  },
+  {
+    "question": "How can I resolve the issue of JavaScript not working on x.com?",
+    "answer": "Enabling JavaScript in your browser or switching to a supported browser should help resolve the issue."
+  },
+  {
+    "question": "What is the policy regarding cookies on x.com?",
+    "answer": "Information about the cookie policy can be found on x.com's Cookie Policy page, but specific details were not provided in the context."
+  },
+  {
+    "question": "Where can I find terms of service for x.com?",
+    "answer": "The Terms of Service for x.com can be found on their website under the 'Terms of Service' link."
+  },
+  {
+    "question": "What is the privacy policy for x.com?",
+    "answer": "The Privacy Policy for x.com can be found on their website under the 'Privacy Policy' link."
+  },
+  {
+    "question": "Where can I find information about ads on x.com?",
+    "answer": "Information about ads on x.com can be found on their Ads info page, but specific details were not provided in the context."
+  },
+  {
+    "question": "What is the copyright information for x.com?",
+    "answer": "The copyright information for x.com states that it belongs to X Corp., as indicated in the footer of their website."
+  }
+]

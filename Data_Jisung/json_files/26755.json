@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the procedure for using a chi-square goodness-of-fit test to determine if data follows a continuous distribution?",
+    "answer": "The procedure involves dividing the interval of possible values into 'k' categories, calculating the observed and expected number of times the observed value falls into each category, and comparing the calculated chi-square statistic with a critical value from the chi-square distribution."
+  },
+  {
+    "question": "What is the null hypothesis in this context?",
+    "answer": "The null hypothesis is that the data come from a specified distribution."
+  },
+  {
+    "question": "What is the modified null hypothesis when using a chi-square goodness-of-fit test?",
+    "answer": "The modified null hypothesis is that the probability of each category is equal to the specified probability."
+  },
+  {
+    "question": "How do we calculate the observed number of times the observed value falls into each category?",
+    "answer": "By counting the number of observations that fall into each bucket."
+  },
+  {
+    "question": "How do we calculate the expected number of times the observed value falls into each category?",
+    "answer": "By multiplying the total number of observations by the specified probability for each category."
+  },
+  {
+    "question": "What is the formula for the chi-square statistic in this context?",
+    "answer": "\\{Q_{k-1} = \\\\sum_{i=1}^{k}\frac{(Obs_i - Exp_i)^2}{Exp_i}\\}"
+  },
+  {
+    "question": "What is the critical value used for comparison with the calculated chi-square statistic?",
+    "answer": "The critical value is from the chi-square distribution with (k-1) degrees of freedom and a chosen significance level."
+  },
+  {
+    "question": "How do we determine if we reject or fail to reject the null hypothesis based on the calculated chi-square statistic?",
+    "answer": "We reject the null hypothesis if the calculated chi-square statistic is at least as great as the critical value, and fail to reject otherwise."
+  },
+  {
+    "question": "What is an example of using this procedure to test a normal distribution with a mean of 100 and a standard deviation of 16?",
+    "answer": "The example involves dividing the interval of possible IQs into 10 categories, counting the number of observations that fall into each category, calculating the expected number of observations for each category, comparing the calculated chi-square statistic with a critical value from the chi-square distribution, and concluding whether or not to reject the null hypothesis."
+  }
+]

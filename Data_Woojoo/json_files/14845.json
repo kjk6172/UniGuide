@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the Finance Program Coordinator at the given context?",
+    "answer": "Indrit Hoxha, Ph.D."
+  },
+  {
+    "question": "Who is the IST Program Coordinator at the given context?",
+    "answer": "David Kitlan, Ph.D."
+  },
+  {
+    "question": "Who is the Academic Program Coordinator at the given context?",
+    "answer": "Amanda Anderson"
+  },
+  {
+    "question": "What is the email address of the Academic Program Coordinator at the given context?",
+    "answer": "[email protected]"
+  },
+  {
+    "question": "What is the contact number of the Academic Program Coordinator at the given context?",
+    "answer": "717 948 6731"
+  },
+  {
+    "question": "Where is the office of the Academic Program Coordinator located at the given context?",
+    "answer": "Office: E355, Olmsted"
+  },
+  {
+    "question": "What minor program is offered in the Information Sciences and Technology (IST) at the given context?",
+    "answer": "Information Sciences and Technology/Finance (Minor)"
+  },
+  {
+    "question": "Who are the Program Contacts for the Information Sciences and Technology (IST) at the given context?",
+    "answer": "Indrit Hoxha, Ph.D., David Kitlan, Ph.D., Amanda Anderson"
+  },
+  {
+    "question": "What is the contact information for the Finance Program Coordinator at the given context?",
+    "answer": "Indrit Hoxha, Ph.D., [email protected], 717 948 6731, Office: E355, Olmsted"
+  },
+  {
+    "question": "What is the contact information for the IST Program Coordinator at the given context?",
+    "answer": "David Kitlan, Ph.D., [Not provided in the context], 717 948 6731, Office: E355, Olmsted"
+  }
+]

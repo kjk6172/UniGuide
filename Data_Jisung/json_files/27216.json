@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the novel family of transparent conductors that has been identified?",
+    "answer": "The novel family of transparent conductors identified is a group whose stability relies on their large configurational entropy."
+  },
+  {
+    "question": "How many B-cation thin films have been synthesized?",
+    "answer": "Four and five B-cation thin films have been synthesized."
+  },
+  {
+    "question": "What is the transparency of the 5-B-cation perovskite compared to SrVO3?",
+    "answer": "The transparency of the 5-B-cation perovskite is pushed 1 eV into the UV vis-a-vis the prototypical transparent conducting perovskite, SrVO3."
+  },
+  {
+    "question": "What are the theoretical predictions for each B-cation's contribution to the material's conductivity?",
+    "answer": "Theoretical predictions from first principles have been made for each B-cation's contribution to the conductivity of the material."
+  },
+  {
+    "question": "What is the current state-of-the-art transparent conductor and what limits its conductivity?",
+    "answer": "The current state-of-the-art transparent conductor is Indium Tin Oxide (ITO), whose conductivity is limited by dopant solubility."
+  },
+  {
+    "question": "How does the use of configurational entropy expand the composition space for high conductivity materials?",
+    "answer": "By leveraging configurational entropy, the composition space can be explored to find high conductivity materials, unlike in doped semiconductors like ITO where conductivity is limited by dopant solubility."
+  },
+  {
+    "question": "What does the growth of films suggest about the fifth B-cation?",
+    "answer": "Grown films suggest that the fifth B-cation ensures homogeneous distribution and full oxidation of the B-cations."
+  },
+  {
+    "question": "What facilities were used for synthesizing materials in this achievement?",
+    "answer": "Materials are synthesized in state-of-the-art pulse laser deposition (PLD) equipped with reflection high energy electron diffraction (RHEED) system."
+  },
+  {
+    "question": "What is the significance of the MRSEC/PREM in enabling this achievement?",
+    "answer": "The MRSEC-enabled ability to collaboratively predict, synthesize, and measure electrical and optical properties of new materials made this achievement possible."
+  }
+]

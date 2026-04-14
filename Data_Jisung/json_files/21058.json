@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website content is about?",
+    "answer": "Department of Materials Science and Engineering"
+  },
+  {
+    "question": "What are some degree programs offered by the department for undergraduate students?",
+    "answer": "Bachelor of Science (B.S.), Undergraduate Minors, Accelerated M.S. in MatSE, Additive Manufacturing and Design (M.S. and M.Eng)"
+  },
+  {
+    "question": "What are some degree programs offered by the department for graduate students?",
+    "answer": "Masters of Science (M.S.), Doctoral Degree (Ph.D.), Computational Materials Doctoral Minor"
+  },
+  {
+    "question": "What is the Materials Visualization Competition (MVC) related to in this context?",
+    "answer": "The Materials Visualization Competition (MVC) is a competition mentioned on the website, possibly for students to showcase their visualization skills related to materials science."
+  },
+  {
+    "question": "What are some resources available for undergraduate students in the department?",
+    "answer": "Undergraduate Lab Facilities, Advising, Undergrad Admissions and Aid, Clubs and Organizations, Diversity Programs, Honors, Exhibitions, and Award Competitions"
+  },
+  {
+    "question": "What are some resources available for graduate students in the department?",
+    "answer": "Ombudsperson, 590 Seminars, Accelerated M.S. Handbook, IGDP Handbook, Ph.D. Comprehensive Exam, Qualifying Exam Committee Evaluation Form"
+  },
+  {
+    "question": "What are some research focus areas in the department?",
+    "answer": "Research Focus Areas are not explicitly mentioned on the provided context, but they can be inferred from the mention of Research Groups."
+  },
+  {
+    "question": "Who are some notable faculty members in the department?",
+    "answer": "The website provides a way to find faculty members, but specific names are not listed in the provided context."
+  },
+  {
+    "question": "What is the purpose of the External Advisory Board mentioned on the website?",
+    "answer": "The purpose of the External Advisory Board is not explicitly stated in the provided context, but it could be to provide advice and guidance to the department."
+  },
+  {
+    "question": "What are some events that take place in the department?",
+    "answer": "Lectures in Materials, Taylor Lecture, Tressler Lecture, McFarland Award, Materials Visualization Competition (MVC), Polymer Physics Seminar"
+  }
+]

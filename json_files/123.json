@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the first clinical department listed on the website?",
+    "answer": "Anesthesiology and Perioperative Medicine"
+  },
+  {
+    "question": "Which clinical department is associated with skin-related issues according to the website?",
+    "answer": "Dermatology"
+  },
+  {
+    "question": "What department on the website deals with emergency situations?",
+    "answer": "Emergency Medicine"
+  },
+  {
+    "question": "Which clinical department is related to family and community health as per the given context?",
+    "answer": "Family and Community Medicine"
+  },
+  {
+    "question": "What department on the website specializes in treating diseases of the nervous system?",
+    "answer": "Neurology"
+  },
+  {
+    "question": "Which clinical department is concerned with surgery on the brain and spinal cord, as per the provided context?",
+    "answer": "Neurosurgery"
+  },
+  {
+    "question": "What department on the website deals with pregnancy and childbirth-related issues?",
+    "answer": "Obstetrics and Gynecology"
+  },
+  {
+    "question": "Which clinical department is associated with eye care according to the given context?",
+    "answer": "Ophthalmology"
+  },
+  {
+    "question": "What department on the website specializes in treating bone and joint disorders?",
+    "answer": "Orthopaedics and Rehabilitation"
+  },
+  {
+    "question": "Which clinical department is concerned with ear, nose, and throat-related issues as per the provided context?",
+    "answer": "Otolaryngology - Head and Neck Surgery"
+  }
+]

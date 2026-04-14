@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "Where can one find the LISTSERV home page?",
+    "answer": "The LISTSERV home page can be found at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the email address for comments and questions related to this service?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Which department at Penn State is responsible for providing and maintaining this service?",
+    "answer": "Information Technology at Penn State provides and maintains this service."
+  },
+  {
+    "question": "What happens during the time period between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "During this time, one or more services may not be available as Penn State IT tests systems."
+  },
+  {
+    "question": "What is the purpose of the L-SMEAL-FACULTY@LISTS.PSU.EDU mailing list?",
+    "answer": "The L-SMEAL-FACULTY@LISTS.PSU.EDU mailing list is for Smeal Business College Faculty."
+  },
+  {
+    "question": "Is it necessary to log in to access certain features of the service?",
+    "answer": "Yes, login is required for some features of the service."
+  },
+  {
+    "question": "What is the purpose of the LISTSERV Archives section?",
+    "answer": "The LISTSERV Archives section allows users to access and search archived messages."
+  },
+  {
+    "question": "How can one subscribe or unsubscribe from a mailing list?",
+    "answer": "One can subscribe or unsubscribe by visiting the Subscribe or Unsubscribe section."
+  }
+]

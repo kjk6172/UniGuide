@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "CMPSC 203: Introduction to Spreadsheets and Databases"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "The course has 4 credits."
+  },
+  {
+    "question": "What is the purpose of CMPSC 203?",
+    "answer": "The course aims to design, use, and program spreadsheets and databases with applications from various disciplines."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "The prerequisite for this course is having completed 2 entrance units in mathematics."
+  },
+  {
+    "question": "Which degree program does CMPSC 203 belong to?",
+    "answer": "CMPSC 203 belongs to the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What is the General Education category for this course?",
+    "answer": "The General Education category for CMPSC 203 is Quantification (GQ)."
+  },
+  {
+    "question": "Can students apply for CMPSC 203 without having completed the prerequisites?",
+    "answer": "No, students must have completed the prerequisites to enroll in CMPSC 203."
+  },
+  {
+    "question": "What kind of applications can be found in CMPSC 203?",
+    "answer": "Applications from a range of disciplines can be found in CMPSC 203."
+  },
+  {
+    "question": "What is the focus of programming in CMPSC 203?",
+    "answer": "The focus of programming in CMPSC 203 is on spreadsheets and databases."
+  },
+  {
+    "question": "What skills will students acquire by taking CMPSC 203?",
+    "answer": "Students who take CMPSC 203 will learn to design, use, and program spreadsheets and databases."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "GEOG 482: Making Maps that Matter with GIS"
+  },
+  {
+    "question": "Who is this course intended for?",
+    "answer": "This course is required for students pursuing the Post-baccalaureate Certificate in GIS and the Master of GIS degree. Students with substantial professional experience may be permitted to complete GEOG 581: Spatial Data Science Ethics to satisfy this requirement."
+  },
+  {
+    "question": "What is the purpose of the course?",
+    "answer": "The course aims to reveal the scope, impact, and character of the Geospatial Revolution through case studies, student investigations, and projects."
+  },
+  {
+    "question": "What are the three industry sectors covered in the course?",
+    "answer": "Positioning and Data Acquisition, Analysis and Modeling, and Software and App Development"
+  },
+  {
+    "question": "What topics will be mastered in the course?",
+    "answer": "Topics include positioning frameworks, uncertainty, geo-enablement, GPS positioning, spatial modeling, geo app development, and relevant ethical, legal, and policy issues such as locational privacy."
+  },
+  {
+    "question": "What are the educational objectives of the course?",
+    "answer": "Students will be prepared to demonstrate self-knowledge of their individual strengths and weaknesses in relation to the foundational, academic, and industry-specific competencies specified in the U.S. Department of Labor's Geospatial Technology Competency Model (GTCM). They will also develop lifelong learning skills, the ability to use maps and geospatial technology as a story-telling medium, readiness to use case studies to make compelling arguments on how and why GIS matters, and the ability to craft their own case studies."
+  },
+  {
+    "question": "What are the major assignments in the course?",
+    "answer": "Major assignments include participation in collaborative research and discussion (~31%), performance on quizzes (~37%), and performance on mapping projects (~31%)"
+  },
+  {
+    "question": "What is expected from students in terms of time commitment?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  },
+  {
+    "question": "Are there any required materials for this course?",
+    "answer": "Typically, there are no required materials for this course. If this changes, students will find a definitive list in the course syllabus, in Canvas, when the course begins."
+  }
+]

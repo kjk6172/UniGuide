@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Which countries have tax treaties with the United States, as per the academic website?",
+    "answer": "Armenia, Azerbaijan, Bangladesh, Belarus, China (People's Republic of), Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  },
+  {
+    "question": "Which countries are listed as tax treaty countries in the context provided, starting from the 6th country?",
+    "answer": "Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  },
+  {
+    "question": "What is the first country listed as a tax treaty country in the provided context?",
+    "answer": "Armenia"
+  },
+  {
+    "question": "Which countries are tax treaty countries according to the academic website, excluding Armenia and Azerbaijan?",
+    "answer": "Bangladesh, Belarus, China (People's Republic of), Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  },
+  {
+    "question": "Which countries are tax treaty countries as per the academic website, starting from the 11th country?",
+    "answer": "Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  },
+  {
+    "question": "Which countries are tax treaty countries according to the academic website, excluding Armenia and Azerbaijan, starting from the 6th country?",
+    "answer": "Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  },
+  {
+    "question": "Which countries are tax treaty countries as per the academic website, starting from the 2nd country?",
+    "answer": "Azerbaijan, Bangladesh, Belarus, China (People's Republic of), Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  },
+  {
+    "question": "Which countries are tax treaty countries according to the academic website, excluding Armenia and starting from the 5th country?",
+    "answer": "Azerbaijan, Bangladesh, Belarus, China (People's Republic of), Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  },
+  {
+    "question": "Which countries are tax treaty countries as per the academic website, starting from the 3rd country?",
+    "answer": "Azerbaijan, Bangladesh, Belarus, China (People's Republic of), Cyprus, Czech Republic, Egypt, Estonia, France, Georgia, Germany, Iceland, Indonesia, Israel, Kazakhstan, Korea (Republic of), Kyrgyzstan, Latvia, Lithuania, Moldova, Morocco, Netherlands, Norway, Philippines, Poland, Portugal, Romania, Russia, Slovakia/Slovak Republic, Slovenia, Spain, Tajikistan, Thailand, Trinidad & Tobago, Tunisia, Turkmenistan, Ukraine, Uzbekistan, Venezuela"
+  }
+]

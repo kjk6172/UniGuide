@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the Pennsylvania State University's policy on electronic payments, specifically credit cards?",
+    "answer": "The policy outlines the University's guidelines for accepting electronic payments, including credit cards, as a form of payment by its areas or departments."
+  },
+  {
+    "question": "What forms of electronic payments are covered under this policy?",
+    "answer": "The policy covers credit cards, credit-card-branded, debit cards, and check cards. Other forms like wires, EFTs, and ACHs are not within the scope of this policy."
+  },
+  {
+    "question": "Which units are permitted to accept credit cards as payment?",
+    "answer": "Only units which have established merchant accounts, approved through the Office of Budget and Finance, are permitted to accept credit cards as payment."
+  },
+  {
+    "question": "What is the definition of an Automated Clearing House (ACH)?",
+    "answer": "An ACH is a funds transfer system that was developed as an electronic payment alternative to checks. It uses a batch settlement process which typically provides for next day settlement."
+  },
+  {
+    "question": "What are the responsibilities of units that have a need to accept credit cards as a form of payment?",
+    "answer": "Units must carefully weigh the benefits and costs related to credit card processing. The Budget Executive in the unit must approve the establishment of all merchant accounts and related terminal IDs within their area of responsibility."
+  },
+  {
+    "question": "What are the merchant responsibilities for credit card transactions at Penn State?",
+    "answer": "Merchants are responsible for compliance with merchant rules established by the credit card companies, PCI DSS, completion of required testing, establishment of clear policies regarding returns and refunds, and notification of any suspected breaches."
+  },
+  {
+    "question": "What is the policy on special charges or discounts resulting in a price differential between a credit card transaction and a transaction paid by cash or check?",
+    "answer": "Special charges or discounts are not permitted. Merchants must incorporate all costs related to credit card processing into fees charged for goods and services."
+  },
+  {
+    "question": "How can a University unit apply for a merchant account or terminal ID?",
+    "answer": "The unit must collaborate with the Financial Officer and IT leader for the business area, complete required forms, and obtain necessary signatures. The Financial Officer is responsible for forwarding the request to the Office of Budget and Finance for final approval and processing."
+  },
+  {
+    "question": "What information can be retained regarding credit card data at Penn State?",
+    "answer": "The only credit card data that can be retained is the last 4 digits of the card number, the expiration date, and the card type. Other credit card data cannot be stored."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is data-based multicollinearity?",
+    "answer": "Data-based multicollinearity is multicollinearity that results from a poorly designed experiment, reliance on purely observational data, or the inability to manipulate the system on which the data are collected."
+  },
+  {
+    "question": "What happens when multicollinearity exists?",
+    "answer": "All the bad things that can happen in the presence of multicollinearity include inflated variances of estimated coefficients, wider confidence intervals for slope parameters, and less useful conclusions about population slope parameters."
+  },
+  {
+    "question": "How can we detect multicollinearity?",
+    "answer": "We can detect multicollinearity by using methods like variance inflation factors (VIF) or condition indices."
+  },
+  {
+    "question": "What is one way to reduce data-based multicollinearity?",
+    "answer": "One way of reducing data-based multicollinearity is to remove one or more of the violating predictors from the regression model."
+  },
+  {
+    "question": "What is another way to reduce data-based multicollinearity?",
+    "answer": "Another way is to collect additional data under different experimental or observational conditions."
+  },
+  {
+    "question": "Why should we care about reducing multicollinearity?",
+    "answer": "Reducing multicollinearity yields narrower, more useful confidence intervals for the slope parameters."
+  },
+  {
+    "question": "What is an example of data-based multicollinearity?",
+    "answer": "An example of data-based multicollinearity is when there is a very high correlation between two predictors in a regression model, such as vocabulary and abstraction scores."
+  },
+  {
+    "question": "What happens when there is high correlation between predictors in a regression model?",
+    "answer": "When there is high correlation between predictors, it can wreak havoc on the regression analysis by inflating variance inflation factors (VIF) and making it difficult to draw conclusions about population slope parameters."
+  },
+  {
+    "question": "What should we do when we encounter high correlation between predictors in a regression model?",
+    "answer": "We could opt to remove one of the two predictors from the model, or go out and collect more data if we have a good scientific reason for needing both of the predictors to remain in the model."
+  },
+  {
+    "question": "What happens when we collect more data to reduce multicollinearity?",
+    "answer": "Collecting additional data can help reduce multicollinearity by expanding the"
+  }
+]

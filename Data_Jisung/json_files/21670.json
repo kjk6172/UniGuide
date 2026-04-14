@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (9837c33a8a32c593 in this case) is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was JavaScript required to decode the email address?",
+    "answer": "JavaScript was required to decode the email address because it's a part of the process that Cloudflare uses to hide email addresses from malicious bots."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on my browser?",
+    "answer": "If you don't enable JavaScript on your browser, you won't be able to decode the hidden email address on the website protected by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots, which can lead to spamming and other forms of cyber attacks."
+  },
+  {
+    "question": "What does the website get when it signs up for Cloudflare?",
+    "answer": "When a website signs up for Cloudflare, it gets protection against various online threats such as DDoS attacks, malicious traffic, and enhanced performance."
+  }
+]

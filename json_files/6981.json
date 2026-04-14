@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the research being conducted by Penn State researchers?",
+    "answer": "The researchers are developing solutions to some of the biggest problems currently facing satellite technology, particularly in very low Earth orbit (VLEO)."
+  },
+  {
+    "question": "Who is funding the research project?",
+    "answer": "The Defense Advanced Research Projects Agency (DARPA) is providing a grant for the research."
+  },
+  {
+    "question": "What are some of the challenges faced by satellites in traditional orbits?",
+    "answer": "Satellites in traditional orbits face crowding, lower resolution imaging, and longer distances for data transmission to and from Earth."
+  },
+  {
+    "question": "Why is orbiting closer to the ground beneficial for satellites?",
+    "answer": "Orbiting closer to the ground helps satellites capture higher resolution images and send transmissions with shorter delays, improving both surveillance and communications applications."
+  },
+  {
+    "question": "What is the main challenge of orbiting in VLEO?",
+    "answer": "The biggest challenge of orbiting in VLEO is staying in VLEO due to aerodynamic drag caused by satellites orbiting within the outer edge of Earth's atmosphere."
+  },
+  {
+    "question": "What is the novel thruster system being developed by the researchers?",
+    "answer": "The team is developing a self-neutralized air-breathing plasma thruster, which uses the surrounding air as a propellant and employs a thermal heating process to generate thrust."
+  },
+  {
+    "question": "What has the team achieved so far in their research?",
+    "answer": "The first year of research saw the development and testing of an entirely new type of thruster, called the air-breathing microwave plasma thruster (AMPT)."
+  },
+  {
+    "question": "What is the most exciting thing about this technology according to Sven Bilén?",
+    "answer": "The most exciting thing is the prospect of this technology being both the highest-flying air-breathing object and the lowest orbiting satellite."
+  },
+  {
+    "question": "Why is there a push for VLEO technology now rather than 10 or 20 years ago?",
+    "answer": "Spacecraft crowding is quickly becoming a problem in low Earth orbit, with thousands of communications satellites already in orbit and many thousands more to come. The growing density of these satellites increases the risk of collisions between satellites or orbital debris."
+  },
+  {
+    "question": "What potential business opportunities does low-orbiting satellite technology have?",
+    "answer": "Advancements in electric propulsion over the last several decades have made the prospect of orbiting in VLEO technologically feasible, which has led to increased interest from the private sector due to the potential for lucrative business opportunities."
+  }
+]

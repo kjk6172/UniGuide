@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is myResearch Portal?",
+    "answer": "myResearch Portal provides Principal Investigators with real-time, web-based access to administrative data associated with their sponsored research."
+  },
+  {
+    "question": "What kind of data can be accessed through myResearch Financials (myFunds)?",
+    "answer": "myResearch Financials (myFunds) provides access to SIMBA Sponsored Grant (GM) and Internal Order (FM) account summaries and details, allowing for line item filtering and communication from faculty to research support staff."
+  },
+  {
+    "question": "Where can I find the link to the new Penn State Financial System (SIMBA)?",
+    "answer": "The link to SIMBA is available in the Financial Accounts section of the myResearch Portal. Penn State VPN access is required for this access."
+  },
+  {
+    "question": "What are the different layout options available in the myResearch portal?",
+    "answer": "The myResearch portal now includes a Dashboard layout (default), Summary, and Tab layouts. Default layouts can be set by the user."
+  },
+  {
+    "question": "How can I search abstracts on the myResearch Portal?",
+    "answer": "You can search abstracts by entering keywords into the box in the Abstracts area on the Summary View. Popups will need to be enabled for your browser."
+  },
+  {
+    "question": "Who can view details of their protocol/study from the CATS or PRAMS system through myResearch Portal?",
+    "answer": "All study team members can view details of their protocol/study from the CATS or PRAMS system by clicking on the study. The source system's security is always honored by the myResearch Portal."
+  },
+  {
+    "question": "What should I do if I am having problems accessing or using the myResearch System?",
+    "answer": "If you are having problems, please email myResearch@psu.edu for assistance."
+  },
+  {
+    "question": "Where can I find resources and guides related to SIMBA myFunds Portal?",
+    "answer": "Resources such as the SIMBA myFunds Portal Quick Start Guide, Resources Guide, Reporting Tips and Best Practices for Webi, Knowledge Base Articles - Support Documentation, and various one-sheet guides are available."
+  },
+  {
+    "question": "What is the copyright information for the myResearch Portal?",
+    "answer": "The Pennsylvania State University holds the copyright for the myResearch Portal from 1995-2025."
+  },
+  {
+    "question": "Who should I contact for technical support regarding the myResearch Portal?",
+    "answer": "For technical support, please contact myResearch@psu.edu."
+  }
+]

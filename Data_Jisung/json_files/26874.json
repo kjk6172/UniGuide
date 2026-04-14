@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What does the scatter plot matrix tell us about the relationship between minute ventilation (Vent), percentage of oxygen (O2), and percentage of carbon dioxide (CO2) in air breathed by baby birds?",
+    "answer": "The scatter plot matrix indicates that there doesn't appear to be a substantial relationship between minute ventilation (Vent) and the percentage of oxygen (O2). The relationship between Vent and CO2 appears to be curved and with increasing error variance. There also seems to be no correlation between O2 and CO2."
+  },
+  {
+    "question": "What does a three-dimensional scatter plot look like if we added the estimated regression equation to the plot for this data?",
+    "answer": "If we added the estimated regression equation to the plot, it would likely look like a 'plane'."
+  },
+  {
+    "question": "What is the type of model formulated when trying to summarize the trend in the data with one response variable and two predictor variables?",
+    "answer": "The model formulated can be classified as a 'first-order model.'"
+  },
+  {
+    "question": "Is oxygen related to minute ventilation, after taking into account carbon dioxide?",
+    "answer": "To determine if oxygen is related to minute ventilation after taking into account carbon dioxide, we can conduct a hypothesis test for testing whether the O2 slope parameter is 0."
+  },
+  {
+    "question": "Is carbon dioxide related to minute ventilation, after taking into account oxygen?",
+    "answer": "To determine if carbon dioxide is related to minute ventilation after taking into account oxygen, we can conduct a hypothesis test for testing whether the CO2 slope parameter is 0."
+  },
+  {
+    "question": "What is the mean minute ventilation of all nestling bank swallows whose breathing air is comprised of 15% oxygen and 5% carbon dioxide?",
+    "answer": "To find the mean minute ventilation of all nestling bank swallows whose breathing air is comprised of 15% oxygen and 5% carbon dioxide, we can calculate and interpret a confidence interval for the mean response."
+  },
+  {
+    "question": "What percentage of the variation in minute ventilation is reduced by taking into account the percentages of oxygen and carbon dioxide?",
+    "answer": "Only 26.82% of the variation in minute ventilation is reduced by taking into account the percentages of oxygen and carbon dioxide."
+  },
+  {
+    "question": "What is the P-value for the analysis of variance F-test suggesting about the model containing oxygen and carbon dioxide levels?",
+    "answer": "The P-value for the analysis of variance F-test (P < 0.001) suggests that the model containing oxygen and carbon dioxide levels is more useful in predicting minute ventilation than not taking into account the two predictors."
+  },
+  {
+    "question": "What does the P-value for the t-tests appearing in the coefficients table suggest about the slope parameters for oxygen level and carbon dioxide level?",
+    "answer": "The P-value for the t-tests appearing in the coefficients table suggests that the slope parameter for carbon dioxide level (P < 0.001) is significantly different from 0, while the slope parameter for oxygen level (P = 0.408) is not."
+  }
+]

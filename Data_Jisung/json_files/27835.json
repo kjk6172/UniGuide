@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that serves as an introduction to Forensic Science for undergraduate students?",
+    "answer": "FRNSC 100 (Introduction to Forensic Science)"
+  },
+  {
+    "question": "Which course focuses on essential practices in Forensic Science?",
+    "answer": "FRNSC 210 (Essential Practices of Forensic Science)"
+  },
+  {
+    "question": "What course covers courtroom proceedings and testimony?",
+    "answer": "FRNSC 400 (Courtroom Proceedings and Testimony)"
+  },
+  {
+    "question": "Which Forensic Science course is dedicated to the scientific approach to crime scene investigation?",
+    "answer": "FRNSC 410 (Scientific Approach to Crime Scene Investigation)"
+  },
+  {
+    "question": "What course covers trace and impression evidence in Forensic Science?",
+    "answer": "FRNSC 411 (Criminalistics: Trace and Impression Evidence)"
+  },
+  {
+    "question": "Which Forensic Science course focuses on criminalistics related to biology?",
+    "answer": "FRNSC 413 (Criminalistics: Biology)"
+  },
+  {
+    "question": "What laboratory-based course is offered for the study of crime scene investigation?",
+    "answer": "FRNSC 415W (Laboratory in Crime Scene Investigation)"
+  },
+  {
+    "question": "Which Forensic Science course covers forensic molecular biology?",
+    "answer": "FRNSC 421W (Forensic Molecular Biology)*"
+  },
+  {
+    "question": "Which course focuses on the study of forensic chemistry?",
+    "answer": "FRNSC 427W (Forensic Chemistry)*"
+  },
+  {
+    "question": "What course is dedicated to ethics in Forensic Science?",
+    "answer": "FRNSC 561 (Ethics in Forensic Science)"
+  }
+]

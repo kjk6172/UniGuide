@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the most lethal feature of any cancer?",
+    "answer": "The most lethal feature of any cancer is metastasis, the spread of cancer cells throughout the body."
+  },
+  {
+    "question": "Which university led a new research on breast cancer cells invasion?",
+    "answer": "The new research was led by Penn State."
+  },
+  {
+    "question": "What motor protein powers the movement of cancer cells in soft tissue models according to the discovery?",
+    "answer": "A motor protein called dynein powers the movement of cancer cells in soft tissue models."
+  },
+  {
+    "question": "How does targeting dynein offer new clinical targets against metastasis?",
+    "answer": "Targeting dynein could effectively stop motility of those cells and, therefore, stop metastatic dissemination."
+  },
+  {
+    "question": "Which departments at Penn State collaborated on the project initially?",
+    "answer": "The project began as a collaboration between Penn State's Department of Chemical Engineering and Penn State's College of Medicine."
+  },
+  {
+    "question": "What was the second system designed to mimic in terms of human body?",
+    "answer": "The second system was designed to mimic soft tissue using a network of microscopic hydrogel particles or microgels linked together in tumor-like shapes."
+  },
+  {
+    "question": "What did the researchers find in both models regarding dynein's importance for cell locomotion?",
+    "answer": "The researchers found that dynein is extremely important for cell locomotion in both models, suggesting a whole new method for cancer management."
+  },
+  {
+    "question": "What approach does 'cell paralysis' offer compared to chemotherapeutic treatments?",
+    "answer": "Cell ‘paralysis' could prove to be an effective treatment strategy for cancer compared to chemotherapeutic treatments, because it targets only cancer cells without damaging healthy tissues and cells."
+  },
+  {
+    "question": "Which institutions were part of the multi-institution partnership for this research?",
+    "answer": "The multi-institution partnership included researchers from Penn State, University of Rochester Medical Center, Georgia Institute of Technology, Emory University, and the U.S. Food and Drug Administration."
+  },
+  {
+    "question": "What are the potential future applications of the technology developed by Amir Sheikhi's team?",
+    "answer": "Amir Sheikhi plans to use the technology to study a myriad of diseases, including other cancers and potentially enabling personalized medicine and personalized treatment for cancer and many other diseases."
+  }
+]

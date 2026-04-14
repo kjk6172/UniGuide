@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is it important to check the assumptions of a simple linear regression model?",
+    "answer": "Checking the assumptions of a simple linear regression model is crucial because it helps determine if the model is suitable for the dataset in question. By assessing whether the underlying assumptions are reasonable, we can ensure that the predictions made by the model are accurate and reliable."
+  },
+  {
+    "question": "What are some things that can go wrong with a linear regression model?",
+    "answer": "Some problems that can occur with a linear regression model include non-linear relationships between variables, outliers, heteroscedasticity (variance of errors not constant), autocorrelation, and non-normality of error terms."
+  },
+  {
+    "question": "How can we detect various problems with the model using a residuals vs. fits plot?",
+    "answer": "A residuals vs. fits plot helps identify issues such as non-linearity, heteroscedasticity, and outliers by examining the pattern of residuals in relation to the fitted values."
+  },
+  {
+    "question": "How can we detect various problems with the model using residuals vs. predictor plots?",
+    "answer": "Residuals vs. predictor plots help identify issues such as non-linearity and lack of fit by examining the pattern of residuals in relation to one or more predictor variables."
+  },
+  {
+    "question": "How can we detect a certain kind of dependent error terms using residuals vs. order plots?",
+    "answer": "Residuals vs. order plots help identify autocorrelation, where the errors are dependent on their order, by examining the pattern of residuals in relation to their sequence."
+  },
+  {
+    "question": "How can we detect non-normal error terms using a normal probability plot?",
+    "answer": "A normal probability plot helps identify non-normality of error terms by comparing the distribution of residuals to a standard normal distribution. If the residuals do not follow a straight line, it suggests that the error terms are not normally distributed."
+  },
+  {
+    "question": "Where can I find the data sets used in Lesson 4?",
+    "answer": "The data sets used in Lesson 4 can be found in the STAT501_Lesson04.zip file, which is available on the course website."
+  },
+  {
+    "question": "What will we study in Lesson 7 regarding graphical residual analysis?",
+    "answer": "In Lesson 7, we'll revisit graphical residual analysis and study some statistical tests for assessing the assumptions of the linear regression model."
+  },
+  {
+    "question": "What remedies will be discussed in Lesson 9 for when linear regression model assumptions fail?",
+    "answer": "Lesson 9 will discuss various remedies for addressing issues that arise when the linear regression model assumptions are violated."
+  }
+]

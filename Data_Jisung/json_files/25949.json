@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Social Data Analytics?",
+    "answer": "Social data analytics is focused on how we gather and manage social data, and how we use social data to learn about human behavior. It involves new techniques for analyzing nonconventional types of data like text, images, or video. It involves new techniques for learning about how humans interact, like the networks they form through social media use or the paths they trace with GPS devices. It involves the combination of social science methods like surveys and experiments with modern data science methods like machine learning and data mining."
+  },
+  {
+    "question": "What is Social Data?",
+    "answer": "Social data is information generated, often in real time, by a wide variety of human activities and interactions, including social media and internet use. It often generates ‘big data' because the information captured through these activities is much larger and more varied than the kind that researchers typically worked with in the past."
+  },
+  {
+    "question": "Where is the advising center for the B.S in Social Data Analytics located?",
+    "answer": "The advising center for the B.S in Social Data Analytics is administered by the Department of Political Science and located in 202 Pond Lab."
+  },
+  {
+    "question": "What opportunities does studying Social Data Analytics provide?",
+    "answer": "Penn State SoDA majors develop a unique combination of highly valued skills, opening up many opportunities to learn from social data and apply that knowledge to solving real world problems. Learn more about what you can do with a degree in SoDA from Penn State here."
+  },
+  {
+    "question": "Where can I find information about faculty and student research projects involving Social Data Analytics?",
+    "answer": "You can read about faculty and student research projects that involve the collection, management and analysis of social data on this website."
+  },
+  {
+    "question": "What is the name of the first university in the world to offer undergraduates the opportunity to major in Social Data Analytics?",
+    "answer": "Penn State is the first university in the world to offer undergraduates the opportunity to major in Social Data Analytics."
+  },
+  {
+    "question": "Where can I find information about degree requirements for the Social Data Analytics Major?",
+    "answer": "This site provides information about the degree requirements for the Social Data Analytics Major."
+  },
+  {
+    "question": "Where can I find information about internships and employment opportunities suited to students with skills in social data analytics?",
+    "answer": "You can find information about internships and employment opportunities suited to students with skills in social data analytics on this website."
+  },
+  {
+    "question": "How can I schedule an appointment or see answers to frequently asked questions at the advising center for the B.S in Social Data Analytics?",
+    "answer": "You can visit the advising center website to meet the SoDa advising team, schedule an appointment, or see answers to frequently asked questions."
+  }
+]

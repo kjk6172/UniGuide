@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What research-based tool has been developed to help providers better support veterans in their military-to-civilian transition?",
+    "answer": "The Veteran Transition Screener (VTS)"
+  },
+  {
+    "question": "Who are the primary users of the VTS?",
+    "answer": "Veteran-serving organizations"
+  },
+  {
+    "question": "What does the VTS help providers to do?",
+    "answer": "Identify individualized risks and provide targeted, evidence-informed support"
+  },
+  {
+    "question": "Which institution developed the VTS with support from the May and Stanley Smith Foundation?",
+    "answer": "The Clearinghouse for Military Family Readiness at Penn State"
+  },
+  {
+    "question": "What journal did findings about the VTS get published in?",
+    "answer": "Consulting Psychology Journal"
+  },
+  {
+    "question": "What is one of the innovations of the VTS compared to previous screeners?",
+    "answer": "It leverages predictive models from TVMI data, allowing it to match a veteran's specific demographic profile and life experiences to risk factors"
+  },
+  {
+    "question": "What is one example of a personalized recommendation that the VTS might offer?",
+    "answer": "Highlighting the benefits of resume preparation, credit transfer services, veteran peer networks or mental health support"
+  },
+  {
+    "question": "Which two veteran-servicing organizations participated in the 2022 pilot study for the VTS?",
+    "answer": "Zero8Hundred and Hire Heroes USA"
+  },
+  {
+    "question": "What is one key finding from the 2022 pilot study regarding employment among veterans?",
+    "answer": "Over a third described themselves as underemployed in education, work experience or salary"
+  },
+  {
+    "question": "Which subpopulation of veterans are flagged for intensified support by the VTS based on demographic and experience profiling?",
+    "answer": "Female veterans with both combat exposure and adverse childhood experiences, veterans of color or those in lower enlisted pay grades"
+  }
+]

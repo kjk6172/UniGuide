@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the recommended curricular plan for SoDA majors studying abroad during their first semester?",
+    "answer": "The recommended curricular plan for SoDA majors studying abroad during their first semester includes MATH 110 or 140, CMPSC 121, PL SC 10, PL SC 001, GEN ED (ENG 015), and a total of 13/16 credits."
+  },
+  {
+    "question": "What are the prerequisites for MATH 110 or 140?",
+    "answer": "The prerequisites for MATH 110 or 140 are MATH 022, MATH 026; or MATH 040 or MATH 041 or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "What is the recommended curricular plan for SoDA majors studying abroad during their second semester?",
+    "answer": "The recommended curricular plan for SoDA majors studying abroad during their second semester includes MATH 111 or 141, CMPSC 122, IST 210, PL SC Intro {3, 7. 14, 17}, PL SC 309, and a total of 16/16 credits."
+  },
+  {
+    "question": "What is the prerequisite for MATH 111 or 141?",
+    "answer": "The prerequisite for MATH 111 or 141 is MATH 110/140."
+  },
+  {
+    "question": "What is the recommended curricular plan for SoDA majors studying abroad during their third semester?",
+    "answer": "The recommended curricular plan for SoDA majors studying abroad during their third semester includes SODA 308, MATH 220, CMPSC 221, PL SC Course W, STAT 184, and a total of 11/15 credits."
+  },
+  {
+    "question": "What is the prerequisite for MATH 220?",
+    "answer": "The prerequisite for MATH 220 is MATH 140."
+  },
+  {
+    "question": "What is the recommended curricular plan for SoDA majors studying abroad during their fourth semester?",
+    "answer": "The recommended curricular plan for SoDA majors studying abroad during their fourth semester includes DS 220, CMPSC 360, STAT 318, PL SC 400 level course, and a total of 12/15 credits."
+  },
+  {
+    "question": "What is the prerequisite for DS 220?",
+    "answer": "The prerequisites for DS 220 are IST 210 and PL SC 309."
+  },
+  {
+    "question": "What is the recommended curricular plan for SoDA majors studying abroad during their fifth semester?",
+    "answer": "The recommended curricular plan for SoDA majors studying abroad during their fifth semester includes DS 310, STAT 380, PL SC 400 Analysis, DS 330 Visualization & Visual Analytics, Ethics (GH), and a total of 15/15 credits."
+  },
+  {
+    "question": "What is the recommended curricular plan for SoDA majors studying abroad during their sixth semester?",
+    "answer": "The recommended curricular plan for SoDA majors studying abroad during their sixth semester includes GEN ED, GEN ED, GEN ED, GEN ED, GEN ED, and a total of 0/15 credits."
+  }
+]

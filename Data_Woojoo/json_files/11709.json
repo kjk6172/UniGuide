@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What should be entered in the 'Email Address' field during registration?",
+    "answer": "The email address should be entered in the 'Email Address' field during registration."
+  },
+  {
+    "question": "Where can a user find the password recovery option on the LISTSERV website?",
+    "answer": "The password recovery option is located next to the 'Password' field, with the text 'Forgot Password?'."
+  },
+  {
+    "question": "What is the name of the service provider for the LISTSERV system?",
+    "answer": "The service provider for the LISTSERV system is Information Technology at Penn State."
+  },
+  {
+    "question": "When does Penn State IT perform system tests that may affect the availability of services?",
+    "answer": "Penn State IT performs system tests every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Where can users direct comments and questions about the LISTSERV service?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the LISTSERV website?",
+    "answer": "The Pennsylvania State University (PSU) is the copyright owner of the LISTSERV website."
+  },
+  {
+    "question": "Is there an accessibility statement on the LISTSERV website?",
+    "answer": "Yes, there is a PSU Accessibility statement on the LISTSERV website."
+  }
+]

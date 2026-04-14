@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is GEOSC 50 - Planetary Geology"
+  },
+  {
+    "question": "What does this course cover?",
+    "answer": "This course introduces students to the rocky planets and moons of the solar system, focusing on geological processes that have defined their surfaces, such as volcanism, impact cratering, sediment transport, differentiation, and plate tectonics. It also covers the historical context of space missions and the importance of geologic exploration of the solar system."
+  },
+  {
+    "question": "What are the learning objectives of this course?",
+    "answer": "Students who excel in this course are able to identify and describe the planets and moons in the solar system, understand the geological processes that have defined their surfaces, analyze the habitability of the planets and moons, perform calculations and interpret data regarding the geologic history of planets and moons, and understand the historical context or early space missions."
+  },
+  {
+    "question": "What materials are required for this course?",
+    "answer": "The course does not have a textbook. However, students will be required to purchase two pieces of software: Yellowdig and Kritik. These software are used for discussions, peer evaluations, and hands-on experience assignments."
+  },
+  {
+    "question": "What is the role of Yellowdig in this course?",
+    "answer": "Yellowdig is an alternate to traditional discussion forums that offers a more robust and engaging way of sharing thoughts and ideas about the course materials. Discussions in Yellowdig are topic-based rather than a single question, providing more organic and authentic conversations."
+  },
+  {
+    "question": "What is the role of Kritik in this course?",
+    "answer": "Kritik is a peer evaluation tool that will be used for several assignments this semester. This software uses Artificial Intelligence to assign students to peer groups to create balanced teams for each review process."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "The major assignments include Yellowdig Discussions, Unessays (3 per semester), and Hands-on experience assignments. Grades will be based on points assigned to each of several components of the course."
+  },
+  {
+    "question": "What is the expected time commitment for this course?",
+    "answer": "Students can expect to spend an average of 8 – 12 hours per week on class work."
+  },
+  {
+    "question": "Are there any prerequisites for this course?",
+    "answer": "There are no prerequisites for this course."
+  }
+]

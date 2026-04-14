@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the 'correspDesc' module in TEI?",
+    "answer": "The 'correspDesc' module in TEI is used for describing metadata about correspondence, such as authors, recipients, dates, and subjects."
+  },
+  {
+    "question": "Who organized the workshop on 'Encoding correspondence meta data with correspDesc' at TEI conference 2015 in Lyon?",
+    "answer": "The workshop was organized by Sabine Seifert."
+  },
+  {
+    "question": "What is the topic of the blog article uploaded from the TEI Lyon workshop?",
+    "answer": "The blog article is about the CMI (Correspondence Markup Initiative) format."
+  },
+  {
+    "question": "Who proposed a revised 'correspDesc' proposal in November 2014?",
+    "answer": "Marcel Illetschko proposed a revised 'correspDesc' proposal in November 2014."
+  },
+  {
+    "question": "What is the advisability of using the current 'correspDesc' module in a production environment?",
+    "answer": "The advisability of using the current 'correspDesc' module in a production environment was discussed among TEI-CORRESP-SIG members in November 2014."
+  },
+  {
+    "question": "What is the topic of the minutes from the Evanston meeting?",
+    "answer": "The topic of the minutes from the Evanston meeting is not specified, but it was shared among TEI-CORRESP-SIG members in November 2014."
+  },
+  {
+    "question": "What is the British Telecom Correspondence Corpus Header Inform?",
+    "answer": "The British Telecom Correspondence Corpus Header Inform is not specified, but it was discussed among TEI-CORRESP-SIG members in November 2014."
+  },
+  {
+    "question": "Who shared the minutes from the Evanston meeting?",
+    "answer": "Elisa shared the minutes from the Evanston meeting."
+  },
+  {
+    "question": "What is the purpose of the 'correspSearch' questions discussed in March 2015?",
+    "answer": "The purpose of the 'correspSearch' questions discussed in March 2015 was to address issues related to example letters/templates using the latest corresp elements."
+  },
+  {
+    "question": "Who is Stangl, Werner ([log in to unmask])?",
+    "answer": "Stangl, Werner ([log in to unmask]) is a member of TEI-CORRESP-SIG who asked 'correspSearch' questions in March 2015."
+  }
+]

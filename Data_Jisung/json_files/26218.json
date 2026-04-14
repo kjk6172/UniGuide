@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the Matrix Self-Assessment Exam provided on this website?",
+    "answer": "The Matrix Self-Assessment Exam is designed to help students assess their understanding of matrix algebra concepts and methods covered in this section. It is not intended to be a complete treatment of the ideas and methods used in Matrix Algebra."
+  },
+  {
+    "question": "Which courses are listed as prerequisites for the sections in this Matrix Algebra review?",
+    "answer": "The prerequisite courses listed for the sections in this Matrix Algebra review are STAT 414, STAT 501, STAT 504, STAT 505."
+  },
+  {
+    "question": "What is recommended for students who score below 70% on the Matrix Self-Assessment Exam?",
+    "answer": "Students who score below 70% (fewer than 21 questions correct) are strongly encouraged to consider taking MATH 220 or an equivalent course for further review of these materials."
+  },
+  {
+    "question": "What additional online resources are available for Linear Algebra?",
+    "answer": "Additional online resources for Linear Algebra include MIT Lectures from Open Courseware (videos), Princeton Review Sessions (videos), Khan Academy Review on Linear Algebra (videos), and Wikipedia Articles on Linear Algebra."
+  },
+  {
+    "question": "What is the purpose of the 'early warning signal' mentioned in the website?",
+    "answer": "The 'early warning signal' is intended to serve as a warning for students who may struggle with the concepts and methods presented in Matrix Algebra, especially those who are planning to take courses that expect this foundation."
+  },
+  {
+    "question": "Which sections in M.5 - Advanced Topics are required and which are recommended?",
+    "answer": "In M.5 - Advanced Topics, 5.1 and 5.4 are required, while 5.2 and 5.3 are recommended."
+  },
+  {
+    "question": "Does completing the self-assessment ensure success in any of the courses that use this foundation?",
+    "answer": "Completing the self-assessment successfully does not automatically ensure success in any of the courses that use this foundation."
+  },
+  {
+    "question": "What is the recommended course for students who need further review after scoring below 70% on the Matrix Self-Assessment Exam?",
+    "answer": "For students who score below 70% (fewer than 21 questions correct) on the Matrix Self-Assessment Exam, it is recommended to consider taking MATH 220 or an equivalent course for further review of these materials."
+  },
+  {
+    "question": "What is the purpose of the Breadcrumb 'Ethics and Statistics' in this context?",
+    "answer": "The 'Ethics and Statistics' breadcrumb likely refers to another section or topic related to statistics, ethics, or their intersection. However, without additional context, it is not possible to provide a definitive answer."
+  },
+  {
+    "question": "What is the significance of the number 21 in relation to the Matrix Self-Assessment Exam?",
+    "answer": "The number 21 does not appear to have a specific significance in relation to the Matrix Self-Assessment Exam. However, it could potentially be related to the total number of questions on the exam or the minimum passing score."
+  }
+]

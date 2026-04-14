@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP' refer to in this context?",
+    "answer": "In this context, 'Your IP' refers to the Internet Protocol (IP) address of the device you are using to access the website."
+  },
+  {
+    "question": "What is Cloudflare Ray ID and what does it represent?",
+    "answer": "Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. It helps in troubleshooting and identifying the specific request."
+  },
+  {
+    "question": "What service does 'Performance & security by Cloudflare' provide?",
+    "answer": "Performance & security by Cloudflare refers to the combined services of improving website performance and enhancing its security, provided by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What does it mean when the website says 'You must enable Javascript in your browser in order to decode the e-mail address'?",
+    "answer": "It means that you need to enable JavaScript in your browser to be able to view and interact with the decoded email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What is the purpose of the 'Click to reveal' button next to 'Your IP'?",
+    "answer": "The 'Click to reveal' button allows you to view your IP address, which is usually hidden for privacy reasons. In this context, it reveals the IP address assigned to the device you are using."
+  }
+]

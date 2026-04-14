@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the parking options for groups hosting an event on campus?",
+    "answer": "Organizations can explore options such as Validation Coupons, VIS Zone Reservations, and Virtual Conference Permit. Each option provides a solution suited for different types of events and has various location options."
+  },
+  {
+    "question": "How do Validation Coupons work?",
+    "answer": "Physical coupons can be distributed by the host to validate visitor parking. The visitor first scans the ticket they pulled to enter the deck, followed by the coupon, at the exit gate. This option is ideal for one-day events or one-off visitors."
+  },
+  {
+    "question": "What is the payment method for Validation Coupons?",
+    "answer": "Pre-pay to keep on hand or be billed on usage after an event. The rate per coupon is equivalent to the dollar amount the coupon is designed to validate."
+  },
+  {
+    "question": "Where can Validation Coupons be used?",
+    "answer": "Valid Locations: East Deck, HUB Deck, Nittany Deck, West Deck"
+  },
+  {
+    "question": "What is the VIS Zone Reservations option?",
+    "answer": "Transportation Services provides a QR code powered by HONK and brief instructions to present to visitors upon arriving at the event. The visitor scans the QR with their mobile device, enters their license plate, and begins a parking reservation."
+  },
+  {
+    "question": "What is the payment method for VIS Zone Reservations?",
+    "answer": "Transportation Services can provide a promo code to validate visitors' reservation cost. Monthly auto-payment can be set up for on-hand usage, or be billed on usage after an event. Invoices are provided reflecting the number of uses and dollar amount validated."
+  },
+  {
+    "question": "Where can VIS Zone Reservations be used?",
+    "answer": "Commuter lots, Eisenhower Deck, Orange lots"
+  },
+  {
+    "question": "What is the Virtual Conference Permit option?",
+    "answer": "Transportation Services provides an event-specific permit link with brief instructions to email visitors. Once they arrive at the Parking Portal, they are required to create an account, add their vehicle information, and download the permit."
+  },
+  {
+    "question": "What is the payment method for Virtual Conference Permit?",
+    "answer": "The host can be billed on usage post-event based on the usage. The permit will appear as $0 to the customer in the permit link. Alternatively, the fees can be made the responsibility of the visitors."
+  },
+  {
+    "question": "How can I submit a parking request for my event?",
+    "answer": "Submit a parking request through the Visitor & Event Parking Request Form at least five business days ahead of your event."
+  }
+]

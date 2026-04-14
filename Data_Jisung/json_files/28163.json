@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses on its protected websites."
+  },
+  {
+    "question": "What is the role of Cloudflare in website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including protecting them from malicious bots and improving their loading speed."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is benefiting from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. It helps in troubleshooting and identifying the specific request."
+  },
+  {
+    "question": "What does 'Your IP:' mean in this context?",
+    "answer": "In this context, 'Your IP:' refers to the Internet Protocol (IP) address of the device from which you are accessing the website. The IP address is hidden by default but can be revealed when JavaScript is enabled."
+  },
+  {
+    "question": "What does Cloudflare do for websites that sign up for its service?",
+    "answer": "When a website signs up for Cloudflare, it receives performance and security benefits, such as protection from malicious bots, improved loading speed, and email address obfuscation."
+  },
+  {
+    "question": "What is the purpose of hiding email addresses on websites?",
+    "answer": "The purpose of hiding email addresses on websites is to prevent them from being accessed by malicious bots and spammers, thus protecting the email address owner from unwanted solicitations and potential security threats."
+  }
+]

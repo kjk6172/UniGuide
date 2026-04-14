@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the test statistic used to compare the mean fastest speed driven by male and female college students when population variances are not equal?",
+    "answer": "The test statistic used is T = ((105.5 - 90.9) - 0) / sqrt((20.1^2 / 34) + (12.2^2 / 29))"
+  },
+  {
+    "question": "What are the degrees of freedom for the T-test when population variances are not equal?",
+    "answer": "The degrees of freedom is r = floor(55.5) = 55"
+  },
+  {
+    "question": "What is the critical value approach used to reject or fail to reject the null hypothesis in this case?",
+    "answer": "The critical value approach tells us to reject the null hypothesis if t > t0.025,55 = 2.004"
+  },
+  {
+    "question": "What is the p-value for this T-test when population variances are not equal?",
+    "answer": "The p-value is P = 2 * P(T55 > 3.54) = 0.0008"
+  },
+  {
+    "question": "Is there sufficient evidence at the alpha=0.05 level to conclude that the mean fastest speed driven by male college students differs from the mean fastest speed driven by female college students when population variances are not equal?",
+    "answer": "Yes, there is sufficient evidence because p = 0.0008 <= alpha = 0.05"
+  },
+  {
+    "question": "What is the estimate for the difference in mean fastest speed driven by male and female college students when population variances are not equal?",
+    "answer": "The estimate for the difference is 14.6085"
+  },
+  {
+    "question": "What is the 95% confidence interval for the difference in mean fastest speed driven by male and female college students when population variances are not equal?",
+    "answer": "(6.3575, 22.8596)"
+  },
+  {
+    "question": "What is the T-Value for the T-test when population variances are not equal?",
+    "answer": "T-Value = 3.55"
+  },
+  {
+    "question": "What is the output of Minitab for this example when conducting a Welch's t-test?",
+    "answer": "Two-Sample T: For Fastest Gender N Mean StDev SE Mean Difference = mu (1) - mu (2) Estimate for difference: 14.6085 95% CI for difference: (6.3575, 22.8596) T-Test of difference = 0 (vs not =) : T-Value = 3.55 P-Value = 0.001 DF = 55"
+  },
+  {
+    "question": "How does the conclusion change when assuming equality or inequality of population variances?",
+    "answer": "The conclusion remains the same, i.e., there is sufficient evidence to conclude that the average fastest speed driven by male college students differs from the average fastest speed driven by female college students."
+  }
+]

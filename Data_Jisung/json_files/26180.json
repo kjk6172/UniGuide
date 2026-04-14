@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What mathematical operations are required for STAT 200?",
+    "answer": "STAT 200 requires knowledge of addition, subtraction, division, multiplication, radicals (i.e., square roots), exponents, summations (\\(\\sum\\)), factorials (!), and basic algebraic operations."
+  },
+  {
+    "question": "What do the review materials cover in terms of statistical concepts?",
+    "answer": "The review materials focus on populations and parameters, their difference from samples and statistics, confidence intervals, hypothesis testing procedures including critical value and P-value approaches, chi-square analysis, tests of proportion, and power analysis."
+  },
+  {
+    "question": "What is the prerequisite for Calculus in this context?",
+    "answer": "A working knowledge of multidimensional calculus is imperative as a prerequisite. This includes differentiation, integration, series, limits, and multivariate calculus."
+  },
+  {
+    "question": "What difficulties might students encounter in Matrix Algebra?",
+    "answer": "Students who do not have a foundation in matrix algebra or have not reviewed this material within the past couple of years may struggle with the concepts and methods that build on this foundation."
+  },
+  {
+    "question": "What mathematical operations are included in summations (\\(\\sum\\))?",
+    "answer": "Summations (\\(\\sum\\)) involve adding a sequence of terms, often indexed by integers."
+  },
+  {
+    "question": "What is the role of factorials (!) in mathematics?",
+    "answer": "Factorials (!) represent the product of all positive integers up to a given number. For example, 5! (pronounced 'five factorial') equals 1*2*3*4*5."
+  },
+  {
+    "question": "What is the difference between populations and parameters?",
+    "answer": "Populations refer to entire sets of data or a complete group, while parameters are numerical summaries (such as mean, median, or standard deviation) calculated from a sample of the population."
+  },
+  {
+    "question": "What is hypothesis testing and what are its approaches?",
+    "answer": "Hypothesis testing is a statistical method used to evaluate whether observed data support a proposed statement (hypothesis). The two main approaches for hypothesis testing are the critical value approach and the P-value approach."
+  },
+  {
+    "question": "What is chi-square analysis?",
+    "answer": "Chi-square analysis, also known as Pearson's chi-square test, is a statistical test used to determine if there is a significant difference between observed and expected frequencies in categorical data."
+  }
+]

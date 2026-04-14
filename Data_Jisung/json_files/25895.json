@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What does the comment '# Text can be put here to explain what the logic/calculation does and why' mean?",
+    "answer": "This is a comment in the code that explains the purpose of the following lines."
+  },
+  {
+    "question": "What happens if [field1] is not equal to '1' or [field2] is less than or equal to 7 in the provided code?",
+    "answer": "The function will return 0."
+  },
+  {
+    "question": "What does the multiplication operation '[score] * [factor]' do in the given code?",
+    "answer": "It multiplies the value of [score] by the value of [factor]."
+  },
+  {
+    "question": "What is the purpose of the '0' returned if the condition is False in the provided code?",
+    "answer": "It signifies that the condition was not met and no further calculations are needed."
+  },
+  {
+    "question": "What does 'Working ... 0% means' indicate in the given context?",
+    "answer": "This suggests that the code is functioning correctly but the provided value is currently at 0%."
+  },
+  {
+    "question": "What are the possible values for [score] and [factor] in the provided code?",
+    "answer": "The values of [score] and [factor] are not specified in the given context, so they could be any numeric values."
+  },
+  {
+    "question": "What is the format for a valid Vanderbilt Medical Record Number according to the provided code?",
+    "answer": "A Vanderbilt Medical Record Number should be a 4-9 digit number, excluding leading zeros."
+  },
+  {
+    "question": "What is the format for a valid time value in the given context?",
+    "answer": "The time value should be in the format HH:MM and within the range 00:00-23:59 (e.g., 04:32 or 23:19)."
+  },
+  {
+    "question": "What is the format for a valid U.S. ZIP Code according to the provided code?",
+    "answer": "A valid U.S. ZIP Code should be either a 5 or 9 digit number."
+  },
+  {
+    "question": "What is the format for a valid North American phone number according to the provided code?",
+    "answer": "A valid North American phone number should be in the format 10 digits, including area code and without parentheses or spaces (e.g., 415 555 1212)."
+  }
+]

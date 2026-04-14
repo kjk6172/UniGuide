@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the cost per hour for renting Freeman Auditorium as a recognized student organization?",
+    "answer": "$60"
+  },
+  {
+    "question": "How much does it cost to change the setup in Flex Theater?",
+    "answer": "$140"
+  },
+  {
+    "question": "What is the maximum capacity of Alumni Hall in its default setup?",
+    "answer": "1,000"
+  },
+  {
+    "question": "How much does it cost to rent 129ABC for a non-university group during nights and weekends?",
+    "answer": "$275"
+  },
+  {
+    "question": "What is the change of setup fee for 008 Lounge?",
+    "answer": "NONE"
+  },
+  {
+    "question": "What is the maximum capacity of 134 in its default setup?",
+    "answer": "40"
+  },
+  {
+    "question": "How much does it cost to rent Table Space for Ground Floor Information Tables per day as a non-university group?",
+    "answer": "$500"
+  },
+  {
+    "question": "What is the maximum capacity of 328A in its default setup?",
+    "answer": "Not specified"
+  },
+  {
+    "question": "How much does it cost to rent Art Alley for a recognized student organization during nights and weekends?",
+    "answer": "$100"
+  },
+  {
+    "question": "What is the maximum capacity of Noontime in its default setup?",
+    "answer": "Not specified"
+  }
+]

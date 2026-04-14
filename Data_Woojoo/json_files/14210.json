@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should be submitted when a new faculty or staff member joins Penn State Behrend?",
+    "answer": "A list including the Penn State email address, name with degree, faculty or staff status, full-time or part-time status, title(s), discipline(s)/department(s), office location, office phone number, mailing address, and personal pronouns (optional)."
+  },
+  {
+    "question": "Where should profiles for new faculty or staff be set up?",
+    "answer": "The web team will initially set up profiles for new faculty or staff to create ties to LDAP and Activity Insight/Watermark (Digital Measures) and index the new profiles in the directories."
+  },
+  {
+    "question": "How can faculty on sabbatical or other approved leave be represented in the web directory?",
+    "answer": "An annotation can be added to an individual's profile to note the leave, for example: ‘(On Sabbatical, Fall 2025/Spring 2026)' or ‘(On Leave of Absence, Fall 2025).'"
+  },
+  {
+    "question": "Who should be contacted when a faculty member exits Penn State Behrend?",
+    "answer": "A list specifying whether you want them deleted (not returning) or unpublished should be submitted."
+  },
+  {
+    "question": "What is the process for updating profile information for current faculty/staff at Penn State Behrend?",
+    "answer": "Content creators can make future updates to profile information or submit them. Please consult with the web team before making changes to departments, leadership roles, or fields synched to Activity Insight/Watermark (Digital Measures)."
+  },
+  {
+    "question": "What is the purpose of the 'Bios and Other Informational Fields' section?",
+    "answer": "Profiles were designed to provide a consistent, standardized overview of information about faculty and staff across the college. The same format is used across all of the Commonwealth Campuses."
+  },
+  {
+    "question": "What fields can be synched to Activity Insight/Watermark (Digital Measures) for faculty members?",
+    "answer": "Currently, the fields available to be synched to Activity Insight are: Biography, Research Interests, Publications, Education, Personal Website."
+  },
+  {
+    "question": "What should be done with outdated or missing photos on faculty and staff profiles?",
+    "answer": "Scan your roster for profiles with highly outdated or key missing photos, particularly since headshots are also used for publicity."
+  },
+  {
+    "question": "What is the recommended size for profile headshots for the Behrend website?",
+    "answer": "Profile headshots for the Behrend website should be the following size (or larger in order to be cropped/resized): 480 pixels (wide) x 600 pixels (high) at 72 dpi."
+  },
+  {
+    "question": "What is the process for faculty members to have more precise control over how and what information is displayed on their profiles?",
+    "answer": "Faculty should coordinate profile content through their School's content creator(s)."
+  }
+]

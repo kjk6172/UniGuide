@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course title?",
+    "answer": "The course title is 'p-values'."
+  },
+  {
+    "question": "Who is this course intended for?",
+    "answer": "This course is intended for graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "What is the format of the course?",
+    "answer": "The course is cohort-based, which means that there is an established start and end date, and that you will interact with other students throughout the course."
+  },
+  {
+    "question": "What are the learning objectives of the course?",
+    "answer": "Upon completion of this course students will appreciate and understand the role of statistics in their own field of study, develop an ability to apply appropriate statistical methods to summarize and analyze data for some routine experimental settings, make sense of data and report results appropriately, perform appropriate statistical techniques using Minitab and interpret the results/outputs, and learn about statistical inference."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "The course covers Introduction to Statistics, Applied Statistics, Data Analysis, Data Description, Summary Statistics, Probability, Confidence Intervals, Hypothesis Testing, p-values, and Statistical Inference."
+  },
+  {
+    "question": "What skills will students gain from this course?",
+    "answer": "Students will gain the ability to apply appropriate statistical methods, make sense of data, report results appropriately, perform statistical techniques using Minitab, and interpret the results/outputs."
+  },
+  {
+    "question": "What is the purpose of the course?",
+    "answer": "The purpose of the course is to provide an introduction to the basic concepts of probability, common distributions, statistical methods, and data analysis for graduate students who have one undergraduate statistics course."
+  },
+  {
+    "question": "What software will be used in this course?",
+    "answer": "Minitab will be used in this course."
+  },
+  {
+    "question": "Is there a specific focus on p-values in this course?",
+    "answer": "Yes, the course has a focus on p-values and covers statistical inference related to p-values."
+  },
+  {
+    "question": "What can students expect to use their knowledge of statistics for after completing this course?",
+    "answer": "Students can expect to use their knowledge of statistics to summarize, analyze data, make sense of data, and report results appropriately in their own field of study."
+  }
+]

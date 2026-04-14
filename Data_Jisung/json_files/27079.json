@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the primary users of statistics?",
+    "answer": "The primary users of statistics include researchers, government agencies such as the Census Bureau and the Bureau of Labor Statistics, and companies like automakers and drug industry."
+  },
+  {
+    "question": "What is the role of computers in applying statistical methods?",
+    "answer": "Computers play an extensive role in applying statistical methods to problems, as they are used by users of statistics, including researchers and various organizations."
+  },
+  {
+    "question": "How will analyzing data from a variety of areas benefit students?",
+    "answer": "Analyzing data from a variety of areas will provide students with plenty of practice and prepare them for problem-solving involving statistics in their college courses, as well as gaining an understanding of the role of statistics in their daily life."
+  },
+  {
+    "question": "What is the purpose of collecting data?",
+    "answer": "Collecting data is a crucial step in statistical analysis, as it allows users to apply various methods and make informed decisions based on the data collected."
+  },
+  {
+    "question": "What is summarizing data?",
+    "answer": "Summarizing data involves organizing and condensing large amounts of data into a more manageable format, often using measures such as mean, median, mode, and range."
+  },
+  {
+    "question": "What are sample estimates?",
+    "answer": "Sample estimates refer to the values calculated from a subset of a population, used to make inferences about the entire population."
+  },
+  {
+    "question": "What is statistical inference?",
+    "answer": "Statistical inference refers to the process of making conclusions about a population based on information gathered from a sample."
+  },
+  {
+    "question": "What is applied statistics?",
+    "answer": "Applied statistics involves using statistical methods and techniques to solve real-world problems, often in fields such as business, engineering, and social sciences."
+  },
+  {
+    "question": "Why is it important to understand the role of statistics in daily life?",
+    "answer": "Understanding the role of statistics in daily life is essential because statistical methods are used extensively in various aspects of modern society, including business, government, and research."
+  },
+  {
+    "question": "What skills will students gain from studying introductory statistics?",
+    "answer": "Students studying introductory statistics will gain skills in data collection, summarization, analysis, and interpretation, as well as an understanding of statistical concepts and their applications."
+  }
+]

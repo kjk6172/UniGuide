@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I sign in to my LinkedIn account?",
+    "answer": "You can sign in by entering your email or phone number, password, and then clicking 'Sign in'."
+  },
+  {
+    "question": "What is the process for signing in with Apple on LinkedIn?",
+    "answer": "To sign in with Apple, you need to click on the 'Sign in with Apple' option during the sign-in process. This will allow you to use your Apple ID to log into LinkedIn."
+  },
+  {
+    "question": "What is Sign in with a passkey?",
+    "answer": "Sign in with a passkey is an authentication method that allows users to sign in without needing to enter a password. Instead, they can use a security key or their phone to verify their identity."
+  },
+  {
+    "question": "What happens if I forget my LinkedIn password?",
+    "answer": "If you forget your LinkedIn password, you can click on 'Forgot password?' during the sign-in process. This will allow you to reset your password by receiving a verification email."
+  },
+  {
+    "question": "What is the purpose of the 'Show' option during the sign-in process?",
+    "answer": "The 'Show' option allows users to view their password while they are typing it in, for easier and more secure input."
+  },
+  {
+    "question": "Can I stay logged into my LinkedIn account?",
+    "answer": "Yes, by checking the 'Keep me logged in' box during the sign-in process, you can remain logged in to your LinkedIn account for a longer period of time."
+  },
+  {
+    "question": "How do I receive a one-time link to sign in instantly?",
+    "answer": "If you have trouble signing in, you can request a one-time link by clicking on 'Resend email' during the sign-in process. This will send a verification link to your primary email address."
+  },
+  {
+    "question": "What are the terms and conditions I agree to when joining LinkedIn?",
+    "answer": "By clicking 'Agree & Join LinkedIn', you agree to LinkedIn's User Agreement, Privacy Policy, and Cookie Policy."
+  },
+  {
+    "question": "What should I do if I am new to LinkedIn?",
+    "answer": "If you are new to LinkedIn, you can click on 'New to LinkedIn?' during the sign-up process. This will take you to a page where you can create a new account."
+  },
+  {
+    "question": "What is the purpose of the 'Back' button during the sign-in process?",
+    "answer": "The 'Back' button allows users to go back to the previous screen during the sign-in process, if needed."
+  }
+]

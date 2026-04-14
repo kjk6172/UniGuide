@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the different needs for different audiences?",
+    "answer": "The website provides resources to address the accessibility needs of various audiences, including course guidelines for STEM content and foreign languages, as well as specific guidelines for individuals with disabilities."
+  },
+  {
+    "question": "What items need to be fixed to facilitate universal access?",
+    "answer": "The website discusses the importance of fixing issues related to images, tables, and headings to ensure that Web pages and online documents are accessible to users with different disabilities."
+  },
+  {
+    "question": "Where can I find links to Penn State policies and accessibility guidelines?",
+    "answer": "The website provides links to various Penn State policies and accessibility guidelines."
+  },
+  {
+    "question": "How can I implement accessibility in different Web site components?",
+    "answer": "The website offers guidance on implementing accessibility in various Web site components, including forms, tables, and CSS."
+  },
+  {
+    "question": "What information is available about video captions and images in multimedia content?",
+    "answer": "The website provides information about video captions, images, and other media to ensure accessibility for users with different disabilities."
+  },
+  {
+    "question": "What tools and methods are available for auditing my content's accessibility?",
+    "answer": "The website offers resources for testing and triaging content to ensure its accessibility, including various tools and methods for auditing content."
+  },
+  {
+    "question": "What training is available in multiple formats?",
+    "answer": "The website provides information about available training in multiple formats, such as courses, workshops, and webinars."
+  },
+  {
+    "question": "What is the symbol for the word 'and' in Braille?",
+    "answer": "The Braille sign above is the symbol for the word 'and.'"
+  },
+  {
+    "question": "What initiatives are being taken by Penn State regarding accessibility?",
+    "answer": "The website mentions several Penn State initiatives related to accessibility, including the Accessibility Learning Path, Caption Decision Tree, and the Accessibility Leadership Coordinating Group (ALCG)."
+  },
+  {
+    "question": "What software resources are available for improving accessibility?",
+    "answer": "The website offers resources for improving accessibility in various software applications, such as Microsoft Office, Canvas, Sites at Penn State, and more."
+  }
+]

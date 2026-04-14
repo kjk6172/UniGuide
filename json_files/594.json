@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who directs the Information Processing and Algorithms Laboratory (iPAL)?",
+    "answer": "Prof. Vishal Monga"
+  },
+  {
+    "question": "What is the focus of graduate research in iPAL?",
+    "answer": "Graduate research in iPAL focuses on convex and non-convex optimization methods in learning, vision, and signal processing."
+  },
+  {
+    "question": "What kind of estimation frameworks are of particular interest in iPAL?",
+    "answer": "In iPAL, there is a particular interest in estimation frameworks where domain-inspired prior knowledge is captured."
+  },
+  {
+    "question": "Why does the focus on these estimation frameworks lead to challenging optimization problems?",
+    "answer": "The focus on these estimation frameworks leads to challenging optimization problems because they invariably require new tractable solutions."
+  },
+  {
+    "question": "What is the goal of developing new tractable solutions in iPAL?",
+    "answer": "The goal of developing new tractable solutions in iPAL is to facilitate a favorable performance-complexity trade-off."
+  },
+  {
+    "question": "In what areas does iPAL develop these new optimization solutions?",
+    "answer": "iPAL develops these new optimization solutions in learning, vision, and signal processing."
+  },
+  {
+    "question": "What kind of prior knowledge is captured in the estimation frameworks of interest in iPAL?",
+    "answer": "In the estimation frameworks of interest in iPAL, domain-inspired prior knowledge is captured."
+  },
+  {
+    "question": "Why are these optimization problems considered challenging?",
+    "answer": "These optimization problems are considered challenging because they require new tractable solutions that facilitate a favorable performance-complexity trade-off."
+  },
+  {
+    "question": "What is the main goal of research in iPAL?",
+    "answer": "The main goal of research in iPAL is to develop new optimization solutions for learning, vision, and signal processing that facilitate a favorable performance-complexity trade-off."
+  },
+  {
+    "question": "What kind of optimization methods are being researched in iPAL?",
+    "answer": "iPAL is researching convex and non-convex optimization methods for learning, vision, and signal processing."
+  }
+]

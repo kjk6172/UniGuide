@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain?",
+    "answer": "The main domain of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "What services require login on this website?",
+    "answer": "The LISTSERV web interface and access to LISTSERV Archives require login."
+  },
+  {
+    "question": "How can one access the LISTSERV web interface?",
+    "answer": "One must log in to access the LISTSERV web interface."
+  },
+  {
+    "question": "Where can users find the LISTSERV Archives?",
+    "answer": "Users can find the LISTSERV Archives on the same website."
+  },
+  {
+    "question": "What is BD-SOSFACEBOOK Home?",
+    "answer": "BD-SOSFACEBOOK Home is not explicitly defined in the provided context, but it seems to be a part of the LISTSERV web interface."
+  },
+  {
+    "question": "How can users subscribe or unsubscribe on this website?",
+    "answer": "Users can subscribe or unsubscribe by accessing the appropriate sections within the LISTSERV web interface."
+  },
+  {
+    "question": "What information is required for registration?",
+    "answer": "Registration requires an Email Address and a Password."
+  },
+  {
+    "question": "Is there a forgotten password option on this website?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the registration page."
+  },
+  {
+    "question": "Who maintains and tests the systems of this service?",
+    "answer": "The systems are maintained by Information Technology at Penn State, and they test systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who should users contact for comments or questions?",
+    "answer": "Users should direct comments and questions to lsvmaint@psu.edu"
+  }
+]

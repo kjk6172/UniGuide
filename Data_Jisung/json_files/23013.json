@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "Geography 586"
+  },
+  {
+    "question": "What is the focus of Geography 586?",
+    "answer": "The course focuses on analytical methods for handling spatial data analysis."
+  },
+  {
+    "question": "What are the objectives of students who excel in this course?",
+    "answer": "Students who excel in this course will understand the fundamentals of spatial data, explore spatial data visualization techniques, apply spatial statistical methods, conduct spatial data analysis, and evaluate and interpret spatial analysis results."
+  },
+  {
+    "question": "What are the required materials for Geography 586?",
+    "answer": "The required materials include a textbook titled 'Local Models for Spatial Analysis' by Christopher D. Lloyd, R Studio and R software, GeoDa software, and Esri's ArcGIS or ArcGISPro."
+  },
+  {
+    "question": "What are the prerequisites for Geography 586?",
+    "answer": "The prerequisites include GEOG 485, GEOG 486, GEOG 487, or equivalent experience."
+  },
+  {
+    "question": "What is the expected workload for Geography 586?",
+    "answer": "Students can expect to spend an average of 8 - 12 hours per week on class work."
+  },
+  {
+    "question": "How is the course grade determined in Geography 586?",
+    "answer": "The course grade will be based on four components: weekly quizzes, weekly projects, a term project, and participation."
+  },
+  {
+    "question": "What is the major ongoing activity in Geography 586?",
+    "answer": "A personal GIS project that students develop and research on their own throughout the course."
+  },
+  {
+    "question": "How are weekly projects submitted in Geography 586?",
+    "answer": "Weekly projects should be submitted by the stated deadline using the drop box supplied in that week's lesson materials, either in PDF or Word doc formats."
+  },
+  {
+    "question": "What is the purpose of weekly quizzes in Geography 586?",
+    "answer": "The primary purpose of the quizzes is to encourage students to do the reading and test their knowledge."
+  }
+]

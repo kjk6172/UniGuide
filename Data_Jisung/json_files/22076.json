@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who developed Professor Nittany, the question-answering chatbot?",
+    "answer": "Professor Meng Su and Xiaoyu Zhou initially developed Professor Nittany. The student team that worked on the project consisted of Xiaoyu Zhou, Daniel Kovalevich, Kun Wang, Bote Xu, Daria Cook, and Krystal Elliott."
+  },
+  {
+    "question": "What is Professor Nittany designed to help students with?",
+    "answer": "Professor Nittany is designed to help students with advising questions related to Penn State World Campus."
+  },
+  {
+    "question": "When was the test version of Professor Nittany developed and programmed?",
+    "answer": "The test version of Professor Nittany was developed and programmed in 2017."
+  },
+  {
+    "question": "What competition did the team participate in to secure grant funding for Professor Nittany?",
+    "answer": "The team participated in the 2017 Penn State EdTech Network Nittany Watson Challenge and secured $5,000 in grant funding."
+  },
+  {
+    "question": "What is the current capability of Professor Nittany regarding the number of questions it can answer?",
+    "answer": "Professor Nittany is currently capable of answering more than 2,500 questions related to Penn State World Campus."
+  },
+  {
+    "question": "What feedback mechanism does Professor Nittany have for unanswered questions?",
+    "answer": "With each answer, the user has the ability to confirm if his or her question was answered. If it was not, that feedback is transmitted to team members."
+  },
+  {
+    "question": "What are some ways to access Professor Nittany?",
+    "answer": "Professor Nittany can be accessed via desktop, text, and call."
+  },
+  {
+    "question": "Where is the back-end code of Professor Nittany currently being fine-tuned?",
+    "answer": "The back-end code of Professor Nittany is currently being fine-tuned."
+  },
+  {
+    "question": "What is the goal for the future utilization of Professor Nittany?",
+    "answer": "The goal is for Professor Nittany to eventually be utilized by both Penn State World Campus and later the entire University."
+  },
+  {
+    "question": "How can one try out the alpha version of Professor Nittany?",
+    "answer": "To try out the alpha version of Professor Nittany, visit http://intelligent-student-advisor.herokuapp.com/lite-version.html"
+  }
+]

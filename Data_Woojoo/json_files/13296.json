@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the research being conducted by Carleen Maitland and Ying Xu from Penn State's College of Information Sciences and Technology (IST)?",
+    "answer": "The research focuses on studying how Syrian refugees are utilizing technology in their daily lives, particularly in Za'atari Syrian refugee camp in Jordan."
+  },
+  {
+    "question": "What was the purpose of Maitland and Xu's visit to the Za'atari camp in January and February of 2015?",
+    "answer": "The visit was part of a project funded by the National Science Foundation to study Internet and mobile phone use in the camp, which was an exploratory visit for their ongoing research."
+  },
+  {
+    "question": "What is the mandate of the Office of the United Nations High Commissioner for Refugees (UNHCR)?",
+    "answer": "The UNHCR is mandated to lead and coordinate international action to protect refugees and resolve refugee problems worldwide."
+  },
+  {
+    "question": "What was one of the central issues in Maitland's study of technology use in the Za'atari camp?",
+    "answer": "One of the central issues is determining how the existing infrastructure can accommodate refugees' and service providers' needs."
+  },
+  {
+    "question": "What is the food purchasing system in the Za'atari camp and how does it integrate with data collected during registration?",
+    "answer": "Refugees are issued a debit card containing their monthly food allowance. The system integrates iris scans of all refugees collected during registration for point-of-sale and iris-scan authentication process at the grocery stores."
+  },
+  {
+    "question": "What is Mark Zuckerberg's statement about refugee camps?",
+    "answer": "Mark Zuckerberg made a statement in an address to the U.N. General Assembly in September about wanting to wire refugee camps, but the UNHCR doesn't have the budget for the ongoing costs of cyber-cafes or mobile Internet access."
+  },
+  {
+    "question": "What is Maitland's research in organizational informatics examining?",
+    "answer": "Maitland's research examines information technology use and data flows in, and between, humanitarian organizations. Her work has been carried out in various regions including the U.S., Europe, Africa, and the Middle East."
+  },
+  {
+    "question": "What is the goal of Maitland and Xu's ongoing research in Za'atari camp?",
+    "answer": "Their goal is to research processes and best practices for using information in community engagement that can foster better relations within the camp as well as facilitating more effective problem solving."
+  },
+  {
+    "question": "What is the current population of Za'atari Syrian refugee camp?",
+    "answer": "Za'atari camp now provides a temporary home to roughly 80,000 refugees."
+  },
+  {
+    "question": "How many mobile carriers are there in Za'atari camp and what is the quality of connectivity?",
+    "answer": "The camp has three mobile carriers, but the bandwidth and general connectivity vary significantly within the camp, causing problems since people don't want to live in areas of poor cellular coverage."
+  }
+]

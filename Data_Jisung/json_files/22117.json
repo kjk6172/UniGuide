@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security services for websites, including email protection."
+  },
+  {
+    "question": "What is the role of Cloudflare's Ray ID?",
+    "answer": "The Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in troubleshooting and identifying issues with the service."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal on the website?",
+    "answer": "The 'Your IP' section reveals your public IP address, which is assigned to your device by your internet service provider."
+  },
+  {
+    "question": "Who provides performance and security for websites protected by Cloudflare?",
+    "answer": "Performance and security for websites protected by Cloudflare are provided by Cloudflare."
+  },
+  {
+    "question": "What does the 'Click to reveal' function do in the 'Your IP' section?",
+    "answer": "The 'Click to reveal' function allows you to view your public IP address, which is hidden by default for privacy reasons."
+  }
+]

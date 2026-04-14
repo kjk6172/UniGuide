@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the program?",
+    "answer": "Computer Science, B.S. (Engineering)"
+  },
+  {
+    "question": "What are the plan codes for this program?",
+    "answer": "CMPSC_BS and CSENG_BS"
+  },
+  {
+    "question": "At which campus can I study this program?",
+    "answer": "Any Penn State Campus (Begin Campus: Beaver, Brandywine, Hazleton, University Park)"
+  },
+  {
+    "question": "What is the mission of the undergraduate program in Computer Science?",
+    "answer": "To prepare students for a wide range of careers as computer scientists, software engineers, software developers, and related positions in the field of computing."
+  },
+  {
+    "question": "What are some recurrent themes in the Computer Science program?",
+    "answer": "Security, algorithmic complexity, cooperating systems, performance evaluation, and software correctness."
+  },
+  {
+    "question": "What is required to be eligible for entrance to this major at University Park?",
+    "answer": "Students must satisfy the following requirements: be enrolled in the College of Engineering or the Division of Undergraduate Studies, have 29-55 graded Penn State credits (excludes transfer and AP credits), completed with a grade of C or better: CMPSC 121 or CMPSC 131, CMPSC 122 or CMPSC 132, MATH 140, MATH 141, PHYS 211, earned a minimum cumulative grade-point average (GPA) of 3.20."
+  },
+  {
+    "question": "What is the total number of credits required for the Bachelor of Science degree in Computer Science?",
+    "answer": "A minimum of 127 credits is required."
+  },
+  {
+    "question": "Which courses are prescribed for the Computer Science program?",
+    "answer": "Examples include CMPSC 464, Introduction to the Theory of Computation; MATH 220, Matrices; MATH 230, Calculus and Vector Analysis; etc."
+  },
+  {
+    "question": "What are some additional courses that can be selected in the Computer Science program?",
+    "answer": "Examples include CMPEN 362, Communication Networks; CMPSC 442, Artificial Intelligence; CMPSC 443, Introduction to Computer and Network Security; etc."
+  }
+]

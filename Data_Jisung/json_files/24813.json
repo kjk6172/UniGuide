@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the prize for each team in the Prototype Phase?",
+    "answer": "Up to 15 teams will be awarded $300 each based on their scores against the rubric."
+  },
+  {
+    "question": "How many teams can compete for a prize in the MVP Phase?",
+    "answer": "Up to 10 eligible teams will be awarded $500 each based on how their MVP scores against the rubric."
+  },
+  {
+    "question": "What is the prize for first place in the Pitch Contest?",
+    "answer": "$5,500"
+  },
+  {
+    "question": "What is the prize for second place in the Pitch Contest?",
+    "answer": "$3,500"
+  },
+  {
+    "question": "What is the prize for third place in the Pitch Contest?",
+    "answer": "$2,500"
+  },
+  {
+    "question": "What are the prizes for fourth and fifth place in the Pitch Contest?",
+    "answer": "$2,000 each team"
+  },
+  {
+    "question": "Who provides prize money for teams that develop MVPs addressing campus facility improvements, sustainability initiatives, and innovative solutions for maintaining and enhancing physical spaces?",
+    "answer": "Penn State's Office of Physical Plant (OPP)"
+  },
+  {
+    "question": "What is the prize for first place in the Cocoziello Institute of Real Estate Innovation Prize?",
+    "answer": "$3,500"
+  },
+  {
+    "question": "What is the prize for second place in the Cocoziello Institute of Real Estate Innovation Prize?",
+    "answer": "$1,500"
+  }
+]

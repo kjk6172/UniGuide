@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including hiding email addresses to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "How can I reveal my IP on the given webpage?",
+    "answer": "Your IP is revealed as '2604:fa00:123:82:4d7c:147e:2082:b21e' on the given webpage."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (9839b3880c4e9b29) is a unique identifier for a request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on provides performance and security solutions through Cloudflare."
+  },
+  {
+    "question": "Why do email addresses need protection from malicious bots?",
+    "answer": "Email addresses need protection from malicious bots to prevent spamming, phishing, and other cyber threats."
+  },
+  {
+    "question": "What is the significance of the given webpage being protected by Cloudflare?",
+    "answer": "The given webpage is protected by Cloudflare, which means that email addresses on the page are hidden to prevent them from being accessed by malicious bots."
+  }
+]

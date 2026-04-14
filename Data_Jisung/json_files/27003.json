@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the estimated sample y-intercept in a linear regression model?",
+    "answer": "β_0 (beta-zero) represents the estimated population y-intercept, while b_0 (b-zero) denotes the estimated sample y-intercept."
+  },
+  {
+    "question": "What is the estimated sample slope in a linear regression model?",
+    "answer": "The estimated sample slope is represented by b_1 (b-one)."
+  },
+  {
+    "question": "What does e_i represent in a linear regression model?",
+    "answer": "e_i represents the i-th (sample) prediction error or residual error, which is equal to y_i - δ̅_i."
+  },
+  {
+    "question": "What is the index for the i-th observation in a linear regression model?",
+    "answer": "i is the index for the i-th observation or experimental unit."
+  },
+  {
+    "question": "What does n represent in a linear regression model?",
+    "answer": "n represents the sample size, which is the total number of observations."
+  },
+  {
+    "question": "What does p represent in a linear regression model?",
+    "answer": "p represents the number of regression coefficients in a linear regression model (including the intercept), meaning there are p - 1 predictor terms."
+  },
+  {
+    "question": "What is the Pearson correlation coefficient between two quantitative variables?",
+    "answer": "r is the Pearson correlation coefficient between two quantitative variables."
+  },
+  {
+    "question": "What does r^2 represent in a simple linear regression model?",
+    "answer": "r^2 (r-squared) represents the coefficient of determination in a simple linear regression model, equal to SSR/SSTO."
+  },
+  {
+    "question": "What is the coefficient of determination in a multiple linear regression model?",
+    "answer": "R^2 (R-squared) represents the coefficient of determination in a multiple linear regression model, also equal to SSR/SSTO."
+  }
+]

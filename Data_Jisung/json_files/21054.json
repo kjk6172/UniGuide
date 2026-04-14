@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The Department of Materials Science and Engineering"
+  },
+  {
+    "question": "What are some degree programs offered by the department for undergraduate students?",
+    "answer": "Bachelor of Science (B.S.), Undergraduate Minors, Accelerated M.S. in MatSE, Additive Manufacturing and Design (M.S. and M.Eng)"
+  },
+  {
+    "question": "What are some degree programs offered by the department for graduate students?",
+    "answer": "Masters of Science (M.S.), Doctoral Degree (Ph.D.), Computational Materials Doctoral Minor"
+  },
+  {
+    "question": "What is the Materials Visualization Competition (MVC) in this department?",
+    "answer": "A competition for undergraduate and graduate students to showcase their visualization skills related to materials science and engineering"
+  },
+  {
+    "question": "Who can find information about faculty members in this department?",
+    "answer": "Information about tenure-line Faculty, Research and Teaching Faculty, IGDP Faculty, Emeritus Faculty, Associated Faculty can be found on the department's website"
+  },
+  {
+    "question": "What is the purpose of the External Advisory Board in this department?",
+    "answer": "The External Advisory Board provides advice and guidance to the department on strategic planning, industry trends, and other matters"
+  },
+  {
+    "question": "Where can one find information about internships and career resources for students in this department?",
+    "answer": "Information about internships & career resources can be found under the Careers Main Menu section of the department's website"
+  },
+  {
+    "question": "What is the purpose of the Diversity, Equity, Inclusion and Belonging (DEI) initiatives in this department?",
+    "answer": "The DEI initiatives aim to create a welcoming and inclusive environment for all members of the department community"
+  },
+  {
+    "question": "What are some research focus areas in this department?",
+    "answer": "Some research focus areas include energy materials, biomaterials, polymers, nanomaterials, and materials characterization"
+  },
+  {
+    "question": "Where can one find information about lectures in materials on the department's website?",
+    "answer": "Information about lectures in materials such as Taylor Lecture, Tressler Lecture, and Polymer Physics Seminar can be found under the Lectures in Materials section of the department's website"
+  }
+]

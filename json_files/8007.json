@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the institute that houses various suites of instruments?",
+    "answer": "Penn State Materials Research Institute"
+  },
+  {
+    "question": "Which facilities offer research services at Penn State Materials Research Institute?",
+    "answer": "Materials Characterization Lab (MCL), Nanofabrication Lab, 2D Crystal Consortium (2DCC)"
+  },
+  {
+    "question": "Who can avail of the research services at Penn State Materials Research Institute?",
+    "answer": "Penn State community, industry, other academic and government institutions"
+  },
+  {
+    "question": "Can research services be performed by remote staff at Penn State Materials Research Institute?",
+    "answer": "Yes"
+  },
+  {
+    "question": "How can one become an on-site lab and equipment operator at Penn State Materials Research Institute?",
+    "answer": "By getting trained on-site"
+  },
+  {
+    "question": "What is the first step to access research services at any of the facilities mentioned above?",
+    "answer": "Navigate to the appropriate website and complete the intake form"
+  },
+  {
+    "question": "Which lab offers characterization services for materials?",
+    "answer": "Materials Characterization Lab (MCL)"
+  },
+  {
+    "question": "What kind of lab focuses on fabrication at nanoscale?",
+    "answer": "Nanofabrication Lab"
+  },
+  {
+    "question": "Which consortium is dedicated to the growth and characterization of 2D materials?",
+    "answer": "2D Crystal Consortium (2DCC)"
+  },
+  {
+    "question": "What is the purpose of the intake form at Penn State Materials Research Institute's facilities?",
+    "answer": "To initiate the process of accessing research services"
+  }
+]

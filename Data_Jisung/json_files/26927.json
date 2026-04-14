@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I log-transform a predictor (time) in Minitab for a linear regression analysis?",
+    "answer": "In Minitab, you can create a new variable 'lntime' by selecting Calc > Calculator, specifying the name of the new variable in the box labeled 'Store result in variable', and typing 'log(time)' in the box labeled 'Expression'. Then select OK."
+  },
+  {
+    "question": "How can I perform a linear regression analysis of prop on log(time) in Minitab?",
+    "answer": "After creating the log(time) variable, you can perform a linear regression analysis by selecting Stat > Regression > Linear, selecting prop as the response and log(time) as the predictor."
+  },
+  {
+    "question": "How can I create a 95% prediction interval for a prop at time 1000 using the log(time) on prop model in Minitab?",
+    "answer": "In the Regression Dialog, select 'Results' and specify 6.91 for the individual value of log(time). Then select 'Find a confidence interval and a prediction interval for the response'."
+  },
+  {
+    "question": "How can I create a 95% confidence interval for the expected change in prop for a 10-fold increase in time using the log(time) on prop model in Minitab?",
+    "answer": "In the Regression Dialog, click 'Results', select 'Expanded tables' for 'Display of results' to display confidence intervals for the model parameters."
+  },
+  {
+    "question": "How can I log-transform the response (Gestation) in Minitab for a linear regression analysis?",
+    "answer": "In Minitab, you can create a new variable 'log(Gestation)' by selecting Calc > Calculator, specifying the name of the new variable, and typing 'log(Gestation)'."
+  },
+  {
+    "question": "How can I perform a linear regression analysis of log(Gestation) on Birthwgt in Minitab?",
+    "answer": "After creating the log(Gestation) variable, you can perform a linear regression analysis by selecting Stat > Regression > Linear, selecting log(Gestation) as the response and Birthwgt as the predictor."
+  },
+  {
+    "question": "How can I create a 95% prediction interval for Gestation for a Birthwgt of 50 using the log(Gestation) on Birthwgt model in Minitab?",
+    "answer": "In the Regression Dialog, specify 50 for the individual value of Birthwgt. Then select 'Find a confidence interval and a prediction interval for the response'."
+  },
+  {
+    "question": "How can I find the 95% confidence interval for proportional change in median Gestation for a 1-pound increase in Birthwgt using the log(Gestation) on Birthwgt model in Minitab?",
+    "answer": "In the Regression Dialog, click 'Results', select 'Expanded tables' for 'Display of results' to display confidence intervals for the model parameters."
+  },
+  {
+    "question": "How can I log-transform both response and predictor (Diam and Vol) in Minitab for a linear regression analysis?",
+    "answer": "In Minitab, you can create new variables 'log(Diam)' and 'log(Vol)' by selecting Calc > Calculator, specifying the names of the new variables, and typing 'log(Diam)' and 'log(Vol)' respectively."
+  },
+  {
+    "question": "How can I perform a linear regression analysis of log(Vol) on log(Diam) in Minitab?",
+    "answer": "After creating the log(Diam) and log(Vol) variables, you can perform a linear regression analysis by selecting Stat > Regression > Linear, selecting log(Vol) as the response and log(Diam) as the predictor."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can you find the P-value for a hypothesis test that uses a t-statistic in Minitab?",
+    "answer": "In Minitab, you can find the P-value by selecting 'Calc' >> 'Probability Distributions' >> 't', clicking the 'Cumulative probability' button, entering the number of degrees of freedom, typing the test statistic in the box labeled 'Input constant', and clicking 'OK'. The P-value will appear in the session window."
+  },
+  {
+    "question": "What is the purpose of finding a P-value in a hypothesis test that uses a t-statistic?",
+    "answer": "The P-value is used to determine whether the results of the hypothesis test are statistically significant. A small P-value indicates strong evidence against the null hypothesis."
+  },
+  {
+    "question": "How do you interpret the P-value in a lower-tail test?",
+    "answer": "In a lower-tail test, the P-value is the probability that a t-distributed random variable with the specified degrees of freedom is less than or equal to the test statistic. If the P-value is smaller than the chosen significance level (α), you reject the null hypothesis."
+  },
+  {
+    "question": "How do you interpret the P-value in an upper-tail test?",
+    "answer": "In an upper-tail test, the P-value is one minus the probability that a t-distributed random variable with the specified degrees of freedom is greater than or equal to the test statistic. If the P-value is smaller than the chosen significance level (α), you reject the null hypothesis."
+  },
+  {
+    "question": "How do you interpret the P-value in a two-tail test?",
+    "answer": "In a two-tail test, multiply the one-tail P-value by two to obtain the overall P-value. If the overall P-value is smaller than the chosen significance level (α), you reject the null hypothesis."
+  },
+  {
+    "question": "What is the recommended daily iron intake for American females between the ages of 11 and 50?",
+    "answer": "The US National Research Council currently recommends that females between the ages of 11 and 50 intake 15 milligrams of iron daily."
+  },
+  {
+    "question": "What is the t-statistic for a sample of 25 American females regarding their iron intake?",
+    "answer": "The t-statistic for a sample of 25 American females regarding their iron intake was -1.48."
+  },
+  {
+    "question": "At the α = 0.05 level, what is the appropriate P-value to which we should compare the t-statistic?",
+    "answer": "If we were interested in calculating the test at the α = 0.05 level for a one-tail test, the appropriate P-value to which we should compare the t-statistic is 0.0759408. For a two-tail test, the overall P-value would be 2 * 0.0759408 = 0.1518816."
+  },
+  {
+    "question": "What does it mean if the P-value is greater than the chosen significance level (α)?",
+    "answer": "If the P-value is greater than the chosen significance level (α), you fail to reject the null hypothesis. This means that there is not enough evidence to support the alternative hypothesis."
+  },
+  {
+    "question": "What does it mean if the P-value is less than the chosen significance level (α)?",
+    "answer": "If the P-value is less than the chosen significance level (α), you reject the null hypothesis. This means that there is enough evidence to support the alternative hypothesis."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a Cloudflare-protected website?",
+    "answer": "JavaScript is required to decode the hidden email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It refers to the combined benefits of improved performance and enhanced security that websites receive when they use Cloudflare's services."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "How can I find my IP address when accessing a Cloudflare-protected website?",
+    "answer": "Your IP address can be found by clicking on the 'Your IP:' link provided on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does it mean if I see 'Click to reveal' next to my IP address on a Cloudflare-protected website?",
+    "answer": "It indicates that your IP address is being hidden or obfuscated for privacy reasons by Cloudflare."
+  },
+  {
+    "question": "What services does Cloudflare offer besides email protection and website security?",
+    "answer": "Cloudflare offers a range of services including content delivery network (CDN), DNS management, and various security features to improve the performance and security of websites."
+  }
+]

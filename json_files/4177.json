@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Jonathan Tomasko's professional title?",
+    "answer": "Assistant Professor"
+  },
+  {
+    "question": "Which department does Jonathan Tomasko work in?",
+    "answer": "Department of Surgery"
+  },
+  {
+    "question": "What is Jonathan Tomasko's h-index as of 2025?",
+    "answer": "218"
+  },
+  {
+    "question": "How many citations does Jonathan Tomasko have as of 2025?",
+    "answer": "6"
+  },
+  {
+    "question": "What is the h-index calculation method for Jonathan Tomasko?",
+    "answer": "Calculated based on number of publications stored in Pure and citations from Scopus"
+  },
+  {
+    "question": "In what year did Jonathan Tomasko's research activity start?",
+    "answer": "2011"
+  },
+  {
+    "question": "What is the maximum collaboration level for which data is available in the network visualization?",
+    "answer": "500"
+  },
+  {
+    "question": "What are the options to filter collaboration details in the network visualization by minimum collaborations?",
+    "answer": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 35, 40, 45, 50, 75, 100, 125, 250"
+  },
+  {
+    "question": "What are the available options for visualizing the network in the network visualization?",
+    "answer": "Force, Circle"
+  }
+]

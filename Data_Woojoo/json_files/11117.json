@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What year did you graduate?",
+    "answer": "The exact graduation year is not provided in the context."
+  },
+  {
+    "question": "What was your major at Penn State?",
+    "answer": "The specific major is not mentioned in the context. The options given are SOC, CRIM, CLJ, ADM J, LE C."
+  },
+  {
+    "question": "Did you attend graduate or professional school after graduating?",
+    "answer": "The context does not provide information about this."
+  },
+  {
+    "question": "If yes, in what field and where did you attend graduate or professional school?",
+    "answer": "No specific field or location is mentioned if the respondent answered 'Yes' to attending graduate or professional school."
+  },
+  {
+    "question": "What was your first job after graduating Penn State?",
+    "answer": "The context does not provide information about the first job after graduating Penn State."
+  },
+  {
+    "question": "What is your current occupation? Please indicate job title and industry or any other information that will clarify what you do.",
+    "answer": "No specific current occupation details are provided in the context."
+  },
+  {
+    "question": "Briefly describe the path that led from your first job or position to your current one.",
+    "answer": "The context does not provide information about the career path from the first job to the current one."
+  },
+  {
+    "question": "What is the best thing you learned at Penn State?",
+    "answer": "No specific best thing learned at Penn State is mentioned in the context."
+  },
+  {
+    "question": "Do you have internship opportunities for current students?",
+    "answer": "The context does not provide information about available internships for current students."
+  },
+  {
+    "question": "Would you be interested in mentoring current students?",
+    "answer": "No specific interest in mentoring current students is mentioned in the context."
+  }
+]

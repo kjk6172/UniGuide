@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of Lesson 9 in the context provided?",
+    "answer": "The focus of Lesson 9 is data transformations, specifically how to remedy problems with linear regression models by transforming response and/or predictor variables."
+  },
+  {
+    "question": "What are some reasons for transforming predictor or response variables in a linear regression model?",
+    "answer": "Transforming predictor or response variables can help address issues such as omitted important predictors, non-linear relationships between the response and predictors, unequal error variances, outliers, dependent error terms, and non-independent error terms."
+  },
+  {
+    "question": "What is the 'trial and error' approach mentioned in the context?",
+    "answer": "The 'trial and error' approach refers to the process of trying different transformations, checking if they eliminate problems with the model, and repeating this process until an appropriate model is built."
+  },
+  {
+    "question": "What are the four conditions ('LINE') of the linear regression model?",
+    "answer": "The four conditions of the linear regression model are: Linearity, Independence, Homoscedasticity, and Normality."
+  },
+  {
+    "question": "Why is it important to ensure that a chosen model is not overly complicated?",
+    "answer": "It's important to ensure that a chosen model is not overly complicated because a complex model may lead to less reliable results and make it harder to answer the research question of interest."
+  },
+  {
+    "question": "What is the significance of data analysis being described as an 'artful science'?",
+    "answer": "Data analysis being described as an 'artful science' emphasizes that while the tools used are objective, the decisions made during the process require subjective judgement."
+  },
+  {
+    "question": "What is the purpose of using estimated regression equations based on transformed data?",
+    "answer": "Estimated regression equations based on transformed data are used to answer various research questions, make calculations for meaningful interpretations of slope parameters under log-transformed data, and predict future responses or estimate mean responses."
+  },
+  {
+    "question": "Where can the code files for Lesson 9 be found?",
+    "answer": "The code files for Lesson 9 can be found in a zip file named STAT501_Lesson09.zip, which contains all the data sets used in this lesson."
+  },
+  {
+    "question": "What is the main difference between simple linear regression and multiple linear regression when it comes to data transformations?",
+    "answer": "In simple linear regression, everything can be seen in a scatterplot of y versus x. However, in multiple linear regression models with multiple predictors, we use residual plots to guide us due to the lack of a single scatterplot."
+  }
+]

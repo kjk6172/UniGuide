@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is the principal investigator on the project titled, ‘Decentralized Power Flow Optimization on Electricity Grids via Distributed Consensus Methods'?",
+    "answer": "Necdet Serhat Aybat"
+  },
+  {
+    "question": "Where does Necdet Serhat Aybat work as an assistant professor?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "What is the funding amount received by Necdet Serhat Aybat from the National Science Foundation for his project?",
+    "answer": "$235,852"
+  },
+  {
+    "question": "What is the duration of the project titled, ‘Decentralized Power Flow Optimization on Electricity Grids via Distributed Consensus Methods'?",
+    "answer": "Three years"
+  },
+  {
+    "question": "What are the main objectives of the project titled, ‘Decentralized Power Flow Optimization on Electricity Grids via Distributed Consensus Methods'?",
+    "answer": "To solve important dynamic problems with uncertain parameters that currently exist in energy production and distribution, while respecting data privacy requirements. The grids are intended to run efficiently in a decentralized manner using existing grid hardware."
+  },
+  {
+    "question": "What is the potential impact of the project on renewable energy sources and power sector?",
+    "answer": "If successful, this project can lead to significant energy savings and emission reductions in the power sector. Nearly 10 percent of energy produced by power plants is lost in transmission and distribution, so this project could help reduce these losses."
+  },
+  {
+    "question": "What are some examples of computation resources imbedded in the grid that will be leveraged in the project?",
+    "answer": "Smart meters, solar inverters, and smart thermostats"
+  },
+  {
+    "question": "Who are some of the graduate students assisting on the project titled, ‘Decentralized Power Flow Optimization on Electricity Grids via Distributed Consensus Methods'?",
+    "answer": "Erfan Yazdandoost Hamedani, Zi Wang, and Jinwei Zhang"
+  },
+  {
+    "question": "What is the potential benefit of distributing computation to the network instead of in a central server?",
+    "answer": "It strengthens grid security and resiliency, as there is no single point of attack or failure."
+  }
+]

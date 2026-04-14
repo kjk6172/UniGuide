@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the general formula for the confidence interval for the mean response when the predictor value is xh?",
+    "answer": "'Sample estimate ± (t-multiplier × standard error)' and the formula in notation is: 'σδ_h \\\\pm t_{(1-\\alpha/2, n-2)} \\times sqrt{MSE \\times \\left( \frac{1}{n} + \frac{(x_h-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}\\right)}'"
+  },
+  {
+    "question": "What does the t-multiplier represent in the confidence interval formula for the mean response?",
+    "answer": "'t-multiplier' is a value obtained from the t-distribution table with (n-2) degrees of freedom, where n is the sample size."
+  },
+  {
+    "question": "What does the standard error of the fit represent in the confidence interval formula for the mean response?",
+    "answer": "'Standard error of the fit' depends on the mean square error (MSE), the sample size (n), how far in squared units the predictor value xh is from the average of the predictor values αx, or (xh-\\bar{x})^2, and the sum of the squared distances of the predictor values xi from the average of the predictor values αx, or \\sum(xi-\\bar{x})^2."
+  },
+  {
+    "question": "How can we affect the width of the confidence interval for the mean response?",
+    "answer": "The width of the confidence interval for μY can be affected by decreasing the mean square error (MSE), decreasing the confidence level, increasing the sample size n, having predictor values that are sufficiently spread out, and making xh closer to the average of the sample's predictor values αx."
+  },
+  {
+    "question": "What is the formula for the width of the confidence interval for the mean response?",
+    "answer": "'2 \\times (t_{(1-\\alpha/2, n-2)} \\times sqrt{MSE \\times \\left( \frac{1}{n} + \frac{(x_h-\\bar{x})^2}{\\sum(xi-\\bar{x})^2}\\right))'"
+  },
+  {
+    "question": "What is the role of Minitab in calculating the confidence interval for the mean response?",
+    "answer": "Minitab can calculate the 95% confidence interval for the mean response when the predictor value is xh. It reports the fitted value, standard error of the fit, and the 95% confidence interval."
+  },
+  {
+    "question": "What does the Minitab output tell us about the mean skin cancer mortality rate at 40 degrees north?",
+    "answer": "We can be 95% confident that the average skin cancer mortality rate of all locations at 40 degrees north is between 144.6 and 155.6 deaths per 10 million people."
+  },
+  {
+    "question": "What does Minitab warn us about when calculating the confidence interval for a latitude far from the mean of the sample's predictor values?",
+    "answer": "'X denotes an unusual point relative to predictor levels used to fit the model'"
+  },
+  {
+    "question": "When is it okay to use the formula for the confidence interval for the mean response?",
+    "answer": "It is okay when xh is within the range of the x values in the data set and when the 'LINE' conditions - linearity, independent errors, normal errors, equal error variances - are met."
+  }
+]

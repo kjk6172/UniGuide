@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is COMMNEWS-L?",
+    "answer": "COMMNEWS-L is a weekly update of news and information from the College of Communications at Penn State."
+  },
+  {
+    "question": "Where can I find the latest messages from COMMNEWS-L?",
+    "answer": "You can find the latest messages from COMMNEWS-L by visiting LISTS.PSU.EDU and accessing the COMMNEWS-L archives."
+  },
+  {
+    "question": "How can I subscribe to COMMNEWS-L?",
+    "answer": "You can subscribe to COMMNEWS-L by registering on LISTSERV at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can I unsubscribe from COMMNEWS-L?",
+    "answer": "To unsubscribe from COMMNEWS-L, you can use the subscribe or unsubscribe options on LISTSERV at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What formats are available for COMMNEWS-L archives?",
+    "answer": "The COMMNEWS-L archives are available in ATOM, RSS1, and RSS2 formats."
+  },
+  {
+    "question": "When does Penn State IT test systems?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What happens during the testing period for Penn State IT systems?",
+    "answer": "During the testing period, one or more services may not be available."
+  },
+  {
+    "question": "Who should I contact for comments and questions about LISTSERV or COMMNEWS-L?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Where can I find the privacy and legal statements for LISTSERV or COMMNEWS-L?",
+    "answer": "The privacy and legal statements can be found on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains LISTSERV and COMMNEWS-L?",
+    "answer": "LISTSERV and COMMNEWS-L are provided and maintained by Information Technology at Penn State."
+  }
+]

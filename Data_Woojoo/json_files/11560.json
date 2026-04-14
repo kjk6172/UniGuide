@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's main domain name?",
+    "answer": "The main domain name of the website is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can users log in to access the LISTSERV web interface?",
+    "answer": "Users can log in to access the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What service is provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is the LISTSERV service."
+  },
+  {
+    "question": "What time does Penn State IT test systems daily?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "During which time may one or more services not be available?",
+    "answer": "One or more services may not be available during the testing period from 5:00 a.m. to 7:00 a.m."
+  },
+  {
+    "question": "Where can users direct comments and questions about the service?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the purpose of the 'Register' section on the website?",
+    "answer": "The 'Register' section on the website is for subscribing or unsubscribing to LISTSERV lists."
+  },
+  {
+    "question": "What information is required during registration?",
+    "answer": "During registration, users need to provide an email address and a password."
+  },
+  {
+    "question": "Is there a 'Forgot Password' option on the website?",
+    "answer": "Yes, there is a 'Forgot Password?' option on the website."
+  },
+  {
+    "question": "What copyright information is displayed on the website?",
+    "answer": "The copyright information displayed on the website is ©Copyright 2020, The Pennsylvania State University."
+  }
+]

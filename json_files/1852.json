@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Jeanne Clery Campus Safety Act?",
+    "answer": "The Jeanne Clery Campus Safety Act (the Clery Act) is a federal consumer protection law that requires institutions of higher education participating in the federal student financial aid program to disclose information about certain crimes on campus."
+  },
+  {
+    "question": "What types of crimes does the Clery Act require institutions to disclose?",
+    "answer": "The Clery Act requires institutions to disclose statistics and information about Clery Act Crimes, which include crimes such as dating violence, domestic violence, sexual assault, stalking, and others."
+  },
+  {
+    "question": "What is the purpose of Timely Warnings?",
+    "answer": "Timely Warnings alert the campus community of Clery Act Crimes that pose a serious or continuing threat to the campus community."
+  },
+  {
+    "question": "What is the purpose of Emergency Notifications?",
+    "answer": "Emergency Notifications inform the campus community upon confirmation of a significant emergency or dangerous situation occurring on the campus that involves an immediate threat to the health or safety of students or employees."
+  },
+  {
+    "question": "What must institutions publish annually?",
+    "answer": "Institutions must publish an Annual Security Report containing Clery Act crime statistics and safety and security related policy statements."
+  },
+  {
+    "question": "What information about institutional disciplinary action must be disclosed in the Annual Security Report?",
+    "answer": "The Annual Security Report must disclose policy and procedures for institutional disciplinary action in cases of dating violence, domestic violence, sexual assault, and stalking."
+  },
+  {
+    "question": "What fire safety information must institutions disclose related to on-campus student housing facilities?",
+    "answer": "Institutions must disclose fire safety information related to on-campus student housing facilities, which includes a fire log that is open to public inspection and an annual fire safety report containing policy statements as well as fire statistics associated with each on-campus housing facility."
+  },
+  {
+    "question": "What procedures for missing students must institutions disclose?",
+    "answer": "Institutions must disclose missing student notification procedures that pertain to students residing in on-campus student housing."
+  },
+  {
+    "question": "Where can Clery Act crime statistics be submitted?",
+    "answer": "Clery Act crime statistics (and fire statistics related to on-campus student housing facilities) must be submitted to the U.S. Department of Education each fall through web-based data collection."
+  },
+  {
+    "question": "What is a Daily Crime Log?",
+    "answer": "A Daily Crime Log is a log of reported criminal incidents that is open to public inspections."
+  }
+]

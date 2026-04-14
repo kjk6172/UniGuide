@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What happens if our probability model involves three or more categories?",
+    "answer": "The chi-square statistic that we derived for two categories can be extended to accommodate any number of k categories."
+  },
+  {
+    "question": "How is the extension of the chi-square statistic calculated for k categories?",
+    "answer": "The extension of the chi-square statistic is calculated as: Q_k-1 = Σ(Y_i - np_i)^2 / np_i, where Y_i is the observed count and np_i is the expected count for each category."
+  },
+  {
+    "question": "What are the assumptions for the extension of the chi-square statistic?",
+    "answer": "The assumptions are that the experiment results in k mutually exclusive and exhaustive outcomes, and that the experiment is repeated n independent times."
+  },
+  {
+    "question": "Can you provide an example of the extension of the chi-square statistic for five categories?",
+    "answer": "In Example 16-3, a particular brand of candy-coated chocolate comes in five different colors (brown, yellow, orange, green, coffee), and the null hypothesis is that the probability of each color is specified. The calculation of the chi-square statistic for this example is shown in the text."
+  },
+  {
+    "question": "What is the practical meaning of 'degrees of freedom' in the context of the chi-square test?",
+    "answer": "The number of degrees of freedom represents the number of values that are 'free' to be any number, once the other values are determined. For example, with five categories and n = 580 candies, if we know the counts for four categories, then the count for the fifth category is immediately determined."
+  },
+  {
+    "question": "What is the null hypothesis in Example 16-3?",
+    "answer": "The null hypothesis in Example 16-3 states that the probability of each color (brown, yellow, orange, green, coffee) is specified: p_Br = 0.4, p_Y = 0.2, p_O = 0.2, p_G = 0.1, and p_C = 0.1."
+  },
+  {
+    "question": "What is the alternative hypothesis in Example 16-3?",
+    "answer": "The alternative hypothesis in Example 16-3 states that the probability of each color is not specified in the null: p_i not specified in null (many possible alternatives)."
+  },
+  {
+    "question": "What is the calculated value of Q_4 in Example 16-3?",
+    "answer": "The calculated value of Q_4 in Example 16-3 is 3.784."
+  },
+  {
+    "question": "What is the comparison for Q_4 in Example 16-3?",
+    "answer": "In Example 16-3, we compare our chi-square statistic Q_4 to a chi-square distribution with k−1 = 5−1 = 4 degrees of freedom: χ^2_{4,0.05}."
+  },
+  {
+    "question": "What is the conclusion from the comparison in Example 16-3?",
+    "answer": "Because Q_4 = 3.784 < χ^2_{4,0.05}, we fail to reject the null hypothesis. There is insufficient evidence at the 0.05 level to conclude that the distribution of the color of the candies differs from that specified in the null hypothesis."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of providing full name?",
+    "answer": "So we can reach out to you if needed"
+  },
+  {
+    "question": "What is the purpose of providing PennState ID?",
+    "answer": "(If applicable)"
+  },
+  {
+    "question": "What information is required for contact details?",
+    "answer": "Full name, PennState ID (if applicable), email address, phone"
+  },
+  {
+    "question": "Why do you need my email address?",
+    "answer": "So we can reach out to you if needed"
+  },
+  {
+    "question": "What information is necessary for issue details?",
+    "answer": "Problem URL, notes, location"
+  },
+  {
+    "question": "Why do you need the problem URL?",
+    "answer": "So we can debug the problem and get it fixed"
+  },
+  {
+    "question": "Why is my device location important?",
+    "answer": "Some WPSU services may require your device be located inside our broadcast region. Including the location reported by your device allows us to better diagnosis these issues."
+  },
+  {
+    "question": "What information is necessary for platform details?",
+    "answer": "IP Address, Operating System, Manufacturer / Product, Browser Name, User-Agent"
+  },
+  {
+    "question": "Why do you need my zip code?",
+    "answer": "Not specified in the context provided"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website for accessing the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can I find the L-RESEARCH home page?",
+    "answer": "The L-RESEARCH home page can be found on LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to log in to the LISTSERV web interface?",
+    "answer": "To log in to the LISTSERV web interface, you need an email address and password."
+  },
+  {
+    "question": "Where can I register for access to the LISTSERV web interface?",
+    "answer": "Registration can be done on the LISTSERV web interface at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV web interface?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option on the registration page."
+  },
+  {
+    "question": "Who maintains and provides this service?",
+    "answer": "This service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What are the hours of system testing for LISTSERV web interface?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV web interface?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements for the LISTSERV web interface?",
+    "answer": "The privacy and legal statements can be found on the LISTSERV web interface."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV web interface?",
+    "answer": "The copyright for 2020 belongs to The Pennsylvania State University."
+  }
+]

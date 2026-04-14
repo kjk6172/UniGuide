@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the new nanoengineered granular hydrogel bioink developed by Penn State researchers used for?",
+    "answer": "The new bioink is used for 3D printing biomaterials, aiming to achieve previously unattained levels of porosity, shape fidelity, and cell integration."
+  },
+  {
+    "question": "Who was recognized as 'Rising Star' for the work on the new granular hydrogel bioink?",
+    "answer": "Amir Sheikhi, a Penn State assistant professor of chemical engineering with a courtesy appointment in biomedical engineering."
+  },
+  {
+    "question": "What are the main limitations of 3D bioprinting using conventional bulk hydrogel bioinks?",
+    "answer": "The main limitation is the trade-off between shape fidelity and cell viability, which is regulated by hydrogel stiffness and porosity."
+  },
+  {
+    "question": "How does the Penn State researchers' approach address the 'jamming' issue in granular hydrogels?",
+    "answer": "Their approach addresses the issue by increasing the stickiness of microgels to each other, enabling the fabrication of granular hydrogel bioink with well-preserved microporosity, enhanced printability, and shape fidelity."
+  },
+  {
+    "question": "What is the premise behind the Penn State researchers' work on nanoengineered granular bioink?",
+    "answer": "The premise is that nanoparticles can adsorb onto polymeric microgel surfaces and reversibly adhere the microgels to each other, while not filling the pores among the microgels."
+  },
+  {
+    "question": "What are some potential applications of the nanoengineered granular bioink?",
+    "answer": "Potential applications include tissue engineering and regeneration, organ/tissue/disease models-on-a-chip, and in situ 3D bioprinting of organs."
+  },
+  {
+    "question": "Which journals recognized Amir Sheikhi as a Rising Star for this article?",
+    "answer": "Advanced Materials."
+  },
+  {
+    "question": "What is the purpose of the Rising Star series by Advanced Materials?",
+    "answer": "The Rising Star series is intended to celebrate the diversity of the international scientific communities served by the journals Advanced Science, Advanced Materials, Advanced Healthcare Materials and Small by collecting outstanding research articles on studies conceptualized and supervised by recognized early career researchers from around the world."
+  },
+  {
+    "question": "Which grants partially funded this research?",
+    "answer": "The Penn State Living Multifunctional Materials Collaborative Research Seed Grant Program, the Penn State Material Research Institute, and the College of Engineering's Materials Matter at the Human Level seed grants."
+  },
+  {
+    "question": "Who are the other authors of the paper?",
+    "answer": "Chemical engineering doctoral students Zaman Ataie and Sina Kheirabadi, chemical engineering undergraduate students Rhea Jiang and Carter Petrosky, mechanical engineering and biomedical engineering undergraduate student Christian Vollberg, mechanical engineering undergraduate student Jenna Wanjing Zhang, and biomedical engineering undergraduate student Alexander Kedzierski."
+  }
+]

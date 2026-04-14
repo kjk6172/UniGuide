@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the stretchable, rechargeable sticker that can detect real emotions called?",
+    "answer": "High-tech sticker"
+  },
+  {
+    "question": "Who led the team that created the high-tech sticker?",
+    "answer": "Scientists at Penn State"
+  },
+  {
+    "question": "What are some things measured by the high-tech sticker to detect emotions?",
+    "answer": "Skin temperature, heart rate, and other physiological responses"
+  },
+  {
+    "question": "Why is relying only on facial expressions to understand emotions misleading according to Huanyu 'Larry' Cheng?",
+    "answer": "People often don't visibly show how they truly feel, so combining facial expression analysis with other important physiological signals will lead to better mental health monitoring and support."
+  },
+  {
+    "question": "What does the high-tech sticker wirelessly transmit to mobile devices and the cloud?",
+    "answer": "Real-time measured data"
+  },
+  {
+    "question": "Does the high-tech sticker record personal information?",
+    "answer": "No, it only records signals, meaning personal privacy is protected through its design."
+  },
+  {
+    "question": "What potential benefits does Yangbo Yuan see for the high-tech sticker in terms of mental health?",
+    "answer": "It has the potential to help people who are struggling with their mental health, but maybe aren't being fully honest with others or even themselves about how much they are struggling."
+  },
+  {
+    "question": "What applications beyond emotion recognition does Huanyu 'Larry' Cheng see for this technology?",
+    "answer": "Potential applications include better understanding the mental and emotional state of non-verbal patients, identifying behavioral and psychological symptoms of dementia, recognizing opioid overdose, chronic wound monitoring, disease management, tracking neurodegenerative disease progression, and athletic performance."
+  },
+  {
+    "question": "Who funded the Penn State researchers' contributions to this work?",
+    "answer": "The U.S. National Institutes of Health and the U.S. National Science Foundation"
+  }
+]

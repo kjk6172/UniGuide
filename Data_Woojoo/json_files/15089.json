@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is ERM 430: Air Pollution Impacts to Terrestrial Ecosystems, offering 3 credits."
+  },
+  {
+    "question": "Which academic department offers this course?",
+    "answer": "This course is offered by the ERM (Environmental Resource Management) department."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "The course covers air pollutant sources, transport, meteorology, pollution dispersion and deposition trends, direct and indirect effects of air pollutants on terrestrial ecosystems (with an emphasis on plant life), ozone, sulfur dioxide, nitrogen oxides, particulate matter, halogens, combined pollutants leading to acidic atmospheric depositions, air pollutants as plant pathogens, diagnostics, factors affecting plant response, ecosystem decline and resiliency, pest interactions, assessment of loss, cost/benefit analysis leading to abatement, public awareness, development of National Ambient Air Quality Standards, compliance prevention of significant deterioration, and the Clean Air Act reforms of 1990."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course?",
+    "answer": "The enforced prerequisites for this course are BIOL 110 or FOR 308, and a minimum of 5th semester standing."
+  },
+  {
+    "question": "Is this course cross-listed with any other courses?",
+    "answer": "Yes, this course is cross-listed with PPEM 430."
+  },
+  {
+    "question": "What are the topics covered in relation to plant life in this course?",
+    "answer": "The course covers the direct and indirect effects of air pollutants on terrestrial ecosystems, with an emphasis on plant life. It discusses symptoms and eventual long-term accumulative effects to entire ecosystems caused by air pollutants as plant pathogens."
+  },
+  {
+    "question": "What are the topics covered in relation to air quality standards and regulations in this course?",
+    "answer": "The final parts of the course include perspectives of public awareness, development of National Ambient Air Quality Standards, compliance prevention of significant deterioration, and the Clean Air Act reforms of 1990."
+  },
+  {
+    "question": "What is the focus of the diagnostics and assessment sections in this course?",
+    "answer": "The diagnostics and assessment sections focus on methods for diagnosing the effects of air pollutants on terrestrial ecosystems, factors affecting plant response, ecosystem decline and resiliency, pest interactions, and assessment of loss."
+  },
+  {
+    "question": "What is the purpose of the cost/benefit analysis in this course?",
+    "answer": "The cost/benefit analysis in this course aims to evaluate the costs associated with air pollution impacts on terrestrial ecosystems and the benefits of implementing abatement measures."
+  },
+  {
+    "question": "What is the objective of the public awareness section in this course?",
+    "answer": "The public awareness section aims to provide an understanding of the importance of public awareness in addressing air pollution impacts on terrestrial ecosystems."
+  }
+]

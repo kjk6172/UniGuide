@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are ARIMA models and why are they beneficial?",
+    "answer": "ARIMA (Autoregressive Integrated Moving Average) models are a class of time series models that are useful because many time series have a regression structure. They were popularized by George Box and Gwilym Jenkins in 1976 and can be used to predict future values based on past data."
+  },
+  {
+    "question": "What is the difference between deterministic and stochastic processes?",
+    "answer": "Deterministic processes are those where each value is determined exactly by a mathematical formula, while stochastic processes have future values that can only be described through their probability distribution."
+  },
+  {
+    "question": "What is a stationary stochastic process?",
+    "answer": "A stationary stochastic process occurs when the probability distribution for the process is the same for all starting values of t. Such a process is completely defined by its mean, variance, and autocorrelation function."
+  },
+  {
+    "question": "What is an ARMA model?",
+    "answer": "An ARMA (Autoregressive Moving Average) model is a type of time series model that can be defined as Yt = ∑(i=1)^p phiiYt-i + at - ∑(j=1)^q thetajjat-j, where phi1...phip are autoregressive parameters, theta1...thetaqj are moving average parameters, and a1...at are a series of unknown random errors (or residuals)."
+  },
+  {
+    "question": "What is the Box-Jenkins backshift operator?",
+    "answer": "The Box-Jenkins backshift operator is defined by the relationship B^pXt = Xt-p, such that X1...Xt is any time series and p<t. It simplifies the ARMA model."
+  },
+  {
+    "question": "How do we handle nonstationary behavior in a time series?",
+    "answer": "Nonstationary behavior can be handled by extending the ARMA model using differences, replacing Yt with (1-B)^dYt, where d is the order of differencing. This results in the formal ARIMA(p, d, q) model."
+  },
+  {
+    "question": "What is a seasonal time series and how can it be incorporated into a Box-Jenkins framework?",
+    "answer": "A seasonal time series has a known number of seasons per timeframe (e.g., years). The general model for incorporating seasonality into a Box-Jenkins framework is φp(B)(1-B)^d(1-B^s)^DYt = θq(B)ΘQ(B^s)at, where p, d, and q are as defined earlier, s is the number of seasons per timeframe, D is the order of seasonal differencing, and P and Q are the autoregressive and moving average orders, respectively, when accounting for the seasonal shift."
+  },
+  {
+    "question": "What are the steps involved in implementing the Box-Jenkins methodology?",
+    "answer": "The Box-Jenkins methodology involves model identification (selecting a class of simple ARIMA models), model estimation (finding the autoregressive and moving average parameters via an optimization method like maximum likelihood), and diagnostic checking (studying the autocorrelations of the residual series to check for inadequacies)."
+  },
+  {
+    "question": "What is a stochastic process and why is it heavily studied?",
+    "answer": "A stochastic process is a collection of random variables indexed by time. It is heavily studied because it provides a mathematical framework for modeling and analyzing real-world phenomena that exhibit random behavior over time."
+  }
+]

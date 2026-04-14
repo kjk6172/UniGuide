@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can large amounts of inventory be uploaded to CHIMS when the Chemical Owner does not have existing records in LionSafe?",
+    "answer": "The Excel Template provided on the website can be used. Users should download the template, follow instructions outlined in the first tab to supply the required data, and email the completed template or questions to [email protected]"
+  },
+  {
+    "question": "Where is the Excel Template for uploading large amounts of inventory to CHIMS located on the website?",
+    "answer": "The Excel Template can be found under the 'Forms' section on the Chemical Inventory Management page."
+  },
+  {
+    "question": "What should be done with the completed Excel Template after filling in the required data?",
+    "answer": "Users should email the completed template or questions to [email protected]"
+  },
+  {
+    "question": "Who can be contacted for assistance with uploading large amounts of inventory to CHIMS using the provided Excel Template?",
+    "answer": "Diann Stedman at [email protected] or 814-865-6391"
+  },
+  {
+    "question": "What is the purpose of the Excel Template for uploading large amounts of inventory to CHIMS?",
+    "answer": "The template allows users to upload large amounts of inventory when the Chemical Owner does not already have existing records in LionSafe."
+  },
+  {
+    "question": "What information is required to be supplied in the Excel Template for uploading large amounts of inventory to CHIMS?",
+    "answer": "Users should follow instructions outlined in the first tab of the template to supply the required data."
+  },
+  {
+    "question": "Is there a specific email address to send the completed Excel Template for uploading large amounts of inventory to CHIMS?",
+    "answer": "Yes, users should email the completed template or questions to [email protected]"
+  },
+  {
+    "question": "What is the process for uploading large amounts of inventory to CHIMS using the provided Excel Template?",
+    "answer": "Users should download the template, follow instructions outlined in the first tab to supply the required data, and email the completed template or questions to [email protected]"
+  },
+  {
+    "question": "Can users upload large amounts of inventory to CHIMS without using the provided Excel Template?",
+    "answer": "It is not specified whether users can upload large amounts of inventory to CHIMS without using the provided Excel Template. However, the template is provided as a means for users to do so when they do not have existing records in LionSafe."
+  }
+]

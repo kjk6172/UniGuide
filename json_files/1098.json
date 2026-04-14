@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I view and pay my semester bill?",
+    "answer": "You can view and pay your bill in LionPATH."
+  },
+  {
+    "question": "When will I receive an email about my bill?",
+    "answer": "You will receive an email to your Penn State email account when your bill is available."
+  },
+  {
+    "question": "What happens if I don't pay my bill by the due date?",
+    "answer": "A 1.5 percent late-payment fee will be added and an enrollment hold will be placed on your account."
+  },
+  {
+    "question": "What payment options are available for bill payment in LionPATH?",
+    "answer": "Penn State accepts MasterCard, Discover, American Express, and VISA for bill payment in LionPATH. There is also an electronic check option with no surcharge."
+  },
+  {
+    "question": "Can I pay my bill by mail or phone?",
+    "answer": "Penn State cannot accept credit card payments by mail, phone, or in person."
+  },
+  {
+    "question": "How can I pay by electronic check?",
+    "answer": "To make an electronic check payment, you will need to provide the routing and account numbers for your checking account."
+  },
+  {
+    "question": "What is the address to send a check or money order for my bill payment?",
+    "answer": "You may pay by sending a check or money order, made payable to Penn State, to: The Pennsylvania State University, Office of the Bursar, 103 Shields Building, University Park, PA 16802-1200."
+  },
+  {
+    "question": "What is Flywire for International Payments?",
+    "answer": "Students who need to send international payments for their tuition can use Flywire, Penn State's preferred international payment method."
+  },
+  {
+    "question": "How can I request an itemized receipt for my payment?",
+    "answer": "To request an itemized receipt, please submit the itemized receipt request form."
+  },
+  {
+    "question": "What is Penn State's Installment Payment Plan?",
+    "answer": "Penn State's Installment Payment Plan allows you to pay over a period of several months, with payments divided into equal portions of the semester's charges."
+  }
+]

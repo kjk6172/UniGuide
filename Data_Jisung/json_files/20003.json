@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are urban growth boundaries and what is their intended purpose?",
+    "answer": "Urban growth boundaries are created by governments to concentrate urban development within a defined area, with the intention of decreasing negative impacts on people and the environment."
+  },
+  {
+    "question": "How can anti-sprawl policies increase water pollution according to Douglas Wrenn?",
+    "answer": "According to Wrenn, higher-density development has more impervious surfaces that cause runoff, which brings sediment, nitrogen, and phosphorus into bodies of water. Additionally, agriculture creates considerably more water pollution than low-density residential areas, and preventing development outside of urban growth boundaries can prevent the reduction of this pollution."
+  },
+  {
+    "question": "What are total maximum daily loads (TMDL) and what do they govern?",
+    "answer": "Total maximum daily loads (TMDL) are a part of the EPA's Clean Water Act. They govern how much of pollutants like nitrogen, phosphorus, and sediment are allowed in a body of water while still meeting water-quality standards."
+  },
+  {
+    "question": "What is the role of point source polluters in meeting TMDL regulations?",
+    "answer": "Point source polluters, such as wastewater treatment facilities and big factories, are legally bound to meet TMDL regulations. They are responsible for reducing pollution and are interested in getting nonpoint source polluters, specifically agriculture, involved in reducing pollution."
+  },
+  {
+    "question": "What did Wrenn's research show about the impact of land-use policy on meeting TMDL regulations?",
+    "answer": "Wrenn's research indicated that land-use policy can be a helper or a hindrance to meeting TMDL regulations. Land-use regulation where land-use planners have some ability to manage where and when land-use development takes place can help in meeting these regulations."
+  },
+  {
+    "question": "Where was Wrenn's research published?",
+    "answer": "Wrenn's research was published in the November 2019 issue of 'Resource and Energy Economics.'"
+  },
+  {
+    "question": "Who were the collaborators on Wrenn's research project?",
+    "answer": "The project included H. Allen Klaiber of The Ohio State University and David Newburn of the University of Maryland, in addition to Wrenn."
+  },
+  {
+    "question": "What is the significance of this research for land-use planners in urban areas?",
+    "answer": "This research is important for land-use planners in urban areas and especially in urbanizing and urban-fringe counties to understand, as it shows that anti-sprawl policies can lead to an increase in overall water quality damages if not managed properly."
+  },
+  {
+    "question": "What are nonpoint source polluters according to the EPA's water quality regulation?",
+    "answer": "Nonpoint source polluters, as defined by the EPA's water quality regulation, include everything else that is not a point source polluter. Agriculture falls under this category and is not regulated by the CWA."
+  },
+  {
+    "question": "What is the significance of agriculture in water pollution?",
+    "answer": "Agriculture creates considerably more water pollution than low-density residential areas, making it a significant contributor to water pollution."
+  }
+]

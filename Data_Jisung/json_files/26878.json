@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 5"
+  },
+  {
+    "question": "What procedures are covered in this lesson?",
+    "answer": "The procedures covered in this lesson are not explicitly stated, but it's implied they cover Minitab and R commands."
+  },
+  {
+    "question": "Where can I find the data sets used in this lesson?",
+    "answer": "The data sets used in this lesson can be found in a zip file named STAT501_Lesson05.zip."
+  },
+  {
+    "question": "What are the names of the text files containing data sets in the zip file?",
+    "answer": "The text files containing data sets in the zip file are babybirds.txt, bodyfat.txt, hospital_infct.txt, fev_dat.txt, iqsize.txt, pastry.txt, soapsuds.txt, stat_females.txt."
+  },
+  {
+    "question": "Is there any specific example given in this page?",
+    "answer": "No, the page only provides a reference to multiple linear regression help for Minitab, but no specific example is given."
+  },
+  {
+    "question": "What does the 'Previous' link lead to?",
+    "answer": "The 'Previous' link leads to the page covering the procedures in this lesson before the current one."
+  },
+  {
+    "question": "What does the 'Next' link lead to?",
+    "answer": "The 'Next' link leads to the Minitab Help 5: Multiple Linear Regression page."
+  },
+  {
+    "question": "Is there any mention of a specific lesson number in this page?",
+    "answer": "Yes, the page title is Software Help 5, implying that it's part of Lesson 5."
+  },
+  {
+    "question": "What is the purpose of this page?",
+    "answer": "This page serves as a help resource for procedures in Lesson 5, providing assistance with Minitab and R commands."
+  },
+  {
+    "question": "Is there any information about the content before or after this page?",
+    "answer": "No, the context provided only includes the content of this specific page. The 'Previous' and 'Next' links suggest that there are other pages related to this lesson."
+  }
+]

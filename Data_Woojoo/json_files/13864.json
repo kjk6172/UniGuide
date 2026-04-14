@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named STAT 200: Elementary Statistics."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 4 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers descriptive statistics, frequency distributions, probability, binomial and normal distributions, statistical inference, linear regression, and correlation."
+  },
+  {
+    "question": "What skills will students acquire after completing this course?",
+    "answer": "Students who have successfully completed this course will understand basic concepts of probability and statistical inference, including common graphical and numerical data summaries; notions of sampling from a population of interest, including the sampling distribution of a statistic; construction and interpretation of confidence intervals, test statistics, and p-values; and connections between probabilistic concepts like the normal distribution and statistical inference. They will also gain extensive experience in the use of statistical software to analyze data and the interpretation of its output."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in this course?",
+    "answer": "The enforced prerequisite at enrollment is placement into MATH 21 or higher."
+  },
+  {
+    "question": "Which degree program does this course belong to?",
+    "answer": "This course belongs to the Bachelor of Arts program."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for this course in terms of critical and analytical thinking?",
+    "answer": "The GenEd Learning Objective for this course in terms of critical and analytical thinking is not specified."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for this course in terms of key literacies?",
+    "answer": "The GenEd Learning Objective for this course in terms of key literacies is not specified."
+  },
+  {
+    "question": "Which general education category does this course fall under?",
+    "answer": "This course falls under the Quantification (GQ) general education category."
+  },
+  {
+    "question": "What type of statistics does this course focus on?",
+    "answer": "STAT 200 focuses on elementary statistics, which includes descriptive statistics, probability, binomial and normal distributions, statistical inference, linear regression, and correlation."
+  }
+]

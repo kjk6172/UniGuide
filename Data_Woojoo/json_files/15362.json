@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is IST 228?",
+    "answer": "IST 228 is a course titled 'Advanced Network Administration' worth 3 credits, offered as part of the Associate degree in Information Science and Technology (IST)."
+  },
+  {
+    "question": "What topics are covered in IST 228?",
+    "answer": "Topics covered in IST 228 include TCP/IP planning, installation, configuration, IP addressing, subnetting, routing, DHCP, WINS, address and name resolution protocols, DNS, and management of database, web, and mail servers."
+  },
+  {
+    "question": "What software does IST 228 involve hands-on experience with?",
+    "answer": "IST 228 involves hands-on experience with commercial software such as SQL Server, Exchange Server, and Internet Information Server."
+  },
+  {
+    "question": "Is IST 228 a required course for the Networking Option in the Associate degree of Information Science and Technology (IST)?",
+    "answer": "Yes, IST 228 is one of four courses required for the Networking Option in the Associate degree of Information Science and Technology (IST)."
+  },
+  {
+    "question": "What skills will students acquire upon completion of IST 228?",
+    "answer": "Upon completion of IST 228, IST students will be able to plan, install, configure, and troubleshoot TCP/IP. They will also understand IP addressing, subnetting, supernetting, routing, and configuration."
+  },
+  {
+    "question": "How are knowledge objectives in IST 228 evaluated?",
+    "answer": "Achievement of knowledge objectives in IST 228 will be evaluated by exam. Hands-on network administration and support activities will be evaluated by grading appropriate group and individual hands-on laboratory projects, scenarios, and case studies."
+  },
+  {
+    "question": "What is the enrollment size for IST 228 in most campuses offering the Associate degree in Information Sciences and Technology?",
+    "answer": "The majority of campuses offering the Associate degree in Information Sciences and Technology will have 20-30 students enrolled in IST 228."
+  },
+  {
+    "question": "When is IST 228 offered?",
+    "answer": "IST 228 is offered one semester each academic year."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in IST 228?",
+    "answer": "The enforced prerequisite at enrollment for IST 228 is IST 226."
+  },
+  {
+    "question": "What skills will students develop through appropriate collaborative and active learning projects, laboratory exercises, and related experiences in IST 228?",
+    "answer": "Students will develop administrative skills with database, server, and web software, as well as, the ability to foster communications, interpersonal, and group interaction skills."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of Google Calendar?",
+    "answer": "Google Calendar brings all your calendars together in one place, allowing you to manage work, personal life, and everything in between."
+  },
+  {
+    "question": "How can I add a task in Google Calendar?",
+    "answer": "You can add a task from right in Google Calendar, Gmail, or the Google Tasks app."
+  },
+  {
+    "question": "How do I set a due date for a task in Google Calendar?",
+    "answer": "Pick the day or time you'll want to complete the task by when adding or editing the task."
+  },
+  {
+    "question": "Can I share my calendar with others?",
+    "answer": "Yes, you can create a calendar that's accessible to everyone in your organization (or a subset of users)."
+  },
+  {
+    "question": "What is the purpose of Appointment Schedules in Google Calendar?",
+    "answer": "Appointment Schedules allow you to share your availability via a booking page, so external stakeholders, clients, and partners can book time with you."
+  },
+  {
+    "question": "What are RSVP options in Google Calendar?",
+    "answer": "RSVP options allow you to respond to meeting invitations with a location-specific RSVP."
+  },
+  {
+    "question": "Can I set and share my working hours in Google Calendar?",
+    "answer": "Yes, you can set and share your daily working routine."
+  },
+  {
+    "question": "Is it possible to migrate calendars from Microsoft or IBM to Google Calendar?",
+    "answer": "Yes. Calendar migration options are available for many types of calendars, including both Microsoft and IBM."
+  },
+  {
+    "question": "How can I ensure the security of my information in Google Calendar?",
+    "answer": "Your Google Account comes with built-in security designed to detect and block threats like spam, phishing, and malware. Plus, you can always control your privacy settings in your Google Account."
+  }
+]

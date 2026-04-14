@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses on protected websites."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting is using Cloudflare for both performance optimization and security enhancement."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the performance or security of the website."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' mean?",
+    "answer": "It means that the IP address from which you are accessing the website is 8.46.37.141. The 'Click to reveal' part indicates that the full IP address is hidden by default and can be revealed upon clicking."
+  },
+  {
+    "question": "What does Cloudflare do for a website?",
+    "answer": "Cloudflare provides performance optimization and security enhancement for websites. It helps in speeding up website load times, protecting against DDoS attacks, and blocking malicious traffic."
+  },
+  {
+    "question": "How can I protect my own website with Cloudflare?",
+    "answer": "To protect your own website with Cloudflare, you need to sign up for an account on their website and follow the instructions to set up Cloudflare for your domain."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare for a website?",
+    "answer": "The benefits of using Cloudflare for a website include improved performance, enhanced security, protection against DDoS attacks, and blocking of malicious traffic. Additionally, it can help in hiding email addresses from spammers."
+  }
+]

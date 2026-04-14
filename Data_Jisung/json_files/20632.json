@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the EHS training program area that lists all the training courses?",
+    "answer": "The EHS training program area lists all the training courses by program area. They can be searched using a specific term or filtered by program."
+  },
+  {
+    "question": "How can students access the training if they haven't taken a class on Penn State's Learning Resource Network (LRN)?",
+    "answer": "Students who are not receiving compensation from Penn State and have not yet taken a class on Penn State's Learning Resource Network (LRN) will first need to create an account using their Penn State access account. Navigate to the LRN and click on 'Login to LRN.' The links below will then take you to the correct training."
+  },
+  {
+    "question": "What should supervisors refer to for assistance in registering employees and generating reports?",
+    "answer": "Supervisors can reference the Guide to assist in registering employees and generating reports."
+  },
+  {
+    "question": "Which training program is required before employees and students are permitted to perform work utilizing shop equipment at Penn State?",
+    "answer": "Machine Shop Safety Training is required before employees and students are permitted to perform work utilizing shop equipment."
+  },
+  {
+    "question": "Who provides the Machine Shop Safety Training at Penn State?",
+    "answer": "Shop supervisors are responsible for providing the Machine Shop Safety Training. EHS does not provide machine shop training."
+  },
+  {
+    "question": "What is the purpose of 'General Shop Information' in the Machine Shop Safety Program?",
+    "answer": "'General Shop Information' is used to provide basic information to the users of the shop. It must be reviewed with shop users and visibly posted inside the shop."
+  },
+  {
+    "question": "What training is required for anyone who operates shop equipment regardless of the hazard category in the Machine Shop Safety Program?",
+    "answer": "'General Shop Safety Training' must be provided to any individual who is to operate shop equipment regardless of the hazard category."
+  },
+  {
+    "question": "What additional training is required if the shop equipment has been assigned a hazard level of either 'medium' or 'high' in the Machine Shop Safety Program?",
+    "answer": "'Equipment Specific Training' must also be provided if the shop equipment has been assigned a hazard level of either ‘medium' or ‘high'."
+  },
+  {
+    "question": "Where can supplemental documents for the Machine Shop Safety Program be found?",
+    "answer": "Supplemental documents for the Machine Shop Safety Program can be found at this link: <https://ehs.psu.edu/machine-shop-safety/forms>"
+  },
+  {
+    "question": "What is the format of the training provided in the Machine Shop Safety Program?",
+    "answer": "The training provided in the Machine Shop Safety Program is a one-time requirement under the PSU Machine Shop Safety Program and covers safe work practices."
+  }
+]

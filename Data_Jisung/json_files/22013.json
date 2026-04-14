@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (9837f3e6cc3f8d9b in this case) is a unique identifier assigned to each request that passes through the Cloudflare network."
+  },
+  {
+    "question": "What is my IP as shown by the website?",
+    "answer": "Your IP as shown by the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was JavaScript required to decode the email address?",
+    "answer": "JavaScript was required to decode the email address because it's a part of the process that Cloudflare uses to hide email addresses on websites and make them accessible only when JavaScript is enabled."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to prevent them from being accessed by malicious bots, which can lead to spamming or other unwanted activities."
+  },
+  {
+    "question": "What does Cloudflare do for website protection?",
+    "answer": "Cloudflare provides a service that protects websites from various threats such as DDoS attacks, malicious traffic, and email harvesting by bots. It also improves the performance of websites."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on my browser?",
+    "answer": "If you don't enable JavaScript on your browser, you won't be able to access email addresses that are hidden and protected by Cloudflare."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why might evacuation of a building be necessary?",
+    "answer": "Evacuation may be necessary for reasons such as fire, bomb scare, chemical spill, or an 'active shooter' event."
+  },
+  {
+    "question": "How can notification of a building evacuation occur?",
+    "answer": "Notification may take place through various means, including the Building Emergency Evacuation Plan (BEEP)."
+  },
+  {
+    "question": "What should be done when a fire alarm is sounded?",
+    "answer": "Fire alarms should only be activated when there is visible smoke or a fire in the building. All other evacuations should be done by word of mouth, unless otherwise directed by campus officials."
+  },
+  {
+    "question": "What is expected during an evacuation?",
+    "answer": "All persons will evacuate the building as quickly and orderly as possible, using designated evacuation routes. Once outside, a head count should be taken, and no one will re-enter the building until it has been declared safe."
+  },
+  {
+    "question": "Where should individuals gather after evacuating the Bradley Building?",
+    "answer": "After evacuating the Bradley Building, individuals should gather in the grassy area along Albemarle Street, beside the lower main student parking lot."
+  },
+  {
+    "question": "Where should individuals gather after evacuating the Edward M. Elias Science Building?",
+    "answer": "After evacuating the Edward M. Elias Science Building, individuals should gather in the grassy area along Albemarle Street, beside the lower main student parking lot."
+  },
+  {
+    "question": "Where should individuals gather after evacuating the M. S. Grumbacher Information Sciences and Technology Center?",
+    "answer": "After evacuating the M. S. Grumbacher Information Sciences and Technology Center, individuals should gather in the open field north of tennis courts."
+  },
+  {
+    "question": "Where should individuals gather after evacuating the Main Classroom Building / John J. Romano Administration Building?",
+    "answer": "After evacuating the Main Classroom Building / John J. Romano Administration Building, individuals can gather in either the grass area south of the faculty & staff parking lot (front) or the grass area on the upper (south) end of the soccer field (rear)."
+  },
+  {
+    "question": "Where should individuals gather after evacuating the Pullo Family Performing Arts Center / Lee R. Glatfelter Library Building?",
+    "answer": "After evacuating the Pullo Family Performing Arts Center / Lee R. Glatfelter Library Building, individuals can gather in either the wooded area south of the building (front) or the far end of the lower student parking lot (rear)."
+  },
+  {
+    "question": "What should be done if an individual is not accounted for during an evacuation?",
+    "answer": "Any persons not accounted for should be reported to University or emergency officials immediately."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I create a fitted line plot in Minitab?",
+    "answer": "To create a fitted line plot in Minitab, follow the procedure: Stat >> Regression >> Fitted Line Plot... In the boxes labeled 'Response (Y)' and 'Predictor (X)', specify your desired response and predictor variables respectively. After that, select OK."
+  },
+  {
+    "question": "What is a fitted line plot in Minitab?",
+    "answer": "A fitted line plot in Minitab is a graphical representation that provides the estimated regression function between a response y and a predictor x. It also includes a scatter plot of the data adorned with the estimated regression function."
+  },
+  {
+    "question": "How do I specify the response variable in Minitab's fitted line plot?",
+    "answer": "In the box labeled 'Response (Y)', you should specify your desired response variable for the fitted line plot."
+  },
+  {
+    "question": "How do I specify the predictor variable in Minitab's fitted line plot?",
+    "answer": "In the box labeled 'Predictor (X)', you should specify your desired predictor variable for the fitted line plot."
+  },
+  {
+    "question": "What happens after I select OK in Minitab's fitted line plot dialog box?",
+    "answer": "After selecting OK, a new window containing the fitted line plot will appear."
+  },
+  {
+    "question": "What data set is used as an example for creating a fitted line plot in Minitab?",
+    "answer": "The data set 'puttgolf.txt' contains data on the lengths of putts and the percentage of successful putts made by professional golfers during 15 tournaments."
+  },
+  {
+    "question": "What is the estimated linear relationship between y=success and x=length in the 'puttgolf.txt' dataset?",
+    "answer": "The estimated linear relationship between y=success and x=length in the 'puttgolf.txt' dataset is not explicitly provided, but it can be determined by using the fitted line plot command on this data set."
+  },
+  {
+    "question": "What type of putts are included in the 'puttgolf.txt' dataset?",
+    "answer": "The 'puttgolf.txt' dataset includes only putts that were 2 to 20 feet from the hole."
+  },
+  {
+    "question": "How many tournaments does the 'puttgolf.txt' dataset contain data for?",
+    "answer": "The 'puttgolf.txt' dataset contains data for 15 tournaments."
+  }
+]

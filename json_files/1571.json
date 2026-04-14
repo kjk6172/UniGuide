@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What services does the Penn State IT Service Desk offer?",
+    "answer": "The Penn State IT Service Desk can help with your Penn State Access Account, Canvas learning management system, Penn State email, general operating system (Windows/Mac OS) questions, general web browser questions, and software listed on the Technical Requirements page."
+  },
+  {
+    "question": "How can I contact the Penn State IT Service Desk for technical support?",
+    "answer": "You can reach them via phone at 1-800-252-3592 (toll-free within the United States, option 4) or 1-814-865-0047 (local and international calls), or use the Penn State IT Virtual Agent to start chatting."
+  },
+  {
+    "question": "What should I do if I have a computer or technical issue not listed on the service desk's website?",
+    "answer": "Contact them, and they will do their best to help you!"
+  },
+  {
+    "question": "Where can I find training resources for software programs at Penn State?",
+    "answer": "On the Technology Trainings page."
+  },
+  {
+    "question": "Is the Penn State IT Service Desk available 24/7?",
+    "answer": "Yes, they are available for technical support via phone and chat 24 hours a day, 7 days a week."
+  },
+  {
+    "question": "Can the Penn State IT Service Desk help me with password assistance for my Penn State Access Account?",
+    "answer": "Yes, they can."
+  },
+  {
+    "question": "What software is listed on the Technical Requirements page at Penn State?",
+    "answer": "The specific software isn't mentioned in the provided context, but the service desk can help with software listed on that page."
+  },
+  {
+    "question": "Can I get help with using a specific software program from the Penn State IT Service Desk?",
+    "answer": "Yes, if you need help learning to use a software program, you can find training and other resources on their Technology Trainings page."
+  },
+  {
+    "question": "What is the toll-free number for the Penn State IT Service Desk within the United States?",
+    "answer": "1-800-252-3592, option 4"
+  },
+  {
+    "question": "What is the local and international call number for the Penn State IT Service Desk?",
+    "answer": "1-814-865-0047"
+  }
+]

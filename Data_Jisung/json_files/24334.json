@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted and can only be decoded with JavaScript on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including hiding email addresses to protect them from spammers and malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on the psu.edu website?",
+    "answer": "Email addresses on the psu.edu website are hidden to prevent them from being accessed by malicious bots due to its protection by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID and what does it represent?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141, but it's important to note that this may not be your actual IP address due to the use of Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both performance and security enhancements provided by Cloudflare."
+  }
+]

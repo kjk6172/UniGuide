@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the graduate level course?",
+    "answer": "The name of the graduate level course is 'Data Description'."
+  },
+  {
+    "question": "Who is this course intended for?",
+    "answer": "This course is intended for graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "What is the format of this course?",
+    "answer": "This course is cohort-based, which means that there is an established start and end date, and that you will interact with other students throughout the course."
+  },
+  {
+    "question": "What skills will students acquire upon completion of this course?",
+    "answer": "Upon completion of this course, students will appreciate and understand the role of statistics in their own field of study, develop an ability to apply appropriate statistical methods to summarize and analyze data for some routine experimental settings, make sense of data and report results appropriately, perform appropriate statistical techniques using Minitab and interpret the results/outputs."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Topics covered in this course include Introductory Statistics, Applied Statistics, Data Analysis, Summary Statistics, Probability, Confidence Intervals, Hypothesis Testing, p-values, and Statistical Inference."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to provide an introduction to the basic concepts of probability, common distributions, statistical methods, and data analysis for graduate students."
+  },
+  {
+    "question": "Is there a specific software used in this course?",
+    "answer": "Yes, Minitab is the software used in this course for performing appropriate statistical techniques."
+  },
+  {
+    "question": "What can students expect to be able to do after completing this course?",
+    "answer": "After completing this course, students will be able to make sense of data and report results appropriately for inclusion in their thesis or paper."
+  },
+  {
+    "question": "What is the significance of this course for graduate students?",
+    "answer": "This course is significant for graduate students as it provides a foundation in statistics, which is essential for many fields of study and research."
+  },
+  {
+    "question": "How does this course help students in their thesis or paper writing?",
+    "answer": "This course helps students in their thesis or paper writing by providing them with the skills to make sense of data, perform appropriate statistical techniques using Minitab, and interpret the results/outputs."
+  }
+]

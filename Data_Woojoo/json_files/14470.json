@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is CYBER 454: Computer and Cyber Forensics, offering 3 credits."
+  },
+  {
+    "question": "What are the fundamental issues and concepts covered in this course?",
+    "answer": "The course covers fundamental issues and concepts of computer forensics."
+  },
+  {
+    "question": "What aspects of computer and cyber crime will students learn about in this course?",
+    "answer": "Students will learn different aspects of computer and cyber crime."
+  },
+  {
+    "question": "What methods will students learn to perform in this course?",
+    "answer": "Students will learn methods to uncover, protect, exploit, and document digital evidence."
+  },
+  {
+    "question": "What tools will students be exposed to in this course?",
+    "answer": "Students will be exposed to different types of tools (both software and hardware)."
+  },
+  {
+    "question": "What is the focus of IST 454?",
+    "answer": "IST 454 focuses on computer and cyber forensics."
+  },
+  {
+    "question": "What will be the major component of the course?",
+    "answer": "A major component of the course will be several hands-on exercises and a final team-based project."
+  },
+  {
+    "question": "What skills will students develop in this course?",
+    "answer": "Students will develop writing, speaking, and practical skills through application of the concepts, theories, and technologies that define the course."
+  },
+  {
+    "question": "What legal perspectives are integrated throughout the course?",
+    "answer": "Integrated throughout are perspectives of computer and related legal process, including computer crimes from state and federal law."
+  },
+  {
+    "question": "What prerequisites are enforced for this course at enrollment?",
+    "answer": "Enforced Prerequisite at Enrollment: C or better in IST 220 or SRA 221 or CYBER 221."
+  }
+]

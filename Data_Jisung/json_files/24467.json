@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "A Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does the IP address 8.46.37.141 represent?",
+    "answer": "The IP address 8.46.37.141 is the IP address of the device or server that sent the request to the website you are visiting."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare provides performance and security enhancements for websites, including protection against malicious bots, email address obfuscation, content delivery network services, and DDoS mitigation."
+  },
+  {
+    "question": "What is a Content Delivery Network (CDN)?",
+    "answer": "A Content Delivery Network (CDN) is a geographically distributed network of servers that deliver content to users based on their location, aiming to improve website performance and reduce latency."
+  },
+  {
+    "question": "What is DDoS mitigation?",
+    "answer": "DDoS mitigation refers to the techniques and services used to prevent or minimize the impact of a Distributed Denial of Service (DDoS) attack, which aims to make a website unavailable by overwhelming it with traffic."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of the research conducted at Penn State?",
+    "answer": "The research focuses on manipulating support structures made of soft, squishy, water-absorbing microscale materials to create customizable scaffolds that partially mimic the physical properties of natural mammalian tissues."
+  },
+  {
+    "question": "What are the GelMA granular hydrogel scaffolds composed of?",
+    "answer": "The GelMA granular hydrogel scaffolds comprise hydrogel microparticles known as microgels that can be squeezed against each other and confine cells among them at varying extents."
+  },
+  {
+    "question": "How does adjusting the packing density of microgels within the scaffold affect cell behavior?",
+    "answer": "Adjusting the packing density of microgels within the scaffold allows researchers to control how cells behave, creating environments that promote cell migration and proliferation or restrict locomotion."
+  },
+  {
+    "question": "What are some potential applications of this research?",
+    "answer": "The research could lead to more effective medical treatments such as wound healing, cancer therapy, and even organ regeneration."
+  },
+  {
+    "question": "How could loosely packed scaffolds be beneficial for wound healing?",
+    "answer": "Loosely packed scaffolds create larger pores that are ideal for promoting cell infiltration and tissue integration, which could promote wound healing and integration of new tissue into the body."
+  },
+  {
+    "question": "What kind of control over cell behavior could densely packed scaffolds provide?",
+    "answer": "Densely packed scaffolds cause cells to adopt a more confined, elongated shape and restrict locomotion. This kind of control over cell behavior could be especially useful in modeling confined, solid tissues and testing treatments to inhibit cell migration."
+  },
+  {
+    "question": "What is the potential for customizing scaffolds for individual patients?",
+    "answer": "The researchers propose a future where they can create scaffolds that are custom designed for individual patients, providing more personalized and effective treatments."
+  },
+  {
+    "question": "How could these hydrogel-developed tissue models improve disease studies and treatment?",
+    "answer": "These hydrogel scaffolds with varying mechanical properties could lead to more accurate models of human tissues, enabling scientists to better study how diseases like cancer progress and test new drugs in a laboratory setting."
+  },
+  {
+    "question": "What is the next step for the research team?",
+    "answer": "The team plans to test how the materials work with human tissue and investigate scaling-up production of the hydrogel scaffolds while maintaining consistent quality."
+  }
+]

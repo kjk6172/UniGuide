@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is one primary use of an estimated regression line?",
+    "answer": "One primary use of an estimated regression line is to determine whether or not a linear relationship exists between the predictor and the response."
+  },
+  {
+    "question": "How can we calculate a confidence interval for the slope parameter in a regression line?",
+    "answer": "We can calculate a confidence interval for the slope parameter as a way of determining whether a linear relationship does exist."
+  },
+  {
+    "question": "What is another primary use of an estimated regression line when we are interested in knowing the value of the mean response for a given value of the predictor?",
+    "answer": "When we are interested in knowing the value of the mean response for a given value of the predictor, we can calculate a confidence interval for the mean."
+  },
+  {
+    "question": "What is another primary use of an estimated regression line when we are interested in knowing the value of a new observation for a given value of the predictor?",
+    "answer": "When we are interested in knowing the value of a new observation for a given value of the predictor, we can calculate a prediction interval for the new observation."
+  },
+  {
+    "question": "What is the symbol used to represent the response variable in a regression line?",
+    "answer": "The symbol used to represent the response variable in a regression line is y."
+  },
+  {
+    "question": "What is the symbol used to represent the predictor variable in a regression line?",
+    "answer": "The symbol used to represent the predictor variable in a regression line is x."
+  },
+  {
+    "question": "What does the term 'confidence interval' refer to in the context of regression analysis?",
+    "answer": "In the context of regression analysis, a confidence interval refers to an estimate of the range within which the true value of a parameter lies with a specified level of certainty."
+  },
+  {
+    "question": "What does the term 'prediction interval' refer to in the context of regression analysis?",
+    "answer": "In the context of regression analysis, a prediction interval refers to an estimate of the range within which a future observation is likely to fall with a specified level of certainty."
+  },
+  {
+    "question": "What is the formula for the estimated regression line?",
+    "answer": "The formula for the estimated regression line is \n\that{\\hat{y}}=\\hat{{\\alpha}}+\\hat{{\\beta}}(x-\\bar{x})"
+  }
+]

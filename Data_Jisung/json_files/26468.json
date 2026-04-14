@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course STAT 415 about?",
+    "answer": "STAT 415: Introduction to Mathematical Statistics is a course offered by Penn State's Department of Statistics as part of the Online Master of Applied Statistics program. The course notes are designed to help students answer research questions using statistics and probability."
+  },
+  {
+    "question": "What is the source for the number of American internet users?",
+    "answer": "The number of American internet users (230,630,000) in Example 1 comes from World Bank data for the year 2008."
+  },
+  {
+    "question": "What is 'p-hat' in statistics?",
+    "answer": "'p-hat' is a symbol used to denote the proportion in a sample with a particular characteristic."
+  },
+  {
+    "question": "How can a confidence interval help in answering research questions?",
+    "answer": "A confidence interval is a range or interval of values that can be calculated using data from a sample. It provides a range within which the true, unknown population parameter (such as a proportion) is likely to fall with a certain level of confidence."
+  },
+  {
+    "question": "What are the types of population parameters and sample statistics addressed in Sections 6 and 7 of the course?",
+    "answer": "In Sections 6 and 7, the course focuses on deriving good point estimates and confidence intervals for population parameters like mean, variance, proportion, and differences between means or proportions, as well as for sample statistics like sample mean, sample variance, and sample proportion."
+  },
+  {
+    "question": "What is a hypothesis test in statistics?",
+    "answer": "A hypothesis test is a statistical method used to evaluate whether the data support a null hypothesis or an alternative hypothesis. It helps answer questions about population parameters based on sample statistics."
+  },
+  {
+    "question": "What are nonparametric methods in statistics?",
+    "answer": "Nonparametric methods are statistical techniques that do not make assumptions about the distribution of the underlying data. They are used to analyze data without making specific distributional assumptions, such as normality."
+  },
+  {
+    "question": "What is a chi-square goodness-of-fit test?",
+    "answer": "A chi-square goodness-of-fit test is a statistical method used to assess whether a set of data follows a particular probability distribution."
+  },
+  {
+    "question": "What is the purpose of resampling data in statistics?",
+    "answer": "Resampling data is used as a way of learning the distribution of a sample statistic, such as the mean or variance, without making distributional assumptions."
+  },
+  {
+    "question": "What is the Kolmogorov-Smirnov goodness-of-fit test?",
+    "answer": "The Kolmogorov-Smirnov goodness-of-fit test is a statistical method used to assess whether a set of data follows a particular probability distribution."
+  }
+]

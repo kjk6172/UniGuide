@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for protection against malicious bots and spammers."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare offers performance and security improvements for websites, including caching static content, optimizing images, and blocking harmful traffic."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (983944dd9cc83932) is a unique identifier for the data request and response, helping with troubleshooting and logging."
+  },
+  {
+    "question": "What is the IP address shown in the context?",
+    "answer": "The IP address shown in the context is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website in the context?",
+    "answer": "Performance and security for the website in the context are provided by Cloudflare."
+  },
+  {
+    "question": "What happens if I try to access an email address on a website protected by Cloudflare without JavaScript enabled?",
+    "answer": "Without JavaScript enabled, you will not be able to decode and view the email address due to Cloudflare's protection measures."
+  },
+  {
+    "question": "What is the significance of 'psu.edu' in the context?",
+    "answer": "The domain 'psu.edu' refers to Pennsylvania State University, which has a website protected by Cloudflare."
+  }
+]

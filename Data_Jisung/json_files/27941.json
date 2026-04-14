@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and what are its credits?",
+    "answer": "The course is ASTRO 10: Elementary Astronomy, and it carries 2 credits."
+  },
+  {
+    "question": "Who can take this course for credit?",
+    "answer": "Students who have not passed ASTRO 1, ASTRO 5, ASTRO 6, or ASTRO 7N can take this course for credit."
+  },
+  {
+    "question": "What degree requirements does this course meet?",
+    "answer": "This course meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What is the purpose of ASTRO 10?",
+    "answer": "ASTRO 10 is an introductory course for non-science majors, providing a broad introduction to Astronomy."
+  },
+  {
+    "question": "What topics does ASTRO 10 cover?",
+    "answer": "ASTRO 10 covers planets, the Sun and other stars, exoplanets, red giants, white dwarfs, neutron stars, black holes, supernovae, galaxies, dark matter, and more."
+  },
+  {
+    "question": "What will students learn about in ASTRO 10?",
+    "answer": "Students will learn how these objects form and change, how the universe formed and changes (cosmology), and where Earth fits in the vast scheme of things."
+  },
+  {
+    "question": "What is the goal of ASTRO 10?",
+    "answer": "The goal of this course is to cover most of the areas of modern astronomy at a level which requires only basic mathematics."
+  },
+  {
+    "question": "What are the General Education learning objectives for ASTRO 10?",
+    "answer": "The GenEd learning objectives for ASTRO 10 are Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What will students learn about in terms of their relative place, orientation, and motion in space?",
+    "answer": "Students will learn about daily and yearly sky motions, phases of the moon, and conditions on Earth (arctic, tropics, and seasonal changes)."
+  },
+  {
+    "question": "What physics concepts are discussed in ASTRO 10?",
+    "answer": "The basic physics of gravity, light, and atoms are discussed in the context of the process of science."
+  }
+]

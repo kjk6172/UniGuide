@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who should provide the name of the person requesting the tour?",
+    "answer": "First, Last"
+  },
+  {
+    "question": "What email address will be used to communicate about the tour?",
+    "answer": "Email address"
+  },
+  {
+    "question": "What mobile phone number should be provided for the day of the tour?",
+    "answer": "Mobile phone number for the day of the tour"
+  },
+  {
+    "question": "Which department or unit is requesting the tour?",
+    "answer": "Department or unit requesting the tour"
+  },
+  {
+    "question": "What is the affiliation of the tour group?",
+    "answer": "Affiliation of the tour group"
+  },
+  {
+    "question": "How many people are expected on this tour?",
+    "answer": "Approximately how many people will be expected on this tour"
+  },
+  {
+    "question": "What is the URL address for a 'Welcome' sign in the lobby, if required?",
+    "answer": "If you require a \"Welcome\" sign in the lobby, please provide the URL address"
+  },
+  {
+    "question": "What is the preferred date and time of the tour?",
+    "answer": "Preferred date and time of the tour: Date, Preferred date and time of the tour: Time"
+  },
+  {
+    "question": "Which tour is 45 minutes in length and given by an industry liaison for the institute?",
+    "answer": "45 minutes in length and given by an industry liaison for the institute."
+  },
+  {
+    "question": "Which tour is 1 hour long and will be given by one or more of the user facility directors?",
+    "answer": "1 hour in length and will be given by one or more of the user facility directors. Focus on the parts of MRI that could be involved in start-up-package discussions with the candidate."
+  }
+]

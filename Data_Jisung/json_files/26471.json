@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the course?",
+    "answer": "STAT 414: Introduction to Probability Theory"
+  },
+  {
+    "question": "Who developed the course notes for STAT 414?",
+    "answer": "Penn State's Department of Statistics"
+  },
+  {
+    "question": "What license is used for these course notes?",
+    "answer": "CC BY-NC 4.0"
+  },
+  {
+    "question": "Is this course part of any program?",
+    "answer": "Yes, it's part of the Online Master of Applied Statistics program offered by Penn State's World Campus."
+  },
+  {
+    "question": "Where can current students find their syllabus and other resources?",
+    "answer": "Canvas"
+  },
+  {
+    "question": "How can one enroll in the course for credit?",
+    "answer": "Please see 'How to enroll in a course' on the World Campus website."
+  },
+  {
+    "question": "What is the primary focus of Section 1 in STAT 414?",
+    "answer": "Developing an understanding of various ways to assign probability to chance events and learning the fundamental properties of probability."
+  },
+  {
+    "question": "In Section 2, what are discrete random variables and discrete probability distributions?",
+    "answer": "Discrete random variables are variables whose possible outcomes can be counted. Discrete probability distributions provide formulas for calculating the probability of an event when certain conditions are met."
+  },
+  {
+    "question": "What is investigated in Section 3 regarding continuous random variables?",
+    "answer": "Probability distributions of continuous random variables, which have outcomes that fall on an infinite interval."
+  },
+  {
+    "question": "What will be covered in Section 4 of STAT 414?",
+    "answer": "Extension of definitions and concepts learned in Sections 2 and 3 to the case of two random variables, including joint probability distribution, correlation coefficient, conditional probability distribution, bivariate normal distribution."
+  }
+]

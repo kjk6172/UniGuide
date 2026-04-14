@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the regression estimates for the Ordinary Least Squares (OLS) method in the Quality Measurements dataset?",
+    "answer": "For the Quality Measurements dataset, the OLS estimate for β̈ is 29.2342 and the p-value is 0.0276."
+  },
+  {
+    "question": "What are the regression estimates for Andrew's Sine method in the Quality Measurements dataset?",
+    "answer": "For the Quality Measurements dataset, the Andrew's Sine estimate for β̈ is 29.0080 and the p-value is 0.0177."
+  },
+  {
+    "question": "What are the regression estimates for Huber's Method in the Quality Measurements dataset?",
+    "answer": "For the Quality Measurements dataset, the Huber's Method estimate for β̈ is 29.5428 and the p-value is 0.0204."
+  },
+  {
+    "question": "What are the regression estimates for Tukey's Biweight method in the Quality Measurements dataset?",
+    "answer": "For the Quality Measurements dataset, the Tukey's Biweight estimate for β̈ is 29.1399 and the p-value is 0.0203."
+  },
+  {
+    "question": "Which method among M-estimators produces the most significant values for the regression estimates in the Quality Measurements dataset?",
+    "answer": "In the Quality Measurements dataset, Andrew's Sine method appears to produce the most significant values for the regression estimates."
+  },
+  {
+    "question": "What are the p-values for β́ in the Quality Measurements dataset for each of the M-estimators?",
+    "answer": "For the Quality Measurements dataset, the p-values for β́ are 0.0045 (OLS), 0.0024 (Andrew's Sine), 0.0036 (Huber's Method), and 0.0030 (Tukey's Biweight)."
+  },
+  {
+    "question": "What are the p-values for β̈ in the Quality Measurements dataset for each of the M-estimators?",
+    "answer": "For the Quality Measurements dataset, the p-values for β̈ are 0.0276 (OLS), 0.0177 (Andrew's Sine), 0.0204 (Huber's Method), and 0.0203 (Tukey's Biweight)."
+  },
+  {
+    "question": "What is the reason for proceeding with residual diagnostics after comparing M-estimators with the ordinary least squares estimator?",
+    "answer": "Residual diagnostics are needed to weigh the pros and cons of using a method like Andrew's Sine over ordinary least squares, considering factors such as interpretability, assumptions, etc."
+  },
+  {
+    "question": "What is the next topic after discussing robust regression examples in the Quality Measurements dataset?",
+    "answer": "The next topic is Resistant Regression Methods."
+  }
+]

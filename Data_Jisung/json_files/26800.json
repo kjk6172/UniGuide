@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the research question in Example 28-5?",
+    "answer": "The research question in Example 28-5 involves studying one group, namely college students, and calculating a confidence interval for the mean length of the pointer finger."
+  },
+  {
+    "question": "What is the null hypothesis in Example 28-6?",
+    "answer": "The null hypothesis in Example 28-6 is that the mean IQ score of graduating college seniors is equal to 115."
+  },
+  {
+    "question": "What statistical method would be appropriate for testing if the median annual income of American households is greater than $40,000?",
+    "answer": "The sign test or signed rank test for one median would be appropriate for testing if the median annual income of American households is greater than $40,000."
+  },
+  {
+    "question": "What statistical method should be used when comparing the heights of first-born and second-born twins?",
+    "answer": "A paired t-test for a mean difference would be appropriate when comparing the heights of first-born and second-born twins."
+  },
+  {
+    "question": "What statistical method is used to compare the gas mileage of two different vehicles, Toyota Camry and Volkswagen Passat?",
+    "answer": "A two-sample t-test for the difference in two means would be appropriate for comparing the gas mileage of two different vehicles."
+  },
+  {
+    "question": "What statistical method is used to test if the resting pulse rates of adult males and females differ?",
+    "answer": "A two-sample t-test for one mean would be appropriate for testing if the resting pulse rates of adult males and females differ."
+  },
+  {
+    "question": "What statistical method is used when comparing more than two independent groups with a continuous response?",
+    "answer": "One-factor analysis of variance would be appropriate when comparing more than two independent groups with a continuous response."
+  },
+  {
+    "question": "What statistical method should be used for a 'what is it?' question about one group with a continuous response?",
+    "answer": "Calculating a confidence interval would be appropriate for a 'what is it?' question about one group with a continuous response."
+  },
+  {
+    "question": "What statistical method should be used for a 'is it this?' question about one group with a continuous response?",
+    "answer": "Conducting a hypothesis test would be appropriate for a 'is it this?' question about one group with a continuous response."
+  },
+  {
+    "question": "What statistical method should be used when comparing the heights of first-born and second-born twins, taking into account their dependence?",
+    "answer": "A paired t-test for a mean difference would be appropriate when comparing the heights of first-born and second-born twins, taking into account their dependence."
+  }
+]

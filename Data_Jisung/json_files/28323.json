@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is GEOSC 210: Geoscience Data Analytics, offering 3 credits."
+  },
+  {
+    "question": "What are the modern geoscience careers requirements that this course aims to address?",
+    "answer": "This course aims to equip students with numerical skills for managing and analyzing data, solving quantitative problems, statistical analysis, projection, and effective presentation of interpretations."
+  },
+  {
+    "question": "What are the five major objectives of this course?",
+    "answer": "The five major objectives are: (1) Overview of geoscience data, (2) Fundamentals of a programming language, (3) Use of programming skills for numerical and statistical analyses, (4) Integration and analysis of multiple datasets, (5) Data summarization and effective presentation."
+  },
+  {
+    "question": "Which programming languages are students trained in during this course?",
+    "answer": "Students are trained in widely used programming languages such as Python or Matlab."
+  },
+  {
+    "question": "What types of geoscience data does the course cover?",
+    "answer": "The course covers different types of geoscience data, including regression, import/export, conditional subsetting, creating and using database structures and design, queries, and metadata."
+  },
+  {
+    "question": "What is the assessment method for this course?",
+    "answer": "Assessment includes hands-on activities, follow-on homework problems, and a capstone project."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in GEOSC 210?",
+    "answer": "The prerequisite for this course is either GEOSC 1 or GEOSC 20."
+  },
+  {
+    "question": "Which General Education objectives does this course address?",
+    "answer": "This course addresses the General Education objectives of Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "How is the course structured?",
+    "answer": "The course is structured in three units: Unit 1 introduces geoscience data and data analysis; Unit 2 applies these principles in a basic programming environment; Unit 3 reinforces programming concepts and develops advanced data analytics skills; Unit 4 applies and synthesizes the concepts and skills covered in the previous units for the capstone project."
+  },
+  {
+    "question": "What is the capstone project in this course?",
+    "answer": "The capstone project involves students integrating several data sets to interpret a complex geoscience problem in the last few weeks of the course."
+  }
+]

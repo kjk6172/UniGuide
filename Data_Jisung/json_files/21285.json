@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the project funded by the National Science Foundation from 2017 to 2020?",
+    "answer": "Network Representation Learning III: Small: Learning Latent Representations of Heterogeneous Information Networks"
+  },
+  {
+    "question": "Who are the sponsors of the project mentioned above?",
+    "answer": "National Science Foundation"
+  },
+  {
+    "question": "What is the total amount granted for the project mentioned above?",
+    "answer": "$499,635"
+  },
+  {
+    "question": "Which academic conference accepted a paper titled 'Modeling Dynamic Competition on Crowdfunding Markets' in 2018?",
+    "answer": "International Conference on World Wide Web (WWW 2018)"
+  },
+  {
+    "question": "Which conference accepted a paper titled 'Learning Embeddings of Intersections on Road Networks' in 2019?",
+    "answer": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2019)"
+  },
+  {
+    "question": "Which conference accepted a paper titled 'Deep Image-based Spatio-Temporal Network for Travel Time Estimation' in 2019?",
+    "answer": "ACM International Conference on Information and Knowledge Management (CIKM 2019)"
+  },
+  {
+    "question": "Which conference accepted a paper titled 'One-Class Order Embedding Learning for Dependency Relation Prediction' in 2019?",
+    "answer": "42nd International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2019)"
+  },
+  {
+    "question": "Which conference accepted a paper titled 'Cuckoo Feature Hashing: Dynamic Weight Sharing for Sparse Analytics' in 2018?",
+    "answer": "Twenty-Seventh International Joint Conference on Artificial Intelligence (IJCAI 2018)"
+  },
+  {
+    "question": "Which conference accepted a paper titled 'A Comprehensive Study on Social Network Mental Disorders Detection via Online Social Media Mining' in 2018?",
+    "answer": "International Conference on Data Engineering (ICDE 2018)"
+  },
+  {
+    "question": "Which conference accepted a paper titled 'Adaptive Lightweight Regularization Tool for Complex Analytics' in 2018 and received the Best Paper Award – Runner Up?",
+    "answer": "International Conference on Data Engineering (ICDE 2018)"
+  }
+]

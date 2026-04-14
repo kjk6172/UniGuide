@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a time series?",
+    "answer": "A sequence of measurements of the same variable(s) made over time. Usually, the measurements are made at evenly spaced times."
+  },
+  {
+    "question": "What does 't' represent in a time series?",
+    "answer": "'t' represents the time period in a time series. For example, y_t means y measured in time period t."
+  },
+  {
+    "question": "What is an autoregressive model?",
+    "answer": "An autoregressive model is when a value from a time series is regressed on previous values from that same time series. For example, y_t on y_{t-1}."
+  },
+  {
+    "question": "What does the order of an autoregression represent?",
+    "answer": "The order of an autoregression is the number of immediately preceding values in the series that are used to predict the value at the present time. So, a first-order autoregression uses the value at the previous time period."
+  },
+  {
+    "question": "What is the autocorrelation function (ACF) in the context of time series?",
+    "answer": "The coefficient of correlation between two values in a time series is called the autocorrelation function (ACF). It measures the linear relationship between an observation at time t and the observations at previous times."
+  },
+  {
+    "question": "What does 'lag' represent in the context of ACF?",
+    "answer": "'Lag' is the time gap being considered in the autocorrelation function (ACF). For example, a lag 1 autocorrelation is the correlation between values that are one time period apart."
+  },
+  {
+    "question": "What is the partial autocorrelation function (PACF) in the context of time series?",
+    "answer": "The partial autocorrelation function (PACF) is a transformation on the time series that filters out the linear influence of the random variables that lie in between, to measure the association between y_t and y_{t-k}."
+  },
+  {
+    "question": "What is the significance of PACF in identifying the order of an autoregressive model?",
+    "answer": "Sample partial autocorrelations that are significantly different from 0 indicate lagged terms of y that are useful predictors of y_t. The PACF is most useful for identifying the order of an autoregressive model."
+  },
+  {
+    "question": "What can be inferred from a plot of ACF versus the lag?",
+    "answer": "If you see large ACF values and a non-random pattern, then likely the values are serially correlated. In a plot of ACF versus the lag, if there is a non-random pattern, it suggests serial correlation."
+  }
+]

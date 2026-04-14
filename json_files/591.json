@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the research group?",
+    "answer": "Computational Electromagnetic and Antennas Research Laboratory (CEARL)"
+  },
+  {
+    "question": "What are the main areas of research for CEARL?",
+    "answer": "Computational electromagnetics, optics, antenna theory and design, phased array antenna systems, microwave devices, wireless communication systems, wearable and e-textile antennas, RFID tag antennas, conformal antennas, tunable and reconfigurable antennas, frequency selective surfaces, metamaterials and metasurfaces, transformation optics, nanoscale electromagnetics, and bio-inspired design."
+  },
+  {
+    "question": "What are some examples of CEARL's pioneering work in optimization techniques?",
+    "answer": "Genetic algorithms, clonal selection algorithms, particle swarm, wind driven optimization, and various other evolutionary programming schemes."
+  },
+  {
+    "question": "Can you provide an example of a tailored compliant mechanism reconfigurable antenna developed by CEARL?",
+    "answer": "Tailored Compliant Mechanism Reconfigurable Antenna"
+  },
+  {
+    "question": "What is an Advanced Short Backfire Antenna with Anisotropic Metasurface Liner?",
+    "answer": "A type of antenna developed by CEARL that features an anisotropic metasurface liner."
+  },
+  {
+    "question": "What is a Fourier spectrum representation of CEARL metastructure?",
+    "answer": "Not specified, but it likely refers to a representation of the frequency spectrum of a CEARL-developed metamaterial structure."
+  },
+  {
+    "question": "Can you describe the Conformal Metasurface Circular Waveguide?",
+    "answer": "A waveguide that conforms to a curved surface and features a metasurface."
+  },
+  {
+    "question": "What is a Vanadium Diodxide Gold Patterned Metamaterial Mesh?",
+    "answer": "A patterned mesh made of vanadium diodxide gold, which is a type of metamaterial."
+  },
+  {
+    "question": "What are Metasurface-Augmented GRIN Lenses for RGB Color-Corrected Lens Singlets?",
+    "answer": "Lenses that use metasurfaces to correct color aberrations in lens singlets."
+  }
+]

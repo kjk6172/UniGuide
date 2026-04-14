@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is ribonucleic acid (RNA) and what are its responsibilities?",
+    "answer": "RNA is a long molecule composed of a sugar backbone with four functional sidechain bases. It has a broad array of complex responsibilities, including providing structure, carrying instructions for regulating genes, translating them into proteins, and acting as a small molecule sensor or providing structure to cellular organelles."
+  },
+  {
+    "question": "What is the potential explanation for RNA's functional diversity revealed by researchers at Penn State?",
+    "answer": "The potential explanation for RNA's functional diversity is a 'shifted wobble' of two components in the structure of some molecules of RNA."
+  },
+  {
+    "question": "What is a 'wobble' in the context of RNA structure?",
+    "answer": "When the sidechain bases guanine (G) and uracil (U) are paired in the 3D structure of a molecule of ribonucleic acid (RNA), the unusual pairing creates an unusual molecular conformation called a ‘wobble'."
+  },
+  {
+    "question": "What is a 'shifted wobble' in the context of RNA structure?",
+    "answer": "A shifted wobble is a conformational diversity created by non-covalent modifications to the bases in RNA, which further alters the conformation of the wobble."
+  },
+  {
+    "question": "What are the potential benefits of targeting shifted wobbles for drug development?",
+    "answer": "Targeting shifted wobbles could potentially lead to drugs with fewer off-target effects, as they are more common among bacteria."
+  },
+  {
+    "question": "How did the researchers identify and characterize the shifted wobbles in RNA structures?",
+    "answer": "The researchers applied an approach called ‘cheminformatics' to identify and characterize the shifted wobble in a large database of 3D RNA structures. They confirmed their work experimentally."
+  },
+  {
+    "question": "What is the significance of the research for understanding the origins of life on Earth?",
+    "answer": "The functional diversity of RNA has led to the hypothesis that RNA might have been key to the origins of life on Earth, but the question remains: ‘How is RNA so functionally versatile given its limited molecular diversity?'"
+  },
+  {
+    "question": "What are the sidechain bases in RNA and how are they categorized?",
+    "answer": "The sidechains are split into two categories: the larger adenine (A) and guanine (G), and the smaller cytosine (C) and uracil (U)."
+  },
+  {
+    "question": "What is the significance of non-covalent modifications to RNA structure?",
+    "answer": "Non-covalent modifications allow unconventional hydrogen bonding which can lead to structural and functional diversity in RNA."
+  }
+]

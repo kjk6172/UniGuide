@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the scenario described in Example 10-1?",
+    "answer": "The example involves boys of a certain age, where it's claimed that they are underfed. A sample of 25 boys was weighed, and their mean weight was found to be 80.94 pounds. The population standard deviation is known to be 11.6 pounds."
+  },
+  {
+    "question": "What is the null hypothesis in this scenario?",
+    "answer": "The null hypothesis in this scenario is that the mean weight of the boys is 85 pounds, denoted as H0:μ=85."
+  },
+  {
+    "question": "What is the alternative hypothesis in this scenario?",
+    "answer": "The alternative hypothesis in this scenario is that the mean weight of the boys is less than 85 pounds, denoted as HA:μ<85."
+  },
+  {
+    "question": "How does the test statistic Z relate to the null and alternative hypotheses?",
+    "answer": "The test statistic Z is used to test the null hypothesis H0:μ=μ0 against any of the possible alternative hypotheses, including HA:μ<μ0."
+  },
+  {
+    "question": "What is the formula for calculating the test statistic Z?",
+    "answer": "The formula for the test statistic Z is Z = (X̄ - μ0) / (σ / √n), where X̄ is the sample mean, μ0 is the hypothesized population mean, σ is the known population standard deviation, and n is the sample size."
+  },
+  {
+    "question": "What is the value of the test statistic Z in this scenario?",
+    "answer": "The value of the test statistic Z in this scenario is -1.75."
+  },
+  {
+    "question": "At what significance level (α) is the critical region defined for rejecting the null hypothesis?",
+    "answer": "In this scenario, the critical region is defined for rejecting the null hypothesis at the α=0.05 level."
+  },
+  {
+    "question": "What is the rejection region for the test statistic Z in this scenario?",
+    "answer": "The rejection region for the test statistic Z in this scenario is Z < -1.645."
+  },
+  {
+    "question": "How can we draw a conclusion using the p-value approach?",
+    "answer": "We reject the null hypothesis if the p-value ≤ α (in this case, p-value = 0.0401 < α = 0.05)."
+  }
+]

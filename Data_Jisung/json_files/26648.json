@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course title?",
+    "answer": "Data Analysis"
+  },
+  {
+    "question": "Who is this course intended for?",
+    "answer": "Graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "Is this course cohort-based?",
+    "answer": "Yes, it is a cohort-based course with an established start and end date, and students will interact with each other throughout the course."
+  },
+  {
+    "question": "What are the objectives of completing this course?",
+    "answer": "Upon completion, students will appreciate and understand the role of statistics in their own field of study, develop an ability to apply appropriate statistical methods, make sense of data, perform statistical techniques using Minitab, and interpret the results."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "The course covers basic concepts of probability, common distributions, statistical methods, data analysis, data description, summary statistics, probability, confidence intervals, hypothesis testing, p-values, and statistical inference."
+  },
+  {
+    "question": "What is the role of statistics in this course?",
+    "answer": "Statistics plays a crucial role in this course as it equips students with the skills to analyze and interpret data effectively."
+  },
+  {
+    "question": "Which software will be used for statistical techniques in this course?",
+    "answer": "Minitab"
+  },
+  {
+    "question": "What kind of experimental settings will students learn to apply statistical methods for?",
+    "answer": "Students will learn to apply statistical methods for some of the more routine experimental settings."
+  },
+  {
+    "question": "How will students report their results after completing this course?",
+    "answer": "Students will be able to report the results in appropriate table or statistical terms for inclusion in their thesis or paper."
+  },
+  {
+    "question": "What is the purpose of the 'Introductory Statistics', 'Applied Statistics', and 'Data Analysis' sections on the website?",
+    "answer": "These sections likely provide more detailed information about the course content for each topic."
+  }
+]

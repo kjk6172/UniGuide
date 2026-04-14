@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the context of the provided content?",
+    "answer": "The content discusses regression with autoregressive errors in a time series context, specifically focusing on an AR(1) model."
+  },
+  {
+    "question": "What does the AR(1) model represent in the given context?",
+    "answer": "The AR(1) model represents the autoregressive model for the errors of a multiple linear regression, where the error at time t is predictable from a fraction of the error at time t - 1 plus some new perturbation."
+  },
+  {
+    "question": "What does the term 'autocorrelation parameter' refer to in this context?",
+    "answer": "The autocorrelation parameter, denoted by 'ρ', is a value between -1 and 1 that describes the linear relationship between the error at one specific time and the error at the previous time."
+  },
+  {
+    "question": "What are the assumptions about the new error term in the AR(1) model?",
+    "answer": "The new error term, denoted by 'ωt', follows the usual assumptions that we make about regression errors: it is independently and identically distributed (iid) and normally distributed with mean 0 and constant variance."
+  },
+  {
+    "question": "What are the implications of autoregressive errors for ordinary least squares estimates?",
+    "answer": "Autoregressive errors create theoretical difficulties for ordinary least squares estimates of the beta coefficients, as they violate the assumption that we have independent errors."
+  },
+  {
+    "question": "What is the formula for the variance of the error terms in the AR(1) model?",
+    "answer": "The variance of the error terms (\\(\\epsilon_{t}\\\")) is given by \\(\\frac{\\sigma^{2}}{1-\\rho^{2}}\\)."
+  },
+  {
+    "question": "What is the formula for the covariance between adjacent error terms in the AR(1) model?",
+    "answer": "The covariance between adjacent error terms (\\(\\epsilon_{t},\\epsilon_{t-1}\\)) is given by \\(\\rho\\left(\\frac{\\sigma^{2}}{1-\\rho^{2}}\\right)\\)."
+  },
+  {
+    "question": "What does the coefficient of correlation between adjacent error terms represent?",
+    "answer": "The coefficient of correlation between adjacent error terms is equal to the autocorrelation parameter and measures the relationship between two variables."
+  },
+  {
+    "question": "How can we assess appropriate lags for errors in a regression model with autoregressive errors?",
+    "answer": "We can use partial autocorrelation function (PACF) plots to help us assess appropriate lags for the errors in a regression model with autoregressive errors."
+  }
+]

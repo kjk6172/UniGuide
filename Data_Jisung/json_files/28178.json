@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is Becca Ewing and what is her role at Penn State?",
+    "answer": "Becca Ewing is a fifth-year graduate student and Mildred Dresselhaus Graduate Fellow at Penn State. She works in Chad Hanna's group, focusing on gravitational wave detection of compact binary mergers."
+  },
+  {
+    "question": "Where can I find Becca Ewing's office at Penn State?",
+    "answer": "Becca Ewing's office is located at 301 Whitmore Laboratory, The Pennsylvania State University, Department of Physics, 16802."
+  },
+  {
+    "question": "What is the main focus of Becca Ewing's work in gravitational waves?",
+    "answer": "Becca Ewing's main focus is on gravitational wave detection of compact binary mergers. Her group works with the GstLAL pipeline, a matched filtering algorithm for real-time detection of gravitational wave signals."
+  },
+  {
+    "question": "What are some recent projects Becca Ewing has been working on?",
+    "answer": "Recently, Becca Ewing has been working on characterizing the performance of low-latency gravitational wave detection pipelines by using simulated signals. She is also interested in the joint detection of gravitational waves and gamma ray bursts using the Swift telescope."
+  },
+  {
+    "question": "What are some publications Becca Ewing has been involved in?",
+    "answer": "Becca Ewing has been involved in publications such as 'Archival searches for stellar-mass binary black holes in LISA data.' and 'GWTC-3: Compact Binary Coalescences Observed by LIGO and Virgo During the Second Part of the Third Observing Run.'"
+  },
+  {
+    "question": "What is the IGC wordmark and who created it?",
+    "answer": "The IGC wordmark was created by Monica Rincon Ramirez, a graduate student at the Institute for Gravitation and the Cosmos (IGC). It symbolizes the scope and variety of research at the IGC."
+  },
+  {
+    "question": "What does the base of the IGC wordmark represent?",
+    "answer": "The base of the IGC wordmark represents quantum gravity, evoking the quantum geometrical picture from spinfoams and loop quantum gravity."
+  },
+  {
+    "question": "What does the middle of the IGC wordmark represent?",
+    "answer": "The middle of the IGC wordmark represents the Center for Theoretical and Observational Cosmology by galaxies embedded in a smooth surface, characteristic of spacetime in general relativity and the much larger physical scales studied in cosmology."
+  },
+  {
+    "question": "What does the top portion of the IGC wordmark represent?",
+    "answer": "The top portion of the IGC wordmark represents the Center for Multimessenger Astrophysics, which specializes in the study of high-energy phenomena in the universe."
+  }
+]

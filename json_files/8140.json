@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the two major considerations when working with electronic systems for research administration?",
+    "answer": "The two major considerations are accepting terms or conditions associated with the system, and who is authorized to create an account."
+  },
+  {
+    "question": "What are some examples of terms or conditions that may be found in electronic systems?",
+    "answer": "Terms of Service, Terms of Use, Privacy Policy, Supplier Code of Conduct."
+  },
+  {
+    "question": "Are there restrictions on accepting electronic terms or conditions under FNG02?",
+    "answer": "Yes, acceptance of electronic terms or conditions is restricted under FNG02."
+  },
+  {
+    "question": "Who should create a University account for systems with a limit of one single account for the entire University?",
+    "answer": "The account must be created centrally and not by the individual researcher or College/Unit."
+  },
+  {
+    "question": "What are 'University-Wide Delegations' and what is their purpose?",
+    "answer": "University-Wide Delegations are grants from the University Controller's Office that permit users to accept system-related terms and conditions without a separate review, subject to certain limitations. Their purpose is to facilitate the expeditious conduct of University business while weighing the institutional risk."
+  },
+  {
+    "question": "What should a user do if they are being asked to accept terms and conditions at proposal stage that will apply to a subsequent award?",
+    "answer": "The user must request a review of those terms and conditions from the appropriate Central Processing Office PRIOR to proposal submission."
+  },
+  {
+    "question": "What is the process for requesting a One-Time Delegation from the Office of Central Procurement?",
+    "answer": "The user should complete the Procurement Contract Request Intake Form, attach any supporting information, and click the ‘Order Now' button in ServiceNow to submit to Central Procurement."
+  },
+  {
+    "question": "What is an expediting tip for electronic research proposals?",
+    "answer": "Confirm in the brief description field on the Contract Request Intake Form whether there is any banking information collected as part of the submission and if the terms of the award itself are being accepted as part of the proposal submission terms."
+  },
+  {
+    "question": "Who should a user contact for assistance at University Park and all other Colleges/Campuses except College of Medicine and Applied Research Laboratory?",
+    "answer": "The user should contact the Office of Sponsored Programs, Danna Smith (djs30@psu.edu) or Michelle Kuhn (mqf1@psu.edu)."
+  }
+]

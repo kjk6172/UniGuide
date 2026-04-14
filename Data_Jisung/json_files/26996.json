@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the family of models that includes linear, logistic, and Poisson regression?",
+    "answer": "The family of models that includes linear, logistic, and Poisson regression is called generalized linear models."
+  },
+  {
+    "question": "What is the role of a link function in generalized linear models?",
+    "answer": "In generalized linear models, the link function relates the random term (the response Y) to the systematic term (the linear predictor **Xβ**) via a specified function."
+  },
+  {
+    "question": "What is the identity link used in traditional linear regression?",
+    "answer": "The identity link in traditional linear regression is g(μ)=μ=**Xβ**."
+  },
+  {
+    "question": "How is the logit link related to the mu variable in logistic regression?",
+    "answer": "In logistic regression, the logit link relates to the mu variable as μ=e^(**Xβ**) / (1 + e^(**Xβ**))."
+  },
+  {
+    "question": "What is the log link used in Poisson regression?",
+    "answer": "In Poisson regression, the log link relates to the mu variable as μ=e^(**Xβ**)."
+  },
+  {
+    "question": "What is the probit link used for in logistic regression?",
+    "answer": "The probit link can be used in logistic regression, and it relates to the mu variable as μ=Φ(**Xβ**), where Φ(⋅) is the cumulative distribution function of the standard normal distribution."
+  },
+  {
+    "question": "What is the complementary log-log link used for in logistic regression?",
+    "answer": "The complementary log-log link can also be used in logistic regression, and it relates to the mu variable as μ=1 - exp{-e^(**Xβ**)}. This link function is sometimes called the gompit link."
+  },
+  {
+    "question": "What is the power link used for in other regressions?",
+    "answer": "The power link is used in other regressions such as gamma regression and inverse Gaussian regression, and it relates to the mu variable as μ=(**Xβ**)^(1/λ), where λ≠0."
+  },
+  {
+    "question": "What is the variance of the random variable Y typically assumed to be in generalized linear models?",
+    "answer": "In generalized linear models, the variance of the random variable Y is typically a function of the mean and is often written as Var(Y)=V(μ)=V(g^-1(**Xβ**))."
+  }
+]

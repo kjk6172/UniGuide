@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the null hypothesis for testing the equality of two population variances?",
+    "answer": "The null hypothesis is H0 : σ²x = σ²y, which states that the variance of the fastest speed driven by male college students is equal to the variance of the fastest speed driven by female college students."
+  },
+  {
+    "question": "What is the alternative hypothesis for testing the equality of two population variances?",
+    "answer": "The alternative hypothesis is HA : σ²x ≠ σ²y, which states that the variance of the fastest speed driven by male college students is not equal to the variance of the fastest speed driven by female college students."
+  },
+  {
+    "question": "What is the test statistic for testing the equality of two population variances?",
+    "answer": "The test statistic is F = S²x / Sy, where S²x and Sy are the sample variances of the fastest speed driven by male and female college students respectively."
+  },
+  {
+    "question": "What are the degrees of freedom for the F-distribution in testing the equality of two population variances?",
+    "answer": "The degrees of freedom for the numerator is (n - 1), where n is the sample size for the male college students, and for the denominator is (m - 1), where m is the sample size for the female college students."
+  },
+  {
+    "question": "What is the critical value approach for a two-sided alternative hypothesis in testing the equality of two population variances?",
+    "answer": "In the critical value approach, we divide the significance level α into 2, to get 0.025, and put one of the halves in the left tail, and the other half in the other tail. The lower cutoff value is F1-(α/2)(n-1,m-1) and the upper cutoff value is Fα/2(n-1,m-1)."
+  },
+  {
+    "question": "What does it mean if the test statistic falls in the rejection region when testing the equality of two population variances?",
+    "answer": "If the test statistic falls in the rejection region, it means that we reject the null hypothesis in favor of the alternative hypothesis. In other words, there is sufficient evidence to conclude that the population variances are not equal."
+  },
+  {
+    "question": "Why might it be necessary to use Welch's t-test instead of a two-sample t-test when testing the equality of two population variances?",
+    "answer": "If the assumption of equal variances is not valid, it would behoove us to use Welch's t-test instead of a two-sample t-test. This is because the two-sample t-test assumes equal variances, and if this assumption is violated, the test may not be reliable."
+  },
+  {
+    "question": "What is the significance level for the example given in the text?",
+    "answer": "The significance level for the example given in the text is α = 0.05."
+  },
+  {
+    "question": "What are the sample sizes for male and female college students in the example given in the text?",
+    "answer": "In the example given in the text, there were n = 34 male college students and m = 29 female college students."
+  }
+]

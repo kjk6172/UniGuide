@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Is it okay to scan the printed page to a PDF file for inclusion in the repository?",
+    "answer": "Yes, scanning printed pages and converting them to PDF files is acceptable. The preferred method is to use OCR software that allows for image scans while also enabling full-text searchability."
+  },
+  {
+    "question": "What happens when I copy and paste abstracts into the Submit form?",
+    "answer": "When pasting text from a word processing file or PDF, some formatting may revert to plain text. To avoid this, submit the abstract in HTML format and use recognized HTML tags for formatting."
+  },
+  {
+    "question": "How do I include accents and special characters in the abstracts and titles?",
+    "answer": "The repository software supports Unicode (utf-8). You can copy and paste these characters from a word processing file or type them directly. Windows users can use Character Map, while Macintosh users can use the Character Palette."
+  },
+  {
+    "question": "How do I revise a submission that has been posted to the repository?",
+    "answer": "Contact the repository administrator with the new version if the submission has already been posted. If it hasn't, you can revise it via your My Account page."
+  },
+  {
+    "question": "How can I submit a multi-part file, such as multiple chapters for a book?",
+    "answer": "Combine all sections into one Microsoft Word or PDF file and submit that. Alternatively, you can create a single compound PDF file from multiple files using Acrobat's Insert Pages feature."
+  },
+  {
+    "question": "Can I post related files (sound clips, data sets, etc.) alongside the published article?",
+    "answer": "Yes, these supplementary items are referred to as Associated Files. You will be prompted to submit them when uploading your submissions."
+  },
+  {
+    "question": "Can I post a reprint from a journal?",
+    "answer": "It depends on the journal's agreement with the author. Check SHERPA RoMEO for permissions, and ensure that posting the reprint does not violate copyright."
+  },
+  {
+    "question": "What should I do if a working paper in our repository has been published in a slightly revised form in a journal?",
+    "answer": "Check your author agreement with the journal to confirm there's no problem with leaving the working paper on the site. If it remains, include the citation to the published article on the cover page of the repository working paper."
+  },
+  {
+    "question": "What are some options for browsing collections in the repository?",
+    "answer": "You can browse by disciplines, authors, or collections. There are also dedicated sections for Dickinson Law Authors and Author Corner."
+  }
+]

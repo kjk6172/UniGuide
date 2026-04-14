@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is at risk from extreme heat?",
+    "answer": "Older people and less healthy individuals are at greater risk during extreme heat."
+  },
+  {
+    "question": "Why are people at risk from heatwaves?",
+    "answer": "Humans need to sweat to cool themselves, but when the environment is too hot or humid, our sweat cannot evaporate, leading to an increase in body temperature and potential health problems."
+  },
+  {
+    "question": "Why are older people at greater risk from extreme heat?",
+    "answer": "As people age, they sweat less efficiently, have lower levels of blood flow to the skin, and experience greater strain on their cardiovascular system, making them more susceptible to heat-related illnesses."
+  },
+  {
+    "question": "What are the signs of heat exhaustion and stroke?",
+    "answer": "Heat exhaustion generally manifests in elevated heart rate, feelings of lethargy, fatigue, headache, and nausea. Heat stroke warning signs may include chills, goosebumps, nausea, and headaches, with cognitive impairment often observed."
+  },
+  {
+    "question": "What should people do to protect themselves during a heatwave?",
+    "answer": "Seek an air-conditioned space, reduce physical activity, move to a cooler, shaded area, and stay hydrated."
+  },
+  {
+    "question": "What are some low-cost ways to cool off during extreme heat?",
+    "answer": "Immersing your hands and forearms in cool water, using electric fans (wetting clothing or misting cool water into the fan's airflow), and reducing physical activity can help cool down."
+  },
+  {
+    "question": "What should people do to protect others during a heatwave?",
+    "answer": "Check on older people who lack air conditioning, as they are in the most danger during extreme heat."
+  },
+  {
+    "question": "How is your research making people safer?",
+    "answer": "The research identifies specific risk levels for different people and separates safe from unsafe environments for various groups, helping policymakers create heat alerts and protect more people in a world with increasingly common extreme heat."
+  },
+  {
+    "question": "What is the Penn State Human Environmental Age Thresholds (PSU HEAT) Project?",
+    "answer": "The PSU HEAT Project is a research project conducted by W. Larry Kenney and Olivia Leach at Penn State, exploring the levels of heat and humidity people can withstand before their core temperatures begin to rise."
+  },
+  {
+    "question": "What are some potential future applications of your research?",
+    "answer": "Researchers in the U.S. Army Research Institute for Environmental Medicine and at Arizona State University have used the data from this research to model other types of environmental alert limits, potentially leading to better protection for more people."
+  }
+]

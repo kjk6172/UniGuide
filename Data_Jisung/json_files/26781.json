@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main difference between classical statistics and Bayesian statistics?",
+    "answer": "Classical statistics assumes that parameters are fixed but unknown, while Bayesian statistics treats parameters as random variables with a prior distribution."
+  },
+  {
+    "question": "What is a prior in Bayesian statistics?",
+    "answer": "A prior is the initial probability distribution of a parameter before observing data. It represents the researcher's beliefs or assumptions about the parameter."
+  },
+  {
+    "question": "What is a posterior in Bayesian statistics?",
+    "answer": "The posterior is the updated probability distribution of a parameter after observing data, calculated by combining the prior and likelihood functions."
+  },
+  {
+    "question": "What is the role of the likelihood function in Bayesian statistics?",
+    "answer": "The likelihood function describes the probability of observing the given data, given different values of the parameter. It is used to update the prior distribution to obtain the posterior distribution."
+  },
+  {
+    "question": "What is a point estimate in Bayesian statistics?",
+    "answer": "A point estimate is a single value that summarizes the central tendency of the posterior distribution, such as the mean or median. It serves as an estimate of the true parameter value."
+  },
+  {
+    "question": "What is a credible interval in Bayesian statistics?",
+    "answer": "A credible interval is a range of values that contains the true parameter value with a specified probability, based on the posterior distribution. It provides a measure of uncertainty around the point estimate."
+  },
+  {
+    "question": "What is the difference between a confidence interval and a credible interval?",
+    "answer": "A confidence interval is a range of values obtained from classical statistics that contains the true parameter value with a specified probability, based on repeated sampling. A credible interval is a range of values obtained from Bayesian statistics that contains the true parameter value with a specified probability, based on the posterior distribution."
+  },
+  {
+    "question": "What is Bayes' theorem?",
+    "answer": "Bayes' theorem describes the relationship between the prior, likelihood, and posterior distributions. It states that the posterior distribution is proportional to the product of the prior and likelihood functions."
+  },
+  {
+    "question": "Why do Bayesian methods often lead to more flexible models than classical methods?",
+    "answer": "Bayesian methods allow for the incorporation of prior knowledge, which can lead to more flexible models that better capture complex relationships between variables."
+  },
+  {
+    "question": "What is a Markov Chain Monte Carlo (MCMC) method?",
+    "answer": "Markov Chain Monte Carlo (MCMC) methods are a class of algorithms used for sampling from complex probability distributions, such as the posterior distribution in Bayesian statistics."
+  }
+]

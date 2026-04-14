@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the general idea of hypothesis testing?",
+    "answer": "The general idea of hypothesis testing involves making an initial assumption, collecting evidence (data), and based on the available evidence, deciding whether to reject or not reject the initial assumption."
+  },
+  {
+    "question": "What is an example of a research question that can be answered using hypothesis testing?",
+    "answer": "Is the average adult body temperature 98.6 degrees F? Or is it lower?"
+  },
+  {
+    "question": "In the given example, what was the initial assumption made by the researcher?",
+    "answer": "The researcher initially assumed that the average adult body temperature was 98.6 degrees F."
+  },
+  {
+    "question": "What data did the researcher collect to test his initial assumption?",
+    "answer": "The researcher collected a random sample of 130 adults and measured their body temperatures, finding an average of 98.25 degrees."
+  },
+  {
+    "question": "Based on the data collected, what decision did the researcher make about his initial assumption?",
+    "answer": "Given that the average body temperature was lower than 98.6 degrees, it is unlikely that the researcher would collect this evidence if his initial assumption were true. Therefore, he rejected his initial assumption."
+  },
+  {
+    "question": "What happens when we reject the null hypothesis in statistics?",
+    "answer": "We behave as if the defendant is guilty (in criminal trials) or conclude that the alternative hypothesis is true (in research)."
+  },
+  {
+    "question": "What are the two types of errors that can be made in hypothesis testing and criminal trials?",
+    "answer": "Type I Error: The null hypothesis is rejected when it is true. Type II Error: The null hypothesis is not rejected when it is false."
+  },
+  {
+    "question": "What is the difference between a Type I error and a Type II error in hypothesis testing?",
+    "answer": "A Type I error occurs when we reject the null hypothesis when it is true, while a Type II error occurs when we fail to reject the null hypothesis when it is false."
+  },
+  {
+    "question": "How can we minimize the chance of making errors in hypothesis testing?",
+    "answer": "A good scientific study will minimize the chance of making errors by using appropriate sample sizes, controlling for confounding variables, and following proper statistical procedures."
+  },
+  {
+    "question": "What are the two approaches to determine whether the evidence is likely or unlikely given the initial assumption in hypothesis testing?",
+    "answer": "The critical value approach and the P-value approach."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the graduate level course?",
+    "answer": "The name of the graduate level course is STAT 500: Applied Statistics."
+  },
+  {
+    "question": "Who are the primary and most recent authors of these course materials?",
+    "answer": "Dr. Mosuk Chow is the primary author, with the most recent revision by Dr. Tracey Hammel."
+  },
+  {
+    "question": "What is the intended audience for this course?",
+    "answer": "This course is intended for graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What is the role of this course in a student's field of study?",
+    "answer": "Upon completion of this course, students will appreciate and understand the role of statistics in their own field of study."
+  },
+  {
+    "question": "Which statistical software program does this course use?",
+    "answer": "This course uses the statistical software program Minitab."
+  },
+  {
+    "question": "What is the purpose of the proctored exams in this course?",
+    "answer": "Proctored exams are used to monitor and/or record student activity during exams, ensuring academic integrity."
+  },
+  {
+    "question": "Is collaboration allowed on homework assignments?",
+    "answer": "A reasonable amount of collaboration is allowed and encouraged on homework assignments."
+  },
+  {
+    "question": "What topics does this course cover?",
+    "answer": "This course covers an overview of statistics, data description, summary statistics, probability, confidence intervals, hypothesis testing, p-values, statistical inference, course author(s), software, textbook, assessment plan, and prerequisites."
+  },
+  {
+    "question": "What is the recommended graphing calculator for this course?",
+    "answer": "A graphing calculator is recommended for this course, especially for students enrolled or considering the MAS program. A basic calculator that includes factorials and combinations will suffice."
+  }
+]

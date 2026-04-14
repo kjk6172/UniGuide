@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services for websites, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to protect them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing hidden email addresses on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "How does Cloudflare identify malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses and providing security services."
+  },
+  {
+    "question": "What is the function of the 'Ray ID' on the website?",
+    "answer": "The 'Ray ID' is a unique identifier for each request that passes through Cloudflare's network, helping to troubleshoot issues with website performance and security."
+  },
+  {
+    "question": "What does the 'IP' on the website represent?",
+    "answer": "The 'IP' on the website represents your Internet Protocol address, which is a unique identifier for devices connected to a computer network."
+  },
+  {
+    "question": "Who provides performance and security services for websites like Cloudflare?",
+    "answer": "Cloudflare provides performance and security services for websites."
+  },
+  {
+    "question": "What is the significance of 'Performance & security by Cloudflare' on the website?",
+    "answer": "The statement 'Performance & security by Cloudflare' indicates that the website is protected by Cloudflare, which provides performance and security services."
+  }
+]

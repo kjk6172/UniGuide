@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP' refer to in the context of this webpage?",
+    "answer": "In this context, 'Your IP' refers to the Internet Protocol (IP) address assigned to your device, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What does 'Cloudflare Ray ID' represent?",
+    "answer": "The Cloudflare Ray ID is a unique identifier for the request that was processed by Cloudflare's network."
+  },
+  {
+    "question": "What service does 'Performance & security by Cloudflare' provide?",
+    "answer": "Performance & security by Cloudflare refers to the combined benefits of improved website performance and enhanced security offered by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses may be hidden on websites to prevent them from being accessed by malicious bots, such as spammers or hackers."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's website protection?",
+    "answer": "Cloudflare's website protection aims to improve performance and enhance security for websites that sign up for its services."
+  }
+]

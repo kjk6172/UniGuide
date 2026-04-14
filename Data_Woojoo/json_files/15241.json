@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What academic departments are available at the university?",
+    "answer": "The university offers various academic departments including Accounting, American Studies, Anthropology, Art, Astronomy, Biology, Business, Chemistry, Communication Arts and Sciences, Communications, Computer Science, Criminal Justice, Cybersecurity Analytics and Operations, Earth Sciences, Economics, Engineering, English, Environmental Studies, Gaming, History, Human Development and Family Studies, Information Sciences and Technology, Information Technology, Kinesiology, Management, Mathematics, Multidisciplinary Studies, Nutrition, Philosophy, Physics, Political Science, Project and Supply Chain Management, Psychology, Religious Studies, Sociology, Theatre, Women's, Gender, and Sexuality Studies, and World Languages."
+  },
+  {
+    "question": "What are the special programs offered at the university?",
+    "answer": "The university offers Special Programs such as Brandywine Global Programs, Center for Social Impact, Honors Programs, Multilingual and International Student Programs, ROTC."
+  },
+  {
+    "question": "What administrative departments are available at the university?",
+    "answer": "The university has several Administrative Departments including Academic Affairs, Admissions, Advisory Board, Athletics, Campus Leadership, Chancellor's Office, Development and Alumni Relations, Finance, Financial Aid, Housing and Food Services, Human Resources, Information Technology Services, Innovation and Entrepreneurship, Library, Office of Physical Plant, Police and Public Safety, Registrar, Strategic Communications, Student Affairs, Student Services, Academic Support, Advising and Career Services, Bookstore, Counseling Services, Student Disability Resources, Health Services, Residence Life."
+  },
+  {
+    "question": "What is the department that focuses on the study of human behavior and mental processes?",
+    "answer": "The department that focuses on the study of human behavior and mental processes is Psychology."
+  },
+  {
+    "question": "Which department studies the physical universe beyond Earth's atmosphere?",
+    "answer": "The department that studies the physical universe beyond Earth's atmosphere is Astronomy."
+  },
+  {
+    "question": "What department focuses on the study of human language and culture?",
+    "answer": "The department that focuses on the study of human language and culture is Anthropology."
+  },
+  {
+    "question": "Which department deals with the application of mathematics to the physical world?",
+    "answer": "The department that deals with the application of mathematics to the physical world is Mathematics."
+  },
+  {
+    "question": "What department focuses on the study of human communication and its contexts?",
+    "answer": "The department that focuses on the study of human communication and its contexts is Communication Arts and Sciences."
+  },
+  {
+    "question": "Which department studies the design, development, and implementation of software systems?",
+    "answer": "The department that studies the design, development, and implementation of software systems is Computer Science."
+  },
+  {
+    "question": "What department focuses on the study of the natural world, including plants and animals?",
+    "answer": "The department that focuses on the study of the natural world, including plants and animals, is Biology."
+  }
+]

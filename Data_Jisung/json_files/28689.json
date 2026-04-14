@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is IST 453: Legal, Regulatory, Policy Environment of Cyber Forensics and it offers 3 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers major legal, regulatory, and policy issues in cyber-forensics including pre-trial discovery, electronic data discovery (EDD), custody, EDD cost balancing, admissibility of electronic evidence, 'business records,' expert witness roles and qualification, constitutional rights to privacy and confidentiality, privilege, litigation support, forensic service providers, document retention standards, legal constraints on electronic records management, EDD employment policies, key EDD laws, civil, criminal, and regulatory procedure and evidence, litigation holds, spoliation, obstruction of justice, interaction with inside and outside service providers and counsel, EDD strategy, audit trails, and multi-disciplinary relations with computer and network forensic experts."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for IST 453?",
+    "answer": "The enforced prerequisite at enrollment for IST 453 is IST 110 and sixth semester standing or higher."
+  },
+  {
+    "question": "What are the key areas of focus in this course related to legal and regulatory issues?",
+    "answer": "The key areas of focus in this course related to legal and regulatory issues include pre-trial discovery, electronic data discovery (EDD), custody, EDD cost balancing, admissibility of electronic evidence, 'business records,' expert witness roles and qualification, constitutional rights to privacy and confidentiality, privilege, litigation support, forensic service providers, document retention standards, legal constraints on electronic records management, EDD employment policies, key EDD laws, civil, criminal, and regulatory procedure and evidence, litigation holds, spoliation, obstruction of justice, interaction with inside and outside service providers and counsel, EDD strategy, audit trails, and multi-disciplinary relations with computer and network forensic experts."
+  },
+  {
+    "question": "What are some of the failures and successes of particular cyber forensic techniques that students will be exposed to in this course?",
+    "answer": "Students will be exposed to the failure and successes of particular cyber forensic techniques in the dominant legal and regulatory forums."
+  },
+  {
+    "question": "What is the purpose of the course's focus on multi-disciplinary relations with computer and network forensic experts?",
+    "answer": "The purpose of the course's focus on multi-disciplinary relations with computer and network forensic experts is to provide students with a comprehensive understanding of the legal, regulatory, and policy environment of cyber forensics."
+  },
+  {
+    "question": "What are some of the specific laws that will be covered in this course?",
+    "answer": "Key EDD laws will be covered in this course."
+  },
+  {
+    "question": "What is the role of electronic data discovery (EDD) in this course?",
+    "answer": "Electronic data discovery (EDD) plays a significant role in this course, with topics such as EDD cost balancing, production of electronic documents, and litigation holds being covered."
+  },
+  {
+    "question": "What is the significance of constitutional rights to privacy and confidentiality in this course?",
+    "answer": "Constitutional rights to privacy and confidentiality are important topics in this course, as they relate to expert witness roles and qualification, privilege, and litigation support."
+  }
+]

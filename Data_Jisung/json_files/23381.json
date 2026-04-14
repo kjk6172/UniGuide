@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the email address on a website protected by Cloudflare because it is hidden and needs to be decoded for viewing."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare improves website performance and security by providing various services such as content delivery network (CDN), DDoS protection, and security features like email protection."
+  },
+  {
+    "question": "What is the role of Cloudflare's Ray ID in their service?",
+    "answer": "Cloudflare's Ray ID is a unique identifier assigned to each request that helps in troubleshooting and understanding the performance of requests."
+  },
+  {
+    "question": "How can I find my IP address when accessing a website protected by Cloudflare?",
+    "answer": "Your IP address can be found when accessing a website protected by Cloudflare, as it is displayed on the page."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "Why do email addresses need protection on websites?",
+    "answer": "Email addresses need protection on websites to prevent them from being accessed by malicious bots, which can lead to spamming or other harmful activities."
+  },
+  {
+    "question": "What is the significance of the IP address displayed when accessing a website protected by Cloudflare?",
+    "answer": "The IP address displayed when accessing a website protected by Cloudflare represents the device from which you are accessing the website."
+  }
+]

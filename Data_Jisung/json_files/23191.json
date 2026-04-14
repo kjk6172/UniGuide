@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary function of the website?",
+    "answer": "The primary function of the website is to provide content related to various topics, such as easy dinners and fashion."
+  },
+  {
+    "question": "How can users search for specific content on the website?",
+    "answer": "Users can search for specific content by typing their query into the search bar located at the top of the page."
+  },
+  {
+    "question": "What are the autocomplete results and how can they be navigated?",
+    "answer": "Autocomplete results are suggestions that appear as users type in the search bar. Users can navigate these suggestions using the up and down arrows or touch gestures."
+  },
+  {
+    "question": "What is the purpose of the 'Log in' and 'Sign up' options?",
+    "answer": "The 'Log in' and 'Sign up' options allow users to create an account on the website, which may provide additional features or personalized content."
+  },
+  {
+    "question": "What is the 'Pin Builder' feature and what does it do?",
+    "answer": "The 'Pin Builder' feature allows users to save and organize content they find on the website by creating a virtual pinboard. Users can customize their pinboards with specific themes or topics."
+  },
+  {
+    "question": "What is the purpose of the website's login system?",
+    "answer": "The website's login system allows users to securely access their account, save their preferences, and interact with personalized content."
+  },
+  {
+    "question": "How can touch device users navigate the autocomplete results?",
+    "answer": "Touch device users can explore autocomplete results by touching a suggestion or using swipe gestures to navigate through the list."
+  },
+  {
+    "question": "What kind of content can be found on the website?",
+    "answer": "The website provides content related to various topics, including but not limited to easy dinners, fashion, and other lifestyle-related subjects."
+  },
+  {
+    "question": "What is the purpose of the search bar on the website?",
+    "answer": "The search bar on the website allows users to quickly find specific content by typing in their query."
+  },
+  {
+    "question": "How can users save and organize content they find on the website?",
+    "answer": "Users can save and organize content they find on the website using the 'Pin Builder' feature, which allows them to create custom pinboards."
+  }
+]

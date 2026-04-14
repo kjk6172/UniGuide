@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the 2020 cohort of Penn State's Institute for Computational and Data Sciences (ICDS) Faculty Fellows?",
+    "answer": "The 2020 cohort includes Ashley Villar, Zoltan Fodor, Ian Czekala, Margaret Hu, Wesley Reinhart, and Joel Leja."
+  },
+  {
+    "question": "What is the focus of Zoltan Fodor's research?",
+    "answer": "Zoltan Fodor's research focuses on understanding lattice quantum chromodynamics (QCD) and investigating QCD at non-vanishing temperatures and densities. His interests also include studying elementary particle and nuclear physics, as well as fundamental quark and hadron properties."
+  },
+  {
+    "question": "What is Joel Leja's area of research interest?",
+    "answer": "Joel Leja is interested in understanding the formation of galaxies. He specializes in fitting flexible models to galaxy photometry and spectra, building and exploring analytical and theoretical models of galaxy evolution, and learning about and applying astrostatistics to big problems in galaxy evolution."
+  },
+  {
+    "question": "What does Ian Czekala study using observations with radio telescope interferometers?",
+    "answer": "Ian Czekala studies how planets form using observations with radio telescope interferometers like the Atacama Large Millimeter Array (ALMA). He uses molecular tracers like carbon monoxide to build a three-dimensional representation of the disk structure and velocity field."
+  },
+  {
+    "question": "What is Margaret Hu's area of research focus?",
+    "answer": "Margaret Hu's research is focused on the intersection of immigration policy, national security, cybersurveillance, and civil rights. She has published several works on dataveillance and cybersurveillance."
+  },
+  {
+    "question": "What does Ashley Villar study using a data-driven approach?",
+    "answer": "Ashley Villar studies how stars die through explosions and collisions. She takes a data-driven perspective and uses machine learning to ‘classify' these events."
+  },
+  {
+    "question": "What is Wesley Reinhart's area of research focus?",
+    "answer": "Wesley Reinhart uses a data-driven approach to materials design and discovery. He uses physics-based simulations to understand the way materials behave at different scales and couples that with machine learning to find new and improved materials for various applications."
+  },
+  {
+    "question": "What are some potential practical applications of Wesley Reinhart's work?",
+    "answer": "Potential practical applications of Wesley Reinhart's work include new battery chemistry, more efficient solar cells, and improved metal manufacturing processes."
+  },
+  {
+    "question": "What is the goal of Ashley Villar's research on multimessenger astrophysics?",
+    "answer": "Ashley Villar aims to quickly and accurately classify stellar explosions in real-time using cutting-edge machine learning techniques and high-performance computing, with the goal of actively hunting for new astrophysics."
+  },
+  {
+    "question": "What benefits does Wesley Reinhart see from being an ICDS faculty fellow?",
+    "answer": "Wesley Reinhart sees interdisciplinarity and access to the ICDS Roar supercomputer as key benefits of being an ICDS faculty fellow."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is LISTSERV?",
+    "answer": "LISTSERV is L-Soft's industry-standard email list management software, originally developed by Eric Thomas in 1986."
+  },
+  {
+    "question": "Who developed LISTSERV?",
+    "answer": "LISTSERV was originally developed by Eric Thomas."
+  },
+  {
+    "question": "What is the purpose of the list archive page for LISTSERV?",
+    "answer": "The list archive page provides an overview of the list and allows access to archives by week, month, or year. It also offers options like logging in/out, registering/changing password, subscribing/unsubscribing, posting messages, sending newsletters, and searching archives."
+  },
+  {
+    "question": "How can I access the LISTSERV archives?",
+    "answer": "Depending on how the list was set up, you can access the archives by week, month, or year through the list archive page."
+  },
+  {
+    "question": "What is the function of the 'Log In/Log Out' option on the LISTSERV page?",
+    "answer": "The 'Log In/Log Out' option allows you to log in or log out of LISTSERV."
+  },
+  {
+    "question": "How can I get a LISTSERV password or change an existing one?",
+    "answer": "You can click on the 'Register/Change Password' option to get a LISTSERV password or to change an existing password."
+  },
+  {
+    "question": "What does the 'Subscribe or Unsubscribe' option do on the LISTSERV page?",
+    "answer": "The 'Subscribe or Unsubscribe' option allows you to subscribe, unsubscribe, or change your subscription settings."
+  },
+  {
+    "question": "How can I post a message to the LISTSERV list?",
+    "answer": "You can click on the 'Post Message' option to post a message to the list."
+  },
+  {
+    "question": "What is the purpose of the 'Send Newsletter' option on the LISTSERV page?",
+    "answer": "The 'Send Newsletter' option allows you to create and send a newsletter to the list using the newsletter template library."
+  },
+  {
+    "question": "What is the significance of the LISTSERV trademark?",
+    "answer": "The LISTSERV trademark identifies LISTSERV as a brand of email list management software developed by L-Soft."
+  }
+]

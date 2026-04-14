@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What did Penn State researchers develop for human biomarker detection?",
+    "answer": "Penn State researchers developed a low-cost, RNA-based technology to detect and measure human biomarkers."
+  },
+  {
+    "question": "What is the significance of protein biomarkers in the body?",
+    "answer": "The presence of protein biomarkers can indicate chronic or acute conditions, from arthritis to cancer to bacterial infections."
+  },
+  {
+    "question": "How much do conventional tests for these biomarkers typically cost?",
+    "answer": "Conventional tests can cost anywhere from $100 to upwards of $1,000."
+  },
+  {
+    "question": "What is the cost of the new technology developed by Penn State researchers?",
+    "answer": "The new technology can perform the same measurement for about a dollar."
+  },
+  {
+    "question": "Which journal did the team publish their results in?",
+    "answer": "The team published their results in Nature Communications."
+  },
+  {
+    "question": "Who were the key members of the research team?",
+    "answer": "Howard Salis, Grace Vezeau, and Lipika Gadila were the key members of the research team."
+  },
+  {
+    "question": "What are riboswitches used for in this technology?",
+    "answer": "Riboswitches are engineered to bind to a biomarker protein and regulate the activation or repression of an observable signal."
+  },
+  {
+    "question": "Which proteins were tested using the new technology?",
+    "answer": "The researchers tested their new technology to detect three proteins: MS2, human monomeric C-reactive protein, and human interleukin-32 gamma."
+  },
+  {
+    "question": "What is the next step in developing this technology?",
+    "answer": "The next step is to develop an easy-to-use device that allows researchers and clinicians to use this new technology."
+  },
+  {
+    "question": "Which organizations supported this research?",
+    "answer": "This research was supported by the Defense Advanced Research Projects Agency and the Air Force Office of Scientific Research."
+  }
+]

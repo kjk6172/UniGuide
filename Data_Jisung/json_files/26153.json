@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the definition of orthogonal vectors?",
+    "answer": "Two vectors are orthogonal if their dot product is zero."
+  },
+  {
+    "question": "Can you provide an example of two non-orthogonal vectors?",
+    "answer": "For example, the vectors e and f with components [2, 5, 4] and [4, -2, 5] are not orthogonal because their dot product is 18."
+  },
+  {
+    "question": "Can you provide an example of two orthogonal vectors?",
+    "answer": "For example, the vectors g and h with components [2, 3, -2] and [4, -2, 1] are orthogonal because their dot product is 0."
+  },
+  {
+    "question": "What is a linear combination of vectors?",
+    "answer": "A linear combination of m-dimensional vectors x_1, x_2, ..., x_n is any m-dimensional vector that can be expressed as c_1 x_1 + c_2 x_2 + ... + c_n x_n where c_1, ..., c_n are all scalars."
+  },
+  {
+    "question": "What is the span of vectors?",
+    "answer": "The set of all linear combinations of x_1, x_2, ..., x_n is called the span of x_1, x_2, ..., x_n."
+  },
+  {
+    "question": "What does it mean for a set of vectors to be linearly independent?",
+    "answer": "A set of vectors x_1, x_2, ..., x_n is linearly independent if none of the vectors in the set can be expressed as a linear combination of the other vectors."
+  },
+  {
+    "question": "What does it mean for a set of vectors to be linearly dependent?",
+    "answer": "A set of vectors x_1, x_2, ..., x_n is linearly dependent if at least one vector in the set can be expressed as a linear combination of the other vectors."
+  },
+  {
+    "question": "How do you determine if a set of vectors is linearly independent?",
+    "answer": "A set of vectors x_1, x_2, ..., x_n is linearly independent if the only solution to the equation c_1 x_1 + c_2 x_2 + ... + c_n x_n = 0 is c_1 = c_2 = ... = c_n = 0."
+  },
+  {
+    "question": "What is the Euclidean norm of a vector?",
+    "answer": "The Euclidean norm of a vector x with components [x_1, x_2, ..., x_n] is defined as ||x|| = sqrt(sum_{i=1}^{n} x_i^2)."
+  },
+  {
+    "question": "What is the Frobenius norm of a matrix?",
+    "answer": "The Frobenius norm of an m x n matrix A with components [a_ij] is defined as ||A|| = sqrt(sum_{i=1}^{m} sum_{j=1}^{n} a_ij^2)."
+  }
+]

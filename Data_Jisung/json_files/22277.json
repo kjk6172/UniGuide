@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is necessary to decode the email address that has been hidden by Cloudflare's email protection feature."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal?",
+    "answer": "The 'Your IP' section reveals your current IP address, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What service does Cloudflare provide to websites?",
+    "answer": "Cloudflare provides performance and security services to websites, including email protection, DDoS protection, content delivery network (CDN) services, and more."
+  },
+  {
+    "question": "Why do some email addresses appear hidden on certain websites?",
+    "answer": "Some email addresses may appear hidden on certain websites because they are protected by Cloudflare's email protection feature to prevent spamming and malicious access."
+  }
+]

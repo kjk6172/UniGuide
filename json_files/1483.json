@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the academic progress statuses used to notify students who fail to meet and maintain the 2.00 grade-point average?",
+    "answer": "The academic progress statuses are Good Standing, Academic Warning, and Academic Suspension."
+  },
+  {
+    "question": "What is the minimum cumulative GPA required for Good Standing at Penn State?",
+    "answer": "2.00 or higher"
+  },
+  {
+    "question": "What happens if a student's semester grade-point average falls below 2.00 while on Academic Warning?",
+    "answer": "The student will be academically suspended."
+  },
+  {
+    "question": "How many consecutive semesters must a student wait before they can re-enroll after being academically suspended?",
+    "answer": "Two consecutive semesters (Note: Summer session is equal to one semester and includes all courses offered after Spring semester and before Fall semester)."
+  },
+  {
+    "question": "Can a student with 15 or fewer recovery points petition for a reduction in academic suspension?",
+    "answer": "Yes, they can petition the Faculty Senate for a reduction in or stay of the suspension."
+  },
+  {
+    "question": "What is Academic Dismissal at Penn State?",
+    "answer": "Academic Dismissal (54-50) is an official notification that a student has earned a semester grade-point average of less than 2.00 while on academic warning and is no longer permitted to take courses at the University."
+  },
+  {
+    "question": "How long must a student wait before they can seek re-enrollment after being academically dismissed?",
+    "answer": "After a period of four calendar years."
+  },
+  {
+    "question": "What is Academic Renewal at Penn State?",
+    "answer": "Academic Renewal (54-90) is the process by which a student who has been academically dismissed from the University may seek re-enrollment."
+  },
+  {
+    "question": "Where can students find contact information for the Office of the University Registrar?",
+    "answer": "Shields Building Lobby, 664 Curtin Road, University Park, PA 16802, 814-863-0000, esc@psu.edu"
+  },
+  {
+    "question": "What is the email address to send comments or suggestions about accessibility improvements for Penn State's websites?",
+    "answer": "registrar@psu.edu"
+  }
+]

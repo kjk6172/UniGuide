@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the Associate Department Head at the Department of Statistics in Penn State?",
+    "answer": "Le Bao is the Professor and Associate Department Head at the Department of Statistics in Penn State."
+  },
+  {
+    "question": "What are the interests of Francesca Chiaromonte, a professor at Penn State's Department of Statistics?",
+    "answer": "Francesca Chiaromonte's interests include High-dimensional & Undersampled data, Dimension Reduction & Feature Selection Methods, Regression & Multivariate Methods, Bioinformatics, 'Omics' & Biomedical applications, Meteorology, Climate, Economics applications."
+  },
+  {
+    "question": "Who is the Professor of Statistics and Computer Science at Penn State?",
+    "answer": "Jia Li is a Professor of Statistics and Computer Science at Penn State."
+  },
+  {
+    "question": "What are the interests of Qunhua Li, a professor at Penn State's Department of Statistics?",
+    "answer": "Qunhua Li's interests include Bioinformatics, Latent Variable Models, Genomics, Machine Learning."
+  },
+  {
+    "question": "Who is the Professor of Statistics at Penn State?",
+    "answer": "Michael Schweinberger is a Professor of Statistics at Penn State."
+  },
+  {
+    "question": "What are the interests of Justin Silverman, an Assistant Professor at Penn State?",
+    "answer": "Justin Silverman's interests include Bayesian Statistics, Partially Identified Models, Model Misspecification, Count Data, Machine Learning, Genomics."
+  },
+  {
+    "question": "Who is the Assistant Professor of Statistics at Penn State?",
+    "answer": "Hyebin Song is an Assistant Professor of Statistics at Penn State."
+  },
+  {
+    "question": "What are the interests of Bharath Sriperumbudur, a professor at Penn State's Department of Statistics and Mathematics?",
+    "answer": "Bharath Sriperumbudur's interests include Non-parametric statistics, Machine learning, Optimal transport, Statistical learning theory, Regularization theory, Inverse problems, Topological data analysis, Functional data analysis."
+  },
+  {
+    "question": "Who is Andrew Wiesner at Penn State?",
+    "answer": "Andrew Wiesner is a Teaching Professor at Penn State."
+  },
+  {
+    "question": "What is the project about that was led by Isaac Wright, a graduate student at Penn State's Department of Statistics?",
+    "answer": "Isaac Wright led a project that developed a software using Machine Learning (ML) applied to daily fantasy sports betting. The project aims to build consistent winning fantasy sports lineups for the Major League Baseball through a data-driven approach."
+  }
+]

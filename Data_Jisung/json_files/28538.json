@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where is the DArt Design Studio located?",
+    "answer": "The DArt Design Studio is located in the Visual Arts Building."
+  },
+  {
+    "question": "What are the operating hours of the DArt Design Studio?",
+    "answer": "The DArt Design Studio operates 24/7 for student access."
+  },
+  {
+    "question": "What kind of software is available in the DArt Design Studio?",
+    "answer": "Software packages include Ableton Live, Adobe Creative Cloud (inclusive), Apple Logic, Arduino, Audacity, Autodesk Suite (inclusive of AutoCAD and Maya), Blender, Cinema 4d, Dragonframe, GameMaker, Isadora, Processing, PureData, Raspberry Pi/Raspbian OS, Rhino3D, SketchUp, Substance Painter, Toon Boom Harmony, Toon Boom Storyboard, Unity, Xcode (Swift)."
+  },
+  {
+    "question": "What hardware facilities are available in the DArt Design Studio?",
+    "answer": "Hardware facilities include 10 large format scanners, 2 film and slide scanners, 1 digital film/slide burner, 2 large format color ink-jet plotters, 3 medium format color ink-jet printers, 3 black and white laser printers, 6 Mini DV decks, 1 MDX CNC milling machine and 3D scanner, 1 Stratasys rapid prototyping machine."
+  },
+  {
+    "question": "What program-specific labs does the studio offer?",
+    "answer": "The studio offers Large Format Printing, Physical Computing, Sound Recording, and Rapid Prototyping labs."
+  },
+  {
+    "question": "What kind of peripherals are available for digital video editing in the DArt Design Studio?",
+    "answer": "Peripherals include scanners, film recording equipment, CD/DVD authoring tools, and digital video editing equipment."
+  },
+  {
+    "question": "What is the primary purpose of the DArt Design Studio's computer labs?",
+    "answer": "The primary purpose of the DArt Design Studio's computer labs is for student work and instructional purposes."
+  },
+  {
+    "question": "What kind of software is available for 3D rendering in the DArt Design Studio?",
+    "answer": "Software packages for 3D rendering include Autodesk Suite (inclusive of AutoCAD and Maya), Blender, Cinema 4d."
+  },
+  {
+    "question": "What kind of software is available for animation in the DArt Design Studio?",
+    "answer": "Software packages for animation include Autodesk Suite (inclusive of Maya), Toon Boom Harmony, Blender."
+  },
+  {
+    "question": "What kind of software is available for website authoring in the DArt Design Studio?",
+    "answer": "Software packages for website authoring include Adobe Creative Cloud (inclusive), Dreamweaver (part of Adobe Creative Cloud)."
+  }
+]

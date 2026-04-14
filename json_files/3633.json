@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the key factor guiding public health decisions regarding vaccination levels?",
+    "answer": "Knowing how many people are vaccinated against an existing or re-emerging threat"
+  },
+  {
+    "question": "Which organizations collaborated to develop a new method for estimating and predicting regional measles vaccination coverage levels?",
+    "answer": "Researchers at Penn State and the World Health Organization"
+  },
+  {
+    "question": "What data does the new method use to model vaccination coverage?",
+    "answer": "Data that is routinely collected when potential measles cases present at clinics"
+  },
+  {
+    "question": "Which journal published a paper describing the research?",
+    "answer": "Vaccine"
+  },
+  {
+    "question": "What is the main purpose of the Demographic and Health Surveys (DHS)?",
+    "answer": "To collect health data at the household and individual level in 90 low- and middle-income countries"
+  },
+  {
+    "question": "Which organization primarily funded the DHS until recently?",
+    "answer": "The United States Agency for International Development (USAID)"
+  },
+  {
+    "question": "What is the main disadvantage of administrative vaccination coverage estimates?",
+    "answer": "They are not as accurate as the DHS and can be biased"
+  },
+  {
+    "question": "Which funding source supported the research described in the article?",
+    "answer": "The Bill & Melinda Gates Foundation and an Ecology and Evolution of Infectious Disease award, funded by the U.S. National Science Foundation, the National Institutes of Health and the National Institute of Food and Agriculture"
+  },
+  {
+    "question": "What is the current status of the DHS program due to recent changes in funding?",
+    "answer": "The DHS program is currently on pause"
+  },
+  {
+    "question": "Which organization did the research team include, in addition to Penn State researchers?",
+    "answer": "The World Health Organization"
+  }
+]

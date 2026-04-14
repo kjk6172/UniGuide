@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can Penn State students and employees sign up to receive PSUAlerts by text message or phone call?",
+    "answer": "They can visit psualert.psu.edu and use the yellow ‘Manage My Alerts' button to update their settings and opt-in."
+  },
+  {
+    "question": "Who receives PSUAlerts automatically?",
+    "answer": "All Penn State students and employees with a Penn State email address receive PSUAlerts via email."
+  },
+  {
+    "question": "What is the purpose of PSUAlert?",
+    "answer": "PSUAlert is Penn State's emergency notification system designed to inform about critical situations, events that impact campus operations, and other urgent information."
+  },
+  {
+    "question": "Can users add contact information for parents, guardians or other family members in PSUAlert?",
+    "answer": "Yes, users can add contact information for parents, guardians, or other family members."
+  },
+  {
+    "question": "Are PSUAlerts available for multiple Penn State campuses?",
+    "answer": "Yes, users can choose to receive alerts for multiple Penn State campuses."
+  },
+  {
+    "question": "How can local community members without a Penn State email address view PSUAlert messages?",
+    "answer": "They can visit psualert.psu.edu and select a specific campus to view alerts online."
+  },
+  {
+    "question": "What are timely warnings and who receives them?",
+    "answer": "Timely warnings alert the campus community about reportable crimes as defined by the Jean Clery Act. They are automatically distributed to students and employees via their Penn State email addresses."
+  },
+  {
+    "question": "Where can local community members view timely warning messages?",
+    "answer": "They can visit timelywarnings.psu.edu and select a specific campus to view alerts online."
+  },
+  {
+    "question": "What is the primary purpose of PSUAlert?",
+    "answer": "PSUAlert's primary purpose is for Penn State students and employees, but it also provides information for parents, guardians, or other family members."
+  },
+  {
+    "question": "What tag is associated with information about PSUAlert and timely warnings?",
+    "answer": "The tags associated are 'Campus Life', 'Health and Safety', 'Students', 'Faculty and Staff', 'University Park', 'University Police and Public Safety', 'Latest News'."
+  }
+]

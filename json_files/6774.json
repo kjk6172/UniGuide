@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are gas turbines and what are they used for?",
+    "answer": "Gas turbines generate the propulsion needed for airplanes and generate the power needed to meet our electricity needs."
+  },
+  {
+    "question": "Why are gas turbines important?",
+    "answer": "They are important because they provide energy security, especially in aviation and power generation applications."
+  },
+  {
+    "question": "What dictates how often gas turbine parts need to be replaced?",
+    "answer": "Blade life dictates how often these parts need to be replaced."
+  },
+  {
+    "question": "What dictates the amount of fuel required to operate gas turbines?",
+    "answer": "Stage efficiency dictates the amount of fuel required to operate gas turbines. Increased fuel amounts lead to increased carbon dioxide in the atmosphere, which is what we need to reduce."
+  },
+  {
+    "question": "What are some of the biggest accomplishments of START Lab to date?",
+    "answer": "The research that has impacted turbine cooling technologies and the design of the National Experimental Turbine (NExT) are some of the biggest accomplishments."
+  },
+  {
+    "question": "What will be pursued with this expansion of START Lab?",
+    "answer": "Research goals include meeting the U.S. Climate Action Plan, using hydrogen for power generation, and developing new architectures such as hybrid electric propulsion."
+  },
+  {
+    "question": "How does the START Lab expansion differ from START?",
+    "answer": "The expansion will install infrastructure to test high-temperature materials like ceramic matrix composites (CMCs) and add a second, smaller turbine for testing."
+  },
+  {
+    "question": "How have collaborations between Penn State, government, and industry benefited the research?",
+    "answer": "Collaborations have led to experimental findings that quickly transition to industry, impacting the economy and security of our country."
+  },
+  {
+    "question": "What is the National Experimental Turbine (NExT)?",
+    "answer": "NExT is a turbine test bed for partners to use cheaper and faster in developing new technologies."
+  },
+  {
+    "question": "What are ceramic matrix composites (CMCs) and why are they important?",
+    "answer": "CMCs are high-temperature materials that reduce the amount of cooling necessary for airfoils, resulting in increased efficiencies."
+  }
+]

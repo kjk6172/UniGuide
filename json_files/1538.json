@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I email someone who has migrated to Office 365?",
+    "answer": "Type the name of the person you are attempting to email. If their name appears, click the ‘x' to delete it. Start typing their name again and use CTRL+K. This will pull up the O365 Directory. Select the correct person."
+  },
+  {
+    "question": "What should I do if the person I'm trying to email hasn't migrated to Office 365?",
+    "answer": "Type the name of the person you are attempting to email. If their name does not auto populate, you will have to use the Penn State Directory to find their email address, copy and paste."
+  },
+  {
+    "question": "How can I share my calendar using Office 365?",
+    "answer": "Using the Online Web Application (OWA), choose ‘calendar' icon (bottom left) > ‘share' button (top middle) > add names of those with whom you wish to share your calendar."
+  },
+  {
+    "question": "What should I do if the person I want to share my calendar with hasn't migrated to Office 365?",
+    "answer": "If their name does not auto populate, you will have to find their email address in the Penn State Directory and copy and paste."
+  },
+  {
+    "question": "When should I install Visio after migrating to Office 365?",
+    "answer": "Visio will need to be re-installed AFTER you have migrated to O365. Contact the ITS HelpDesk to have your account re-installed."
+  },
+  {
+    "question": "How can I view email conversations in Outlook?",
+    "answer": "Select ‘File' in the upper left-hand corner of your screen > ‘options' on the left menu bar > ‘Quick Access Toolbar' > ‘Conversation View' and click ‘Add >>'."
+  },
+  {
+    "question": "How can I switch between Touch/Mouse Pad Mode in Outlook?",
+    "answer": "Select the Touch/Mouse Mode icon on the upper left-hand side of your Outlook menu bar > choose Mouse or Touch."
+  },
+  {
+    "question": "Where can I find links to Penn State Office 365 Information?",
+    "answer": "Visit the 'Links to Penn State Office 365 Information' section on the main menu."
+  },
+  {
+    "question": "How can I merge calendars in Office 365?",
+    "answer": "This information is not provided in the context. Please refer to the 'Training & Documentation' section for detailed instructions."
+  },
+  {
+    "question": "How can I share my calendar with teams in Office 365?",
+    "answer": "This information is not provided in the context. Please refer to the 'Sharing with Teams' section in the 'Teams' or 'Communication' sections for detailed instructions."
+  }
+]

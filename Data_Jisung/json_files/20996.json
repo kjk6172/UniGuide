@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The Department of Materials Science and Engineering"
+  },
+  {
+    "question": "What are some degree programs offered by the department?",
+    "answer": "Bachelor of Science (B.S.), Masters of Science (M.S.), Accelerated M.S. in MatSE, Doctoral Degree (Ph.D.), Additive Manufacturing and Design (M.S. and M.Eng)"
+  },
+  {
+    "question": "What is the Materials Visualization Competition (MVC)?",
+    "answer": "It appears to be a competition hosted by the department, details about it can be found under 'About Main Menu - Col 3' and 'Undergraduate Main Menu - Col 4', 'Graduate Main Menu - Col 2', and 'Research Main Menu - Col 1'"
+  },
+  {
+    "question": "What are some research focus areas in the department?",
+    "answer": "Details about research focus areas can be found under 'Research Main Menu - Col 2'"
+  },
+  {
+    "question": "Where can information about faculty members be found?",
+    "answer": "Information about faculty members can be found under 'Research Main Menu - Col 1'"
+  },
+  {
+    "question": "What are some resources available for undergraduate students?",
+    "answer": "Resources for undergraduate students can be found under 'Undergraduate Main Menu' such as advising, lab facilities, student experiences, research opportunities, clubs and organizations, diversity programs, honors, exhibitions, award competitions, internships & career resources, TEEMS, and the Materials Visualization Competition (MVC)"
+  },
+  {
+    "question": "What are some resources available for graduate students?",
+    "answer": "Resources for graduate students can be found under 'Graduate Main Menu' such as advising, program learning objectives, graduate course listing, assistantships, awards, scholarships, and fellowships, student experiences, graduate organizations, graduate poster competition, accelerated M.S. poster session, Materials Visualization Competition (MVC), student success, NSF Graduate Research Fellowships, and various handbooks"
+  },
+  {
+    "question": "What are some events hosted by the department?",
+    "answer": "Events such as lectures in materials, Taylor Lecture, Tressler Lecture, McFarland Award, Materials Visualization Competition (MVC), Polymer Physics Seminar, MatSE Spring Awards Banquet can be found under 'News Main Menu - Col 1', 'News Main Menu - Col 2', and 'Research Main Menu - Col 1'"
+  },
+  {
+    "question": "What is the purpose of the External Advisory Board?",
+    "answer": "Details about the External Advisory Board can be found under 'About Main Menu' and 'People Main Menu - Col 4'"
+  },
+  {
+    "question": "Where can information about department news and events be found?",
+    "answer": "Information about news and events can be found under 'News & Events' menu"
+  }
+]

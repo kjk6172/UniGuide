@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can you create a fitted line plot with confidence and prediction bands in Minitab?",
+    "answer": "In Minitab, you can create a fitted line plot with confidence and prediction bands by selecting Stat >> Regression >> Fitted line plot, specifying the response and predictor variables. Then, under Display Options, select Display confidence interval and Display prediction interval, and specify the desired confidence level (95% is the default). Finally, select OK."
+  },
+  {
+    "question": "What data set is used as an example for finding a 95% prediction band for weight in Minitab?",
+    "answer": "The data set htwtmales.txt contains the heights and weights of a sample of 14 males between the ages of 19 and 26 years."
+  },
+  {
+    "question": "What is the default confidence level for the confidence interval and prediction interval in Minitab?",
+    "answer": "The default confidence level for both the confidence interval and prediction interval in Minitab is 95%."
+  },
+  {
+    "question": "How can you find a 95% prediction band for the weight of a randomly selected male aged 19 to 26 using Minitab?",
+    "answer": "To find a 95% prediction band for the weight of a randomly selected male aged 19 to 26, follow the procedure outlined in the previous question and use the htwtmales.txt data set."
+  },
+  {
+    "question": "How can you find a 95% confidence band for the average weight of all males aged 19 to 26 using Minitab?",
+    "answer": "To find a 95% confidence band for the average weight of all males aged 19 to 26, follow the procedure outlined in the previous question and use the appropriate statistical analysis."
+  },
+  {
+    "question": "What is the purpose of the Display Options in Minitab's Fitted line plot?",
+    "answer": "The Display Options in Minitab's Fitted line plot allow you to customize the appearance of the plot, including displaying confidence intervals and prediction intervals."
+  },
+  {
+    "question": "What units are used for height and weight in the htwtmales.txt data set?",
+    "answer": "The units used for height and weight in the htwtmales.txt data set are centimeters (cm) and kilograms (kg), respectively."
+  },
+  {
+    "question": "What is the age range of the males in the htwtmales.txt data set?",
+    "answer": "The age range of the males in the htwtmales.txt data set is between 19 and 26 years."
+  },
+  {
+    "question": "What is the purpose of a prediction band in regression analysis?",
+    "answer": "A prediction band in regression analysis provides a range within which future observations are likely to fall, given the current model and data."
+  },
+  {
+    "question": "What is the purpose of a confidence interval in regression analysis?",
+    "answer": "A confidence interval in regression analysis provides an estimate of the uncertainty around a parameter estimate, such as the average weight of all males aged 19 to 26."
+  }
+]

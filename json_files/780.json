@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the right of patients to receive care without discrimination?",
+    "answer": "Patients have the right to receive care without discrimination due to race, color, religion, ethnicity, age, sex, sexual orientation, gender identity or expression, national origin, culture, physical or mental disability, language, genetic information, source of payment, or socioeconomic status."
+  },
+  {
+    "question": "What is the right of patients to respectful and dignified care?",
+    "answer": "Patients have the right to considerate, respectful care given by competent personnel that reflects consideration of the patient's cultural, psychosocial, spiritual, personal values, beliefs, and preferences and that optimizes the patient's comfort and dignity while contributing to a positive patient self-image."
+  },
+  {
+    "question": "What is the right of patients to be informed about their care?",
+    "answer": "Patients have the right to be informed of Patient Rights and Responsibilities at the earliest possible time of their treatment in a manner and form that they understand. They also have the right to know what health center rules and regulations apply to patient conduct, the name of the provider who has primary responsibility for their care, and the identity and function of all individuals providing care, treatment, and services."
+  },
+  {
+    "question": "What is the right of patients to request a specific healthcare provider?",
+    "answer": "Patients have the right to request a specific health care provider at UHS and change primary or specialty providers. The UHS clinician staff includes physicians, nurse practitioners, and physician assistants."
+  },
+  {
+    "question": "What is the right of patients to receive clear and understandable communication?",
+    "answer": "Information provided will be appropriate to the age and cognition of the patient. Patients who do not speak English will be provided with an interpreter through Language Line."
+  },
+  {
+    "question": "What is the right of patients to receive quality care delivery?",
+    "answer": "Patients have the right to receive care in a safe and secure environment that incorporates current standards of practice for patient environmental safety, infection control, and security. They also have the right to be free from all forms of mental, physical, sexual, and verbal abuse."
+  },
+  {
+    "question": "What is the right of patients to participate in decisions concerning their health care?",
+    "answer": "Patients have the right to participate in decisions concerning their health care except in the rare circumstance when their participation is against the best medical practice and therefore is potentially harmful to them."
+  },
+  {
+    "question": "What is the right of patients to give informed consent?",
+    "answer": "Except for emergencies, the provider must obtain the necessary informed consent prior to the start of any procedure or treatment or both. This information shall include the name of the person performing the procedure or treatment, a description of the procedure or treatment, the medically significant risks involved, alternate course of treatment or non-treatment, and the risks involved in each."
+  },
+  {
+    "question": "What is the right of patients to refuse care?",
+    "answer": "Patients have the right to refuse any care, therapy, drug, treatment, or procedure that a provider is recommending. The provider will discuss the medical consequences of such refusal."
+  },
+  {
+    "question": "What is the right of patients to privacy?",
+    "answer": "Patients have the right to expect all communications and records related to care to be treated as confidential except as otherwise provided by law or third-party contractual arrangements. They also have the right to receive written notice that explains how personal health information will be used and shared with other health care professionals involved in their care."
+  }
+]

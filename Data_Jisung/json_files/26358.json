@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who are the data analysts at Eberly College of Science?",
+    "answer": "Chloe Cho and Marc Counterman are the data analysts at Eberly College of Science."
+  },
+  {
+    "question": "How can I contact Chloe Cho, the data analyst at Eberly College of Science?",
+    "answer": "You can contact Chloe Cho via email (chloecho@psu.edu) or phone (814-865-2076)."
+  },
+  {
+    "question": "How can I contact Marc Counterman, the data analyst at Eberly College of Science?",
+    "answer": "You can contact Marc Counterman via email (mvc5246@psu.edu) or phone (814 865-1059)."
+  },
+  {
+    "question": "What are the interests of Chloe Cho, the data analyst at Eberly College of Science?",
+    "answer": "Chloe Cho's interests include First-Generation College Students, Buffalo Bills, Running, Food, Reading, and Listening to Podcasts."
+  },
+  {
+    "question": "What kind of data can the Office of College Data Services provide for Eberly College of Science?",
+    "answer": "The Office of College Data Services can provide data on student records analysis (historical grades, courses taken, cumulative GPAs), enrollment (number of students in specific majors or minors, class size, dual majors), demographics (data concerning gender, race/ethnicity, citizenship, etc.), college surveys (Graduating senior exit surveys, advising surveys, climate and diversity surveys), admissions data, scholarship awarding, facility usage, among others."
+  },
+  {
+    "question": "How can faculty and staff at Eberly College of Science request data analysis?",
+    "answer": "Faculty and staff can engage the College Data Services Office to pull, collect or analyze information in order to make critical decisions. Typically, requests are made through the 'Eberly Data Analyst Request'."
+  },
+  {
+    "question": "What happens if the data requested by faculty and staff at Eberly College of Science does not exist?",
+    "answer": "If the data does not exist, the office can help you develop the tools to collect the data or connect you to the appropriate contact person."
+  },
+  {
+    "question": "Does the Office of College Data Services respect personal privacy?",
+    "answer": "Yes, personal privacy is respected by the Office of College Data Services."
+  },
+  {
+    "question": "What are some examples of data analysis that have been done at Eberly College of Science?",
+    "answer": "Examples of data analysis done at Eberly College of Science include student records analysis, enrollment analysis, demographics analysis, college surveys, admissions data analysis, scholarship awarding analysis, and facility usage analysis."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the common error variance in simple linear regression?",
+    "answer": "The common error variance, denoted as σ^2, quantifies how much the responses (y) vary around the unknown mean population regression line. It is a measure of the dispersion or spread of the data points around the estimated regression line."
+  },
+  {
+    "question": "Why is it important to know σ^2 in simple linear regression?",
+    "answer": "Knowing σ^2 helps us understand how precise future predictions would be using the estimated regression line. A smaller value of σ^2 indicates that the data points are closer to the regression line, resulting in more accurate predictions."
+  },
+  {
+    "question": "How can we estimate σ^2 in simple linear regression?",
+    "answer": "We estimate σ^2 using the mean square error (MSE), which is calculated as the sum of squared differences between observed responses and predicted responses divided by the number of observations minus 2. In practice, statistical software like Minitab can calculate the MSE for us."
+  },
+  {
+    "question": "What is the formula for the sample variance when there is only one population?",
+    "answer": "The sample variance (s^2) estimates σ^2, the variance of one population. It is calculated as the sum of squared differences between each response and the estimated mean divided by the number of observations minus 1."
+  },
+  {
+    "question": "How does the sample variance formula differ from the mean square error formula in simple linear regression?",
+    "answer": "The similarities are more striking than the differences. The numerator adds up, in squared units, how far each response is from its estimated mean. In the regression setting, though, the estimated mean is ξ̅_i. And, the denominator divides the sum by n - 2, not n - 1, because we estimate two parameters – the population intercept and slope."
+  },
+  {
+    "question": "How many subpopulations do we have in simple linear regression?",
+    "answer": "In general, there are as many subpopulations as there are distinct x values in the population. Each subpopulation has its own mean, which depends on x through ξ̅_Y = E(Y) = β_0 + β_1x."
+  },
+  {
+    "question": "What is the regression standard error or residual standard error?",
+    "answer": "The square root of MSE, denoted as S, is known as the regression standard error or the residual standard error. It estimates σ and provides an indication of how much the individual observations deviate from the estimated regression line."
+  },
+  {
+    "question": "Where can we find the estimate of σ^2 in Minitab's output?",
+    "answer": "The estimate of σ^2 shows up indirectly on Minitab's fitted line plot. The quantity emphasized in the box, S = 8.64137, is the square root of MSE. In the Analysis of Variance table, the value of MSE, 74.67, appears appropriately under the column labeled MS (for Mean Square) and in the row labeled Error."
+  },
+  {
+    "question": "What does R-sq(adj) represent in simple linear regression?",
+    "answer": "R-sq(adj), or adjusted R-squared, is a measure of how well the independent variable (x) explains the variation in the dependent variable (y). It adjusts for the number of observations and the number of parameters estimated."
+  }
+]

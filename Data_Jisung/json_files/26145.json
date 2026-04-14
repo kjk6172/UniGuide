@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the notation for a summation?",
+    "answer": "The symbol, ∑, is a summation. It is used to denote the sum of a sequence."
+  },
+  {
+    "question": "What is the formula for the sum of the first n natural numbers?",
+    "answer": "The sum of the first n natural numbers can be calculated as ∑=i=1^n i = 1+2+∞ n = \frac{n(n+1)}{2}"
+  },
+  {
+    "question": "What is the formula for the sum of the squares of the first n natural numbers?",
+    "answer": "The sum of the squares of the first n natural numbers can be calculated as ∑=i=1^n i^2 = 1^2+2^2+∞ n^2 = \frac{n(n+1)(2n+1)}{6}"
+  },
+  {
+    "question": "What is the Binomial Theorem?",
+    "answer": "(x + y)^n can be expanded as a sum using the Binomial Theorem: (x + y)^n = ∑=i=0^n {n × Choose i} x^(n-i)y^i, where {n × Choose i} = n! / ((n-i)! × i!)"
+  },
+  {
+    "question": "What is a geometric series?",
+    "answer": "A geometric series has the form S = ∑=r=1^∞ k a r^(k-1), where a &neq; 0. It converges to a/ (1-r) if |r| < 1, but diverges if |r| ≥ 1."
+  },
+  {
+    "question": "What is the special case of the geometric series with x = -1?",
+    "answer": "&frac;{1}{1-x} = 1+x+x^2+x^3+∞ equals to the geometric series for x = -1."
+  },
+  {
+    "question": "What is the Taylor (or Maclaurin) series of e^x?",
+    "answer": "The Taylor (or Maclaurin) series of e^x is ∑=i=0^∞ infinity x^i / i! = 1+x+&frac;{x^2}{2!}+&frac;{x^3}{3!}+∞ for -1 &le x &le 1, and it converges to e^x."
+  },
+  {
+    "question": "How can we determine if an infinite series converges?",
+    "answer": "An infinite series converges and has sum S if the sequence of partial sums, {Sn}, converges to S. If {Sn} diverges, then the series diverges."
+  },
+  {
+    "question": "Does the series &frac;13-16+112-124+∞ converge? If so, to what limit?",
+    "answer": "This is a geometric series with a = 1/3 and r = -1/2. Therefore, it converges to &frac;a{1-r} = (2)/9."
+  }
+]

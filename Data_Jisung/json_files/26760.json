@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of Lesson 18 in statistics?",
+    "answer": "Lesson 18 focuses on order statistics, which deal with the probability density function and distribution function of the ordered values of a set of random variables."
+  },
+  {
+    "question": "What are the objectives of Lesson 18 in statistics?",
+    "answer": "The objectives of Lesson 18 include learning the formal definition of order statistics, deriving the distribution function of the rth order statistic, deriving the probability density function of the rth order statistic, and deriving a method for finding the (100p)th percentile of the sample."
+  },
+  {
+    "question": "What is the significance of order statistics in statistics?",
+    "answer": "Order statistics are significant because they allow us to understand the behavior of the data when we pay attention to the order of a set of random variables, which can be useful for finding probabilities related to specific values or percentiles."
+  },
+  {
+    "question": "What is the rth order statistic in statistics?",
+    "answer": "The rth order statistic is the rth smallest value in a set of ordered random variables. For example, the first order statistic (Y1) is the smallest value, the second order statistic (Y2) is the second smallest value, and so on."
+  },
+  {
+    "question": "How can we find the distribution function of the rth order statistic?",
+    "answer": "The distribution function of the rth order statistic can be derived by considering the probability that the rth smallest value in a set of random variables is less than or equal to a given value."
+  },
+  {
+    "question": "How can we find the probability density function of the rth order statistic?",
+    "answer": "The probability density function of the rth order statistic can be derived by finding the derivative of the distribution function of the rth order statistic."
+  },
+  {
+    "question": "How can we find the (100p)th percentile of a sample using order statistics?",
+    "answer": "The (100p)th percentile of a sample can be found by determining the value that corresponds to the (n \times p)th order statistic, where n is the size of the sample."
+  },
+  {
+    "question": "What is the difference between a random variable and an order statistic?",
+    "answer": "A random variable represents a numerical value associated with a random event, while an order statistic is a specific value within a set of ordered random variables."
+  },
+  {
+    "question": "Why do we need to know something about the probability density function of the order statistics?",
+    "answer": "Knowing something about the probability density function of the order statistics allows us to calculate probabilities related to specific values or percentiles in a set of random variables, which can be useful for various statistical analyses."
+  },
+  {
+    "question": "What is meant by 'grooving on' in Lesson 18?",
+    "answer": "In the context of Lesson 18, 'grooving on' refers to studying or focusing on a particular topic, in this case, order statistics."
+  }
+]

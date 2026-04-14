@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The department is named Department of Materials Science and Engineering"
+  },
+  {
+    "question": "What are some degree programs offered by the department for undergraduate students?",
+    "answer": "The department offers Bachelor of Science (B.S.), Undergraduate Minors, Accelerated M.S. in MatSE, Additive Manufacturing and Design (M.S. and M.Eng), and Doctoral Degree (Ph.D.)"
+  },
+  {
+    "question": "What are some resources available for undergraduate students in the department?",
+    "answer": "Resources include Undergraduate Lab Facilities, Advising, Undergrad Admissions and Aid, Student Experiences, Undergraduate Research, Clubs and Organizations, Diversity Programs, Honors, Exhibitions, and Award Competitions, Materials Visualization Competition (MVC), Internships & Career Resources, TEEMS, and various helpful Penn State Resources"
+  },
+  {
+    "question": "What are some resources available for graduate students in the department?",
+    "answer": "Resources include Graduate Organizations, Graduate Poster Competition, Accelerated M.S. Poster Session, Materials Visualization Competition (MVC), Ombudsperson, 590 Seminars, Accelerated M.S. Handbook, IGDP Handbook, Ph.D. Comprehensive Exam, Qualifying Exam Committee Evaluation Form, Research, Research Groups, Careers, Job Opportunities, For Industry, Alumni, Awards and Recognition, Alumni Profiles, and News & Events"
+  },
+  {
+    "question": "What are some research focus areas in the department?",
+    "answer": "Research focus areas include Energy Materials, Biomaterials, Nanomaterials, Polymers, Ceramics, Metals, and Computational Materials"
+  },
+  {
+    "question": "What are some lectures related to materials that are mentioned on the website?",
+    "answer": "The lectures include Taylor Lecture, Tressler Lecture, McFarland Award, and various Lectures in Materials"
+  },
+  {
+    "question": "What is the purpose of the Materials Visualization Competition (MVC) mentioned on the website?",
+    "answer": "The Materials Visualization Competition (MVC) is a competition for undergraduate and graduate students to showcase their visualizations of materials research"
+  },
+  {
+    "question": "What are some events and programs related to diversity, equity, inclusion, and belonging mentioned on the website?",
+    "answer": "Events and programs include DEI Events and Programs, MatSE Spring Awards Banquet, and various news articles related to diversity"
+  },
+  {
+    "question": "What is the purpose of the Taylor Lecture and Tressler Lecture mentioned on the website?",
+    "answer": "The Taylor Lecture and Tressler Lecture are lectures given by distinguished speakers in the field of materials science and engineering"
+  },
+  {
+    "question": "What is the purpose of the McFarland Award mentioned on the website?",
+    "answer": "The McFarland Award is an award given to recognize outstanding contributions to the field of materials science and engineering"
+  }
+]

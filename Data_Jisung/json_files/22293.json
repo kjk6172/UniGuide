@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What does the appearance of an alert box indicate about a computer's JavaScript capabilities?",
+    "answer": "The appearance of an alert box indicates that the computer should be able to use JavaScript."
+  },
+  {
+    "question": "What happens if just the page is displayed without a pop-up window?",
+    "answer": "If just the page is displayed without a pop-up window, it suggests that the browser doesn't support JavaScript."
+  },
+  {
+    "question": "Which browsers might be causing issues with JavaScript support?",
+    "answer": "Browsers such as Netscape or Internet Explorer might be causing issues with JavaScript support if they are older versions."
+  },
+  {
+    "question": "What is recommended for users experiencing JavaScript issues in their browser?",
+    "answer": "Users experiencing JavaScript issues are recommended to install a newer version of their browser."
+  },
+  {
+    "question": "Where should the user go after updating their browser?",
+    "answer": "After updating their browser, the user should come back and try these diagnostics pages again."
+  },
+  {
+    "question": "What is the purpose of the JavaScript Test on the Diagnostics Page?",
+    "answer": "The purpose of the JavaScript Test on the Diagnostics Page is to check if a computer's browser supports JavaScript."
+  },
+  {
+    "question": "Why does the JavaScript Test use an alert box?",
+    "answer": "The JavaScript Test uses an alert box as it is a common method for testing whether JavaScript is enabled in a user's browser."
+  },
+  {
+    "question": "What might be the reason for a browser not supporting JavaScript?",
+    "answer": "A browser might not support JavaScript if it is an older version or has JavaScript disabled."
+  },
+  {
+    "question": "Can users still access the Diagnostics Page even without JavaScript support?",
+    "answer": "Users can still access the Diagnostics Page, but they will not be able to interact with the JavaScript-dependent features."
+  }
+]

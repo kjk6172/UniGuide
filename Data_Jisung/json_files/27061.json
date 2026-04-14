@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What year was R released?",
+    "answer": "R was released in 1997."
+  },
+  {
+    "question": "Why is R a popular tool for statistical analysis and research?",
+    "answer": "R's popularity is due to its flexibility, extensibility, and the command line interface (CLI) form it is used in. However, this adds to the challenge of learning to use R."
+  },
+  {
+    "question": "What is the goal of the course titled 'Intro to Base R'?",
+    "answer": "The goal of the course is to build familiarity with the basic R toolkit for statistical analysis and graphics, including becoming comfortable using R to manage and manipulate data, learning some commonly used statistical procedures, exploring simple programming in R, developing good analytical practices, and collaborating with others in the R user/learner community."
+  },
+  {
+    "question": "What is the focus of the course titled 'Intro to Base R' after STAT 484?",
+    "answer": "After STAT 484, the focus of the course titled 'Intro to Base R' is to become familiar with using R for common statistical analyses and learning how to use R graphics to develop sophisticated figures."
+  },
+  {
+    "question": "What is data mining and statistical learning about?",
+    "answer": "Data mining and statistical learning methods are used to understand large, complex datasets. The focus can be on building models to predict a quantitative or qualitative output based on a collection of inputs, or finding relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What is the methodology covered in the course titled 'Statistical Modeling'?",
+    "answer": "The course titled 'Statistical Modeling' covers the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in data mining and statistical learning."
+  },
+  {
+    "question": "What is the nature of time series data?",
+    "answer": "Time series data are intriguing yet complicated information that provide a basic understanding of the nature and basic processes used to analyze such data. This type of data is frequently found in much of our daily lives."
+  },
+  {
+    "question": "What methods does the course titled 'Statistical Modeling' cover for time series data?",
+    "answer": "The course titled 'Statistical Modeling' provides students with a basic understanding of the nature and basic processes used to analyze time series data, including Time Series Methods."
+  },
+  {
+    "question": "What type of data is frequently found in much of our daily lives?",
+    "answer": "Time series data, such as financial, medical, or weather-related data, are frequently found in much of our daily lives."
+  },
+  {
+    "question": "Why is it important to understand time series data?",
+    "answer": "Understanding time series data is important because it helps us analyze trends that might exist within a set of data and make predictions or forecasts, whether it's financial, medical, or weather-related."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's domain name?",
+    "answer": "LISTS.PSU.EDU"
+  },
+  {
+    "question": "Who provides and maintains this service?",
+    "answer": "Information Technology at Penn State."
+  },
+  {
+    "question": "What is the purpose of the L-BE-UND listserv?",
+    "answer": "It appears to be for communication among undergraduate students in the Building and Environmental Engineering department."
+  },
+  {
+    "question": "How can one access the LISTSERV archives?",
+    "answer": "By logging in and navigating to the 'LISTSERV Archives' section."
+  },
+  {
+    "question": "What is the email address for the L-BE-UND listserv?",
+    "answer": "L-BE-UND@LISTS.PSU.EDU"
+  },
+  {
+    "question": "When does Penn State IT test systems daily?",
+    "answer": "Between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What happens during the testing period?",
+    "answer": "One or more services may not be available."
+  },
+  {
+    "question": "Where can comments and questions be directed?",
+    "answer": "lsvmaint@psu.edu"
+  },
+  {
+    "question": "What is the copyright year for the website?",
+    "answer": "2020"
+  },
+  {
+    "question": "What is the purpose of the 'Owner' keyword in the registration process?",
+    "answer": "It seems to be used to add or delete owners of the listserv, with each owner listed on a separate line, including their email address and name."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities that enhance user experience."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some features of x.com may not function properly or at all, preventing the user from continuing with their intended actions on the website."
+  },
+  {
+    "question": "What are the supported browsers for using x.com?",
+    "answer": "The list of supported browsers can be found in the Help Center on x.com."
+  },
+  {
+    "question": "Why might privacy extensions cause issues on x.com?",
+    "answer": "Some privacy extensions may interfere with the JavaScript code used by x.com, causing issues or preventing certain features from functioning properly."
+  },
+  {
+    "question": "What should a user do if they encounter issues due to privacy extensions on x.com?",
+    "answer": "The user should disable their privacy extensions and try accessing x.com again to resolve the issue."
+  },
+  {
+    "question": "Who owns x.com?",
+    "answer": "X Corp is the owner of x.com, as stated in the footer of the website."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message appears when there are issues with the user's browser or settings, and it encourages the user to try again."
+  },
+  {
+    "question": "What is the purpose of the 'Try again' button on x.com?",
+    "answer": "The 'Try again' button allows users to attempt accessing x.com again after encountering issues or errors."
+  },
+  {
+    "question": "Where can a user find more information about x.com's terms, policies, and other resources?",
+    "answer": "Users can find information about the Terms of Service, Privacy Policy, Cookie Policy, Imprint, Ads info, and other resources in the Help Center on x.com."
+  },
+  {
+    "question": "What year was X Corp founded?",
+    "answer": "The exact founding year of X Corp is not provided on the given context, but it can be found in their official website or other reliable sources."
+  }
+]

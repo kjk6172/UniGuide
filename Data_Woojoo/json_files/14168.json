@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare offer for website performance and security?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including email protection."
+  },
+  {
+    "question": "Why are some email addresses hidden on certain websites?",
+    "answer": "Email addresses may be hidden on websites to protect them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "How does Cloudflare help protect websites from spammers?",
+    "answer": "By hiding email addresses, Cloudflare helps protect websites from spammers who might otherwise access the email addresses and use them for unsolicited emails."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on my browser when trying to access an email address protected by Cloudflare?",
+    "answer": "Without enabling JavaScript, you will not be able to decode the hidden email address and access it."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID in the given context?",
+    "answer": "Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network. It helps with troubleshooting and debugging issues related to performance and security."
+  }
+]

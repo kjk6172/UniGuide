@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of Lesson 7 in multiple linear regression?",
+    "answer": "Lesson 7 focuses on using a multiple linear regression model to answer two specific research questions: estimating the average response for a given set of values of predictors, and predicting a new response for a given set of values."
+  },
+  {
+    "question": "What are the two specific research questions addressed in Lesson 7?",
+    "answer": "The two specific research questions addressed in Lesson 7 are: What is the average response for a given set of values of the predictors, and what is the value of the response likely to be for a given set of values of the predictors?"
+  },
+  {
+    "question": "What do we learn how to calculate and interpret in Lesson 7?",
+    "answer": "In Lesson 7, we learn how to calculate and interpret a confidence interval for estimating the mean response for a given set of values of predictors, and a prediction interval for predicting a new response for a given set of values."
+  },
+  {
+    "question": "Why do we evaluate a model in multiple linear regression?",
+    "answer": "We evaluate a model in multiple linear regression to assess whether the assumptions underlying the multiple linear regression model seem reasonable when applied to the dataset in question. This is done by studying the sample estimated errors, the residuals."
+  },
+  {
+    "question": "What are the objectives of completing Lesson 7?",
+    "answer": "Upon completion of Lesson 7, you should be able to distinguish between estimating a mean response (confidence interval) and predicting a new observation (prediction interval), understand various factors affecting the width of a confidence interval for a mean response, know the formula for a prediction interval, understand the types of research questions that can be answered using the materials and methods of this lesson, and more."
+  },
+  {
+    "question": "Why is a prediction interval for a new response wider than the corresponding confidence interval for a mean response?",
+    "answer": "A prediction interval for a new response is wider than the corresponding confidence interval for a mean response because it accounts for the variability in the response variable, not just the predictor variables."
+  },
+  {
+    "question": "Why does the formula for a prediction interval depend strongly on the condition that the error terms are normally distributed?",
+    "answer": "The formula for a prediction interval depends strongly on the condition that the error terms are normally distributed because it is based on the assumption of normality, which allows for the use of Student's t-distribution to calculate the confidence level."
+  },
+  {
+    "question": "What can go wrong with the linear regression model?",
+    "answer": "Various problems can occur with the linear regression model, such as non-linear relationships between predictors and response, outliers, multicollinearity, autocorrelation, and non-normality of error terms."
+  },
+  {
+    "question": "How can we detect various problems with the model using a residuals vs. fits plot?",
+    "answer": "A residuals vs. fits plot can help detect various problems with the model, such as non-linearity, outliers, and heteroscedasticity."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a Cloudflare-protected site?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the e-mail address."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does the 'Cloudflare Ray ID' represent?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a request that Cloudflare processes."
+  },
+  {
+    "question": "What is the IP address shown when accessing a Cloudflare-protected website?",
+    "answer": "The IP address shown is the IP address of the user making the request, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is protected and optimized for performance by Cloudflare."
+  },
+  {
+    "question": "What service does Cloudflare provide to website owners?",
+    "answer": "Cloudflare provides a service that protects websites from malicious traffic and improves their performance."
+  },
+  {
+    "question": "Why is it important for a website to be protected by Cloudflare?",
+    "answer": "Protecting a website by Cloudflare helps keep it secure from malicious bots and improves its performance."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on a Cloudflare-protected site?",
+    "answer": "If you don't enable JavaScript on a Cloudflare-protected site, you may not be able to access email addresses or other content that requires JavaScript."
+  }
+]

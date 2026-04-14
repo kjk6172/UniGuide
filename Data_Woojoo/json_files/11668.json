@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in to the LISTSERV web interface?",
+    "answer": "Logging in allows access to various services and features provided by the LISTSERV, such as managing subscriptions, posting messages, and searching archives."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be accessed through the 'LISTSERV Archives' link on the LISTSERV web interface."
+  },
+  {
+    "question": "How do I register for a new account on the LISTSERV?",
+    "answer": "Registration requires an email address and password. You can find the registration form under the 'Register' section on the LISTSERV home page."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV?",
+    "answer": "There is a 'Forgot Password?' link available on the registration page. Clicking this will guide you through the process of resetting your password."
+  },
+  {
+    "question": "What is the URL for the LISTSERV home page?",
+    "answer": "The LISTSERV home page can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV systems?",
+    "answer": "The LISTSERV systems are maintained by Information Technology at Penn State. They test systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "How can I contact the LISTSERV maintenance team with comments or questions?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements for the LISTSERV?",
+    "answer": "The privacy and legal statements for the LISTSERV can be found on the LISTSERV home page under the 'Privacy and Legal Statements' link."
+  },
+  {
+    "question": "What is the copyright information for the LISTSERV?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV. The current year of copyright can be found at the bottom of the LISTSERV home page."
+  },
+  {
+    "question": "What is PSU Accessibility on the LISTSERV?",
+    "answer": "PSU Accessibility refers to accessibility features and guidelines provided by The Pennsylvania State University. More information can be found under the 'PSU Accessibility' link on the LISTSERV home page."
+  }
+]

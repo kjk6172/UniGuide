@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the contact information for the Office of the University Registrar at Penn State?",
+    "answer": "112 Shields Building, University Park PA 16802, 814-865-6357, registrar@psu.edu"
+  },
+  {
+    "question": "Where can I find information about enrollment at Penn State?",
+    "answer": "Under 'Enrollment' section"
+  },
+  {
+    "question": "How can I view my grades at Penn State?",
+    "answer": "Under 'Grades & Exams' section"
+  },
+  {
+    "question": "What is the grading system used at Penn State?",
+    "answer": "Information can be found under 'Grading System'"
+  },
+  {
+    "question": "Can I get a transcript of my academic records from Penn State?",
+    "answer": "Yes, under 'Academic Records' section"
+  },
+  {
+    "question": "What is the process for graduation at Penn State?",
+    "answer": "Information can be found under 'Graduation' section"
+  },
+  {
+    "question": "What is a CeDiploma and how do I validate it?",
+    "answer": "CeDiploma is an electronic credential. To validate, visit the University's website and enter CeDiD."
+  },
+  {
+    "question": "Is an Apostille necessary for a Penn State diploma?",
+    "answer": "An Apostille may not be required. For more information, contact registrar@psu.edu"
+  },
+  {
+    "question": "Where can I find the academic calendars for Penn State?",
+    "answer": "Under 'Academic Calendars' section"
+  },
+  {
+    "question": "How do I access LionPATH, Canvas, or Starfish at Penn State?",
+    "answer": "Information can be found under 'Faculty and Staff Resources' section"
+  }
+]

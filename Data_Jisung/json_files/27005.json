@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I calculate a T-Interval for a Population Mean in Minitab?",
+    "answer": "You can calculate a T-Interval for a Population Mean in Minitab by following these steps: Stat > Basic Statistics > 1 Sample t, select 'Samples in columns.', choose the variable you want to analyze, enter the desired confidence level (default is 95.0), and click OK twice."
+  },
+  {
+    "question": "Where can I find the option for 'Samples in columns' in Minitab?",
+    "answer": "The option for 'Samples in columns' can be found under Stat > Basic Statistics > 1 Sample t in Minitab."
+  },
+  {
+    "question": "What is the default confidence level when calculating a T-Interval for a Population Mean in Minitab?",
+    "answer": "The default confidence level when calculating a T-Interval for a Population Mean in Minitab is 95.0."
+  },
+  {
+    "question": "How do I select the variable to analyze in Minitab's T-Interval calculation?",
+    "answer": "You can select the variable to analyze in Minitab by double-clicking on it or highlighting and clicking once on 'Select.'"
+  },
+  {
+    "question": "What is the output of a T-Interval calculation in Minitab?",
+    "answer": "The output of a T-Interval calculation in Minitab includes the mean, standard deviation, SE Mean, and 95% CI of the variable analyzed."
+  },
+  {
+    "question": "What does 'SE Mean' stand for in the output of a T-Interval calculation in Minitab?",
+    "answer": "'SE Mean' stands for Standard Error of the Mean in the output of a T-Interval calculation in Minitab."
+  },
+  {
+    "question": "What does '95% CI' stand for in the output of a T-Interval calculation in Minitab?",
+    "answer": "'95% CI' stands for 95% Confidence Interval in the output of a T-Interval calculation in Minitab."
+  },
+  {
+    "question": "What is the purpose of the 'Confidence level' option in Minitab's T-Interval calculation?",
+    "answer": "The 'Confidence level' option in Minitab's T-Interval calculation determines the level of confidence for the estimated population mean."
+  },
+  {
+    "question": "Can I change the confidence level when calculating a T-Interval for a Population Mean in Minitab?",
+    "answer": "Yes, you can change the confidence level when calculating a T-Interval for a Population Mean in Minitab by entering a different value in the 'Confidence level' box."
+  },
+  {
+    "question": "What dataset is used as an example for calculating the mean iron intake of all American females?",
+    "answer": "The dataset 'irondef.txt' is used as an example for calculating the mean iron intake of all American females."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Which online tutoring service is available for students in certain writing-intensive courses, including some upper-level graduate courses?",
+    "answer": "Tutor.com's professional tutors are available 24/7."
+  },
+  {
+    "question": "What undergraduate writing courses does Tutor.com support?",
+    "answer": "ENGL 15, ENGL 202A, 202B, 202C, 202D, LER 100, MTKG 301W, NURS 200W, PHIL 103W, SOC 1, SOC 1W."
+  },
+  {
+    "question": "What graduate writing courses does Tutor.com support?",
+    "answer": "CEDEV 580, 596, HRER 504, 505, 802, CJPA 501, 502, 803, CRIMJ 503, HPA 520, PADM 500, 505, 518, PHP 594, PSY 532, 539, NURS 830, 835, LA 802, 895."
+  },
+  {
+    "question": "What service does the Graduate Writing Center provide for Penn State graduate students?",
+    "answer": "The Graduate Writing Center provides free one-to-one peer consultations and interactive workshops."
+  },
+  {
+    "question": "Who can access the services provided by the Graduate Writing Center?",
+    "answer": "Penn State graduate students of all disciplines and all levels of writing ability."
+  },
+  {
+    "question": "Where can you find resources on citation and writing styles, research and writing strategies, and grammar?",
+    "answer": "You may benefit from reviewing resources on the Penn State Libraries website."
+  },
+  {
+    "question": "What citation and writing guides does the Penn State Libraries provide coverage for?",
+    "answer": "MLA, APA, Chicago, and other styles."
+  },
+  {
+    "question": "Where can you find tutorials, videos, and quizzes to help with choosing a research topic and identifying quality sources?",
+    "answer": "The Information Literacy tutorial provided by the Penn State Libraries includes these resources."
+  },
+  {
+    "question": "What resources can help with grammar, writing strategies, and MLA, APA, and Chicago styles?",
+    "answer": "The Purdue Online Writing Lab (OWL) can provide assistance."
+  },
+  {
+    "question": "Where can you find tips for science and engineering writing and writing formal reports and correspondence?",
+    "answer": "Penn State's Engineering Department offers many tips."
+  }
+]

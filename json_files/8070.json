@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What analytical services does the Environmental Contaminants Analytical Laboratory offer?",
+    "answer": "The lab offers comprehensive analytical services for the detection and quantification of emerging and persistent organic pollutants across a wide range of environmental and biological samples."
+  },
+  {
+    "question": "What are some examples of PFAS analysis methods used by the lab?",
+    "answer": "The lab uses EPA 1621 for PFAS Screening, EPA 537.1, and EPA 1633 for PFAS Targeted and Non-targeted Analysis."
+  },
+  {
+    "question": "What types of samples can the lab process?",
+    "answer": "The lab processes a wide range of complex sample matrices to support interdisciplinary research, including environmental samples like water, sediment, soil, biosolids, aquatic biological samples, plant samples, and human biological samples."
+  },
+  {
+    "question": "What equipment does the lab use for chemical characterization?",
+    "answer": "The lab uses various analytical instruments such as Agilent 8700 Laser Direct Infrared (LDIR), CDS Pyroprobe 6200, DART - MS with IonRocket, ISQ LT Single Quad GC-MS, Q Exactive Orbitrap LC-MS, TSQ 9000 Triple Quad GC-MS/MS."
+  },
+  {
+    "question": "What contaminants does the lab specialize in analyzing?",
+    "answer": "The lab has expertise in analyzing PFAS (organic fluorine compounds), Microplastics and Nanoplastics, Pharmaceuticals and Personal Care Products, Agricultural Chemicals (pesticides, herbicides – targeted and non-targeted), Volatile Organic Compounds (VOCs), Semivolatile Organic Compounds (SVOCs), Dioxins and Furans, Total Petroleum Hydrocarbons (TPH)."
+  },
+  {
+    "question": "Who can use the services of the Environmental Contaminants Analytical Laboratory?",
+    "answer": "The lab is available to researchers across Penn State, as well as to external partners in academia, industry, and government."
+  },
+  {
+    "question": "What are some research projects that the lab has worked on?",
+    "answer": "The lab has worked on various research projects related to the fate and transport of emerging contaminants, contaminant uptake in plant tissue and aquatic organisms, assessing the behavior of contaminants in surface water, examining and quantifying the effectiveness of treatment technologies to remove PFAS from drinking water and wastewater."
+  },
+  {
+    "question": "What is the role of the Environmental Contaminants Analytical Laboratory in supporting research?",
+    "answer": "The lab plays a vital role in supporting research by providing high-quality work, consistent reliability, exceptional customer service, and essential expertise to advance studies on environmental contaminants such as PFAS, pesticides, and pharmaceuticals."
+  },
+  {
+    "question": "What is the Agilent LDIR used for in the lab?",
+    "answer": "The Agilent LDIR is a chemical imaging system that applies Quantum Cascade Laser (QCL) spectroscopy and provides great speed in physical and chemical analysis and characterization of microplastic particles in environmental, biological, food, and more."
+  },
+  {
+    "question": "What does the Pyroprobe 6200 do in the lab?",
+    "answer": "The Pyroprobe 6200 performs a thermal decomposition process of organic material at elevated temperatures in an anaerobic environment, involving the cleavage of large complex molecules into smaller, more analytically useful fragments through thermal energy."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of attention in the application of the run test for randomness?",
+    "answer": "The focus of attention in the application of the run test for randomness is a quality-control setting, where the weights of observations (such as paint cans) are suspected to not vary randomly."
+  },
+  {
+    "question": "What does the median do in the context of the run test for randomness?",
+    "answer": "In the context of the run test for randomness, the median divides the observed sample in half. Half of the weights will be less than the median, and half will be greater than the median."
+  },
+  {
+    "question": "What happens if a process shows too few runs in the run test for randomness?",
+    "answer": "If a process shows too few runs in the run test for randomness, it would reject the null hypothesis of randomness in favor of the alternative hypothesis of a trend effect."
+  },
+  {
+    "question": "What happens if a process shows too many runs in the run test for randomness?",
+    "answer": "If a process shows too many runs in the run test for randomness, it would reject the null hypothesis of randomness in favor of the alternative hypothesis of a cyclic effect."
+  },
+  {
+    "question": "What is the rejection region when both trend and cyclic effects are considered in the run test for randomness?",
+    "answer": "The rejection region when both trend and cyclic effects are considered in the run test for randomness is of the form: \n\n{r : r ≤ c or r ≥ c}"
+  },
+  {
+    "question": "What is the significance level of the test if the observed number of runs falls outside the rejection region?",
+    "answer": "The significance level of the test if the observed number of runs falls outside the rejection region is equal to the sum of the probabilities of the observed number of runs and the critical region."
+  },
+  {
+    "question": "What happens when the sample size N is odd in the run test for randomness?",
+    "answer": "When the sample size N is odd, the standard protocol is to put the extra observation in the 'upper half.' In that case, n2 = n1 + 1."
+  },
+  {
+    "question": "What happens if the median is equal to a value that is tied with other values in the run test for randomness?",
+    "answer": "If the median is equal to a value that is tied with other values, standard protocol again puts the tied values in the 'upper half,' and the test is performed with n1 and n2 being unequal."
+  },
+  {
+    "question": "What conclusion can be drawn if the observed number of runs falls within the rejection region in the run test for randomness?",
+    "answer": "If the observed number of runs falls within the rejection region in the run test for randomness, it provides sufficient evidence to conclude that the process has deviated from randomness."
+  }
+]

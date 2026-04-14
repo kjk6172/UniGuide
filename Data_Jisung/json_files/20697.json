@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable Javascript in my browser to decode the email address?",
+    "answer": "Enabling Javascript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security solutions for websites, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in this context?",
+    "answer": "The Cloudflare Ray ID (98373c149f67f289) is a unique identifier for a request that helps with troubleshooting and identifying where the request originated."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "Your IP address, as shown on the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What happens if I don't enable Javascript in my browser on a Cloudflare-protected website?",
+    "answer": "If you don't enable Javascript in your browser on a Cloudflare-protected website, you may not be able to access or decode hidden email addresses."
+  },
+  {
+    "question": "What is the significance of the 'Email Protection' message on the website?",
+    "answer": "The 'Email Protection' message indicates that the email address on the website is hidden to prevent it from being accessed by malicious bots."
+  }
+]

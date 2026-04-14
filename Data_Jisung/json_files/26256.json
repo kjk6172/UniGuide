@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the course?",
+    "answer": "STAT 414: Introduction to Probability Theory"
+  },
+  {
+    "question": "Who is the primary author of the materials for this course?",
+    "answer": "Dr. Laura Simon"
+  },
+  {
+    "question": "What are the goals of the course?",
+    "answer": "To learn the theorems of basic probability, to learn applications and methods of basic probability, and to develop theoretical problem-solving skills."
+  },
+  {
+    "question": "What topics does the course cover?",
+    "answer": "Probability spaces, discrete and continuous random variables, transformations, expectations, generating functions, conditional distributions, law of large numbers, central limit theorems."
+  },
+  {
+    "question": "Who are the other contributors to the course content?",
+    "answer": "Dr. Murali Haran, Dr. Damla Senturk, and Dr. Tracey Hammel."
+  },
+  {
+    "question": "What software does this course use for proctored exams?",
+    "answer": "Honorlock"
+  },
+  {
+    "question": "What textbook is used in this course?",
+    "answer": "Probability and Statistical Inference by Hogg, R.V., and Tanis, E.A., 10th Edition, Pearson."
+  },
+  {
+    "question": "What are the official prerequisites for this course?",
+    "answer": "A standard three-course calculus sequence (e.g., MATH 140, MATH 141, and MATH 230) and knowledge of Matrix Algebra/Linear Algebra (MATH 220)."
+  },
+  {
+    "question": "What proctoring software may be used during exams?",
+    "answer": "The proctoring software selected by the instructor, which may include audio and visual monitoring."
+  },
+  {
+    "question": "Which edition of the textbook is primarily covered in this course?",
+    "answer": "10th Edition"
+  }
+]

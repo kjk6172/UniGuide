@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I use Minitab to calculate confidence and/or prediction intervals for a data set?",
+    "answer": "To use Minitab, go to the 'Stat' menu, select 'Regression', specify the response and predictor variable, click on 'Options...', type the value of the predictor variable for which you'd like an interval, set your desired confidence level, and then select 'OK'. The output will appear in the session window."
+  },
+  {
+    "question": "What information should I specify in Minitab for calculating confidence and/or prediction intervals?",
+    "answer": "In Minitab, you should specify the response variable in the box labeled 'Response', and the predictor variable in the box labeled 'Predictors'."
+  },
+  {
+    "question": "Where can I find the 'Options...' button in Minitab for calculating confidence and/or prediction intervals?",
+    "answer": "In Minitab, after selecting 'Regression', you can find the 'Options...' button by clicking on it in the pop-up window that appears."
+  },
+  {
+    "question": "What should I do if I want to calculate a confidence interval and/or prediction interval for a specific value of the predictor variable?",
+    "answer": "In Minitab, after selecting 'Regression', you can specify the value of the predictor variable in the 'Prediction intervals for new observations' box."
+  },
+  {
+    "question": "What is the default confidence level in Minitab for calculating confidence and/or prediction intervals?",
+    "answer": "The default confidence level in Minitab for calculating confidence and/or prediction intervals is 95%."
+  },
+  {
+    "question": "Where can I find the output of the confidence and/or prediction intervals calculation in Minitab?",
+    "answer": "The output of the confidence and/or prediction intervals calculation in Minitab will appear in the session window."
+  },
+  {
+    "question": "What does the 'Analysis of Variance' section in the output of the confidence and/or prediction intervals calculation in Minitab represent?",
+    "answer": "The 'Analysis of Variance' section in the output of the confidence and/or prediction intervals calculation in Minitab represents a summary of the variation in the data set."
+  },
+  {
+    "question": "What does the 'Predicted Values for New Observations' section in the output of the confidence and/or prediction intervals calculation in Minitab represent?",
+    "answer": "The 'Predicted Values for New Observations' section in the output of the confidence and/or prediction intervals calculation in Minitab represents the predicted values for new observations based on the regression equation."
+  },
+  {
+    "question": "What does the 'Values of Predictors for New Observations' section in the output of the confidence and/or prediction intervals calculation in Minitab represent?",
+    "answer": "The 'Values of Predictors for New Observations' section in the output of the confidence and/or prediction intervals calculation in Minitab represents the values of the predictor variable for new observations."
+  }
+]

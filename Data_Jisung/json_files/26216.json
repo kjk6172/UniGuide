@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Gauss-Jordan Elimination?",
+    "answer": "Gauss-Jordan Elimination is an algorithm used to solve systems of linear equations and find the inverse of any invertible matrix."
+  },
+  {
+    "question": "What are the three elementary row operations used in Gauss-Jordan Elimination?",
+    "answer": "The three elementary row operations are: swapping the positions of two rows, multiplying one row by a nonzero scalar, and adding or subtracting the scalar multiple of one row to another row."
+  },
+  {
+    "question": "What is the purpose of Gauss-Jordan Elimination?",
+    "answer": "The purpose of Gauss-Jordan Elimination is to convert a matrix into reduced-row echelon form, which has specific conditions such as all rows with only zero entries at the bottom and the leading entry in each nonzero row being 1."
+  },
+  {
+    "question": "What are the conditions for a matrix to be in reduced-row echelon form?",
+    "answer": "A matrix is in reduced-row echelon form if all rows with only zero entries are at the bottom, the leading entry of each nonzero row is to the right of the leading entry of the row above it, and the leading entry in any nonzero row is 1. All other entries in the column containing a leading 1 are zeroes."
+  },
+  {
+    "question": "What happens if a matrix violates the conditions for reduced-row echelon form?",
+    "answer": "If a matrix violates the conditions for reduced-row echelon form, it is not in reduced-row echelon form. The elementary row operations can be used to reduce such a matrix into reduced-row echelon form."
+  },
+  {
+    "question": "How do you perform Gauss-Jordan Elimination?",
+    "answer": "To perform Gauss-Jordan Elimination, swap the rows so that all rows with all zero entries are on the bottom and the row with the largest, leftmost nonzero entry is on top. Multiply the top row by a scalar so that its leading entry becomes 1. Add/subtract multiples of the top row to the other rows so that all other entries in the column containing the top row's leading entry are all zero. Repeat these steps for the next leftmost nonzero entry until all the leading entries are 1, then swap the rows so that the leading entry of each nonzero row is to the right of the leading entry of the row above it."
+  },
+  {
+    "question": "How can you obtain the inverse of a matrix using Gauss-Jordan Elimination?",
+    "answer": "To obtain the inverse of an n x n matrix A, create the partitioned matrix (A | I), where I is the identity matrix. Perform Gauss-Jordan Elimination on the partitioned matrix with the objective of converting the first part of the matrix to reduced-row echelon form. If done correctly, the resulting partitioned matrix will take the form (I | A^(-1)). Double-check your work by making sure that AA^(-1) = I."
+  },
+  {
+    "question": "What is an augmented matrix?",
+    "answer": "An augmented matrix is a matrix formed by adding a column to the original matrix, where the additional column represents the constants in a system of linear equations."
+  },
+  {
+    "question": "What are some video examples that demonstrate Gauss-Jordan Elimination?",
+    "answer": "Examples include 'Gauss-Jordan Elimination' by Jonathan Mitchell on YouTube, 'Using Gauss-Jordan to Solve a System of Three Linear Equations - Example 1' by patrickJMT on YouTube, 'Algebra - Matrices - Gauss Jordan Method Part 1 Augmented Matrix' by IntuitiveMath on YouTube, and 'Gaussian Elimination' by patrickJMT on YouTube."
+  }
+]

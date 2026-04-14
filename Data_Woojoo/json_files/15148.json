@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is GEOSC 340 Geomorphology."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What subject does GEOSC 340 belong to?",
+    "answer": "GEOSC 340 belongs to the Geology department."
+  },
+  {
+    "question": "What is the focus of GEOSC 340?",
+    "answer": "The focus of GEOSC 340 is on physical and chemical processes operating at the earth's surface and their resulting landforms."
+  },
+  {
+    "question": "Does GEOSC 340 have any required field trips?",
+    "answer": "Yes, GEOSC 340 has one or more required field trips."
+  },
+  {
+    "question": "Is there a fee for the field trips in GEOSC 340?",
+    "answer": "Yes, a fee is charged to the student for the field trips in GEOSC 340."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in GEOSC 340?",
+    "answer": "The prerequisite for enrolling in GEOSC 340 is GEOSC 1 and fifth-semester standing."
+  },
+  {
+    "question": "Can a student enroll in GEOSC 340 without meeting the prerequisites?",
+    "answer": "No, a student cannot enroll in GEOSC 340 without meeting the prerequisite of GEOSC 1 and fifth-semester standing."
+  },
+  {
+    "question": "What is the minimum semester standing required for GEOSC 340?",
+    "answer": "The minimum semester standing required for enrolling in GEOSC 340 is fifth-semester standing."
+  },
+  {
+    "question": "Is there a specific prerequisite course for GEOSC 340?",
+    "answer": "Yes, the specific prerequisite course for GEOSC 340 is GEOSC 1."
+  }
+]

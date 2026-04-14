@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The department is named Department of Geosciences."
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "You can find information about the department's mission and strategic plan under 'About > Mission and Strategic Plan'."
+  },
+  {
+    "question": "How can I apply for an undergraduate degree in Geosciences?",
+    "answer": "You can find information on how to apply for an undergraduate degree under 'Undergraduate > Admissions and Aid > How to Apply'."
+  },
+  {
+    "question": "Where can I find a list of the department's faculty members?",
+    "answer": "A list of faculty members can be found under 'Research > About Our Faculty > Faculty Directory'."
+  },
+  {
+    "question": "What are some research focus areas in the Department of Geosciences?",
+    "answer": "Some research focus areas include Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, etc. You can find more details under 'Research > Research Focus Areas'."
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions for the department?",
+    "answer": "Information about upcoming recruitment sessions can be found under 'News & Events > News / Events Main Menu - Col 4 > Upcoming Recruitment Sessions'."
+  },
+  {
+    "question": "Where can I find information about alumni awards and recognition?",
+    "answer": "Information about alumni awards and recognition can be found under 'Alumni > Alumni Main Menu - Col 2 > Awards and Recognition'."
+  },
+  {
+    "question": "Where can I find information about the department's diversity, equity, inclusion, and belonging initiatives?",
+    "answer": "Information about the department's diversity, equity, inclusion, and belonging initiatives can be found under 'About > Diversity, Equity, Inclusion, and Belonging'."
+  },
+  {
+    "question": "Where can I find information about student organizations in the Department of Geosciences?",
+    "answer": "Information about student organizations can be found under 'Undergraduate > Beyond the Classroom > Student Organizations' or 'Graduate > Graduate Main Menu - Col 3 > Student Organizations'."
+  },
+  {
+    "question": "Where can I find information about the department's research centers?",
+    "answer": "Information about the department's research centers can be found under 'Research > Research Centers'."
+  }
+]

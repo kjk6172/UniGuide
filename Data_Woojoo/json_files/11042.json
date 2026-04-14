@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was the title of the news article published on October 25, 2024?",
+    "answer": "August 2024 Good News"
+  },
+  {
+    "question": "What was the title of the news article published on October 25, 2024, that was preceded by an article with the title 'July 2024 Good News'?",
+    "answer": "August 2024 Good News"
+  },
+  {
+    "question": "What was the title of the news article published on July 3, 2024?",
+    "answer": "June 2024 Good News"
+  },
+  {
+    "question": "What was the title of the news article published on July 3, 2024, that was preceded by an article with the title 'May 2024 Good News'?",
+    "answer": "June 2024 Good News"
+  },
+  {
+    "question": "What was the title of the news article published on April 1, 2024?",
+    "answer": "April 2024 Good News"
+  },
+  {
+    "question": "Who were the Criminology graduate students that received recent awards as mentioned in the news on October 11, 2022?",
+    "answer": "Julia Dillavou, Yiwen Zhang, and Iman Said"
+  },
+  {
+    "question": "Who was the keynote speaker at an international religion conference as mentioned in the news on October 11, 2022?",
+    "answer": "Roger Finke"
+  },
+  {
+    "question": "Who was featured on NPR as mentioned in the news on October 11, 2022?",
+    "answer": "Sarah Damaske"
+  },
+  {
+    "question": "Which study by Liying Luo with Sociology faculty members David Baker and Melissa Hardy was featured in the news on October 24, 2022?",
+    "answer": "A new NIH-funded study"
+  },
+  {
+    "question": "On what date was a news article published about Liying Luo's new NIH-funded study with Sociology faculty members David Baker and Melissa Hardy?",
+    "answer": "October 24, 2022"
+  }
+]

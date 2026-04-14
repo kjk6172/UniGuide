@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the graduate student who used location data to predict shark habitats on Cape Cod?",
+    "answer": "Karen Dedinsky"
+  },
+  {
+    "question": "Where did Karen Dedinsky receive her Master's degree in?",
+    "answer": "Spatial Data Science, from Penn State"
+  },
+  {
+    "question": "What is the purpose of the master's in Spatial Data Science program?",
+    "answer": "The program aims to address the increasing demand for geospatial scientists who can leverage location data and create predictive models about spatial patterns."
+  },
+  {
+    "question": "What kind of data did Karen Dedinsky use in her project about shark habitats?",
+    "answer": "She used data about water currents, depth, temperature, and chlorophyll concentrations."
+  },
+  {
+    "question": "Where will Karen Dedinsky work after graduation?",
+    "answer": "Karen Dedinsky has accepted a position as a natural hazards data specialist with the Natural Hazards Engineering Research Infrastructure RAPID Facility at the University of Washington in Seattle."
+  },
+  {
+    "question": "What are some examples of courses offered in the Spatial Data Science program?",
+    "answer": "Courses include GIS programming, cartography, geo-visual analytics, spatial analysis, and electives in spatial data science methods and applications."
+  },
+  {
+    "question": "What was Karen Dedinsky's project about sharks especially meaningful to her?",
+    "answer": "Growing up in Massachusetts, she has noticed the increasing number of sharks on the Cape in recent years. All the beaches have signage and flags alerting beachgoers of the sharks' presence, and it's a frequent news story in the summer."
+  },
+  {
+    "question": "What is Karen Dedinsky's educational background?",
+    "answer": "She graduated in 2020 with a bachelor's degree in meteorology from Penn State University Park."
+  },
+  {
+    "question": "What kind of research will Karen Dedinsky be doing at the Natural Hazards Engineering Research Infrastructure RAPID Facility?",
+    "answer": "She will collect and process data that the facility's researchers gather from global natural disaster sites, such as earthquakes in Japan and wildfires in California."
+  },
+  {
+    "question": "What is the significance of Karen Dedinsky's project about shark habitats on Cape Cod?",
+    "answer": "Her models aim to provide insight into where sharks are located so that added precautions can be taken to avoid any possibly harmful interactions between sharks and humans."
+  }
+]

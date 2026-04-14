@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "Department of Geosciences"
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "Under 'About', then 'Mission and Strategic Plan'"
+  },
+  {
+    "question": "How can I apply for undergraduate programs in Geosciences?",
+    "answer": "Under 'Undergraduate', then 'Admissions and Aid', then 'How to Apply'"
+  },
+  {
+    "question": "Where can I find a list of the department's faculty members?",
+    "answer": "Under 'Research', then 'Faculty Directory'"
+  },
+  {
+    "question": "What are some research focus areas in the Department of Geosciences?",
+    "answer": "Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, etc. (Under 'Research Main Menu - Col 2', 'Research Focus Areas')"
+  },
+  {
+    "question": "Where can I find information about graduate degree programs in Geosciences?",
+    "answer": "Under 'Graduate', then 'Graduate Degree Programs'"
+  },
+  {
+    "question": "How can I contact the department for any queries or visits?",
+    "answer": "Under 'Visit / Contact Us' or 'Contact Us'"
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions in Geosciences?",
+    "answer": "Under 'News & Events', then 'Upcoming Recruitment Sessions'"
+  },
+  {
+    "question": "How can alumni get involved with the department or stay connected?",
+    "answer": "Under 'Alumni Main Menu - Col 1', 'Get Involved'"
+  },
+  {
+    "question": "Where can I find information about the department's diversity, equity, inclusion, and belonging initiatives?",
+    "answer": "Under 'About', then 'Diversity, Equity, Inclusion, and Belonging'"
+  }
+]

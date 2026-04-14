@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the three hypothesis tests for testing the existence of a linear relationship?",
+    "answer": "The three hypothesis tests for testing the existence of a linear relationship are the t-test for H0: β1 = 0, the ANOVA F-test for H0: β1 = 0, and the t-test for H0: ρ = 0."
+  },
+  {
+    "question": "What is the P-value when evaluating whether a linear relationship exists between a husband's age and his wife's age if we treat the husband's age as the response and the wife's age as the predictor?",
+    "answer": "The P-value is 0.000... < 0.001."
+  },
+  {
+    "question": "What is the P-value when evaluating whether a linear relationship exists between a wife's age and her husband's age if we treat the wife's age as the response and the husband's age as the predictor?",
+    "answer": "The P-value is 0.000... < 0.001."
+  },
+  {
+    "question": "What does the R-sq(adj) value represent in the given context?",
+    "answer": "R-sq(adj) represents the adjusted coefficient of determination, which is an estimate of the proportion of the variance for the dependent variable that is predictable from the independent variable(s)."
+  },
+  {
+    "question": "What is the regression equation when treating the husband's age as the response and the wife's age as the predictor?",
+    "answer": "HAge = 3.59 + 0.967 WAge"
+  },
+  {
+    "question": "What is the regression equation when treating the wife's age as the response and the husband's age as the predictor?",
+    "answer": "WAge = 1.57 + 0.911 HAge"
+  },
+  {
+    "question": "Why should you report the results of a specific test in your particular situation?",
+    "answer": "You should report the results of the test that makes sense for your particular situation. If one of the variables can be clearly identified as the response, report that you conducted a t-test or F-test results for testing H0: β1 = 0 (Does it make sense to use x to predict y?). If it is not obvious which variable is the response, report that you conducted a t-test for testing H0: ρ = 0 (Does it only make sense to look for an association between x and y?)"
+  },
+  {
+    "question": "What does the Pearson correlation represent in the given context?",
+    "answer": "The Pearson correlation represents the linear correlation between two variables. In this case, it shows a strong positive correlation (0.939) between husband's age and wife's age."
+  },
+  {
+    "question": "What does the ANOVA F-test test in the given context?",
+    "answer": "The ANOVA F-test tests the null hypothesis that the slope of the linear relationship (β1) is equal to 0, which implies no linear relationship between the variables."
+  }
+]

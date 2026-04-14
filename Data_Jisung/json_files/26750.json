@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of Section 3 in nonparametric methods?",
+    "answer": "The main focus of Section 3 is to discuss various nonparametric methods that can be used when the assumptions on which our statistical methods are based do not hold."
+  },
+  {
+    "question": "What is the chi-square goodness of fit test used for?",
+    "answer": "The chi-square goodness of fit test is used to test whether random categorical variables follow a particular probability distribution."
+  },
+  {
+    "question": "How can we use the chi-square test for testing equality of two or more multinomial distributions?",
+    "answer": "We can use the chi-square test for testing whether two or more multinomial distributions are equal."
+  },
+  {
+    "question": "What is the purpose of using the chi-square test to test independence of two (or more) random categorical variables?",
+    "answer": "The chi-square test is used to test whether two (or more) random categorical variables are independent."
+  },
+  {
+    "question": "What are order statistics and how can they be used?",
+    "answer": "Order statistics are the values of a dataset arranged in ascending or descending order. They can be used to draw conclusions about a median, as well as other percentiles."
+  },
+  {
+    "question": "What is the Wilcoxon test and how is it used for hypothesis testing?",
+    "answer": "The Wilcoxon test is a nonparametric statistical method used to conduct a hypothesis test for the median of a population."
+  },
+  {
+    "question": "What is a run test and how can it be used to test equality of distribution functions?",
+    "answer": "A run test is a nonparametric statistical method that can be used to test the equality of two (or more) distribution functions."
+  },
+  {
+    "question": "How can a run test be used to test for randomness of a sequence of events?",
+    "answer": "A run test can be used to test whether a sequence of events is random or not."
+  },
+  {
+    "question": "What is the Kolmogorov-Smirnov goodness-of-fit test and how is it used?",
+    "answer": "The Kolmogorov-Smirnov goodness-of-fit test is a nonparametric statistical method used to test how well an empirical distribution function fits a hypothesized distribution function."
+  },
+  {
+    "question": "What are resampling methods and what are they used for?",
+    "answer": "Resampling methods, such as bootstrapping, are statistical techniques that can be used to find approximate distributions of statistics that are used to make statistical inference."
+  }
+]

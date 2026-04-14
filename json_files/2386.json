@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is thyroid cancer?",
+    "answer": "Thyroid cancer is a type of cancer that develops when thyroid cells mutate and multiply. It is a butterfly-shaped gland located towards the front of the neck, just under the Adam's apple."
+  },
+  {
+    "question": "What does the thyroid do?",
+    "answer": "The thyroid secretes hormones that regulate body temperature and metabolism. It acts like the body's thermometer."
+  },
+  {
+    "question": "What are the four types of thyroid cancer?",
+    "answer": "Thyroid cancer is classified into four types: Papillary, Follicular, Medullary, and Anaplastic. Papillary makes up 8 in 10 thyroid cancers and is the most treatable. Follicular makes up 1 in 10 thyroid cancers. Medullary affects the thyroid's C cells, which regulate calcium. Anaplastic makes up 2% of thyroid cancers."
+  },
+  {
+    "question": "Who is at risk for thyroid cancer?",
+    "answer": "Thyroid cancer is more common in women than men and is three times more common in whites than in any other racial or ethnic group. The average age at diagnosis is 51, but it can occur in teenagers as well."
+  },
+  {
+    "question": "What are the symptoms of thyroid cancer?",
+    "answer": "The most common symptom of thyroid cancer is a painless lump or neck swelling. Some people also notice hoarseness or trouble swallowing."
+  },
+  {
+    "question": "How is thyroid cancer detected?",
+    "answer": "A painless lump or neck swelling is the most common symptom. Once a nodule is detected, an ultrasound test is used to see it more clearly. Next is a biopsy. A small sample of tumor cells is collected and analyzed in a lab to confirm whether the growth is benign or cancerous."
+  },
+  {
+    "question": "How is thyroid cancer treated?",
+    "answer": "Surgery is the primary treatment for thyroid cancer. If it is larger or has more aggressive features, the entire thyroid gland may be removed. After thyroid removal, patients receive thyroid hormone medication to replace what their gland once made."
+  },
+  {
+    "question": "What happens after surgery for thyroid cancer?",
+    "answer": "After thyroid removal, patients receive thyroid hormone medication to replace what their gland once made. Some patients also need supplements for low calcium levels. Recent research suggests that low calcium is more likely in people taking proton pump inhibitors or histamine 2 receptor agonists, common heartburn medications."
+  },
+  {
+    "question": "What is the prognosis for thyroid cancer?",
+    "answer": "The prognosis for thyroid cancer depends on the type and stage of the cancer. Papillary thyroid cancer, which makes up 8 in 10 cases, has a good prognosis with a high cure rate."
+  },
+  {
+    "question": "Where can I find more information about thyroid cancer?",
+    "answer": "For more information about thyroid cancer, you can visit the Penn State Health website or consult with your healthcare provider."
+  }
+]

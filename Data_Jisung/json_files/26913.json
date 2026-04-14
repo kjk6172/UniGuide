@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the topic of the lesson reviewed in this context?",
+    "answer": "The lesson briefly reviews a multiple regression model that contains one binary predictor and one quantitative predictor."
+  },
+  {
+    "question": "What does the lesson further investigate about such models?",
+    "answer": "The lesson investigates multiple regression models containing a general qualitative variable that defines more than two groups."
+  },
+  {
+    "question": "What are interaction effects in multiple regression models?",
+    "answer": "Interaction effects in multiple regression models account for predictors that interact."
+  },
+  {
+    "question": "What is a piecewise linear regression model?",
+    "answer": "A piecewise linear regression model uses an interaction term to create a model containing two or more different linear pieces."
+  },
+  {
+    "question": "Does the lesson focus only on models with a binary predictor?",
+    "answer": "Although the primary focus is on models with a binary predictor, the methods and concepts extend readily to multiple regression models containing other types of qualitative variables."
+  },
+  {
+    "question": "What is the purpose of using interaction effects in multiple regression models?",
+    "answer": "Using interaction effects in multiple regression models helps account for predictors that interact with each other."
+  },
+  {
+    "question": "How does a piecewise linear regression model work?",
+    "answer": "A piecewise linear regression model works by using an interaction term to create a model containing two or more different linear pieces."
+  },
+  {
+    "question": "What is the significance of the 'c' mentioned in the context?",
+    "answer": "The 'c' mentioned in the context likely refers to the number of groups defined by a general qualitative variable in multiple regression models."
+  },
+  {
+    "question": "What is the purpose of the 'Previous' and 'Next' links in the context?",
+    "answer": "The 'Previous' and 'Next' links in the context are navigation tools to move between different sections or lessons within the academic website."
+  },
+  {
+    "question": "What does the 'Software Help 8' link lead to?",
+    "answer": "The 'Software Help 8' link likely leads to a section providing assistance with software related to multiple regression models."
+  }
+]

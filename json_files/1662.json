@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is automatically enrolled in the retiree medical plan?",
+    "answer": "Employees and their eligible dependents are automatically enrolled in the retiree medical plan if they meet the eligibility requirements to retire with medical benefits. No additional forms are necessary to enroll."
+  },
+  {
+    "question": "When is a Freedom Blue application required?",
+    "answer": "A Freedom Blue application is required if the employee is Medicare eligible and/or spouse is Medicare eligible."
+  },
+  {
+    "question": "What should be done when an employee changes their family status?",
+    "answer": "The employee should complete a Retiree Request for Change Form if they are changing their family status, examples include going from Retiree Only coverage to Retiree and Spouse or going from Family coverage to Retiree Only."
+  },
+  {
+    "question": "What happens when an employee wishes to change the non-Medicare plan they are currently enrolled in?",
+    "answer": "If an employee wishes to change the non-Medicare plan they are currently enrolled in, examples include going from Lion Advantage to the Lion Traditional plan or vice versa, a Retiree Request for Change Form should be completed."
+  },
+  {
+    "question": "Will prior deductible or coinsurance amounts transfer to a new medical plan enrollment?",
+    "answer": "If switching medical plans upon retirement, any prior deductible or coinsurance amounts WILL NOT transfer to your new plan enrollment."
+  },
+  {
+    "question": "What happens if an employee refuses medical coverage into retirement?",
+    "answer": "Retirees who refuse coverage will not be able to re-enroll at a later date."
+  },
+  {
+    "question": "Is there a form to complete when switching medical plans upon retirement?",
+    "answer": "Yes, a Retiree Request for Change Form should be completed when switching medical plans upon retirement."
+  },
+  {
+    "question": "Can an employee re-enroll in the retiree medical plan if they refused coverage initially?",
+    "answer": "No, retirees who refuse coverage will not be able to re-enroll at a later date."
+  },
+  {
+    "question": "What should be done when an employee wishes to go from Family coverage to Retiree Only?",
+    "answer": "The employee should complete a Retiree Request for Change Form if they are changing their family status, examples include going from Family coverage to Retiree Only."
+  },
+  {
+    "question": "What should be done when an employee wishes to go from Retiree and Spouse coverage to Retiree Only?",
+    "answer": "The employee should complete a Retiree Request for Change Form if they are changing their family status, examples include going from Retiree and Spouse coverage to Retiree Only."
+  }
+]

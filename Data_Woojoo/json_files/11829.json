@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Information Technology at Penn State?",
+    "answer": "LISTSERV"
+  },
+  {
+    "question": "How can users access the LISTSERV home page?",
+    "answer": "By visiting LISTS.PSU.EDU"
+  },
+  {
+    "question": "What is the purpose of the 'TESTLISTSERV' listserv at Penn State?",
+    "answer": "It appears to be used for testing purposes, as indicated by the numerous test messages in the archives."
+  },
+  {
+    "question": "What are some examples of topics that have been discussed on the 'Penn State Headlines' listserv?",
+    "answer": "Examples include news articles, test issues, and announcements from various departments at Penn State."
+  },
+  {
+    "question": "Can users subscribe or unsubscribe to specific listservs at Penn State?",
+    "answer": "Yes, there is an option for users to subscribe or unsubscribe on the Penn State LISTSERV website."
+  },
+  {
+    "question": "What options are available when using the 'Forum View' feature on the Penn State LISTSERV website?",
+    "answer": "The specific options are not provided in the context, but it is likely that users can view and participate in discussions in a forum-like format."
+  },
+  {
+    "question": "What is the process for searching archives on the Penn State LISTSERV website?",
+    "answer": "Users can search archives by entering a date range, subject, or specific keywords."
+  },
+  {
+    "question": "What happens during the daily system tests conducted by Penn State IT?",
+    "answer": "During this time, one or more services may not be available. Users are advised to direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the Penn State LISTSERV website?",
+    "answer": "The Pennsylvania State University"
+  },
+  {
+    "question": "Is there any information about accessibility on the Penn State LISTSERV website?",
+    "answer": "Yes, there is a link to PSU Accessibility on the website."
+  }
+]

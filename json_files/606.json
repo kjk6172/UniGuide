@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the School of Electrical Engineering and Computer Science at Penn State?",
+    "answer": "The School of Electrical Engineering and Computer Science (EECS) was created in 2015 to allow greater access to courses offered by both departments for undergraduate and graduate students in exciting collaborative research fields."
+  },
+  {
+    "question": "What degrees does the EECS offer at Penn State?",
+    "answer": "The EECS offers B.S. degrees in electrical engineering, computer science, computer engineering, and data science, as well as graduate degrees (master's degrees and Ph.D.'s) in electrical engineering and computer science and engineering."
+  },
+  {
+    "question": "What is the focus of EECS at Penn State?",
+    "answer": "EECS focuses on the convergence of technologies and disciplines to meet today's industrial demands."
+  },
+  {
+    "question": "What minors are offered by the School of Electrical Engineering and Computer Science at Penn State?",
+    "answer": "The EECS offers minors in Artificial Intelligence Engineering, Computational Sciences, Computer Engineering, Cybersecurity Computational Foundations, Quantum Information Science and Engineering (coming soon), and other minors across Penn State."
+  },
+  {
+    "question": "What certificate programs are offered by the College of Engineering at Penn State?",
+    "answer": "The College of Engineering currently offers eight certificate programs: Engineering and Community Engagement, Engineering Design, Housing, International Engineering, Nanotechnology, Security and Risk Analysis, Semiconductor Manufacturing and Microelectronics, and Space Systems Engineering."
+  },
+  {
+    "question": "What languages are recommended for a minor by Penn State engineering students?",
+    "answer": "Penn State engineering students are encouraged to consider a foreign language for their minor, such as Chinese, French, German, Japanese, Russian, or Spanish."
+  },
+  {
+    "question": "What is the purpose of the Artificial Intelligence Engineering minor at Penn State?",
+    "answer": "The Artificial Intelligence Engineering minor equips students with core AI techniques and tools, enabling them to apply these techniques to applications in their major discipline, particularly computer science, computer engineering, and electrical engineering."
+  },
+  {
+    "question": "What is the focus of the Computational Sciences minor at Penn State?",
+    "answer": "The Computational Sciences minor introduces students to the fundamental skills needed to apply computational techniques to their specific domains. The minor focuses on practical application of computing technologies for data analysis."
+  },
+  {
+    "question": "What is the purpose of the Cybersecurity Computational Foundations minor at Penn State?",
+    "answer": "The Cybersecurity Computational Foundations minor is designed for students in computational majors who wish to acquire the technical depth to design and construct secure cyber systems. Building upon a core computer science foundation, the minor includes courses in computer security, mobile and wireless security, software security, and networking."
+  },
+  {
+    "question": "What is the purpose of the Quantum Information Science and Engineering Minor (coming soon) at Penn State?",
+    "answer": "The Quantum Information Science and Engineering Minor provides the background necessary to understand general issues in quantum information science and engineering. The basics of quantum mechanics will be introduced and applied to quantum information, computing, and communication."
+  }
+]

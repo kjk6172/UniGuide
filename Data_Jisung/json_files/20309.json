@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the number to call for immediate emergencies (Police-Fire-Ambulance) in this context?",
+    "answer": "911"
+  },
+  {
+    "question": "What is the contact number for University Police in this context?",
+    "answer": "814-863-1111"
+  },
+  {
+    "question": "What is the contact number for University Health Services in this context?",
+    "answer": "814-865-6556"
+  },
+  {
+    "question": "Who should you contact for Environmental Health and Safety issues in this context?",
+    "answer": "814-865-6391"
+  },
+  {
+    "question": "What is the number to call for Physical Plant Work Reception Center in this context?",
+    "answer": "814-865-4731"
+  },
+  {
+    "question": "Is there another contact number for University Health Services in this context?",
+    "answer": "Yes, 814-865-6556"
+  },
+  {
+    "question": "What is the contact number for Occupational Medicine in this context?",
+    "answer": "814-863-8492"
+  },
+  {
+    "question": "Where should you go for the Emergency Department at Mount Nittany Medical Center in this context?",
+    "answer": "814-231-6110"
+  },
+  {
+    "question": "What is another emergency contact number provided in this context?",
+    "answer": "University Police: 814-863-1111, University Health Services: 814-865-6556"
+  },
+  {
+    "question": "What is the contact number for Environmental Health and Safety and Occupational Medicine in this context?",
+    "answer": "Environmental Health and Safety: 814-865-6391, Occupational Medicine: 814-863-8492"
+  }
+]

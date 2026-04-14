@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I add a vehicle to my account?",
+    "answer": "Click 'Vehicles' from the menu bar, then click the 'Add Vehicle' button below the list of your existing vehicles. Enter information for all required fields, then click the ‘Next' button."
+  },
+  {
+    "question": "How can I remove a vehicle from my account?",
+    "answer": "Click 'Vehicles' from the menu bar, click the license plate number you wish to remove. Scroll to the bottom of the page and click the ‘Delete' button."
+  },
+  {
+    "question": "What should I do if I receive a message stating the plate already exists in the system?",
+    "answer": "Click the 'Next' button to add the plate to your permit."
+  },
+  {
+    "question": "How can I edit existing vehicle information?",
+    "answer": "Click ‘Vehicles' from the menu bar, click the license plate number for which you wish to update vehicle information, then click the 'Edit' button."
+  },
+  {
+    "question": "Can I edit a license plate number registered with my permit?",
+    "answer": "No, you cannot edit a license plate number registered with your permit, but you can edit other information, such as make and model. If the plate number has changed, see the instructions above to add the plate number and delete the old one."
+  },
+  {
+    "question": "How can I update my phone and address?",
+    "answer": "Click 'Welcome, YOUR NAME!', click 'Manage Your Account Information'. To delete old information, click ‘Remove' next to that item. To add new information, click ‘Add New'."
+  },
+  {
+    "question": "Where can I find parking maps and regulations?",
+    "answer": "Click 'Parking Maps and Regulations' from the menu bar."
+  },
+  {
+    "question": "What types of parking are available on the website?",
+    "answer": "Student Parking, Faculty and Staff Parking, Visitor Parking, Service/Delivery/Contractor Parking, Commonwealth Campus Parking, Daily Parking Reservations, Department Permits."
+  },
+  {
+    "question": "What should I do if I receive a parking ticket?",
+    "answer": "The website does not provide information about handling parking tickets. It is recommended to check the specific instructions provided on the ticket or contact the parking authority."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Best Subsets Regression?",
+    "answer": "Best Subsets Regression is a method used in statistics to find the best subset of predictors that explain the variation in a response variable. It helps in determining the optimal number and combination of predictor variables for a regression model."
+  },
+  {
+    "question": "How do you perform Best Subsets Regression using Minitab?",
+    "answer": "In Minitab, to perform Best Subsets Regression, you select Stat >> Regression >> Best Subsets... and specify the response variable in the box labeled 'Response'. You then specify the predictors that you want considered for the model in the box labeled 'Free predictors'. If there are any predictors that must be included in every model considered, they can be specified in the box labeled 'Predictors in all models'."
+  },
+  {
+    "question": "What is the purpose of the 'Response' box in Minitab's Best Subsets Regression procedure?",
+    "answer": "The 'Response' box in Minitab's Best Subsets Regression procedure is used to specify the response variable, i.e., the dependent variable that you want to predict or explain using the selected predictors."
+  },
+  {
+    "question": "What is the purpose of the 'Free predictors' box in Minitab's Best Subsets Regression procedure?",
+    "answer": "The 'Free predictors' box in Minitab's Best Subsets Regression procedure is used to specify the predictors that you want considered for the model. Do not include predictors that you specify in the 'Predictors in all models' box."
+  },
+  {
+    "question": "What is the purpose of the 'Predictors in all models' box in Minitab's Best Subsets Regression procedure?",
+    "answer": "The 'Predictors in all models' box in Minitab's Best Subsets Regression procedure is optional. If you specify predictors here, they must be included in every model considered during the regression analysis."
+  },
+  {
+    "question": "What does the output of Minitab's Best Subsets Regression show?",
+    "answer": "The output of Minitab's Best Subsets Regression shows the best subset models found, along with their R-Squared values (R-Sq), Mallows' Cp, and Sum of Squares (S). The model with the lowest Mallows' Cp is considered the best."
+  },
+  {
+    "question": "What does the 'R-Squared' value represent in Minitab's Best Subsets Regression output?",
+    "answer": "The R-Squared value represents the proportion of the variation in the response variable that is explained by the predictors in the model."
+  },
+  {
+    "question": "What does the 'Mallows' Cp value represent in Minitab's Best Subsets Regression output?",
+    "answer": "The Mallows' Cp value is a measure of the goodness-of-fit for each model. A lower Mallows' Cp value indicates a better fit."
+  },
+  {
+    "question": "What does the 'Sum of Squares' (S) represent in Minitab's Best Subsets Regression output?",
+    "answer": "The Sum of Squares (S) represents the total variation in the response variable that is explained by the predictors in the model."
+  }
+]

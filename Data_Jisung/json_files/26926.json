@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the lesson covered in this page?",
+    "answer": "The title of the lesson covered in this page is '9.8 - Polynomial Regression Examples'."
+  },
+  {
+    "question": "What is the name of the zip file that contains all the data sets used in this lesson?",
+    "answer": "The name of the zip file that contains all the data sets used in this lesson is 'STAT501_Lesson09.zip'."
+  },
+  {
+    "question": "What are the names of the text files that can be found in the data sets used in this lesson?",
+    "answer": "The text files that can be found in the data sets used in this lesson are 'allswallows.txt', 'bluegills.txt', 'hospital.txt', 'mammgest.txt', 'odor.txt', 'shortleaf.txt', 'wordrecall.txt', and 'yield.txt'."
+  },
+  {
+    "question": "What is the purpose of the next two pages according to the breadcrumb?",
+    "answer": "The next two pages cover the Minitab and R commands for the procedures in this lesson."
+  },
+  {
+    "question": "What will you find on the previous page?",
+    "answer": "On the previous page, you would find content related to a different topic or lesson."
+  },
+  {
+    "question": "Is there any information about data transformations in Minitab on this page?",
+    "answer": "No, there is no direct information about data transformations in Minitab on this page. However, the breadcrumb suggests that such information can be found on the 'Minitab Help 9: Data Transformations' page."
+  },
+  {
+    "question": "What is the topic of the next page according to the breadcrumb?",
+    "answer": "The topic of the next page, according to the breadcrumb, is 'Minitab Help 9: Data Transformations'."
+  },
+  {
+    "question": "What does the lesson cover in terms of polynomial regression examples?",
+    "answer": "The lesson covers polynomial regression examples, but specific details are not provided on this page. You may find more information by navigating through the pages."
+  },
+  {
+    "question": "Can you provide a brief overview of the data sets used in this lesson?",
+    "answer": "The data sets used in this lesson include 'allswallows.txt', 'bluegills.txt', 'hospital.txt', 'mammgest.txt', 'odor.txt', 'shortleaf.txt', 'wordrecall.txt', and 'yield.txt'. The exact nature of these data sets is not specified on this page."
+  }
+]

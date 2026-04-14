@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the null hypothesis in the Brinell hardness example?",
+    "answer": "H0: μ = 170"
+  },
+  {
+    "question": "What is the alternative hypothesis in the Brinell hardness example?",
+    "answer": "HA: μ > 170"
+  },
+  {
+    "question": "What was the average Brinell hardness of the 25 pieces of ductile iron?",
+    "answer": "The average Brinell hardness was 172.52."
+  },
+  {
+    "question": "What is the standard deviation of the Brinell hardness data?",
+    "answer": "The standard deviation was 10.31."
+  },
+  {
+    "question": "What is the test statistic for the Brinell hardness example?",
+    "answer": "The test statistic t* was 1.22."
+  },
+  {
+    "question": "At a significance level of 0.05, what would the engineer have concluded if his test statistic were greater than 1.7109?",
+    "answer": "He would have rejected the null hypothesis and concluded that the mean Brinell hardness is greater than 170."
+  },
+  {
+    "question": "What is the P-value for the Brinell hardness example?",
+    "answer": "The P-value was 0.117."
+  },
+  {
+    "question": "At a significance level of 0.05, what would the engineer have concluded if the P-value were less than 0.05?",
+    "answer": "He would have rejected the null hypothesis and concluded that the mean Brinell hardness is greater than 170."
+  },
+  {
+    "question": "Why does the engineer fail to reject the null hypothesis in the Brinell hardness example?",
+    "answer": "The test statistic (t* = 1.22) is not greater than the critical value (1.7109), and the P-value (0.117) is greater than the significance level (0.05)."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is Chad Hanna and what is his position at Penn State?",
+    "answer": "Chad Hanna is a professor of physics and astronomy and astrophysics at Penn State. He started working at the University in 2014."
+  },
+  {
+    "question": "What research group does Chad Hanna work in as part of LIGO?",
+    "answer": "Chad Hanna works in a large research group as part of the U.S. National Science Foundation's Laser Interferometer Gravitational-Wave Observatory (LIGO)."
+  },
+  {
+    "question": "What is the focus of Chad Hanna's research team at LIGO?",
+    "answer": "The focus of Chad Hanna's research team at LIGO is to discover astrophysical events, such as gravitational waves, caused by the merger of two black holes or other celestial objects."
+  },
+  {
+    "question": "What tools does the team use to detect gravitational waves?",
+    "answer": "The team uses high-performance computing (HPC) to detect gravitational waves with computational methods to identify and match gravitational wave patterns."
+  },
+  {
+    "question": "How does the team analyze data in real time?",
+    "answer": "The team analyzes data in real time, working in shifts to observe gravitational waves as data is collected by LIGO."
+  },
+  {
+    "question": "What are some of the stretch goals of Chad Hanna's research?",
+    "answer": "One of the stretch goals of Chad Hanna's research is to use gravitational waves to detect dark matter — the mysterious substance comprising about 27% of the universe that doesn't interact with light in a detectable way."
+  },
+  {
+    "question": "What theory does Chad Hanna mention regarding dark matter and black holes?",
+    "answer": "One theory is that some dark matter forms black holes, which would require dark matter to interact with itself, according to Chad Hanna."
+  },
+  {
+    "question": "How has the LIGO research impacted education at Penn State?",
+    "answer": "The observations from LIGO have become a part of the science that is taught at all levels at Penn State. The Eberly College of Science's Science-U program hosts outreach camps for high school students to learn about gravitational waves."
+  },
+  {
+    "question": "What partnerships has Chad Hanna's group formed with ICDS?",
+    "answer": "Chad Hanna's group has formed partnerships with the Penn State Institute for Computational and Data Sciences (ICDS), running a LIGO computing facility within ICDS."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MKTG 428: Advanced Sales Management."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the MKTG (Marketing) department."
+  },
+  {
+    "question": "What is the full title of the course?",
+    "answer": "The full title of the course is MKTG 428: Advanced Sales Management."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "The course covers approaches to planning, organizing, staffing, training, directing, and controlling the sales force in support of marketing objectives."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "The enforced prerequisites at enrollment are MKTG 330 and MKTG 342."
+  },
+  {
+    "question": "How many prerequisites does this course have?",
+    "answer": "This course has two prerequisites: MKTG 330 and MKTG 342."
+  },
+  {
+    "question": "What are the prerequisites for enrolling in MKTG 428?",
+    "answer": "The prerequisites for enrolling in MKTG 428 are MKTG 330 and MKTG 342."
+  },
+  {
+    "question": "What is the purpose of the prerequisites for this course?",
+    "answer": "The prerequisites ensure that students have a solid foundation in marketing before enrolling in advanced sales management courses."
+  },
+  {
+    "question": "Why are prerequisites important for MKTG 428?",
+    "answer": "Prerequisites are important for MKTG 428 because they ensure that students have a solid foundation in marketing before enrolling in advanced sales management courses."
+  }
+]

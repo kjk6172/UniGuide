@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "How can one access the LISTSERV Archives?",
+    "answer": "To access the LISTSERV Archives, you need to log in. The archives are available at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is CMFAC-L and how can one subscribe or unsubscribe?",
+    "answer": "CMFAC-L is a listserv related to Comparative Literature Faculty. To subscribe or unsubscribe, you need to log in at CMFAC-L@LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is registration required for using LISTSERV services?",
+    "answer": "Yes, registration is required for using LISTSERV services."
+  },
+  {
+    "question": "Where can one find the Comparative Literature Faculty listserv?",
+    "answer": "The Comparative Literature Faculty listserv can be found at CMFAC-L@LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the email address to direct comments and questions about LISTSERV services?",
+    "answer": "Comments and questions about LISTSERV services should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "When does Penn State IT test systems every day?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "During the testing period, which services may not be available?",
+    "answer": "One or more services may not be available during the testing period from 5:00 a.m. to 7:00 a.m."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  },
+  {
+    "question": "What is PSU Accessibility and who provides it?",
+    "answer": "PSU Accessibility is a service provided by Penn State IT."
+  }
+]

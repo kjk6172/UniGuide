@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named MATH 230: Calculus and Vector Analysis."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 4 credits."
+  },
+  {
+    "question": "What topics are covered in MATH 230?",
+    "answer": "The course covers three-dimensional analytic geometry, vectors in space, partial differentiation, double and triple integrals, and integral vector calculus."
+  },
+  {
+    "question": "Who can enroll in Math 230 for credit?",
+    "answer": "Only students who have not passed either Math 231 or Math 232 are eligible to enroll in Math 230 for credit."
+  },
+  {
+    "question": "What is the prerequisite for MATH 230 at enrollment?",
+    "answer": "The enforced prerequisite for MATH 230 at enrollment is either MATH 141, MATH 141B, MATH 141E, MATH 141G, or MATH 141H."
+  },
+  {
+    "question": "What degree program does the prerequisite for MATH 230 belong to?",
+    "answer": "The prerequisite for MATH 230 belongs to the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Are there any alternative courses that can serve as a prerequisite for MATH 230?",
+    "answer": "Yes, MATH 141, MATH 141B, MATH 141E, MATH 141G, and MATH 141H are all acceptable alternatives as a prerequisite for MATH 230."
+  },
+  {
+    "question": "What is the honors version of MATH 230 called?",
+    "answer": "The honors version of MATH 230 is called MATH 230H."
+  },
+  {
+    "question": "Who may not schedule Math 230 or Math 230H for credit if they have passed certain other courses?",
+    "answer": "Students who have passed either Math 231 or Math 232 may not schedule Math 230 or Math 230H for credit."
+  },
+  {
+    "question": "What is the purpose of the MATH 230 course?",
+    "answer": "The purpose of MATH 230 is to provide students with a comprehensive understanding of calculus and vector analysis in three dimensions, including topics such as analytic geometry, vectors in space, partial differentiation, double and triple integrals, and integral vector calculus."
+  }
+]

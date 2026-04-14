@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the student?",
+    "answer": "_______________________________________________________"
+  },
+  {
+    "question": "What is the student number?",
+    "answer": "________________________________"
+  },
+  {
+    "question": "What is the student's email address?",
+    "answer": "____________________________"
+  },
+  {
+    "question": "Where is the local address of the student?",
+    "answer": "___________________________________________________________"
+  },
+  {
+    "question": "What is the phone number of the local address?",
+    "answer": "___________________________________________________________"
+  },
+  {
+    "question": "Where is the permanent address of the student?",
+    "answer": "______________________________________________________"
+  },
+  {
+    "question": "What is the phone number of the permanent address?",
+    "answer": "______________________________________________________"
+  },
+  {
+    "question": "What is the major of the student?",
+    "answer": "____________________________________________"
+  },
+  {
+    "question": "Who is the academic advisor of the student?",
+    "answer": "______________________________________________"
+  },
+  {
+    "question": "Where is the office address and email of the academic advisor?",
+    "answer": "__________________________________________________"
+  }
+]

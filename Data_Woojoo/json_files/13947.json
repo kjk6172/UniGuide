@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the professor of Business Administration at the given website?",
+    "answer": "The professor of Business Administration on this website is not explicitly stated, but it can be inferred that it's the individual associated with the personal website."
+  },
+  {
+    "question": "What is the discipline coordinator role for this professor?",
+    "answer": "The Discipline Coordinator role for this professor is Business and Economics at University College."
+  },
+  {
+    "question": "What is the email address of the professor on this website?",
+    "answer": "[email protected]"
+  },
+  {
+    "question": "What is the phone number of the professor on this website?",
+    "answer": "The phone number provided on the website is 717-771-4189."
+  },
+  {
+    "question": "Where is the Grumbacher Information Sciences and Technology Center located?",
+    "answer": "The Grumbacher Information Sciences and Technology Center is located at 1031 Edgecomb Avenue, York, PA 17403-3326."
+  },
+  {
+    "question": "In which room is the professor's office located in the Grumbacher Information Sciences and Technology Center?",
+    "answer": "The professor's office is located in Room 206 of the Grumbacher Information Sciences and Technology Center."
+  },
+  {
+    "question": "What is the address of the Grumbacher Information Sciences and Technology Center?",
+    "answer": "The address provided for the Grumbacher Information Sciences and Technology Center is 1031 Edgecomb Avenue, York, PA 17403-3326."
+  },
+  {
+    "question": "What is the postal code of the location associated with this website?",
+    "answer": "The postal code associated with this website is 17403-3326."
+  },
+  {
+    "question": "Is there any specific academic degree mentioned for the professor on this website?",
+    "answer": "Yes, the professor holds an M.S. in Information Sciences and Technology."
+  },
+  {
+    "question": "What is the field of study for the professor's academic degree?",
+    "answer": "The professor's academic degree is in Information Sciences and Technology."
+  }
+]

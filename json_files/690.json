@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who maintains the network infrastructure for the College of Engineering's buildings?",
+    "answer": "The networking team."
+  },
+  {
+    "question": "How can I contact the networking team for support questions and issues?",
+    "answer": "nctshelpdesk@engr.psu.edu"
+  },
+  {
+    "question": "What is the role of the Information Systems (IS) group in the College of Engineering?",
+    "answer": "They provide data and programming resources necessary to support administrative functions and organizations."
+  },
+  {
+    "question": "How can I contact the Information Systems (IS) group for more information?",
+    "answer": "support@engr.psu.edu"
+  },
+  {
+    "question": "What consulting services does the Engineering IT team offer?",
+    "answer": "They offer consulting services to support business process improvements through technology."
+  },
+  {
+    "question": "How can I discuss my needs with the Engineering IT team for consulting services?",
+    "answer": "Reach out to discuss your needs."
+  },
+  {
+    "question": "What digital signage services does Engineering IT maintain?",
+    "answer": "They maintain a network of digital displays throughout the college."
+  },
+  {
+    "question": "How can I learn more about submitting content or requesting an editor account for digital signage services?",
+    "answer": "Learn more about submitting content or requesting an editor account »"
+  },
+  {
+    "question": "What survey software does the college maintain a college-level license for engineering faculty and staff?",
+    "answer": "Qualtrics"
+  },
+  {
+    "question": "How can I be added to the college license for Qualtrics?",
+    "answer": "Send a request to qualtrics@engr.psu.edu"
+  }
+]

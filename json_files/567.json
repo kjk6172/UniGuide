@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "CMPSC 131: Programming and Computation I: Fundamentals"
+  },
+  {
+    "question": "How many credits is this course worth?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What are the fundamental concepts introduced in this course?",
+    "answer": "Basic computational constructs found in imperative, object-oriented and functional programming languages such as iteration, conditionals, functions, recursion, and datatypes."
+  },
+  {
+    "question": "What is the central theme of the course?",
+    "answer": "Computational thinking"
+  },
+  {
+    "question": "What does computational thinking include?",
+    "answer": "Thinking recursively, considering parallel processing, thinking about types and type checking, judging a program not just for correctness and efficiency but also for its esthetics, and judging a system design for its simplicity and elegance."
+  },
+  {
+    "question": "What is the purpose of computational thinking?",
+    "answer": "Applying principles of abstraction at multiple levels to focus on important details; it is applying problem decomposition to identify small problems that can be individually solved then combined to form a solution to the original problem. Computational thinking uses program invariants to describe a system's behavior succinctly and declaratively."
+  },
+  {
+    "question": "What models of computation are considered when designing an effective solution to a problem?",
+    "answer": "Computational thinking considers multiple models of computation when designing an effective solution to a problem."
+  },
+  {
+    "question": "Which math courses are enforced for enrollment in this course?",
+    "answer": "MATH 110 or MATH 140"
+  },
+  {
+    "question": "What is the main objective of this course?",
+    "answer": "To introduce the fundamental concepts and processes of solving computational problems through the design, implementation, testing and evaluation of efficient and robust computer programs."
+  }
+]

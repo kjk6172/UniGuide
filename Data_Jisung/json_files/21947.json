@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who received $10,000 in research and teaching funding from IBM?",
+    "answer": "Amit Deokar"
+  },
+  {
+    "question": "What is Amit Deokar's position at Penn State Behrend?",
+    "answer": "Assistant professor in the Black School of Business, who teaches management information systems."
+  },
+  {
+    "question": "What will Amit Deokar use the funding for?",
+    "answer": "Developing new courses in big data and analytics."
+  },
+  {
+    "question": "Why are big data and analytics important according to Amit Deokar?",
+    "answer": "Because 'data is everywhere' and it can be used to derive value."
+  },
+  {
+    "question": "What can analytics track in a store or website?",
+    "answer": "A shopper's path through a store or website."
+  },
+  {
+    "question": "How do online retailers like Amazon use analytics?",
+    "answer": "To recommend products to customers even as they browse other items."
+  },
+  {
+    "question": "What do brick-and-mortar companies like Walmart and Target use analytics for?",
+    "answer": "To understand shopping behavior and patterns to predict customer purchases."
+  },
+  {
+    "question": "What kind of projects has Amit Deokar worked on using analytics?",
+    "answer": "He has analyzed customer patterns from a variety of advertising media and channels, mined data from initial public offering prospectuses, and found predictive patterns in criminal activity using public data sources."
+  },
+  {
+    "question": "What online community does Amit Deokar encourage students to participate in?",
+    "answer": "Kaggle, an online community of data scientists."
+  },
+  {
+    "question": "What are some industries where students can apply analytics according to Amit Deokar?",
+    "answer": "Life sciences, financial services, retail and energy sectors."
+  }
+]

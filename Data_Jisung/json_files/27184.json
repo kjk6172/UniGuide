@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is IRG1 and what does it aim to achieve?",
+    "answer": "IRG1 is a research group that pursues the stabilization of a diverse array of two-dimensional polar metals and enables their integration into optically and electronically active heterostructures. Its goal is to open up new areas of fundamental science and application for metals and their alloys."
+  },
+  {
+    "question": "Who are the co-leaders of IRG1?",
+    "answer": "The co-leaders of IRG1 are Jun Zhu, Josh Robinson, and Ken Knappenberger."
+  },
+  {
+    "question": "What is a challenge with metals in atomically thin form or as pristine surfaces exposed to the ambient environment?",
+    "answer": "Metals are generally not considered to be electrostatically gateable, rarely strongly polar, and typically not straightforward constituents of complex quantum heterostructures due to interfacial reactions and their susceptibility to surface oxidation."
+  },
+  {
+    "question": "How does IRG1 surmount these challenges?",
+    "answer": "IRG1 surmounts these challenges through in-situ encapsulation and heterostructure formation that takes advantage of the protected high-energy interface underneath epitaxial graphene and exploits a self-healing effect that yields air-stable atomically thin crystalline metals."
+  },
+  {
+    "question": "What are some unique opportunities in fundamental science and application afforded by air-stable crystalline 2D metals and alloys?",
+    "answer": "These opportunities include nonlinear optical response, potential impacts in quantum devices and biosensing, accelerated by predictive computation to guide synthesis and application within the expansive compositional design space."
+  },
+  {
+    "question": "What is the focus of IRG1's efforts?",
+    "answer": "The team's efforts are organized around quantum and optical property domains, tied together by a central thrust in synthesis of novel structures, compositions, and heterostructures of air-stable polar 2D metals."
+  },
+  {
+    "question": "What are some featured publications of IRG1?",
+    "answer": "Some featured publications include 'Interface-induced superconductivity in magnetic topological insulators', 'Proximity-induced superconductivity in epitaxial topological insulator/graphene/gallium heterostructures', and 'Dirac-fermion-assisted interfacial superconductivity in epitaxial topological-insulator/iron-chalcogenide heterostructures'."
+  },
+  {
+    "question": "What should publications supported by the MRSEC include as an acknowledgement?",
+    "answer": "Publications that report work supported by the MRSEC should include an acknowledgement in the form 'ABC and XYZ acknowledge support from the Penn State Materials Research Science and Engineering Center Center for Nanoscale Science under National Science Foundation award DMR-2011839.' If all co-authors performed their work under MRSEC support, then the ABC/XYZ initials can be omitted."
+  },
+  {
+    "question": "What should an acknowledgement for work produced using MRSEC facilities include?",
+    "answer": "An acknowledgement for work produced using MRSEC facilities should include a description thereof as described on the facilities pages."
+  }
+]

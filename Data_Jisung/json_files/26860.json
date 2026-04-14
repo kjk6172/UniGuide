@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the four conditions that comprise the simple linear regression model?",
+    "answer": "The four conditions are Linear Function, Independence, Normally Distributed, and Equal variances."
+  },
+  {
+    "question": "How can we think of the first condition (linearity) in an alternative way?",
+    "answer": "The mean of the error at each value of the predictor is zero."
+  },
+  {
+    "question": "What happens if the population regression function is not linear?",
+    "answer": "The response is not a function of a linear trend plus some error."
+  },
+  {
+    "question": "What are the consequences if the error terms are not independent?",
+    "answer": "All tests and intervals are very sensitive to even minor departures from independence."
+  },
+  {
+    "question": "How sensitive are tests and intervals to moderate departures from equal variance?",
+    "answer": "Tests and intervals are sensitive to moderate departures from equal variance."
+  },
+  {
+    "question": "Are hypothesis tests and confidence intervals for \\\\(\beta_{0}\\) and \\\\(\beta_{1}\\) robust against departures from normality?",
+    "answer": "Hypothesis tests and confidence intervals for \\\\(\beta_{0}\\) and \\\\(\beta_{1}\\) are fairly robust against departures from normality."
+  },
+  {
+    "question": "What are prediction intervals quite sensitive to?",
+    "answer": "Prediction intervals are quite sensitive to departures from normality."
+  },
+  {
+    "question": "Why do we need to evaluate any regression model that we formulate and subsequently estimate?",
+    "answer": "All estimates, intervals, and hypothesis tests arising in a regression analysis have been developed assuming that the model is correct. If the model is incorrect, then the formulas and methods we use are at risk of being incorrect."
+  },
+  {
+    "question": "What is the basic idea of residual analysis?",
+    "answer": "The basic idea of residual analysis is to investigate the observed residuals to see if they support the assumptions of linearity, independence, normality, and equal variances."
+  }
+]

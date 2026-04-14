@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is named 'BISC 1: Structure and Function of Organisms' and offers 3 credits."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "This course serves as an introduction to cellular structures and processes in living organisms, providing a basic overview of several subdisciplines within biology."
+  },
+  {
+    "question": "Which subdisciplines are covered in this course?",
+    "answer": "The subdisciplines covered include biochemistry, cell biology, genetics, evolution, taxonomy, and ecology."
+  },
+  {
+    "question": "What topics does the course cover regarding biological chemistry and metabolism?",
+    "answer": "The course covers basic biological chemistry, metabolism, and cell organelles and their functions."
+  },
+  {
+    "question": "What process is discussed in relation to photosynthesis?",
+    "answer": "The course discusses how photosynthesis sustains life."
+  },
+  {
+    "question": "What are some processes covered under the cell cycle and genetics sections?",
+    "answer": "The cell cycle, basic genetics, and evolution are discussed, which are responsible for species diversity."
+  },
+  {
+    "question": "Why is genetic diversity important according to the course content?",
+    "answer": "Genetic diversity is important because it is responsible for species diversity."
+  },
+  {
+    "question": "What is the brief overview of in the taxonomy and phylogenetics sections?",
+    "answer": "The course provides a brief overview of taxonomy and phylogenetics, and a survey of some of the major groups of organisms found on Earth."
+  },
+  {
+    "question": "Who are not eligible to schedule this course according to the information provided?",
+    "answer": "Students who have passed BIOL 27, 110, or 141 may not schedule this course."
+  },
+  {
+    "question": "What is discussed about medical research on humans in this course?",
+    "answer": "The ethical ramifications of medical research on humans, the concept of informed consent, and its importance in today's information-based society are discussed."
+  }
+]

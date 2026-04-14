@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Where is the Penn State College of Medicine located?",
+    "answer": "700 HMC Crescent Road, Hershey, PA 17033, USA"
+  },
+  {
+    "question": "How can I get driving directions to the Penn State College of Medicine campus?",
+    "answer": "Use the 'Directions' button on the map provided."
+  },
+  {
+    "question": "Upon arrival on campus, where should I park?",
+    "answer": "Follow the signs to either the Centerview or Westview Garage."
+  },
+  {
+    "question": "Is there a complimentary shuttle available at the Penn State College of Medicine campus?",
+    "answer": "Yes, a complimentary shuttle is available from the second floor of the Centerview Garage and the first floor of the Westview Garage."
+  },
+  {
+    "question": "Where can I find an on-campus map for Penn State College of Medicine?",
+    "answer": "Use the 'On-Campus Map' link provided."
+  },
+  {
+    "question": "What is Entrance A at 30 Hope Drive?",
+    "answer": "Entrance A at 30 Hope Drive is location 1A on the map."
+  },
+  {
+    "question": "Where is the Hershey Outpatient Surgery Center located?",
+    "answer": "The Hershey Outpatient Surgery Center is located at 15 Hope Drive (location 2 on the map)."
+  },
+  {
+    "question": "What buildings are located near the College of Medicine entrance?",
+    "answer": "The Academic Support Building, Biomedical Research, and University Fitness and Conference Center are located near the College of Medicine entrance (locations 5, 15, and 16 on the map)."
+  },
+  {
+    "question": "What is the primary pickup point at Penn State College of Medicine?",
+    "answer": "The North Entrance is the primary pickup point (location 13 on the map)."
+  }
+]

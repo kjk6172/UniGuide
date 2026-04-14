@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the T-test for one mean and why is it significant?",
+    "answer": "The T-test for a mean μ is significant because it is equivalent to the likelihood ratio test. It is used when testing the null hypothesis H0: μ = μm_0 against the two-sided alternative hypothesis HA: μ ≠μm_0, where a random sample X1 , X2 , ..., Xn arises from a normal population with unknown mean μ and unknown variance σ^2."
+  },
+  {
+    "question": "What is the unrestricted parameter space for the T-test for one mean?",
+    "answer": "The unrestricted parameter space for the T-test for a mean μ is: ω = {μm, σ^2 : -∞ < μm < ∞, 0 < σ^2 < ∞}. This space includes all possible values for the mean and variance."
+  },
+  {
+    "question": "What is the parameter space under the null hypothesis for the T-test for one mean?",
+    "answer": "Under the null hypothesis, the parameter space for the T-test for a mean μ is: ω_0 = {μm, σ^2 : μm = μm_0, 0 < σ^2 < ∞}. This space includes all possible values for the variance but only the specific mean value specified in the null hypothesis."
+  },
+  {
+    "question": "What are the maximum likelihood estimates of μ and σ^2 under the unrestricted parameter space for the T-test?",
+    "answer": "Under the unrestricted parameter space, the maximum likelihood estimates of μ and σ^2 are, respectively: μhat{μ} = δx and μhat{σ^2} = σ/(n)σ(xi - δx)^2. These estimates are used to calculate the likelihood function for the unrestricted parameter space."
+  },
+  {
+    "question": "What is the maximum of the likelihood function for the unrestricted parameter space for the T-test?",
+    "answer": "The maximum of the likelihood function for the unrestricted parameter space for the T-test is: L(ω) = [ne^-1 / (2σ σ(xi - δx)^2)]^(n/2). This value represents the maximum likelihood of the data given all possible values for the mean and variance."
+  },
+  {
+    "question": "What is the likelihood under the null hypothesis for the T-test?",
+    "answer": "Under the null hypothesis, the likelihood for the T-test is: L(ω_0) = [ne^-1 / (2σ σ(xi - μm_0)^2)]^(n/2). This value represents the maximum likelihood of the data given the specific mean value specified in the null hypothesis and all possible values for the variance."
+  },
+  {
+    "question": "What is the likelihood ratio test's critical region for the T-test?",
+    "answer": "The likelihood ratio test's critical region for the T-test is equivalent to: (δx-μm_0)^2 / (s^2 / n) âKß k*. This inequality indicates when to reject the null hypothesis in favor of the alternative hypothesis."
+  },
+  {
+    "question": "How is the T-distribution used in the T-test for one mean?",
+    "answer": "The T-distribution is used in the T-test for a mean μ by setting k** = t_σ/2,n-1. This value ensures that the probability of committing a Type I error is σ."
+  },
+  {
+    "question": "Why are all hypothesis tests derived in the hypothesis testing section likelihood ratio tests?",
+    "answer": "All hypothesis tests derived in the hypothesis testing section can be considered likelihood ratio tests because they can be derived using the likelihood ratio testing method, although this was not explicitly shown at the time."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is misinformation?",
+    "answer": "Misinformation is the unintentional sharing of false, inaccurate, or incomplete information."
+  },
+  {
+    "question": "What is an example of misinformation?",
+    "answer": "Sharing a picture with a quote that does not belong to the person being quoted is an example of misinformation."
+  },
+  {
+    "question": "What is disinformation?",
+    "answer": "Disinformation is the intentional spread of false information, usually for political or commercial motives."
+  },
+  {
+    "question": "Can you provide an example of disinformation?",
+    "answer": "Disinformation may come in the form of videos that use high-end technology to make it look and sound like a prominent figure is doing or saying something they did not say."
+  },
+  {
+    "question": "How can one find credible information on the internet?",
+    "answer": "One method is using fact-checking websites, such as www.factcheck.org, www.snopes.com, and www.fullfact.org."
+  },
+  {
+    "question": "Which websites should be avoided due to misinformation or disinformation?",
+    "answer": "Wikipedia and satire websites (e.g., Buzzfeed, The Onion) are examples of websites that should be avoided due to misinformation or disinformation."
+  },
+  {
+    "question": "What is the SMELL test for fact-checking?",
+    "answer": "The SMELL test is a method for critically evaluating information and sources, with questions related to Source, Motive, Evidence, Logic, Left Out, and URL."
+  },
+  {
+    "question": "What is the CRAAP Test?",
+    "answer": "The CRAAP Test is a test used to determine the credibility of sources by evaluating their Currency, Relevance, Authority, Accuracy, and Purpose."
+  },
+  {
+    "question": "Why is it important to evaluate information for accuracy?",
+    "answer": "Evaluating information for accuracy is essential to make sound decisions and protect oneself and one's family from misinformation and disinformation."
+  }
+]

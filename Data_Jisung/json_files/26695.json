@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is simple linear regression?",
+    "answer": "Simple linear regression is a statistical method used to evaluate the relationship between two continuous variables, where one variable is considered as the predictor or independent variable, and the other variable is considered as the response or dependent variable."
+  },
+  {
+    "question": "What are the roles of the predictor and response variables in simple linear regression?",
+    "answer": "The predictor or independent variable (denoted by x) is the variable that is used to make predictions about the response or dependent variable. The response or dependent variable (denoted by y) is the variable that is being predicted."
+  },
+  {
+    "question": "Can simple linear regression handle non-linear relationships?",
+    "answer": "Simple linear regression assumes a linear relationship between the variables, but it can still be used to model non-linear relationships if they are approximately linear. If the relationship is not linear, other statistical methods may be more appropriate."
+  },
+  {
+    "question": "What are some examples of predictor and response variables in simple linear regression?",
+    "answer": "Examples include heights and weights, high school grade point averages and college grade point averages, speed and gas mileage, outdoor temperature and evaporation rate, and the Dow Jones industrial average and the consumer confidence index."
+  },
+  {
+    "question": "How does simple linear regression help in making predictions?",
+    "answer": "Simple linear regression provides a mathematical model that allows for the prediction of the response variable based on the predictor variable. This can be useful in various fields such as economics, biology, and engineering."
+  },
+  {
+    "question": "What is the significance of the slope and intercept in simple linear regression?",
+    "answer": "The slope represents the rate of change in the response variable for each unit increase in the predictor variable. The intercept is the value of the response variable when the predictor variable is zero."
+  },
+  {
+    "question": "What are some assumptions made in simple linear regression?",
+    "answer": "Assumptions include linearity (the relationship between the variables is linear), independence (each observation is independent of each other), homoscedasticity (the variance of the errors is constant across all levels of the predictor variable), and normality (the errors are normally distributed)."
+  },
+  {
+    "question": "What is multicollinearity in simple linear regression?",
+    "answer": "Multicollinearity occurs when two or more predictor variables are highly correlated with each other. This can lead to unstable estimates and incorrect conclusions."
+  },
+  {
+    "question": "How does one check for multicollinearity in simple linear regression?",
+    "answer": "One way to check for multicollinearity is by calculating the variance inflation factor (VIF). A high VIF value indicates a high degree of multicollinearity."
+  },
+  {
+    "question": "What are some advantages of simple linear regression?",
+    "answer": "Advantages include its simplicity, ease of interpretation, and ability to handle multiple predictor variables. It also provides a basis for more complex statistical models."
+  }
+]

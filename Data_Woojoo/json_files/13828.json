@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the program being discussed in this content?",
+    "answer": "Mathematics, B.S. (Behrend)"
+  },
+  {
+    "question": "Where can a student study this program at Penn State?",
+    "answer": "The student can study this program at the Erie campus."
+  },
+  {
+    "question": "What is the purpose of the Mathematics major at Behrend College?",
+    "answer": "The major builds a foundation in mathematics with emphasis on the applications of mathematics and to the development of problem-solving skills. It has four options that share a common core of mathematics courses for the first two years."
+  },
+  {
+    "question": "What are the entrance requirements for the Mathematics major?",
+    "answer": "To be eligible for entrance to the Mathematics major, a student must have at least a 2.00 cumulative grade point average and completed MATH 140 and MATH 141 with a grade of C or better in each course."
+  },
+  {
+    "question": "What is the total number of credits required for the Bachelor of Science degree in Mathematics?",
+    "answer": "A minimum of 120 credits is required for the Bachelor of Science degree in Mathematics."
+  },
+  {
+    "question": "What are the common requirements for all options in the Mathematics major?",
+    "answer": "The common requirements include ENGL 202C, Effective Writing: Technical Writing; CMPSC 121, Introduction to Programming Techniques; CMPSC 122, Intermediate Programming; MATH 140, Calculus With Analytic Geometry I; MATH 141, Calculus with Analytic Geometry II; MATH 220, Matrices; MATH 230, Calculus and Vector Analysis; MATH 251, Ordinary and Partial Differential Equations; MATH 311W, Concepts of Discrete Mathematics; MATH 312, Concepts of Real Analysis; STAT 301, Statistics; and STAT 401, Experimental Methods."
+  },
+  {
+    "question": "What are the requirements for the Applied Mathematics Option in the Mathematics major?",
+    "answer": "The Applied Mathematics Option requires 6 credits from CMPSC 221 or higher, except CMPSC 360; five of the following: MATH 310, Elementary Combinatorics; MATH 412, Fourier Series and Partial Differential Equations; MATH 449, Applied Ordinary Differential Equations; MATH 455, Introduction to Numerical Analysis I; MATH 456, Introduction to Numerical Analysis II; MATH 482, Mathematical Methods of Operations Research; STAT 414, Introduction to Probability Theory; STAT 461, Analysis of Variance; STAT 462, Applied Regression Analysis; STAT 464, Applied Nonparametric Statistics; or STAT 466, Survey Sampling; and two of the following: MATH 421, Complex Analysis; MATH 426, Introduction to Modern Geometry; MATH 427, Foundations of Geometry; MATH 429, Introduction to Topology; MATH 435, Basic Abstract Algebra; MATH 436, Linear Algebra; MATH 465, Number Theory."
+  },
+  {
+    "question": "What are the requirements for the Business Option in the Mathematics major?",
+    "answer": "The Business Option requires a maximum of 30 credits through the School of Business to fulfill General Education, Major Requirements and Option Requirements. It includes prescribed courses such as ACCTG 211, Financial and Managerial Accounting for Decision Making; ECON 102, Introductory Microeconomic Analysis and Policy; ECON 104, Introductory Macroeconomic Analysis and Policy; MIS 204, Introduction to Management Information Systems; and additional courses that require a grade of C or better."
+  },
+  {
+    "question": "What are the requirements for the Computer Science Option in the Mathematics major?",
+    "answer": "The Computer Science Option requires CMPSC 455, Introduction to Numerical Analysis I; CMPSC 465, Data Structures and Algorithms; additional courses that require a grade of C or better such as CMPSC 221, Object Oriented Programming with Web-Based Applications or SWENG 311, Object-Oriented Software Design and Construction; CMPSC 312, Computer Organization and Architecture or CMPEN 351, Microprocessors; and 12 credits from CMPSC courses at the 300- and 400-level."
+  }
+]

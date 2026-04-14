@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the course?",
+    "answer": "STAT 414: Introduction to Probability Theory"
+  },
+  {
+    "question": "Who is the primary author of the materials for this course?",
+    "answer": "Dr. Laura Simon"
+  },
+  {
+    "question": "What are the goals of this course?",
+    "answer": "To learn the theorems of basic probability, applications and methods of basic probability, and to develop theoretical problem-solving skills."
+  },
+  {
+    "question": "Which topics are covered in this course?",
+    "answer": "Probability spaces, discrete and continuous random variables, transformations, expectations, generating functions, conditional distributions, law of large numbers, central limit theorems."
+  },
+  {
+    "question": "Who are some other contributors to the course content?",
+    "answer": "Dr. Murali Haran, Dr. Damla Senturk, and Dr. Tracey Hammel."
+  },
+  {
+    "question": "What software does this course use for proctored exams?",
+    "answer": "Honorlock"
+  },
+  {
+    "question": "What textbook is used in this course?",
+    "answer": "Hogg, R.V., and Tanis, E.A. (2020). Probability and Statistical Inference, 10th Edition, Pearson."
+  },
+  {
+    "question": "What is the ISBN-13 for the textbook?",
+    "answer": "978-0135189399"
+  },
+  {
+    "question": "Which chapters of the textbook will primarily be covered in this course?",
+    "answer": "Chapters 1-5."
+  },
+  {
+    "question": "What are the official prerequisites for this course?",
+    "answer": "A standard three course calculus sequence (for example, MATH 140, MATH 141, and MATH 230) and knowledge of Matrix Algebra / Linear Algebra (MATH 220). If it has been some time since you've studied calculus, you might want to do some quick reviewing. The calculus techniques most frequently used in the course include: differentiation, integration, series, and limits."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "HCDD 361: Application Development Design Studio II"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What is the purpose of HCDD 361?",
+    "answer": "HCDD 361 provides opportunities for students to practice technical skills acquired in their previous design and development courses, specifically in IST 140, Introduction to Application Development; IST 242, Intermediate and Object-Oriented Application Development; and IST 311, Object-Oriented Design and Software Applications."
+  },
+  {
+    "question": "What is the format of HCDD 361?",
+    "answer": "The course will be primarily problem-based and project oriented, with peer and instructor design critiques as the primary feedback and assessment mechanisms."
+  },
+  {
+    "question": "Who are the intended students for this course?",
+    "answer": "HCDD 361 is intended for IST and SRA students."
+  },
+  {
+    "question": "What are the deliverables in each phase of the systems development lifecycle that students will be expected to complete?",
+    "answer": "Students in HCDD 361 will be expected to complete deliverables in each phase of the systems development lifecycle, including problem definition, requirements analysis, design, development, and test."
+  },
+  {
+    "question": "What is the objective of this design studio?",
+    "answer": "A key objective of this design studio is to provide application development opportunities where students can apply knowledge and practice techniques gained from their foundation and first upper-division courses."
+  },
+  {
+    "question": "Can project ideas come from the student or the instructor?",
+    "answer": "Yes, project ideas may come from either the student or the instructor."
+  },
+  {
+    "question": "What is the requirement for students' design and development journals?",
+    "answer": "Students will be required to maintain a design and development journal, which should contain a running account of their design and development ideas, explorations, rationale, and other notes."
+  },
+  {
+    "question": "What is the emphasis in HCDD 361?",
+    "answer": "Both collaboration and individual performance will be emphasized, as will experimentation, risk-taking, and enthusiasm for the process of designing and building working software applications."
+  }
+]

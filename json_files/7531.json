@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is Fangle Chang and what is her field of study?",
+    "answer": "Fangle Chang is a doctoral candidate in agricultural and biological engineering."
+  },
+  {
+    "question": "What is the main focus of Fangle Chang's research?",
+    "answer": "Fangle Chang's research focuses on using technology to predict human perception of smells on dairy farms."
+  },
+  {
+    "question": "Why are more animals on farms a problem?",
+    "answer": "More animals produce more manure, leading to smellier farms."
+  },
+  {
+    "question": "What laws protect farmers from lawsuits over their farms' unpleasant smells?",
+    "answer": "Most states have right-to-farm laws that can prevent the owners from being sued over their farms' unpleasant smells."
+  },
+  {
+    "question": "What are Fangle Chang's methods for collecting data for her research?",
+    "answer": "Fangle Chang collects solid cow manure samples and feed samples from dairy farms, then 'smells' them using humans and technology."
+  },
+  {
+    "question": "What instruments does Fangle Chang use to collect data?",
+    "answer": "Fangle Chang uses an eNose and a zNose™ to collect data."
+  },
+  {
+    "question": "How does the eNose work in Fangle Chang's research?",
+    "answer": "The eNose measures change of resistance, similar to a balloon swelling more for stronger odors."
+  },
+  {
+    "question": "How does the zNose™ work in Fangle Chang's research?",
+    "answer": "The zNose™ measures change of frequency in 'peaks', with bigger jumps indicating stronger scents."
+  },
+  {
+    "question": "What is the goal of Fangle Chang's computer prediction model?",
+    "answer": "Fangle Chang aims to build a computer prediction model that accurately predicts human responses to odors emitted from dairy operations."
+  },
+  {
+    "question": "What could be the potential outcome of Fangle Chang's research?",
+    "answer": "Potentially, Fangle Chang's research could lead to a consistent scent scale that the government might use to ensure all dairy farms are ranked equally."
+  }
+]

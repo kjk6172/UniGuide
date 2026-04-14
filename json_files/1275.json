@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the start date for the standard 15 week semester in Spring 2025?",
+    "answer": "The standard 15 week semester in Spring 2025 starts on January 13, 2025."
+  },
+  {
+    "question": "What is the end date for the standard 15 week semester in Spring 2025?",
+    "answer": "The standard 15 week semester in Spring 2025 ends on May 2, 2025."
+  },
+  {
+    "question": "What percentage of tuition is charged for withdrawals/drops during the first week of the semester?",
+    "answer": "No tuition is charged for withdrawals/drops during the first week (1% - 24%) of the semester."
+  },
+  {
+    "question": "What percentage of tuition is refunded for withdrawals/drops during the first week of the semester?",
+    "answer": "100% of tuition is refunded for withdrawals/drops during the first week (1% - 24%) of the semester."
+  },
+  {
+    "question": "What percentage of tuition is charged for withdrawals/drops during the second week of the semester?",
+    "answer": "25% of tuition is charged for withdrawals/drops during the second week (25% - 49%) of the semester."
+  },
+  {
+    "question": "What percentage of tuition is refunded for withdrawals/drops during the second week of the semester?",
+    "answer": "75% of tuition is refunded for withdrawals/drops during the second week (25% - 49%) of the semester."
+  },
+  {
+    "question": "What percentage of tuition is charged for withdrawals/drops during the third week of the semester?",
+    "answer": "50% of tuition is charged for withdrawals/drops during the third week (50%) of the semester."
+  },
+  {
+    "question": "What percentage of tuition is refunded for withdrawals/drops during the third week of the semester?",
+    "answer": "50% of tuition is refunded for withdrawals/drops during the third week (50%) of the semester."
+  },
+  {
+    "question": "What percentage of tuition is charged for withdrawals/drops during the fourth week of the semester?",
+    "answer": "75% of tuition is charged for withdrawals/drops during the fourth week (50% - 100%) of the semester."
+  },
+  {
+    "question": "What percentage of tuition is refunded for withdrawals/drops during the fourth week of the semester?",
+    "answer": "25% of tuition is refunded for withdrawals/drops during the fourth week (50% - 100%) of the semester."
+  }
+]

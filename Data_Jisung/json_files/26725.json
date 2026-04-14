@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of Lesson 10 in this academic content?",
+    "answer": "The focus of Lesson 10 is on hypothesis testing, specifically investigating a population mean (\\mu) for three situations."
+  },
+  {
+    "question": "What is the first situation for which a hypothesis test is performed in Lesson 10?",
+    "answer": "In the first situation, a hypothesis test based on the normal distribution for the mean \\mu is performed under the completely unrealistic assumption that the population variance (\\sigma^2) is known."
+  },
+  {
+    "question": "What is the second situation for which a hypothesis test is performed in Lesson 10?",
+    "answer": "In the second situation, a hypothesis test based on the t-distribution for the mean \\mu is performed under the more realistic assumption that the population variance (\\sigma^2) is unknown."
+  },
+  {
+    "question": "What is the third situation for which a hypothesis test is performed in Lesson 10?",
+    "answer": "In the third situation, a hypothesis test based on the t-distribution for \\mu_D, the mean difference in the responses of two dependent populations, is performed."
+  },
+  {
+    "question": "What tool is used to perform the hypothesis tests mentioned in Lesson 10?",
+    "answer": "The academic content does not specify a specific tool for performing these hypothesis tests. However, it's likely that statistical software like Minitab could be used."
+  },
+  {
+    "question": "What is the significance of the population variance (\\sigma^2) in the hypothesis tests mentioned in Lesson 10?",
+    "answer": "The population variance (\\sigma^2) plays a crucial role in these hypothesis tests. In the first situation, it's assumed to be known, while in the second and third situations, it's assumed to be unknown."
+  },
+  {
+    "question": "What is the difference between the first and second hypothesis tests mentioned in Lesson 10?",
+    "answer": "The main difference lies in the assumption about the population variance (\\sigma^2). In the first test, it's assumed to be known, while in the second test, it's assumed to be unknown."
+  },
+  {
+    "question": "What is the difference between the second and third hypothesis tests mentioned in Lesson 10?",
+    "answer": "The main difference lies in the population being tested. In the second test, a single population's mean (\\mu) is being tested, while in the third test, the mean difference (\\mu_D) between two dependent populations is being tested."
+  },
+  {
+    "question": "What does 'dependent populations' refer to in the context of Lesson 10?",
+    "answer": "In the context of Lesson 10, 'dependent populations' likely refers to two populations where the responses from one population may influence the responses from the other."
+  }
+]

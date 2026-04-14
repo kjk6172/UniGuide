@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "CE 370: Introduction to Environmental Engineering"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What are the objectives of CE 370?",
+    "answer": "The objectives of this course are to introduce science and engineering principles for dealing with natural and engineered environmental systems, provide quantitative tools to solve environmental engineering problems, and identify alternative ways to deal with pollution and to minimize pollution."
+  },
+  {
+    "question": "What are the nature and scope of environmental issues covered in this course?",
+    "answer": "The course covers the nature and scope of environmental issues related to air, water, and land impacts."
+  },
+  {
+    "question": "What is the focus of pollution control in this course?",
+    "answer": "The course focuses on the fundamentals and processes of pollution control."
+  },
+  {
+    "question": "Which prerequisite is enforced at enrollment for CE 370?",
+    "answer": "CHEM 110 and either MATH 111 or MATH 141 are the enforced prerequisites."
+  },
+  {
+    "question": "What topics does this course not cover?",
+    "answer": "This course does not cover specific engineering systems beyond water, wastewater treatment, air pollution control, and management of solid and hazardous wastes."
+  },
+  {
+    "question": "Is there a difference between MATH 111 and MATH 141 in terms of prerequisites for CE 370?",
+    "answer": "Both MATH 111 and MATH 141 are acceptable as prerequisites for CE 370."
+  },
+  {
+    "question": "What is the purpose of the prerequisite CHEM 110 for CE 370?",
+    "answer": "The purpose of the prerequisite CHEM 110 for CE 370 is to provide a foundational understanding of chemistry necessary for environmental engineering."
+  },
+  {
+    "question": "What are some examples of alternative ways to deal with pollution mentioned in this course?",
+    "answer": "The course identifies alternative ways to deal with pollution, but specific examples are not provided in the given context."
+  }
+]

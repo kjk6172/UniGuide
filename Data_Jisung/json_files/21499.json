@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a drop-tube reactor and what studies can it be used for?",
+    "answer": "A drop-tube reactor is an electrically heated unit primarily used for fundamental studies such as pyrolysis and oxidative kinetics parameters, release profiles of volatile matter, nitrogen, and carbon, and depositional characteristics when using coal and opportunity/biomass fuels."
+  },
+  {
+    "question": "What is a fluidized-bed reactor and what are its capabilities?",
+    "answer": "A fluidized-bed reactor is a laboratory-scale reaction system that can be operated in the combustion or gasification mode. It is capable of utilizing a variety of traditional fossil fuels as well as opportunity/biomass fuels, and it is used for fundamental kinetics studies, fuels evaluation, and bed agglomeration assessment."
+  },
+  {
+    "question": "What is the purpose of a high-temperature, high-pressure entrained flow reactor?",
+    "answer": "The high-temperature, high-pressure entrained flow reactor is used to study the pyrolysis and gasification kinetics, mineral matter transformations, and interactions of coal and biomass ash with refractory materials."
+  },
+  {
+    "question": "What equipment is available for fuel preparation and processing?",
+    "answer": "Fuel preparation and processing equipment includes facilities for cleaning coals, size reduction and classification of coal and biomass, and coal-water mixture (CWM) preparation. Pilot-scale facilities and bench-top facilities are also available for various mills, crushers, and screening systems."
+  },
+  {
+    "question": "What is the function of the continuous ball/rod mill systems in fuel preparation?",
+    "answer": "The continuous ball/rod mill systems in fuel preparation are used for size reduction and classification of coal and biomass."
+  },
+  {
+    "question": "What equipment is available for CWM (coal-water mixture) preparation and handling?",
+    "answer": "Mixing tanks/pumps are available for CWM preparation and handling."
+  },
+  {
+    "question": "What types of mills, crushers, and screening systems are available for bench-top fuel processing facilities?",
+    "answer": "Bench-top facilities include several types of mills, crushers, and screening systems for fuel processing."
+  },
+  {
+    "question": "What is the purpose of the air-swept pulverizer in fuel preparation equipment?",
+    "answer": "The air-swept pulverizer is used for size reduction and classification of coal and biomass."
+  },
+  {
+    "question": "What are the two modes of operation for the fluidized-bed reactor?",
+    "answer": "The fluidized-bed reactor can be operated in the combustion or gasification mode."
+  },
+  {
+    "question": "What fuels can the fluidized-bed reactor utilize?",
+    "answer": "The fluidized-bed reactor is capable of utilizing a variety of traditional fossil fuels as well as opportunity/biomass fuels."
+  }
+]

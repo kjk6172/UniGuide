@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the basis for grades in the academic system?",
+    "answer": "Grades are assigned to individual students on the basis of the instructor's professional judgment of the student's scholastic achievement as set forth in Section 47-60. The instructor should provide written notification of the basis for grades to students on or before the first class meeting."
+  },
+  {
+    "question": "What symbols may be recorded on a student's transcript instead of grades?",
+    "answer": "The symbols of SA (Satisfactory), UN (Unsatisfactory), W, LD (Late Drop), R (Research), DF (Deferred Grade), AUS (Audited, Regular/Satisfactory Attendance), AUU (Audited, Unsatisfactory Attendance), and CRX (Credit by Examination) may be recorded in place of grades."
+  },
+  {
+    "question": "What is the grading system for undergraduate and graduate students?",
+    "answer": "Grades for undergraduate and graduate students shall be reported by the following letters: A, A-, B+, B, B-, C+, C, D, or F. In addition, the symbols of SA and UN may be recorded on the student's transcript."
+  },
+  {
+    "question": "What does an XF grade indicate?",
+    "answer": "An XF grade designates a disciplinary sanction assigned due to academic misconduct."
+  },
+  {
+    "question": "What is the grading system for M.D. candidates in Phase I (pre-clinical)?",
+    "answer": "Grading is Pass or Fail. Pass (P) indicates successful completion of all course requirements, while Fail (F) indicates failure to meet all course requirements."
+  },
+  {
+    "question": "What does a grade of Honors indicate for M.D. candidates in Phase II and III (clinical)?",
+    "answer": "A grade of Honors (H) indicates performance in the course or clerkship is outstanding, far exceeding all course or clerkship requirements."
+  },
+  {
+    "question": "What happens if a student officially drops a course after the course drop period?",
+    "answer": "When a student officially drops a course after the course drop period, a symbol of LD is to be reported."
+  },
+  {
+    "question": "How many times can a student repeat a course under normal circumstances?",
+    "answer": "A student is limited to repeat a course only when a grade of less than C was obtained, for a maximum of two (2) attempts."
+  },
+  {
+    "question": "What happens if an error in calculating or recording a grade is brought to an instructor's attention?",
+    "answer": "The instructor may request a grade change authorization form to correct the error. No grade change can be made more than one year after the end of the semester in which the course was taken."
+  },
+  {
+    "question": "What is the process for deferring a grade?",
+    "answer": "A student who is prevented from completing a course within the prescribed time, may request permission from their instructor to defer their grade. If approved, the student and instructor should develop a course completion plan."
+  }
+]

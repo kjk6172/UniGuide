@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can students at Abington College schedule an appointment with their professional adviser?",
+    "answer": "Students can log into Starfish, navigate to 'My Success Network', click on the arrow next to their advisor's name, select 'Schedule', choose a reason for the meeting, select a date and time, type a detailed description, and confirm. An email with the appointment details will be sent, and it will be listed on their Dashboard."
+  },
+  {
+    "question": "How can students change the dates to look further into the future when scheduling an appointment in Starfish?",
+    "answer": "If you are on a computer, adjust the date range first, then select a date on the calendar."
+  },
+  {
+    "question": "What should students do if they need to cancel their scheduled appointment with their professional adviser?",
+    "answer": "Students can click the 'x' in the upper right of the appointment block on their Dashboard. If possible, please cancel well in advance and provide reasons."
+  },
+  {
+    "question": "How can students contact their faculty adviser to schedule an appointment if online scheduling is not available?",
+    "answer": "Students should use the provided email address to contact their faculty adviser and arrange a day and time."
+  },
+  {
+    "question": "What information does LionPATH provide for students attending Abington College?",
+    "answer": "LionPATH provides information such as assignment of professional advisers or faculty members to students attending Abington College."
+  },
+  {
+    "question": "Where can students find the 'My Success Network' navigation pane in Starfish?",
+    "answer": "Students can find the 'My Success Network' navigation pane by logging into Starfish."
+  },
+  {
+    "question": "What is the purpose of selecting a reason for the meeting when scheduling an appointment in Starfish?",
+    "answer": "Selecting a reason for the meeting helps advisors understand the purpose and focus of the scheduled appointment."
+  },
+  {
+    "question": "How can students view their scheduled appointments with their professional adviser?",
+    "answer": "Students can view their scheduled appointments on their Dashboard after confirming the appointment in Starfish."
+  },
+  {
+    "question": "What should students include in the detailed description when scheduling an appointment in Starfish?",
+    "answer": "Students should include a detailed description of what they're hoping to accomplish during their scheduled appointment."
+  },
+  {
+    "question": "Why is it important for students to provide reasons if they need to cancel their scheduled appointment with their professional adviser?",
+    "answer": "Providing reasons helps advisors understand the circumstances and plan accordingly."
+  }
+]

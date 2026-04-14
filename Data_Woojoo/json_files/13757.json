@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and what are its credits?",
+    "answer": "The course is MBADM 811: Financial Accounting, and it is worth 3 credits."
+  },
+  {
+    "question": "What kind of organizations does this course focus on?",
+    "answer": "This course focuses on for-profit organizations."
+  },
+  {
+    "question": "What is the main objective of this course?",
+    "answer": "The main objective of this course is to provide students with a foundation in the basic principles, procedures, and objectives of financial accounting that govern the reporting of information about a business to individuals, institutions, and other external groups."
+  },
+  {
+    "question": "What topics does the course content focus on?",
+    "answer": "The course content focuses on conveying the conventions and institutional framework that define accounting rules and practice, developing familiarity with financial statements, teaching fundamental accounting transactions, and training students in rudimentary analysis of the financial statements."
+  },
+  {
+    "question": "What is Generally Accepted Accounting Principles (GAAP)?",
+    "answer": "Students will have basic exposure to Generally Accepted Accounting Principles (GAAP), which are a set of commonly-followed accounting rules and standards for financial reporting."
+  },
+  {
+    "question": "Is participation in synchronized discussions required?",
+    "answer": "Yes, participation in synchronized discussions at specified times will be required."
+  },
+  {
+    "question": "What skills will students gain from this course?",
+    "answer": "Students will gain skills in conveying accounting rules and practices, understanding financial statements, performing fundamental accounting transactions, and analyzing financial statements."
+  },
+  {
+    "question": "Who is the intended audience for this course?",
+    "answer": "The intended audience for this course are students who want to learn about financial accounting and its applications."
+  },
+  {
+    "question": "What kind of external groups will receive information from the financial statements prepared in this course?",
+    "answer": "Individuals, institutions, and other external groups will receive information from the financial statements prepared in this course."
+  },
+  {
+    "question": "What is the primary focus of the first part of the course content?",
+    "answer": "The primary focus of the first part of the course content is conveying the conventions and institutional framework that define accounting rules and practice, including basic exposure to Generally Accepted Accounting Principles."
+  }
+]

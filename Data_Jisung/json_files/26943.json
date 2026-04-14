@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Based on the definitions above, does the influence1 data set contain any outliers?",
+    "answer": "No, all of the data points follow the general trend of the rest of the data, so there are no outliers (in the y direction)."
+  },
+  {
+    "question": "Based on the definitions above, does the influence1 data set contain any high-leverage data points?",
+    "answer": "No, none of the data points are extreme with respect to x, so there are no high leverage points."
+  },
+  {
+    "question": "Does the red data point in example 2 follow the general trend of the rest of the data?",
+    "answer": "No, because the red data point does not follow the general trend of the rest of the data, it would be considered an outlier."
+  },
+  {
+    "question": "Is the red data point in example 2 influential?",
+    "answer": "An easy way to determine if the data point is influential is to find the best-fitting line twice — once with the red data point included and once with the red data point excluded. The two estimated regression equations are very similar, indicating that the data point is not influential."
+  },
+  {
+    "question": "Does the red data point in example 3 follow the general trend of the rest of the data?",
+    "answer": "Yes, the red data point does follow the general trend of the rest of the data."
+  },
+  {
+    "question": "Is the red data point in example 3 influential?",
+    "answer": "The red data point does have an extreme x value, so it does have high leverage. However, there are hardly any side effects from including the red data point, indicating that the data point is not influential."
+  },
+  {
+    "question": "Does the red data point in example 4 follow the general trend of the rest of the data?",
+    "answer": "No, the red data point does not follow the general trend of the rest of the data and it also has an extreme x value."
+  },
+  {
+    "question": "Is the red data point in example 4 influential?",
+    "answer": "Yes, the existence of the red data point significantly reduces the slope of the regression line, indicating that the data point is influential."
+  },
+  {
+    "question": "What impact does the red data point have on our regression analysis in example 4?",
+    "answer": "The R-squared value decreases substantially, the standard error of b1 increases dramatically, and the t-statistic decreases dramatically. The predicted responses and estimated slope coefficients are clearly affected by the presence of the red data point."
+  },
+  {
+    "question": "What is the distinction between outliers and high-leverage data points?",
+    "answer": "The above examples — through the use of simple plots — have highlighted the distinction between outliers and high-leverage data points. There were outliers in examples 2 and 4. There were high-leverage data points in examples 3 and 4. However, only in example 4 did the data point that was both an outlier and a high leverage point turn out to be influential."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email addresses on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request processed by Cloudflare's network."
+  },
+  {
+    "question": "How can I find my IP address while on the Cloudflare-protected website?",
+    "answer": "By clicking on 'Click to reveal' next to 'Your IP', you can see your current IP address as it appears to the Cloudflare network."
+  },
+  {
+    "question": "What does the website worldcampus.psu.edu have to do with Cloudflare?",
+    "answer": "worldcampus.psu.edu is a website that uses Cloudflare for email protection and other security and performance benefits."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on my browser while visiting a Cloudflare-protected website?",
+    "answer": "You may not be able to access or view certain content, such as hidden email addresses, on the Cloudflare-protected website."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare for a website owner?",
+    "answer": "Using Cloudflare can provide improved performance and enhanced security for a website owner's site, including protection against malicious bots and spammers."
+  }
+]

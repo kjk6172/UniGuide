@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the observed order statistics for the set of data: x1=602, x2=781, x3=709, x4=742, x5=633?",
+    "answer": "The observed order statistics are: y1=602<y2=633<y3=709<y4=742<y5=781"
+  },
+  {
+    "question": "What is the assumption made about the n independent observations in a continuous distribution?",
+    "answer": "The assumption is that there is a near zero chance that any two observations are equal."
+  },
+  {
+    "question": "How do we define the random variables for a set of order statistics?",
+    "answer": "If X1, X2, ..., Xn are observations of a random sample of size n from a continuous distribution, we let the random variables: Y1<Y2<...<Yn denote the order statistics of the sample, with: Y1 being the smallest of the X1, X2, ..., Xn observations, Y2 being the second smallest, and so on."
+  },
+  {
+    "question": "What is the probability that the next-to-largest order statistic (Y5) is less than 1 in Example 18-2?",
+    "answer": "P(Y5<1) = 0.0046"
+  },
+  {
+    "question": "What is the cumulative distribution function G5(y) of the fifth order statistic Y5 in Example 18-2?",
+    "answer": "G5(y) = P(Y5 < y) = P(Z=5)+P(Z=6) = (y^2/4)^6 + 6*(y^2/4)^5*(y/4)"
+  },
+  {
+    "question": "What is the probability density function g5(y) of the fifth order statistic Y5 in Example 18-2?",
+    "answer": "g5(y) = (6!/4!1!) * (1 - y^2/4) * (y^2/4)^4 * (1/2*y)"
+  },
+  {
+    "question": "What is the general form of the probability density function g_r(y) of the rth order statistic?",
+    "answer": "The general form is not provided in the context, but it will be derived using the distribution function technique."
+  },
+  {
+    "question": "How does finding the probability density function of any of the n order statistics help us understand the behavior of the order statistics?",
+    "answer": "Knowing the probability density function allows us to draw conclusions about the behavior of the order statistics, such as the fastest automobile in a race or the heaviest mouse on a certain diet."
+  },
+  {
+    "question": "What is the purpose of Example 18-2 in the context?",
+    "answer": "Example 18-2 serves to illustrate how to find the probability that the next-to-largest order statistic (Y5) is less than a specific value, and it generalizes the work to allow for any value y."
+  }
+]

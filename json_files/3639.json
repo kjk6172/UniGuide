@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the efficiency of quantum computers, sensors, and other applications often reliant on?",
+    "answer": "The properties of electrons, including how they are spinning."
+  },
+  {
+    "question": "Which system is one of the most accurate for high-performance quantum applications?",
+    "answer": "A system that taps into the spin properties of electrons of atoms trapped in a gas."
+  },
+  {
+    "question": "Why are these systems difficult to scale up for use in larger quantum devices like quantum computers?",
+    "answer": "Because they are dilute, making them very difficult to scale up."
+  },
+  {
+    "question": "What did the research team demonstrate about gold nanoclusters?",
+    "answer": "That they have the same key spin properties as the current state-of-the-art methods for quantum information systems."
+  },
+  {
+    "question": "What is exciting about the manipulation of an important property called spin polarization in these clusters?",
+    "answer": "This property is usually fixed in a material, but it can be manipulated in these clusters."
+  },
+  {
+    "question": "Why are gold clusters promising for quantum applications?",
+    "answer": "Because they can be easily synthesized in relatively large quantities and have key properties needed to carry out spin-based operations."
+  },
+  {
+    "question": "What is the significance of the researchers determining the spin polarization of the gold clusters?",
+    "answer": "It tells us that the spin properties of the electron are intimately related to the vibrations of the ligands, and they can modify the ligand of these gold clusters to tune this property widely."
+  },
+  {
+    "question": "What is the potential impact of chemists in the quantum field?",
+    "answer": "They have the opportunity to use their synthesis skills to design materials with tunable results, which is a new frontier in quantum information science."
+  },
+  {
+    "question": "Who funded this research?",
+    "answer": "Funding came from the Air Force Office of Scientific Research and the U.S. National Science Foundation."
+  },
+  {
+    "question": "What is the purpose of the 'Research or Regress' initiative mentioned in the article?",
+    "answer": "It aims to inform about the implications of federal funding cuts to research that impacts health, safety, and quality of life."
+  }
+]

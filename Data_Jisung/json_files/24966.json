@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What institution offers an online geospatial education program?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "In collaboration with which institutions does Penn State offer its online geospatial education program?",
+    "answer": "John A. Dutton Institute for Teaching and Learning Excellence and the Penn State World Campus"
+  },
+  {
+    "question": "What department at Penn State offers the online geospatial education program?",
+    "answer": "Department of Geography"
+  },
+  {
+    "question": "How many courses does Penn State's online geospatial education program offer?",
+    "answer": "Over 30 courses"
+  },
+  {
+    "question": "What are some examples of the fields covered in Penn State's online geospatial education program?",
+    "answer": "Geographic Information Systems (GIS), Geospatial Intelligence, Remote Sensing, Spatial Data Science, and Programming"
+  },
+  {
+    "question": "What kind of experience does Penn State's online geospatial education program aim to deliver?",
+    "answer": "A personalized experience consisting of meaningful engagement with faculty and other students, mentorship and networking opportunities, and significant professional growth in the geospatial field"
+  },
+  {
+    "question": "What are some certificate programs offered by Penn State's online geospatial education program?",
+    "answer": "GIS, Geospatial Programming and Web Map Development, Remote Sensing and Earth Observation, Image Geospatial Intelligence, Spatial Data Science"
+  },
+  {
+    "question": "What is the Master of Science in Spatial Data Science degree program at Penn State about?",
+    "answer": "It provides students with expertise at the intersection of geographic and data science. Students learn how to design novel analysis tools and geographic visualizations to support decision-making in a variety of real-world contexts."
+  },
+  {
+    "question": "What is the Master of Geographic Information Systems degree program at Penn State about?",
+    "answer": "It equips students with the competencies and leadership skills required to design, manage, and use geographic information technologies in a wide range of professional fields."
+  },
+  {
+    "question": "What is the Intelligence and Geospatial Analysis Option within the intercollege Master of Professional Studies (MPS) in Homeland Security at Penn State about?",
+    "answer": "It teaches students how to apply strategic, space-time thinking to produce geospatial intelligence that informs complex, real-world problems in disciplines such as public safety, law enforcement, emergency management, and national defense."
+  }
+]

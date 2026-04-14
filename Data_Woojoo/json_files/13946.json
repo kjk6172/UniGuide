@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address that has been hidden by Cloudflare's protection feature."
+  },
+  {
+    "question": "What does 'Email Protection' mean on the website?",
+    "answer": "On the website, 'Email Protection' refers to a service provided by Cloudflare that hides email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "How can I access the hidden email address on the website?",
+    "answer": "To access the hidden email address, you must enable JavaScript in your browser to decode it."
+  },
+  {
+    "question": "What is Cloudflare's role in protecting websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses and providing other security measures."
+  },
+  {
+    "question": "Why are some email addresses hidden on the website?",
+    "answer": "Email addresses are hidden on the website to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean on the website?",
+    "answer": "On the website, 'Performance & security by Cloudflare' refers to the services provided by Cloudflare that aim to improve a website's performance and security."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID on the website?",
+    "answer": "The Cloudflare Ray ID on the website is a unique identifier for a specific request, which can be used to troubleshoot issues related to performance and security."
+  }
+]

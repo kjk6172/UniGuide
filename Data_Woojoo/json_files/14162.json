@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "IB 350: International Business Law"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers the framework and systems of international law, including world legal systems, international commercial disputes, contracts, banking and trade regulation, European Union law, the World Trade Organization, import/export law, marketing regulations, intellectual property, foreign direct investment, labor & employment, and environmental laws."
+  },
+  {
+    "question": "What is the enforced prerequisite for this course at enrollment?",
+    "answer": "The enforced prerequisite is IB 303."
+  },
+  {
+    "question": "What are the alternative prerequisites for this course?",
+    "answer": "The alternative prerequisites are BA 241, BA 243, or BLAW 341."
+  },
+  {
+    "question": "Can a student enroll in IB 350 without completing the prerequisite IB 303?",
+    "answer": "No, a student cannot enroll in IB 350 without completing the prerequisite IB 303."
+  },
+  {
+    "question": "What are some of the specific topics covered under international commercial disputes?",
+    "answer": "International commercial disputes cover topics such as contracts, banking and trade regulation."
+  },
+  {
+    "question": "What is the focus of the course on European Union law?",
+    "answer": "The course covers the laws and regulations of the European Union."
+  },
+  {
+    "question": "What is the significance of the World Trade Organization in this course?",
+    "answer": "The World Trade Organization is a part of the international legal framework that is studied within the context of this course."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "At which campus can I study Mechanical Engineering, B.S. (Engineering)?",
+    "answer": "Mechanical Engineering can be studied at any Penn State Campus, with the option to end at Scranton."
+  },
+  {
+    "question": "What is Mechanical Engineering?",
+    "answer": "Mechanical engineering is the largest and broadest engineering discipline that uses a combination of physics, chemistry, mathematics, and materials science to study mechanical, fluid, and thermal systems."
+  },
+  {
+    "question": "How many credits are required for the Bachelor of Science degree in Mechanical Engineering?",
+    "answer": "A minimum of 131 credits is required for the Bachelor of Science degree in Mechanical Engineering."
+  },
+  {
+    "question": "What are the prescribed courses for Mechanical Engineering, B.S. (Engineering)?",
+    "answer": "Prescribed courses include IE 312, MATH 231, MATSE 259, ME 390, ME 490, CHEM 110, EDSGN 100, EMCH 211, EMCH 212, EMCH 213, ENGL 202C, MATH 140, MATH 141, MATH 220, MATH 251, ME 300, ME 320, ME 330, ME 340, ME 348, ME 360, ME 370, ME 410, ME 435, ME 450, ME 454, PHYS 211, and PHYS 212."
+  },
+  {
+    "question": "What are the additional courses for Mechanical Engineering, B.S. (Engineering)?",
+    "answer": "Additional courses include CMPSC 200 or CMPSC 201, ME 440W, and a selection of 3 credits from BIOL 141, BIOL 161, CHEM 111 & PHYS 214, ECON 14, ECON 102, or ECON 104."
+  },
+  {
+    "question": "What are the supporting courses and related areas for Mechanical Engineering, B.S. (Engineering)?",
+    "answer": "Supporting courses and related areas include selecting 3 credits in a 400-level ME Technical Elective course from department list excluding certain courses, selecting 6 credits in Engineering Technical Elective courses from department list, and selecting 3 credits in General Technical Elective courses from department list."
+  },
+  {
+    "question": "What is the purpose of the General Education curriculum for Mechanical Engineering students?",
+    "answer": "The General Education curriculum provides opportunities for students to acquire transferable skills necessary to be successful in the future and to thrive while living in interconnected contexts."
+  },
+  {
+    "question": "What are the Foundations, Quantification (GQ), Writing and Speaking (GWS), Breadth in the Knowledge Domains, Arts (GA), Health and Wellness (GHW), Humanities (GH), Social and Behavioral Sciences (GS), Natural Sciences (GN), and Integrative Studies requirements for Mechanical Engineering students?",
+    "answer": "The General Education requirements include Foundations (a grade of C or better is required and Inter-Domain courses do not meet this requirement.), Quantification (GQ) - 6 credits, Writing and Speaking (GWS) - 9 credits, Breadth in the Knowledge Domains (Inter-Domain courses do not meet this requirement.), Arts (GA) - 3 credits, Health and Wellness (GHW) - 3 credits, Humanities (GH) - 3 credits, Social and Behavioral Sciences (GS) - 3 credits, Natural Sciences (GN) - 3 credits, and Integrative Studies."
+  },
+  {
+    "question": "Can Engr Co-op rotations be used as General Education credits for Mechanical Engineering students?",
+    "answer": "Three rotations of Engr Co-op (ENGR 295, ENGR 395, and ENGR 495) can be used as 3 credits of GTE."
+  }
+]

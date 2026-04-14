@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security services to websites, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to access an email address hidden behind Cloudflare protection?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address hidden behind Cloudflare protection."
+  },
+  {
+    "question": "How can I get my IP revealed on this website?",
+    "answer": "Your IP is 8.46.37.141, as shown on this page."
+  },
+  {
+    "question": "Who provides the performance and security services on this website?",
+    "answer": "The performance and security services on this website are provided by Cloudflare."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of this page?",
+    "answer": "Ray ID is a unique identifier for a specific request made to Cloudflare's network, as shown on this page (98386bfc4ce8059d)."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on my browser?",
+    "answer": "If you don't enable JavaScript on your browser, you won't be able to access email addresses hidden behind Cloudflare protection."
+  },
+  {
+    "question": "Why is it important to protect email addresses on websites?",
+    "answer": "Protecting email addresses on websites helps prevent spamming and keeps personal information secure from malicious actors."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are strictly necessary cookies?",
+    "answer": "Strictly necessary cookies are essential to enable users to move around the website and use its features, such as accessing secure areas of the website."
+  },
+  {
+    "question": "What do functionality cookies allow on websites?",
+    "answer": "Functionality cookies allow websites to remember the choices you make and your account preferences and to provide enhanced, more personal features."
+  },
+  {
+    "question": "What are performance cookies used for?",
+    "answer": "Performance cookies are used to collect information about how visitors use a website, such as which pages visitors go to most often."
+  },
+  {
+    "question": "Which web analytics cookies does the Service use and what is their purpose?",
+    "answer": "The Service uses Google Analytics cookies to collect information about how visitors use our site and Adobe Analytics cookies to differentiate requests from different browsers and to store helpful information."
+  },
+  {
+    "question": "What does the Pure User Cookie do?",
+    "answer": "The Pure User Cookie is created by Pure and used to store profile information, allowing users to access their profile editor directly from their Person profile page."
+  },
+  {
+    "question": "How can you prevent your browser from accepting certain cookies?",
+    "answer": "You can prevent your browser from accepting certain cookies by selecting the appropriate settings on your browser's privacy preferences menu."
+  },
+  {
+    "question": "Where can you find the settings for common browsers to manage cookie settings?",
+    "answer": "The links below will help you find the settings for some common browsers: Chrome, Safari, Firefox, Internet Explorer, and Opera."
+  },
+  {
+    "question": "How do you block cookies on a mobile device browser?",
+    "answer": "To avoid receiving cookies on the browser of your mobile device, you will need to refer to its user manual."
+  },
+  {
+    "question": "Where can you find information on how to opt-out of cookies set by suppliers?",
+    "answer": "For information on how to opt-out of cookies set by our suppliers, please visit the applicable links listed in the tables above."
+  }
+]

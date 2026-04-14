@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of using the document upload form?",
+    "answer": "The document upload form is used to submit documentation for a letter of credit, employer voucher, or military Tuition Assistance."
+  },
+  {
+    "question": "What type of documents can be uploaded through this form?",
+    "answer": "Documents related to a letter of credit, employer voucher, or military Tuition Assistance can be uploaded."
+  },
+  {
+    "question": "Is there a specific requirement for student signatures on the documents?",
+    "answer": "If your document includes a space for the student signature, please ensure it is signed before uploading. Not signing could cause processing delays."
+  },
+  {
+    "question": "What should be done if a document needs an SF-182?",
+    "answer": "Use the SF-182 Upload Form instead of this one, as SF-182 documents cannot be uploaded to the form on this page."
+  },
+  {
+    "question": "What happens after a document is submitted?",
+    "answer": "After submission, your document will be reviewed and you will be contacted with any questions that may arise."
+  },
+  {
+    "question": "Is it necessary to sign in to access the form?",
+    "answer": "Yes, signing in is required to access this form."
+  },
+  {
+    "question": "Can multiple types of documents be uploaded at once?",
+    "answer": "It's not specified if multiple types or multiple documents can be uploaded at once."
+  },
+  {
+    "question": "What is the process for reviewing and contacting regarding the submitted document?",
+    "answer": "After submission, your document will be reviewed and you will be contacted with any questions that may arise."
+  },
+  {
+    "question": "Is there a specific deadline for uploading documents?",
+    "answer": "No deadlines are specified in the provided context."
+  },
+  {
+    "question": "What happens if the document is not signed?",
+    "answer": "Not signing your document could cause processing delays."
+  }
+]

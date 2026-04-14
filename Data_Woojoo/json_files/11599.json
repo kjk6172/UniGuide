@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Information Technology at Penn State?",
+    "answer": "The service provided and maintained by Information Technology at Penn State is LISTSERV."
+  },
+  {
+    "question": "Where can users log in to access the LISTSERV service?",
+    "answer": "Users can log in to the LISTSERV service at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the email address for L-ITS-TRAINING, one of the archives available on the LISTSERV service?",
+    "answer": "The email address for L-ITS-TRAINING is L-ITS-TRAINING@LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can users register to use the LISTSERV service?",
+    "answer": "Users can register to use the LISTSERV service by visiting the registration page on the LISTSERV website."
+  },
+  {
+    "question": "What is the purpose of the L-ITS-TRAINING archive on the LISTSERV service?",
+    "answer": "The purpose of the L-ITS-TRAINING archive on the LISTSERV service is to provide IT Learning and Development resources."
+  },
+  {
+    "question": "When does Penn State IT test systems every day, which may affect the availability of some services?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Where can users direct comments and questions about the LISTSERV service?",
+    "answer": "Users can direct comments and questions about the LISTSERV service to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the LISTSERV service?",
+    "answer": "The Pennsylvania State University (PSU) is the copyright owner of the LISTSERV service."
+  },
+  {
+    "question": "Is there a specific date mentioned for when the L-ITS-TRAINING archive was created on the LISTSERV service?",
+    "answer": "Yes, the L-ITS-TRAINING archive was created on the LISTSERV service on 03/25/98."
+  },
+  {
+    "question": "What is the purpose of the 'Login Required' statement on the LISTSERV website?",
+    "answer": "The 'Login Required' statement indicates that access to certain parts of the LISTSERV service requires users to log in."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email address on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network."
+  },
+  {
+    "question": "How can I find my IP address on the Cloudflare website?",
+    "answer": "You can click on 'Click to reveal' to see your IP address as it appears to the Cloudflare network."
+  },
+  {
+    "question": "What does the 'Your IP:' label indicate on the Cloudflare website?",
+    "answer": "The 'Your IP:' label indicates the IP address of the device you are using to access the Cloudflare-protected website."
+  },
+  {
+    "question": "Why might my IP address be hidden or protected by Cloudflare?",
+    "answer": "Cloudflare may hide your IP address to protect your privacy and security, as well as to help mitigate DDoS attacks and other malicious activities."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's network in protecting websites?",
+    "answer": "Cloudflare's network provides performance optimization, security features, and DDoS protection for websites that use its services."
+  }
+]

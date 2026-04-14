@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Enterprise Resource Planning (ERP) and what are its main functions?",
+    "answer": "Enterprise Resource Planning (ERP) is a group of integrated software modules used to run virtually all business processes in an organization. Its main functions include sales, logistics, production/material management, procurement, and human resources."
+  },
+  {
+    "question": "What course offers an introduction to ERP and business processes?",
+    "answer": "MIS 404: Introduction to ERP and Business Processes"
+  },
+  {
+    "question": "How many credits is MIS 404 worth?",
+    "answer": "MIS 404 is a 3-credit course."
+  },
+  {
+    "question": "What is the purpose of MIS 404?",
+    "answer": "The purpose of MIS 404 is to provide a problem-based, interdisciplinary understanding of ERP concepts and business processes."
+  },
+  {
+    "question": "Which programming course can serve as a prerequisite for MIS 404?",
+    "answer": "A first level programming course"
+  },
+  {
+    "question": "What is the prerequisite for enrolling in MIS 404 if one has not taken MIS 204 or a 1st Level Programming Course?",
+    "answer": "With the permission of the program"
+  },
+  {
+    "question": "What other course serves as a prerequisite for MIS 404?",
+    "answer": "MIS 204"
+  },
+  {
+    "question": "How does the course demonstrate ERP software packages?",
+    "answer": "The course explains and demonstrates how business processes such as sales, logistics, production/material management, procurement, and human resources are supported in an ERP software package."
+  },
+  {
+    "question": "What is the interdisciplinary aspect of MIS 404?",
+    "answer": "The interdisciplinary aspect of MIS 404 refers to its problem-based approach, which involves understanding and applying ERP concepts across various business functions."
+  },
+  {
+    "question": "What is the significance of the term 'integrated' in the context of ERP software modules?",
+    "answer": "The term 'integrated' in the context of ERP software modules means that these modules are designed to work together seamlessly, providing a unified view of business operations."
+  }
+]

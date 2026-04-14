@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is IST 230?",
+    "answer": "IST 230 is one of the five introductory core courses for the baccalaureate degree program in Information Sciences and Technology. It provides students with an understanding of mathematical concepts and methods which form the foundation of modern information science, with a focus on IST applications."
+  },
+  {
+    "question": "What are the credits for IST 230?",
+    "answer": "IST 230 is worth 3 credits."
+  },
+  {
+    "question": "Which mathematical disciplines does IST 230 draw material from?",
+    "answer": "IST 230 draws material from formal language theory, mathematical logic, and discrete mathematics."
+  },
+  {
+    "question": "What is the purpose of IST 230?",
+    "answer": "The purpose of IST 230 is to provide students with an understanding of mathematical concepts relevant to IST, as assessed through exams and assignments."
+  },
+  {
+    "question": "What are some topics covered in Module 1 of IST 230?",
+    "answer": "Module 1 of IST 230 covers set operations, applications of relations, equivalence relations, function composition, inverse functions, logarithms, exponential function, number systems, and applications of number theory."
+  },
+  {
+    "question": "What are some applications of Module 1 topics in IST 230?",
+    "answer": "Applications of Module 1 topics include mathematical data types, exponential growth, non-feasible algorithms, and public key encryption."
+  },
+  {
+    "question": "What are some topics covered in Module 2 of IST 230?",
+    "answer": "Module 2 of IST 230 covers predicates, quantifiers, formulas, interpretations, syllogisms, logical consequence, tableau method, boolean connectives, boolean functions, valuations, truth tables, and logic gates."
+  },
+  {
+    "question": "What are some applications of Module 2 topics in IST 230?",
+    "answer": "Applications of Module 2 topics include database query languages, specification languages, switching circuits, boolean search expressions, and more."
+  },
+  {
+    "question": "What is the enforced prerequisite for enrolling in IST 230?",
+    "answer": "The enforced prerequisite for enrolling in IST 230 is either MATH 110 or MATH 140."
+  }
+]

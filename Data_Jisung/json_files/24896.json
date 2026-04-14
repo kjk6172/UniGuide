@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the provided example, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and identifying the specific request."
+  },
+  {
+    "question": "What is my IP address according to the website?",
+    "answer": "Your IP address, as identified by the provided website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email addresses on websites protected by Cloudflare. This ensures that only human visitors can access the email addresses."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare hides email addresses and other sensitive information on protected websites, making it difficult for malicious bots to access them."
+  },
+  {
+    "question": "How can I access the hidden email address on a Cloudflare-protected website?",
+    "answer": "You need to enable JavaScript in your browser to decode and access the hidden email addresses on Cloudflare-protected websites."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer for website owners?",
+    "answer": "Signing up for Cloudflare offers website owners protection against malicious bots, improved performance, and enhanced security for their websites."
+  }
+]

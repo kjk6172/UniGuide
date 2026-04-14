@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What program is this designed for?",
+    "answer": "This program is designed for students whose employers offer reimbursements for tuition charges upon completion of the semester."
+  },
+  {
+    "question": "In which Penn State programs can participants enroll in this program?",
+    "answer": "Participants can enroll in a Penn State World Campus or Continuing Education course."
+  },
+  {
+    "question": "Who is responsible for approving the application for this program?",
+    "answer": "The employer must approve the application."
+  },
+  {
+    "question": "What is the deadline to submit an application for each semester?",
+    "answer": "The Penn State World Campus Bursar Office must receive your completed application, including approval from your employer, by your bill due date."
+  },
+  {
+    "question": "When are deferred tuition payments due for each semester?",
+    "answer": "Deferred tuition payments are due on February 5 for the Fall Semester, June 30 for the Spring Semester, and October 15 for the Summer Semester."
+  },
+  {
+    "question": "Where should deferred tuition payments be made?",
+    "answer": "Deferred payments must be made online in LionPATH."
+  },
+  {
+    "question": "What happens if a participant does not pay their deferred tuition on time?",
+    "answer": "A hold will be placed on the student account, and the participant will be liable for late payment fees, collection costs, court costs, legal costs, and may become ineligible for this program in the future."
+  },
+  {
+    "question": "How can participants view their bill due date in LionPATH?",
+    "answer": "Participants can view their bill due date by selecting 'Holds' and then viewing the details of the 'World Campus Deferral Contract' hold."
+  },
+  {
+    "question": "Can participants opt out of automated phone calls about this program?",
+    "answer": "Yes, participants can contact the Penn State World Campus Bursar Office to opt out of automated phone calls about this program."
+  },
+  {
+    "question": "What is the purpose of random audits conducted by Penn State?",
+    "answer": "Penn State reserves the right to conduct random audits, which involve contacting your employer about your employment status."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of the research discussed in the article 'Acoustic Detail and Phonetic Categories in L2 Speech Perception'?",
+    "answer": "The research focuses on understanding how differences in L1 and L2 sound inventories and crosslinguistic acoustic relationships shape L2 phonetic and phonological learning, and the nature of phonetic/phonological categories in a L2."
+  },
+  {
+    "question": "What vowels were studied in the research for their role in difficult L2 English contrasts?",
+    "answer": "/ɛ/, /æ/, /oʊ/, /ɔ/, /ʌ/"
+  },
+  {
+    "question": "How was the data collected for this study?",
+    "answer": "Participants rated how well each item matched target words using a Variable Analog Scale."
+  },
+  {
+    "question": "What methods were used to analyze the data in this research?",
+    "answer": "Archetype analysis and fuzzy C-means clustering were used to identify subgroups of participants with similar results profiles and explore their vowel category knowledge."
+  },
+  {
+    "question": "What was the outcome of the study in terms of L2 listeners' categories?",
+    "answer": "L2 listeners' categories tended to be more diffuse, but gradient response patterns indicated robust sensitivity to acoustic detail."
+  },
+  {
+    "question": "Why are archetype analysis and fuzzy C-means clustering not widely used in language science?",
+    "answer": "These methods will be introduced and their usefulness explored during the talk."
+  },
+  {
+    "question": "How many participant profiles were identified in this study?",
+    "answer": "Four participant profiles were identified."
+  },
+  {
+    "question": "Were L1 English and L1 Spanish participants evenly distributed among the subgroups identified in the study?",
+    "answer": "There was a large degree of overlap, but L1 English and L1 Spanish participants were not evenly distributed among these subgroups."
+  },
+  {
+    "question": "What does the research suggest about the difficulty in perceiving L2 contrasts?",
+    "answer": "Apparent difficulty in perceiving L2 contrasts arises from mapping acoustic information to abstract phonetic categories, rather than from reduced sensitivity to acoustic detail or imprecise category representations."
+  },
+  {
+    "question": "Where can more information about this research be found?",
+    "answer": "More information can be found on the Center for Language Science's website: https://cls.la.psu.edu/news-events/cls-speaker-series/"
+  }
+]

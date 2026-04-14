@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the different classifications for individuals associated with the website?",
+    "answer": "The website categorizes individuals into Courtesy Appointments, Emeritus/Emerita/Emeritx Faculty and retired Professors, Faculty, Graduate Students, Lab Managers, Post-Doctoral Scholars, Research Faculty, Staff."
+  },
+  {
+    "question": "What are the program areas listed on the website?",
+    "answer": "The website lists program areas as Adult Clinical, Child Clinical, Clinical, Cognitive, Developmental, Industrial/Organizational, and Social."
+  },
+  {
+    "question": "Can filters be applied to view specific classifications or program areas on the website?",
+    "answer": "Yes, filters can be applied to view specific classifications or program areas on the website."
+  },
+  {
+    "question": "What is the purpose of the 'Courtesy Appointments' classification?",
+    "answer": "The 'Courtesy Appointments' classification is not explicitly defined on the provided context, but typically it refers to individuals who are not full-time faculty members but have an affiliation with the institution."
+  },
+  {
+    "question": "What does 'Emeritus/Emerita/Emeritx Faculty and retired Professors' refer to?",
+    "answer": "This classification refers to faculty members who have retired from their active teaching duties but remain affiliated with the institution in some capacity."
+  },
+  {
+    "question": "What is the difference between 'Faculty' and 'Research Faculty' classifications?",
+    "answer": "The provided context does not specify a difference between these two classifications. However, it can be assumed that 'Research Faculty' are faculty members primarily focused on research."
+  },
+  {
+    "question": "What is the role of 'Lab Managers' in this context?",
+    "answer": "The provided context does not specify the exact role of 'Lab Managers'. However, it can be assumed that they manage laboratory operations and experiments."
+  },
+  {
+    "question": "Who are 'Post-Doctoral Scholars' in this context?",
+    "answer": "Post-Doctoral Scholars are individuals who have completed their doctoral degrees and are conducting postdoctoral research at the institution."
+  },
+  {
+    "question": "What is the role of 'Graduate Students' in this context?",
+    "answer": "Graduate Students are individuals pursuing advanced degrees (Master's or Ph.D.) at the institution."
+  },
+  {
+    "question": "What does 'Staff' refer to on the website?",
+    "answer": "The provided context does not specify the exact role of 'Staff'. However, it can be assumed that they are non-academic employees working at the institution."
+  }
+]

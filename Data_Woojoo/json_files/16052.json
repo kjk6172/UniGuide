@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a Penn State Account and what is it used for?",
+    "answer": "A Penn State Account is automatically assigned to students upon affiliation with the university. It is used to log in to all University sites and services."
+  },
+  {
+    "question": "What is Multifactor Authentication (MFA) and why is it important?",
+    "answer": "Multifactor Authentication (MFA) is an additional layer of security that requires verifying your identity on a secondary device. It provides an extra level of protection for university accounts."
+  },
+  {
+    "question": "What can students do with LionPATH?",
+    "answer": "Students can schedule courses, view transcripts, access financial aid information, pay tuition bills, and more with Penn State's student information system, LionPATH."
+  },
+  {
+    "question": "What is Penn State Go and what features does it offer?",
+    "answer": "Penn State Go is the university's official all-in-one mobile app. It allows students to access Canvas, LionCash+, campus maps, campus dining, and more."
+  },
+  {
+    "question": "How can students connect to Wi-Fi at Penn State?",
+    "answer": "Students should prepare their devices to connect to the eduroam network before arriving. Instructions, network information, and support services are available on the University's wireless setup page."
+  },
+  {
+    "question": "What is GlobalProtect VPN and when is it required?",
+    "answer": "GlobalProtect VPN creates a secure, private connection between your device and the University network. It is required to access certain secured University services, such as off-campus data science applications."
+  },
+  {
+    "question": "What is Colaboratory (Colab) and how can it be used?",
+    "answer": "Colaboratory (Colab) is a product from Google Research that allows anybody to write and execute arbitrary python code through the browser, and is especially well suited to machine learning, data analysis, and education."
+  },
+  {
+    "question": "What is RStudio Server and what features does it offer?",
+    "answer": "RStudio Server is a web version of the popular RStudio desktop application. It provides a variety of powerful coding and debugging tools as well as rich data visualization and publishing tools."
+  },
+  {
+    "question": "What is Posit Connect and what are its features?",
+    "answer": "Posit Connect, formerly known as RStudio Connect, is a publishing platform for R. It allows for easy push-button publishing of R Markdown documents, Shiny applications, and static plots and graphs."
+  },
+  {
+    "question": "What resources are available to students for personal laptop recommendations, learning tools, and software downloads?",
+    "answer": "Students can access a catalogue of free and discounted University-approved software, Office 365, Canvas, Zoom, Google Workspace, Kaltura, Sites at Penn State, Adobe Creative Cloud, and more. Software walk-through sessions are also available upon request."
+  }
+]

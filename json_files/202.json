@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access Books, Articles and More at the University Libraries?",
+    "answer": "Log in with your Penn State Access account."
+  },
+  {
+    "question": "How do I access E-Journals at the University Libraries?",
+    "answer": "Browse all e-journals by title that start with a letter or use Site Search."
+  },
+  {
+    "question": "What is required to access Databases at the University Libraries?",
+    "answer": "Log in with your Penn State Access account for most databases, some may require PSH ePass account."
+  },
+  {
+    "question": "How can I search for a specific book or article using Advanced Search at the University Libraries?",
+    "answer": "Use Title begins with, Title equals, Title contains all words, or ISSN equals to find your desired content."
+  },
+  {
+    "question": "Which resources are available for Anatomy Learning Tools at the University Libraries?",
+    "answer": "CINAHL is one of the resources available for Anatomy Learning Tools. Log in with your Penn State Access account."
+  },
+  {
+    "question": "What should I do to access ClinicalKey at the University Libraries?",
+    "answer": "Log in with your PSH ePass account."
+  },
+  {
+    "question": "How can I create a personal account on Essential Evidence Plus at the University Libraries?",
+    "answer": "Log in with your Penn State Access account and create a personal account login."
+  },
+  {
+    "question": "What is required to access Micromedex at the University Libraries?",
+    "answer": "Log in with your PSH ePass account."
+  },
+  {
+    "question": "How can I access Nursing Reference Center Plus at the University Libraries?",
+    "answer": "Log in with your Penn State Access account."
+  },
+  {
+    "question": "What is the access policy for Osmosis at the University Libraries?",
+    "answer": "Access is limited to current College of Medicine students and College of Medicine faculty. Login with username and password created after receiving welcome email."
+  }
+]

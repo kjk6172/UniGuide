@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does Cloudflare do for websites regarding performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, as stated by 'Performance & security by Cloudflare' on the given context."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden on Cloudflare-protected websites to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the given context?",
+    "answer": "Cloudflare Ray ID (9839c7e68b88b432) is a unique identifier for a specific request, which can be used to troubleshoot and analyze issues related to performance or security."
+  },
+  {
+    "question": "What can we infer about the IP address displayed in the given context?",
+    "answer": "The IP address (2604:fa00:123:82:4d7c:147e:2082:b21e) is the user's IP address at the time of accessing the Cloudflare-protected website."
+  },
+  {
+    "question": "What does it mean if a website is protected by Cloudflare?",
+    "answer": "When a website is protected by Cloudflare, it means that the website benefits from Cloudflare's performance and security services."
+  },
+  {
+    "question": "Why can't I access an email address on a Cloudflare-protected website without JavaScript?",
+    "answer": "An email address on a Cloudflare-protected website cannot be accessed without JavaScript because the script is necessary to decode and display the email address."
+  }
+]

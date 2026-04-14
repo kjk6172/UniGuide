@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the course?",
+    "answer": "GEOG 582 - AI in Spatial Data Science"
+  },
+  {
+    "question": "What does this course cover?",
+    "answer": "The course covers the cutting-edge methods and technologies that combine AI with geospatial data science, starting from the fundamentals of AI, machine learning, and deep learning."
+  },
+  {
+    "question": "What skills will students gain in this course?",
+    "answer": "Students will gain theoretical and practical knowledge, including programming skills in Python, the ability to evaluate and justify the selection of appropriate AI methods, and the ability to integrate AI approaches with spatial analysis methods."
+  },
+  {
+    "question": "What are the recommended textbooks for this course?",
+    "answer": "Michael Schmandt (2009): GIS Commons: An Introductory Textbook on Geographic Information Systems and Aurlien Gon (2019): Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow."
+  },
+  {
+    "question": "What prerequisites are required for this course?",
+    "answer": "No prerequisite requirements. However, knowledge and experience in Python and R programming is highly recommended."
+  },
+  {
+    "question": "What software environments are used in this course?",
+    "answer": "Anaconda, Jupyter Notebook, Google Colab, ChatGPT."
+  },
+  {
+    "question": "What can students expect from this course?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work, actively engage with both the theoretical and practical components of AI and GeoAI, work on real-world case studies and projects, collaborate with peers, and develop a course lab project based on their domain of expertise."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "Major assignments include Laboratory Assignments (40%), Discussions (25%), Trainings (25%), and Quizzes (10%)."
+  },
+  {
+    "question": "What is the purpose of the course schedule?",
+    "answer": "The course schedule outlines the topics covered in each week, assignments, discussions, trainings, quizzes, and the final lab."
+  }
+]

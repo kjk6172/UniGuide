@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MKTG 342: Marketing Research"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What department does this course belong to?",
+    "answer": "This course belongs to the MKTG (Marketing) department."
+  },
+  {
+    "question": "What is the main focus of this course?",
+    "answer": "The main focus of this course is research approaches, methods, and applications for problem solving in marketing decisions."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisites for enrolling in this course are either BA 303 or MKTG 301, and either SCM 200 or STAT 200."
+  },
+  {
+    "question": "What is the name of the prerequisite course BA 303?",
+    "answer": "The name of the prerequisite course BA 303 is not provided in the context."
+  },
+  {
+    "question": "What is the name of the prerequisite course MKTG 301?",
+    "answer": "The name of the prerequisite course MKTG 301 is not provided in the context."
+  },
+  {
+    "question": "What is the name of the prerequisite course SCM 200?",
+    "answer": "The name of the prerequisite course SCM 200 is not provided in the context. However, it likely belongs to the Supply Chain Management department."
+  },
+  {
+    "question": "What is the name of the prerequisite course STAT 200?",
+    "answer": "The name of the prerequisite course STAT 200 is not provided in the context. However, it likely involves Statistics."
+  }
+]

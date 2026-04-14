@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is SRA 311: Risk Analysis in a Security Context"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the focus of SRA 311?",
+    "answer": "SRA 311 focuses on developing analytical skills to produce credible and meaningful answers to critical questions of risk management at various levels, including those created by intelligent adversaries such as cybercriminals and terrorists."
+  },
+  {
+    "question": "What types of risks are covered in this course?",
+    "answer": "Risks covered in this course may include natural disasters, system failures, accidents, as well as those created by intelligent adversaries such as cybercriminals and terrorists."
+  },
+  {
+    "question": "What skills will students acquire after completing SRA 311?",
+    "answer": "Students successfully completing this course are capable of applying a diverse set of analytic techniques to answer questions in contexts such as information security, counterterrorism and intelligence, or any other particular field where protection is an issue."
+  },
+  {
+    "question": "What topics does SRA 311 cover?",
+    "answer": "Topics in this course include critical thinking, systems analysis, risk assessment and associated analysis methods, risk communication, and risk control."
+  },
+  {
+    "question": "Is there a prerequisite for enrolling in SRA 311?",
+    "answer": "Yes, there is an enforced prerequisite at enrollment: SRA 231."
+  },
+  {
+    "question": "What course is the prerequisite for SRA 311?",
+    "answer": "The prerequisite for SRA 311 is SRA 231."
+  },
+  {
+    "question": "How does SRA 311 contribute to risk management?",
+    "answer": "SRA 311 contributes to risk management by assessing and mitigating security vulnerabilities for people, organizations, industry sectors, and the nation."
+  },
+  {
+    "question": "What level of risks are considered in SRA 311?",
+    "answer": "Risks are considered at all levels within this course, including those created by intelligent adversaries, including cybercriminals and terrorists, as well as natural disasters, system failures, accidents, etc."
+  }
+]

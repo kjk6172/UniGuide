@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the approximate (1 - alpha)100% confidence interval for a proportion p of a small population?",
+    "answer": "The approximate (1 - α)100% confidence interval for a proportion p of a small population is: \n\n\\(\\hat{p}\\pm z_{\\alpha/2}\\sqrt{\\dfrac{\\hat{p}(1-\\hat{p})}{n} \\cdot \\dfrac{N-n}{N-1}}\\)"
+  },
+  {
+    "question": "What is the formula for the sample size necessary for estimating a population proportion p of a small finite population?",
+    "answer": "The sample size necessary for estimating a population proportion p of a small finite population with (1 - α)100% confidence and error no larger than ε is:\n\n\\(n=\\dfrac{m}{1+\\dfrac{m-1}{N}}\\), where:\n\n\\(m=\\dfrac{z^2_{\\alpha/2}\\hat{p}(1-\\hat{p})}{\\epsilon^2}\\) is the sample size necessary for estimating the proportion p for a large population."
+  },
+  {
+    "question": "What is the effect of population size N on the sample size n that is necessary for estimating a population proportion p?",
+    "answer": "As the size of the population N decreases, so does the necessary size n of the sample. A table illustrates this relationship."
+  },
+  {
+    "question": "What is the maximum error ε allowed in Example 6-3?",
+    "answer": "In Example 6-3, the maximum error ε allowed is 0.04."
+  },
+  {
+    "question": "What is the sample proportion used in calculations for Example 6-3?",
+    "answer": "The sample proportion used in calculations for Example 6-3 is 0.5."
+  },
+  {
+    "question": "How many people does a researcher need to estimate p with 95% confidence if the population size N is 2000 and the maximum error ε is 0.04 without making the finite population correction?",
+    "answer": "If the researcher doesn't make the finite population correction, she needs 601 people to estimate p with 95% confidence."
+  },
+  {
+    "question": "How many people does a researcher need to estimate p with 95% confidence if the population size N is 2000 and the maximum error ε is 0.04 after making the finite population correction?",
+    "answer": "After making the finite population correction, the researcher needs 463 people to estimate p with 95% confidence."
+  },
+  {
+    "question": "What is the value of m if the population size N is 2000, the maximum error ε is 0.04, and the sample proportion is 0.5 without making the finite population correction?",
+    "answer": "If the researcher doesn't make the finite population correction, then \\(m=600.25\\)"
+  },
+  {
+    "question": "What is the value of m if the population size N is 2000, the maximum error ε is 0.04, and the sample proportion is 0.5 after making the finite population correction?",
+    "answer": "After making the finite population correction, \\(m=\\dfrac{601}{1+\\dfrac{601-1}{2000}}=462.3\\)"
+  },
+  {
+    "question": "What is the table that illustrates how the sample size n necessary for estimating a population proportion p is affected by the size of the population N?",
+    "answer": "The following table illustrates how the sample size n necessary for estimating a population proportion p is affected by the size of the population N."
+  }
+]

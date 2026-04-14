@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where can students enroll in Microsoft Multifactor Authentication (MFA) at Penn State?",
+    "answer": "Students can enroll in Microsoft MFA at accounts.psu.edu/mfa"
+  },
+  {
+    "question": "What is the deadline for most students to enroll in Microsoft MFA at Penn State?",
+    "answer": "The deadline for most students to enroll in Microsoft MFA is May 8."
+  },
+  {
+    "question": "Which identity verification system is replacing Duo at Penn State?",
+    "answer": "Microsoft MFA is replacing Duo as Penn State's identity verification system."
+  },
+  {
+    "question": "Are students in Penn State Dickinson Law, Penn State Law and Penn State School of International Affairs required to enroll in Microsoft MFA by May 8?",
+    "answer": "Yes, students in Penn State Dickinson Law, Penn State Law and Penn State School of International Affairs are required to enroll in Microsoft MFA by May 17 due to their two-week final exam period."
+  },
+  {
+    "question": "What happens if a student is not enrolled in Microsoft MFA by their deadline at Penn State?",
+    "answer": "Students not enrolled in Microsoft MFA by their deadline will not be able to register for classes, retrieve grades or access any secure University-affiliated sites and services such as Outlook email, Canvas and LionPATH until they enroll in Microsoft MFA."
+  },
+  {
+    "question": "How long does it take to enroll in Microsoft MFA at Penn State?",
+    "answer": "Enrolling in Microsoft MFA takes about 15 minutes."
+  },
+  {
+    "question": "What are the authentication options for Microsoft MFA at Penn State?",
+    "answer": "Authentication options for Microsoft MFA include Microsoft's Authenticator app, an alternate phone for calling or a security key/hardware token."
+  },
+  {
+    "question": "Can Apple Watch and Android wearable devices be used with the Authenticator app for Microsoft MFA at Penn State?",
+    "answer": "Currently, Apple Watch and Android wearable devices are incompatible with the Authenticator app's security features."
+  },
+  {
+    "question": "Why is Microsoft MFA being implemented at Penn State instead of Duo?",
+    "answer": "Transitioning to Microsoft MFA enables the University to reduce costs by aligning with other Microsoft tools it's already using, streamline service management and enhance Penn State's security posture."
+  },
+  {
+    "question": "Where can students find step-by-step enrollment instructions for Microsoft MFA at Penn State?",
+    "answer": "Step-by-step enrollment instructions are available on the Knowledge Base at MFA: Microsoft Authenticator Enrollment."
+  }
+]

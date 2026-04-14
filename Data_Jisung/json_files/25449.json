@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to a website by hiding email addresses and protecting them from malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing email addresses on a website protected by Cloudflare?",
+    "answer": "JavaScript must be enabled in your browser to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, providing information about the specific request."
+  },
+  {
+    "question": "How can I find my IP address as shown on the Cloudflare protected website?",
+    "answer": "Your IP address can be found by clicking on the 'Your IP:' link on a Cloudflare protected website, which will reveal your IP address."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It is a statement indicating that the website you are visiting has performance and security enhancements provided by Cloudflare."
+  },
+  {
+    "question": "What service does Cloudflare offer to website owners?",
+    "answer": "Cloudflare offers a service that provides performance and security enhancements for websites, including hiding email addresses and protecting them from malicious bots."
+  }
+]

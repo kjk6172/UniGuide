@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the CYFAR Health Assessment Tool (CHAT) and what does it do?",
+    "answer": "The CYFAR Health Assessment Tool (CHAT) is a quick, picture-based survey for youth that provides a snapshot of their healthy habits. It can be used one time or at various points during programming to see how the youth are progressing and also provides a site report with recommendations."
+  },
+  {
+    "question": "How can I access CHAT?",
+    "answer": "To access CHAT, you need to complete the facilitator survey on the CYFAR website. Once your program details are submitted, they will send you a facilitator guide, survey code, and CHAT survey link."
+  },
+  {
+    "question": "What benefits does washing hands have in reducing common winter diseases?",
+    "answer": "Washing hands can reduce the occurrence of respiratory illnesses, like colds, in the general population by 16-21%. This reduction can decrease absenteeism due to sickness in school children by 29-57%."
+  },
+  {
+    "question": "According to the CDC, when should hands be washed?",
+    "answer": "The CDC recommends washing your hands in the following situations: before, during, and after preparing food; before eating food; before and after caring for someone who is sick; before and after treating a cut or wound; after using the toilet; after changing diapers or cleaning a child who has used the toilet; after blowing your nose, coughing, or sneezing; after touching an animal, animal feed, or animal waste; after handling pet food or pet treats; after touching garbage."
+  },
+  {
+    "question": "How long should hands be washed for according to the CDC?",
+    "answer": "According to the CDC, hands should be scrubbed for at least 20 seconds. Singing the 'Happy Birthday' song twice takes approximately 20 seconds."
+  },
+  {
+    "question": "What happens after youth complete CHAT?",
+    "answer": "Once your youth complete CHAT, they will send you your site report."
+  },
+  {
+    "question": "Where can I find more information about the CDC's handwashing guidelines?",
+    "answer": "You can find more information about the CDC's handwashing guidelines at <https://www.cdc.gov/handwashing/why-handwashing.html>"
+  },
+  {
+    "question": "What is a quantitative systematic review on handwashing and risk of respiratory infections?",
+    "answer": "A quantitative systematic review on handwashing and risk of respiratory infections is a study by Rabie and Curtis (2006) that examines the relationship between handwashing and the occurrence of respiratory infections."
+  },
+  {
+    "question": "Where can I find the study on handwashing and risk of respiratory infections?",
+    "answer": "The study by Rabie and Curtis (2006) on handwashing and risk of respiratory infections can be found at <https://doi.org/10.1111/j.1365-3156.2006.01568.x>"
+  }
+]

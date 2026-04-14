@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How many indicator variables are necessary for coding a qualitative variable in general?",
+    "answer": "In general, a qualitative variable defining c groups should be represented by c - 1 indicator variables, each taking on values 0 and 1."
+  },
+  {
+    "question": "What happens when we create one fewer indicator variable than the number of groups defined by the qualitative variable?",
+    "answer": "When one fewer indicator variable is created than the number of groups defined by the qualitative variable, there will be no problems with fitting the model."
+  },
+  {
+    "question": "What happens when we create one more indicator variable than the number of groups defined by the qualitative variable?",
+    "answer": "When one more indicator variable is created than the number of groups defined by the qualitative variable, statistical software may have problems fitting the model due to high correlation between the variables."
+  },
+  {
+    "question": "What is the impact of using a different coding scheme like (1, -1) on the interpretation of regression coefficients?",
+    "answer": "Using a different coding scheme like (1, -1) can change the meanings of the regression coefficients. The overall 'average' intercept and slope parameter remain the same, but the offset of each group from the overall average changes."
+  },
+  {
+    "question": "How does Minitab handle a model with highly correlated indicator variables?",
+    "answer": "Minitab attempts to fix the problem by dropping from the model the last predictor variable listed that is highly correlated with other X variables."
+  },
+  {
+    "question": "What is the role of the 'reference' group in coding a qualitative variable?",
+    "answer": "The 'reference' group is chosen to have the value zero for all the indicator variables used to code this qualitative variable. Observations in this group will represent the baseline or control condition."
+  },
+  {
+    "question": "What happens if all groups are the same size and there is no obvious reference group?",
+    "answer": "If all groups are the same size and there is no obvious reference group, then simply select the most convenient group as the 'reference' group."
+  },
+  {
+    "question": "What is the interpretation of the regression coefficient \beta1 when using (1, -1) coding scheme?",
+    "answer": "\beta1 represents the change in the mean response for each additional unit increase in the quantitative predictor for both groups. The interpretation of this slope parameter is no different than the interpretation when using (0, 1) coding."
+  },
+  {
+    "question": "What does the regression coefficient \beta2 represent when using a (1, -1) coding scheme?",
+    "answer": "\beta2 represents how far each group is 'offset' from the overall 'average'. It tells us that each group is 'offset' from the overall average by 122 grams."
+  },
+  {
+    "question": "What is the importance of explaining the coding scheme used when reporting results?",
+    "answer": "It is fundamentally critical to explain the coding scheme used when reporting results, as it can impact the interpretation of the regression coefficients. When interpreting others' results, you should make sure you know what coding scheme they used."
+  }
+]

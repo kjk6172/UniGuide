@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of JavaScript on the website?",
+    "answer": "JavaScript is required to decode the email address that has been hidden on the website due to protection by Cloudflare."
+  },
+  {
+    "question": "What does 'Email Protection' mean on the website?",
+    "answer": "Email Protection refers to the feature provided by Cloudflare that hides email addresses on a protected website to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on the website?",
+    "answer": "Email addresses are hidden on the website to keep them from being accessed by malicious bots due to the Email Protection feature provided by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare in email protection?",
+    "answer": "Cloudflare provides Email Protection by hiding email addresses on protected websites, preventing them from being accessed by malicious bots."
+  },
+  {
+    "question": "How can I access my hidden email address on the website?",
+    "answer": "You cannot directly access your hidden email address on the website as it has been hidden due to Cloudflare's Email Protection feature. However, you should be able to see it if JavaScript is enabled in your browser."
+  },
+  {
+    "question": "What does 'Click to reveal' refer to on the website?",
+    "answer": "The 'Click to reveal' option on the website refers to the IP address of the user that is being displayed after clicking on it. This information is provided by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "This phrase indicates that the website is protected and optimized for performance by Cloudflare, a service that provides various security and performance features for websites."
+  },
+  {
+    "question": "What is the purpose of the IP address displayed on the website?",
+    "answer": "The IP address displayed on the website is the Internet Protocol (IP) address of the user who accessed the page. This information is provided by Cloudflare as part of their performance and security services."
+  }
+]

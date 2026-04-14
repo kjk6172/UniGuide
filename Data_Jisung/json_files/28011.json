@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named MATH 311W: Concepts of Discrete Mathematics."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3-4 credits."
+  },
+  {
+    "question": "What department is this course from?",
+    "answer": "This course is from the MATH department."
+  },
+  {
+    "question": "Is there a prerequisite for this course?",
+    "answer": "Yes, students must have passed one of the following courses as a prerequisite: MATH 141, MATH 141B, MATH 141E, MATH 141G, or MATH 141H."
+  },
+  {
+    "question": "Can students who have passed CMPSC 360 schedule this course for credit?",
+    "answer": "No, students who have passed CMPSC 360 may not schedule this course for credit."
+  },
+  {
+    "question": "What degree program is this course associated with?",
+    "answer": "This course is associated with the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Is there a Writing Across the Curriculum component in this course?",
+    "answer": "Yes, this course has a Writing Across the Curriculum component."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "The course covers mathematical proofs, elementary number theory, and group theory."
+  },
+  {
+    "question": "Who should consider enrolling in this course?",
+    "answer": "Students who have passed one of the prerequisite courses (MATH 141, MATH 141B, MATH 141E, MATH 141G, or MATH 141H) should consider enrolling in this course."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to introduce students to mathematical proofs, elementary number theory, and group theory."
+  }
+]

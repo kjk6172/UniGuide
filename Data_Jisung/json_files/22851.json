@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (98386b36eccd059d in this case) is a unique identifier assigned to each request that goes through the Cloudflare network."
+  },
+  {
+    "question": "What is my IP as shown by the website?",
+    "answer": "Your IP as shown by the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was the email address hidden on the website?",
+    "answer": "The email address was hidden on the website to keep it from being accessed by malicious bots."
+  },
+  {
+    "question": "Is JavaScript required to access the email address?",
+    "answer": "Yes, you must enable JavaScript in your browser to decode and access the hidden email address."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare protects websites by hiding email addresses, preventing them from being accessed by malicious bots, and providing performance and security."
+  },
+  {
+    "question": "How can I hide my email address on my website like Cloudflare does?",
+    "answer": "To hide your email address on your website like Cloudflare does, you need to sign up for Cloudflare and configure it for your website."
+  },
+  {
+    "question": "What is the purpose of the 'Email Protection' message on the website?",
+    "answer": "The 'Email Protection' message on the website informs users that email addresses have been hidden to keep them from being accessed by malicious bots."
+  }
+]

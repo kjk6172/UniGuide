@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I pay a parking ticket within 30 days at The Pennsylvania State University?",
+    "answer": "You can pay online using Visa, MasterCard, Discover, or American Express, pay by mail with a check or money order, or pay in person at the Transportation Services Office."
+  },
+  {
+    "question": "What are the ticket payment options for parking tickets issued at The Pennsylvania State University?",
+    "answer": "You can pay online, pay by mail, or pay in person. Online payments accept Visa, MasterCard, Discover, or American Express. Payments by mail should be sent to Transportation Services with a check or money order payable to ‘The Pennsylvania State University'."
+  },
+  {
+    "question": "What is the fine for parking in a designated loading zone without a valid permit at The Pennsylvania State University?",
+    "answer": "The fine for parking in a loading zone without a valid permit is $20 during regular hours and $100 during events or periods of high demand."
+  },
+  {
+    "question": "Can I park my vehicle over or outside the lines of a parking space at The Pennsylvania State University?",
+    "answer": "No, encroaching on or parking outside the lines of a parking space is considered a violation and will result in a $25 fine."
+  },
+  {
+    "question": "What happens if I park for more time than payment or posted signage allows at The Pennsylvania State University?",
+    "answer": "Exceeding the space time limit results in a $30 fine during regular hours and $100 during events or periods of high demand. No parking is permitted for 30 days if eight tickets are received between July 1 - June 30."
+  },
+  {
+    "question": "What is the fine for parking in a fire lane at The Pennsylvania State University?",
+    "answer": "Parking in a posted fire lane results in a $50 fine during regular hours and $100 during events or periods of high demand."
+  },
+  {
+    "question": "What happens if I park in a space reserved for another specific permit holder or vehicle at The Pennsylvania State University?",
+    "answer": "Parking in a reserved space results in a $50 fine during regular hours and $100 during events or periods of high demand."
+  },
+  {
+    "question": "What is the fine for altering, using, or misrepresenting a parking permit at The Pennsylvania State University?",
+    "answer": "Fraudulent or unauthorized use of a permit results in a $100 fine during regular hours and $100 during events or periods of high demand."
+  },
+  {
+    "question": "What happens if I park on campus with revoked parking privileges at The Pennsylvania State University?",
+    "answer": "Parking with revoked parking privileges results in a $100 fine during regular hours and $100 during events or periods of high demand."
+  },
+  {
+    "question": "What is the fine for sharing a parking permit at The Pennsylvania State University?",
+    "answer": "Sharing a parking permit results in a $40 fine during regular hours and $100 during events or periods of high demand."
+  }
+]

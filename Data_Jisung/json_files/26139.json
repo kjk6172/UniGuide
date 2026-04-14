@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the P-value approach in hypothesis testing?",
+    "answer": "The P-value approach involves determining 'likely' or 'unlikely' by determining the probability — assuming the null hypothesis was true — of observing a more extreme test statistic in the direction of the alternative hypothesis than the one observed. If the P-value is small, say less than (or equal to) δ, then it is 'unlikely.' And, if the P-value is large, say more than δ, then it is 'likely.'"
+  },
+  {
+    "question": "What are the four steps involved in using the P-value approach to conducting any hypothesis test?",
+    "answer": "Specify the null and alternative hypotheses. Using the sample data and assuming the null hypothesis is true, calculate the value of the test statistic. Using the known distribution of the test statistic, calculate the P-value. Set the significance level, δ, the probability of making a Type I error to be small — 0.01, 0.05, or 0.10. Compare the P-value to δ."
+  },
+  {
+    "question": "What is the test statistic used for conducting the hypothesis test for the population mean μ when using the P-value approach?",
+    "answer": "The test statistic used for conducting the hypothesis test for the population mean μ when using the P-value approach is the t-statistic: t* = (μ-μ) / (s/√n)"
+  },
+  {
+    "question": "What does the P-value tell us in a right-tailed test?",
+    "answer": "The P-value in a right-tailed test is the probability that we would observe a test statistic greater than the observed value if the null hypothesis were true."
+  },
+  {
+    "question": "What does the P-value tell us in a left-tailed test?",
+    "answer": "The P-value in a left-tailed test is the probability that we would observe a test statistic less than the observed value if the null hypothesis were true."
+  },
+  {
+    "question": "What does the P-value tell us in a two-tailed test?",
+    "answer": "The P-value in a two-tailed test is the probability that we would observe a test statistic less than the observed value or greater than the observed value if the null hypothesis were true."
+  },
+  {
+    "question": "What happens if the P-value is less than (or equal to) δ in a hypothesis test?",
+    "answer": "If the P-value is less than (or equal to) δ, then the null hypothesis is rejected in favor of the alternative hypothesis."
+  },
+  {
+    "question": "What happens if the P-value is greater than δ in a hypothesis test?",
+    "answer": "If the P-value is greater than δ, then the null hypothesis is not rejected."
+  },
+  {
+    "question": "How does the P-value change if we lower our willingness to make a Type I error in a hypothesis test?",
+    "answer": "If we lower our willingness to make a Type I error, the P-value must be greater than δ for us not to reject the null hypothesis."
+  }
+]

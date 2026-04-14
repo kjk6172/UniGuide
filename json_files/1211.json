@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can students grant Authorized Payer Access to their student account?",
+    "answer": "Students grant Authorized Payer Access by logging into their Student Home Base in LionPATH, clicking on 'My Finances', selecting 'Manage My Account/Make A Payment' to get to their Student Account Dashboard, scrolling down the overview page and clicking on ‘Send a payer invitation', completing the information requested for the Authorized Payer, and clicking on ‘Send invitation'."
+  },
+  {
+    "question": "What is included in the Student Account Statement?",
+    "answer": "The Student Account Statement includes the amount due for courses enrolled, fees, as well as anticipated aid (grants, accepted loans, or other financial assistance) that is available at the time the statement is prepared."
+  },
+  {
+    "question": "How can students pay their student account?",
+    "answer": "To pay their student account, students log into their Student Home Base in LionPATH, click on 'My Finances', select 'Manage My Account/Make A Payment' to get to their Student Account Dashboard, click on 'Make a Payment' on the left side menu, and follow the instructions."
+  },
+  {
+    "question": "Where can students view up-to-date account information?",
+    "answer": "Students can view up-to-date account information such as tuition charges, payments, and anticipated aid by logging into their Student Home Base in LionPATH, clicking 'My Finances' on top of the page, and selecting 'Manage My Account/Make A Payment'. Then, click on the 'Account Detail' link in the 'Your Account' section."
+  },
+  {
+    "question": "Where can Authorized Payers log in?",
+    "answer": "Authorized Payers log in at public.lionpath.psu.edu."
+  },
+  {
+    "question": "Who should not be granted Authorized Payer access?",
+    "answer": "Authorized Payer access should not be granted to employers, organizations, sponsors, or other third-party organizations."
+  },
+  {
+    "question": "What is the purpose of the 'Send a payer invitation' option in LionPATH?",
+    "answer": "The 'Send a payer invitation' option in LionPATH allows students to grant Authorized Payer Access to their student account by sending an email with the Authorized User and temporary password, and a link to log in to the student account."
+  },
+  {
+    "question": "What happens when the Student Account Statement is available to view and/or pay on LionPATH?",
+    "answer": "An e-mail notification will be sent to the student's official Penn State e-mail account when the Statement is available to view and/or pay on LionPATH. Paper statements will NOT be mailed."
+  },
+  {
+    "question": "What is the difference between Authorized Payer access and delegated access via LionPATH?",
+    "answer": "Authorized Payer access is separate and in ADDITION to the delegated access the student may have ALREADY granted via LionPATH for academic information."
+  },
+  {
+    "question": "What is the link for Authorized Payer login?",
+    "answer": "The link for Authorized Payer login is public.lionpath.psu.edu"
+  }
+]

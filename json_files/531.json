@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Data Sciences?",
+    "answer": "Data Sciences is a field that explores the methods, systems, and processes used to extract knowledge from data and turn these insights into discoveries, decisions, and actions."
+  },
+  {
+    "question": "Which Penn State campuses offer the Data Sciences program?",
+    "answer": "The Data Sciences program is available at any Penn State Campus, with University Park as the end campus."
+  },
+  {
+    "question": "What are the entrance requirements for the Data Sciences major?",
+    "answer": "To be eligible for entrance into the Data Sciences major, a degree candidate must complete specific entrance-to-major requirements, including courses in programming, calculus, statistics, and first-year seminar."
+  },
+  {
+    "question": "How many credits are required for the Bachelor of Science degree in Data Sciences?",
+    "answer": "A minimum of 123 credits is required for the Bachelor of Science degree in Data Sciences."
+  },
+  {
+    "question": "What are the three options available within the Data Sciences major?",
+    "answer": "The three options available within the Data Sciences major are Applied Data Sciences, Computational Data Sciences, and Statistical Modeling Data Sciences."
+  },
+  {
+    "question": "Which colleges offer the Applied Data Sciences option?",
+    "answer": "The Applied Data Sciences option is only available through the College of Information Sciences and Technology and Penn State Abington."
+  },
+  {
+    "question": "Which college offers the Computational Data Sciences option?",
+    "answer": "The Computational Data Sciences option is only available through the College of Engineering."
+  },
+  {
+    "question": "What are some examples of courses in the Applied Data Sciences option?",
+    "answer": "Examples of courses in the Applied Data Sciences option include DS 200: Introduction to Data Sciences, DS 300: Privacy and Security for Data Sciences, and DS 310: Machine Learning for Data Analytics."
+  },
+  {
+    "question": "What are some examples of courses in the Computational Data Sciences option?",
+    "answer": "Examples of courses in the Computational Data Sciences option include CMPSC 221: Object Oriented Programming with Web-Based Applications and CMPSC 442: Artificial Intelligence."
+  },
+  {
+    "question": "What is the capstone course for the Data Sciences major?",
+    "answer": "The capstone course for the Data Sciences major is DS 440: Data Sciences Capstone Course or DS 440W: Data Science Capstone."
+  }
+]

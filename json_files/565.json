@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "CMPSC 121: Introduction to Programming Techniques"
+  },
+  {
+    "question": "How many credits does CMPSC 121 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the course about?",
+    "answer": "Design and implementation of algorithms. Structured programming. Problem solving techniques. Introduction to a high-level language, including arrays, procedures, and recursion."
+  },
+  {
+    "question": "Which prerequisite is enforced at enrollment for CMPSC 121?",
+    "answer": "MATH 110"
+  },
+  {
+    "question": "What is the concurrent prerequisite at enrollment for CMPSC 121?",
+    "answer": "MATH 140"
+  },
+  {
+    "question": "Which degree program is associated with CMPSC 121?",
+    "answer": "Bachelor of Arts: Quantification"
+  },
+  {
+    "question": "How many credits does the Bachelor of Arts: Quantification have?",
+    "answer": "Not specified in the provided context"
+  },
+  {
+    "question": "What is the purpose of MATH 110 for CMPSC 121?",
+    "answer": "Enforced Prerequisite at Enrollment"
+  },
+  {
+    "question": "What is the purpose of MATH 140 for CMPSC 121?",
+    "answer": "Enforced Concurrent at Enrollment"
+  },
+  {
+    "question": "Which high-level language does CMPSC 121 introduce students to?",
+    "answer": "Not specified in the provided context"
+  }
+]

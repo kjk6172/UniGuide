@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the Department Head and Professor of Statistics at Penn State's Imaging Science department?",
+    "answer": "Nicole Lazar"
+  },
+  {
+    "question": "What is the email address for Nicole Lazar at Penn State's Imaging Science department?",
+    "answer": "nfl5182@psu.edu"
+  },
+  {
+    "question": "Who is a professor of Statistics and Computer Science in Penn State's Imaging Science department?",
+    "answer": "Jia Li"
+  },
+  {
+    "question": "What is the email address for Jia Li at Penn State's Imaging Science department?",
+    "answer": "jol2@psu.edu"
+  },
+  {
+    "question": "What is the phone number for Jia Li at Penn State's Imaging Science department?",
+    "answer": "(814) 863-3074"
+  },
+  {
+    "question": "In what fields does Dr. Jia Li work on imaging science?",
+    "answer": "Image processing, image retrieval, image annotation, aesthetics assessment, and computational approaches to art history studies."
+  },
+  {
+    "question": "What are some of the statistical analysis topics Dr. Nicole Lazar has worked on in imaging science?",
+    "answer": "Methods for multiple testing, large-scale spatiotemporal models, probabilistic graph models, and new algorithms for supervised and unsupervised learning."
+  },
+  {
+    "question": "Which academic fields can be impacted by collaborations in imaging science?",
+    "answer": "Biology, medicine, meteorology, material science, and art history, among others."
+  },
+  {
+    "question": "What is the focus of Penn State's Imaging Science department?",
+    "answer": "The development of theory, methods, and systems for creating better images, communicating, and storing them efficiently, finding patterns, and interpreting image content automatically."
+  },
+  {
+    "question": "What is the historical context of imaging science according to Penn State's department?",
+    "answer": "Imaging science has evolved over thousands of years from hieroglyphics to digital images, with modern research encompassing telescopes, microscopes, and satellite images."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What mathematical operations are required for STAT 200?",
+    "answer": "The operations required for STAT 200 include addition, subtraction, division, multiplication, radicals (square roots), exponents, summations (\\(\\sum\\)), factorials (!), and the ability to perform these operations in the appropriate order."
+  },
+  {
+    "question": "What is the purpose of the self-assessment exam provided on the website?",
+    "answer": "The purpose of the self-assessment exam is to help students determine if they have the prerequisite knowledge necessary for STAT 200. It consists of a review of concepts and methods, followed by an exam that helps students assess their understanding, and solutions to determine their score."
+  },
+  {
+    "question": "What should be the ideal score on the self-assessment exam?",
+    "answer": "The ideal score on the self-assessment exam is 100%."
+  },
+  {
+    "question": "What should students do if they score below 100% on the self-assessment exam?",
+    "answer": "Students who score below 100% on the self-assessment exam are encouraged to review these materials further and consider taking MATH 021 or an equivalent course."
+  },
+  {
+    "question": "Are these materials a complete treatment of the ideas and methods used in algebra?",
+    "answer": "No, these materials and the self-assessment are not intended to be a complete treatment of the ideas and methods used in algebra. They serve as an 'early warning signal' for students."
+  },
+  {
+    "question": "Does completing the self-assessment successfully guarantee success in STAT 200?",
+    "answer": "No, completing the self-assessment successfully does not automatically ensure success in any of the courses that use these foundation materials. It is only a review and guide."
+  },
+  {
+    "question": "What is the purpose of the order of operations in mathematics?",
+    "answer": "The purpose of the order of operations is to establish a consistent way to perform mathematical calculations, ensuring that the results are not affected by the order in which operations are performed."
+  },
+  {
+    "question": "What does the term 'radicals' refer to in mathematics?",
+    "answer": "In mathematics, radicals refer to square roots and other roots."
+  },
+  {
+    "question": "What is a summation notation (\\(\\sum\\)) used for in mathematics?",
+    "answer": "Summation notation (\\(\\sum\\)) is used to represent the sum of a sequence of terms."
+  },
+  {
+    "question": "What does a factorial (!) represent in mathematics?",
+    "answer": "A factorial (!) represents the product of all positive integers up to that number. For example, 5! (five factorial) is equal to 1*2*3*4*5 = 120."
+  }
+]

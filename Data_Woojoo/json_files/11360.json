@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's title?",
+    "answer": "The website's title is 'LISTSERV Archives - BLIMP-L Home'"
+  },
+  {
+    "question": "Where can users log in to access the LISTSERV web interface?",
+    "answer": "Users can log in at 'LISTS.PSU.EDU'"
+  },
+  {
+    "question": "What happens if a login is required on the website?",
+    "answer": "If a login is required, users will be prompted to enter their credentials to access the LISTSERV web interface"
+  },
+  {
+    "question": "Where can users find the archives of the LISTSERV service?",
+    "answer": "Users can find the archives in the 'LISTSERV Archives' section on the website"
+  },
+  {
+    "question": "How can users subscribe or unsubscribe from a listserv?",
+    "answer": "Users can subscribe or unsubscribe by navigating to the 'Register' section on the website"
+  },
+  {
+    "question": "What information is required for registration?",
+    "answer": "For registration, users need to provide an email address and a password"
+  },
+  {
+    "question": "Is there an option to recover a forgotten password on the website?",
+    "answer": "Yes, there is a 'Forgot Password?' link available on the registration page"
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV service?",
+    "answer": "The Information Technology department at Penn State provides and maintains the LISTSERV service, and they test systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can users direct comments and questions about the website?",
+    "answer": "Users can direct comments and questions to 'lsvmaint@psu.edu'"
+  },
+  {
+    "question": "Who owns the copyright for the website?",
+    "answer": "The Pennsylvania State University holds the copyright for the website"
+  }
+]

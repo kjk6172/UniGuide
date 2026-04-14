@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to websites by hiding email addresses, blocking malicious traffic, optimizing content delivery, and improving load times."
+  },
+  {
+    "question": "Why can't I access the email address on this page?",
+    "answer": "The email address is hidden on this page as part of Cloudflare's protection against being accessed by malicious bots."
+  },
+  {
+    "question": "What do I need to enable in my browser to view the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode and view the hidden email address on this page."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for troubleshooting and identifying the specific Cloudflare data center handling the request."
+  },
+  {
+    "question": "What is my IP address as shown by this page?",
+    "answer": "Your IP address, as shown on this page, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides the performance and security services on this website?",
+    "answer": "Performance & security services on this website are provided by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do to optimize content delivery?",
+    "answer": "Cloudflare optimizes content delivery by caching static content, compressing files, and routing traffic through its global network of data centers to reduce latency and improve load times."
+  },
+  {
+    "question": "How does Cloudflare block malicious traffic?",
+    "answer": "Cloudflare blocks malicious traffic by analyzing incoming requests, identifying suspicious patterns, and filtering out potential threats before they reach the website's server."
+  }
+]

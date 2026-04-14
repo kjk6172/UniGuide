@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I sign in to my LinkedIn account?",
+    "answer": "You can sign in by entering your email or phone number, password, and clicking on the 'Sign in' button."
+  },
+  {
+    "question": "What is Sign in with Apple?",
+    "answer": "Sign in with Apple is an option that allows you to use your Apple account to sign in to third-party apps, including LinkedIn."
+  },
+  {
+    "question": "What is Sign in with a passkey?",
+    "answer": "Sign in with a passkey is another method of authentication that uses a unique passcode instead of a password. This feature is not yet widely available."
+  },
+  {
+    "question": "How can I recover my LinkedIn password if I forget it?",
+    "answer": "If you forget your LinkedIn password, you can click on 'Forgot password?' and follow the instructions to reset it."
+  },
+  {
+    "question": "What happens when I click 'Keep me logged in'?",
+    "answer": "When you check 'Keep me logged in', LinkedIn will remember your login details so that you don't have to sign in every time you visit the site."
+  },
+  {
+    "question": "How do I receive a one-time link to sign in instantly?",
+    "answer": "LinkedIn will send a one-time link to your primary email address when you request it. Click on the link to sign in instantly."
+  },
+  {
+    "question": "Where should I look if I don't receive the email with the one-time link?",
+    "answer": "If you don't see the email in your inbox, check your spam folder."
+  },
+  {
+    "question": "What are the agreements I agree to when joining LinkedIn?",
+    "answer": "By clicking 'Agree & Join LinkedIn', you agree to LinkedIn's User Agreement, Privacy Policy, and Cookie Policy."
+  },
+  {
+    "question": "How can I join LinkedIn if I'm new to the platform?",
+    "answer": "To join LinkedIn, click on 'New to LinkedIn?' and follow the instructions to create a new account."
+  }
+]

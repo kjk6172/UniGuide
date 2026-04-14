@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What service does the Center for Quantitative Imaging provide?",
+    "answer": "The Center for Quantitative Imaging provides clients with detailed, non-destructive microCT imaging."
+  },
+  {
+    "question": "What are the two main areas of research at the center?",
+    "answer": "The center focuses on monitoring internal processes in experimental systems and characterizing complex three-dimensional structure and material composition in natural and synthetic systems."
+  },
+  {
+    "question": "How does microCT scanning create high-resolution 3D images?",
+    "answer": "MicroCT scanning creates high-resolution 3D images by using x-rays to collect two-dimensional trans-axial projections (or slices) of the scanned material/specimen, which are then reconstructed into a full 3D model."
+  },
+  {
+    "question": "Who can join the Penn State Computed Tomography (CT) Users Group?",
+    "answer": "The group is open to faculty, students, and researchers across all Penn State campuses who are interested in harnessing the power of computed tomography for their work."
+  },
+  {
+    "question": "What benefits does working with the Center for Quantitative Imaging offer?",
+    "answer": "Working with the Center for Quantitative Imaging offers exceptional service, outstanding image quality, dependable scheduling, professionalism, efficiency, and a commitment to excellence."
+  },
+  {
+    "question": "What equipment does the center use for high-resolution 3D imaging?",
+    "answer": "The center uses GE v|tome|x L Micro-Nano CT for high-resolution, 3D-computed tomography and Zeiss Versa 620 for non-destructive sub-micron scale imaging."
+  },
+  {
+    "question": "Where is the Center for Quantitative Imaging located?",
+    "answer": "The Center for Quantitative Imaging is located at 416 Academic Activities Building, University Park, PA 16802."
+  },
+  {
+    "question": "Who are some of the people who have worked with the center?",
+    "answer": "Some of the people who have worked with the center include Zuleima Karpyn, Patrick Drew, Susan Motch Perrine, Amrita Basak, and Derek Hall."
+  },
+  {
+    "question": "What is the mission of the Penn State Computed Tomography (CT) Users Group?",
+    "answer": "The mission of the Penn State Computed Tomography (CT) Users Group is to provide a platform for faculty, students, and researchers across all Penn State campuses to collaborate, learn, and share experiences related to computed tomography."
+  },
+  {
+    "question": "What are some examples of projects that have been completed with the help of the center?",
+    "answer": "Examples of projects that have been completed with the help of the center include corrosion studies on power-plant metal, visualization of the vasculature in the mouse spine, and 3D printing two metals in a single complex structure."
+  }
+]

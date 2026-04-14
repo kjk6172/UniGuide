@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is required to access Penn State World Campus courses?",
+    "answer": "An active Penn State Access Account, user ID, and password."
+  },
+  {
+    "question": "Where can students find their class schedule?",
+    "answer": "On the Penn State website."
+  },
+  {
+    "question": "What should students do regarding financial aid before classes start?",
+    "answer": "Review financial aid, pay bills, or make payment arrangements."
+  },
+  {
+    "question": "What technical requirements should students ensure their computer meets?",
+    "answer": "The computer should meet Penn State's technical requirements."
+  },
+  {
+    "question": "Where can students find information about dropping a course and its deadlines?",
+    "answer": "On the Penn State website."
+  },
+  {
+    "question": "What is the recommended email service for essential course communications?",
+    "answer": "Penn State email through Outlook in Office 365."
+  },
+  {
+    "question": "How can students keep their multifactor authorization (MFA) settings current?",
+    "answer": "By keeping them up-to-date."
+  },
+  {
+    "question": "Where can students find information about Penn State's grading system?",
+    "answer": "On the Penn State website."
+  },
+  {
+    "question": "When can students access their courses on Canvas?",
+    "answer": "After 10:00 a.m. (ET) on the first day of class."
+  },
+  {
+    "question": "What is attendance defined as for online learners at Penn State World Campus?",
+    "answer": "Attendance in online courses goes beyond course login and is based on documentable participation in class activities, such as interacting with the instructor, interacting with enrolled students, completing assignments with specific due dates, and/or participating in online discussions on a regular basis."
+  }
+]

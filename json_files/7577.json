@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What strategy is one solution for addressing Earth's growing plastic pollution problem?",
+    "answer": "Turning plastic waste into useful products through chemical recycling"
+  },
+  {
+    "question": "Which method of chemical recycling does the study improve the ability to process hard-to-recycle mixed plastics?",
+    "answer": "Pyrolysis"
+  },
+  {
+    "question": "What happens during pyrolysis?",
+    "answer": "Heating plastic in an oxygen-free environment causes the materials to break down and creates new liquid or gas fuels"
+  },
+  {
+    "question": "What are the limitations of current commercial applications of pyrolysis?",
+    "answer": "They either operate below the necessary scale or can only handle certain types of plastics"
+  },
+  {
+    "question": "Which two common types of plastic were studied in the research for interaction effects during co-pyrolysis?",
+    "answer": "Low-density polyethylene (LDPE) and polyethylene terephthalate (PET)"
+  },
+  {
+    "question": "What was found to be a good candidate for converting mixed LDPE and PET waste into valuable liquid fuels?",
+    "answer": "One catalyst"
+  },
+  {
+    "question": "Why is it important to discover what kind of synergies exist between these materials during advanced recycling?",
+    "answer": "To develop technologies that can recycle real waste plastics"
+  },
+  {
+    "question": "What are the common uses for LDPE and PET?",
+    "answer": "They are commonly found in food packaging, which often consists of layers of different plastic material engineered to keep products fresh and safe"
+  },
+  {
+    "question": "Why is pyrolysis a valuable option for recycling LDPE and PET waste?",
+    "answer": "It can handle mixed and complex plastic materials that are difficult to recycle with traditional processes because the layers have to be separated, which is an expensive process"
+  },
+  {
+    "question": "What percentage of plastic waste was recycled as of 2015?",
+    "answer": "Only 9%"
+  }
+]

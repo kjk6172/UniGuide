@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of Statistics 100?",
+    "answer": "The purpose of Statistics 100 is to help students improve their ability to assess statistical information in both everyday life and other University courses. Topics covered include methods for collecting and summarizing data, analyzing the relationship between variables, and using basic probability concepts to draw conclusions about populations based on data."
+  },
+  {
+    "question": "What is R and why is it used?",
+    "answer": "R is a powerful, open-source programming language used widely for applications in statistics and data science. It is easily extendable, and thousands of user-created packages are publicly available to extend its capabilities."
+  },
+  {
+    "question": "What topics are covered in STAT 184: Introduction to R?",
+    "answer": "STAT 184 covers data computing fundamentals and a reproducible workflow using the R programming language and related tools. Students will be expected to access, join, wrangle, clean, and visualize real data from various sources."
+  },
+  {
+    "question": "What is the enforced prerequisite for STAT 100 and STAT 200?",
+    "answer": "The enforced prerequisite for STAT 100 and STAT 200 is placement into MATH 21 or higher."
+  },
+  {
+    "question": "What is the focus of STAT 200: Elementary Statistics?",
+    "answer": "STAT 200 focuses on descriptive statistics, frequency distributions, probability, binomial and normal distributions, statistical inference, linear regression, and correlation."
+  },
+  {
+    "question": "What is the maximum credit limit for STAT 199: Foreign Studies?",
+    "answer": "The maximum credit limit for STAT 199 is 12 credits."
+  },
+  {
+    "question": "What are the General Education Learning Objectives for Statistics courses?",
+    "answer": "The General Education Learning Objectives for Statistics courses include Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What is the Bachelor of Arts: Quantification?",
+    "answer": "The Bachelor of Arts: Quantification is a degree program that focuses on the application of mathematical and statistical concepts to various fields."
+  },
+  {
+    "question": "What are some examples of data sources students will work with in STAT 184?",
+    "answer": "Students will work with CSV, HTML scraping, web URL, and R packages as examples of data sources in STAT 184."
+  },
+  {
+    "question": "What is the role of integrated development environments (IDEs) in STAT 184?",
+    "answer": "Students will be expected to work with one or more integrated development environments (e.g. RStudio) and write well-documented code using a reproducible workflow."
+  }
+]

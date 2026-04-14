@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the order of operations in mathematics?",
+    "answer": "The order of operations in mathematics is to begin with those inside parentheses or brackets, next calculate any exponents or square roots, followed by multiplication and division, and finally addition and subtraction."
+  },
+  {
+    "question": "What should be done first when performing a series of mathematical operations?",
+    "answer": "When performing a series of mathematical operations, those inside parentheses or brackets should be done first."
+  },
+  {
+    "question": "How are exponents and square roots handled in the order of operations?",
+    "answer": "Exponents and square roots should be calculated before multiplication and division."
+  },
+  {
+    "question": "What comes after calculating exponents and square roots in the order of operations?",
+    "answer": "Multiplication and division come after calculating exponents and square roots."
+  },
+  {
+    "question": "What is the final step in the order of operations?",
+    "answer": "The final step in the order of operations is addition and subtraction."
+  },
+  {
+    "question": "How do you simplify $(5+\frac{9}{3})^{2}$ according to the order of operations?",
+    "answer": "(5+\frac{9}{3})^{2} =(5+3)^{2} = 8^{2} = 64"
+  },
+  {
+    "question": "How do you simplify $\frac{5+6+7}{3}$ according to the order of operations?",
+    "answer": "rac{5+6+7}{3} = \frac{18}{3} = 6"
+  },
+  {
+    "question": "How do you simplify $\frac{2^{2}+3^{2}+4^{2}}{3-1}$ according to the order of operations?",
+    "answer": "rac{2^{2}+3^{2}+4^{2}}{3-1} = \frac{4+9+16}{2} = \frac{29}{2} = 14.5"
+  },
+  {
+    "question": "What is the purpose of the order of operations in mathematics?",
+    "answer": "The purpose of the order of operations in mathematics is to ensure consistency and avoid ambiguity when performing complex calculations."
+  }
+]

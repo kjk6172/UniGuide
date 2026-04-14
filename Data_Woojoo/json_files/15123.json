@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named ECON 428: Environmental Economics"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What is the subject of the course?",
+    "answer": "The course is about Environmental Economics."
+  },
+  {
+    "question": "What are some topics covered in this course?",
+    "answer": "Topics include environmental pollution, the market economy, optimal resource allocation, alternative control procedures, and levels of environmental protection."
+  },
+  {
+    "question": "What is a prerequisite for enrolling in this course?",
+    "answer": "The enforced prerequisite at enrollment is either ECON 302 or ECON 323."
+  },
+  {
+    "question": "Which degree program does this course belong to?",
+    "answer": "This course belongs to the Bachelor of Arts: Social and Behavioral Sciences."
+  },
+  {
+    "question": "What is the purpose of the prerequisite courses (ECON 302 or ECON 323)?",
+    "answer": "The prerequisite courses serve as a foundation for understanding the concepts taught in ECON 428: Environmental Economics."
+  },
+  {
+    "question": "What is the focus of the course in terms of public policy?",
+    "answer": "The course focuses on public policy related to levels of environmental protection."
+  },
+  {
+    "question": "Why are prerequisite courses important for this course?",
+    "answer": "Prerequisite courses are essential as they provide the necessary background knowledge required for understanding and succeeding in ECON 428: Environmental Economics."
+  },
+  {
+    "question": "What is the significance of optimal resource allocation in this course?",
+    "answer": "Optimal resource allocation is significant in this course as it helps students understand how resources should be used efficiently to minimize environmental pollution and promote sustainable development."
+  }
+]

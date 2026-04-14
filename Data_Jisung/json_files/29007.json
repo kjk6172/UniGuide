@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Are the events and programs at your institution open to all students?",
+    "answer": "Yes, our events and programs are open to all students regardless of sex, gender, sexual orientation, race, or any other protected class."
+  },
+  {
+    "question": "What is Student Affairs' commitment towards building a community of belonging for all students?",
+    "answer": "Student Affairs is committed to building a community of belonging for all students at the institution."
+  },
+  {
+    "question": "Which group of students are the events and programs specifically designed for?",
+    "answer": "The events and programs are open to first-year students, transfer students, change-of-campus students, international students, as well as off-campus events."
+  },
+  {
+    "question": "Are there any Signature Events at the institution?",
+    "answer": "Yes, there are Signature Events at the institution."
+  },
+  {
+    "question": "Does the institution offer academic programs and research opportunities?",
+    "answer": "Yes, Academics, Colleges, and Research are also available at the institution."
+  },
+  {
+    "question": "Are there any events or programs specifically designed for first-year students?",
+    "answer": "Yes, there are events and programs specifically designed for first-year students."
+  },
+  {
+    "question": "Does the institution offer support for transfer students?",
+    "answer": "Yes, transfer students are also supported at the institution."
+  },
+  {
+    "question": "Are there any events or programs specifically designed for change-of-campus students?",
+    "answer": "Yes, there are events and programs specifically designed for change-of-campus students."
+  },
+  {
+    "question": "Does the institution offer support for international students?",
+    "answer": "Yes, international students are also supported at the institution."
+  },
+  {
+    "question": "Are off-campus events available at the institution?",
+    "answer": "Yes, off-campus events are also available at the institution."
+  }
+]

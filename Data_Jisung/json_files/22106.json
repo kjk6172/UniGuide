@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection helps keep email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for protection against malicious bots and spammers."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is protected by Cloudflare, which provides both performance optimization and security features."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "A Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "Your IP address, as shown on the website, is 8.46.37.141."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots and spammers?",
+    "answer": "Cloudflare provides various security features such as DDoS protection, bot management, and email address obfuscation to protect websites from malicious bots and spammers."
+  },
+  {
+    "question": "What benefits does Cloudflare offer for website owners?",
+    "answer": "Cloudflare offers various benefits for website owners, including performance optimization, security features, and protection against malicious bots and spammers."
+  },
+  {
+    "question": "How can I access the email address on a website protected by Cloudflare?",
+    "answer": "You cannot directly access the email address on a website protected by Cloudflare because it's hidden for security reasons. However, if you have a legitimate reason to contact the owner of the website, you should use the provided contact form or other means of communication."
+  }
+]

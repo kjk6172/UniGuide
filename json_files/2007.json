@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does the SAP Concur application automate the reimbursement process?",
+    "answer": "The SAP Concur application automates the entire reimbursement process—from submission of expenses to approval and payment. It's all done online!"
+  },
+  {
+    "question": "What types of expenses can be paid using the Penn State Purchasing Card in SAP Concur?",
+    "answer": "SAP Concur allows you to use your Penn State Purchasing Card to purchase both Non Travel Goods & Services and Travel related expenses."
+  },
+  {
+    "question": "What are some examples of expenses that fall under the Goods & Services spending limits?",
+    "answer": "Goods & Services spending limits can be used for expenses like General office expenses, Freight Charges, Research Participants, Event expenses."
+  },
+  {
+    "question": "What types of expenses are covered under Travel spending limits in SAP Concur?",
+    "answer": "Travel spending limits can be used for expenses like lodging and meals."
+  },
+  {
+    "question": "Can a personal credit card be used to pay for travel expenses in SAP Concur?",
+    "answer": "Yes, if you prefer, you can use a personal credit card to pay for your travel expenses."
+  },
+  {
+    "question": "What happens if non-per diem expenses are paid using the Purchasing Card in SAP Concur?",
+    "answer": "Non-per diem expenses may require receipts."
+  },
+  {
+    "question": "How can a reimbursement request be prepared in SAP Concur?",
+    "answer": "To prepare your reimbursement request, log on to SAP Concur. You can access the system from your home, office, or hotel room—all you need is a computer and an Internet connection."
+  },
+  {
+    "question": "What happens after a reimbursement request is submitted online in SAP Concur?",
+    "answer": "The approval workflow is set up by the Financial Officers of the University for the budgets charged in the report. The reimbursement request will be routed through an electronic approval path beginning the moment it is submitted online."
+  },
+  {
+    "question": "How can I receive status updates on my reimbursement request in SAP Concur?",
+    "answer": "Do you want to be notified every time the status changes on a request—or only when your receipts are received? Simply indicate your notification preferences on your user profile. All updates are sent via e-mail, so it's easy to track the status of your reimbursement request."
+  },
+  {
+    "question": "Where can I find user support for SAP Concur?",
+    "answer": "Support for using SAP Concur is available in the Documentation and Enhancement sections of this web site. User support is also available from the SAP Concur Help Desk by phone: 814-863-9713 or email [email protected]."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What natural disasters are communities in the United States most affected by?",
+    "answer": "Floods, causing billions of dollars of damage annually."
+  },
+  {
+    "question": "Who developed a novel water model that uses AI for flood predictions?",
+    "answer": "Chaopeng Shen and Yalan Song from the Penn State College of Civil and Environmental Engineering."
+  },
+  {
+    "question": "What is the name of the computational model developed to streamline flood prediction in the continental United States?",
+    "answer": "A high-resolution differentiable hydrologic and routing model."
+  },
+  {
+    "question": "Which traditional water model does the new model compare its efficiency and accuracy with?",
+    "answer": "The National Oceanic and Atmospheric Administration (NOAA)'s National Water Model (NWM)."
+  },
+  {
+    "question": "What technique does the team's model implement to recognize complex patterns across large, dynamic datasets?",
+    "answer": "Neural networks."
+  },
+  {
+    "question": "How does the team's model improve efficiency compared to traditional models like the NWM?",
+    "answer": "By incorporating machine learning into the calibration process across all sites, avoiding site-specific calibration."
+  },
+  {
+    "question": "What benefits does the team's model offer in terms of extreme event predictions compared to other models?",
+    "answer": "It offers the benefits of physics-based models and machine learning models, while improving the accuracy of extreme event predictions."
+  },
+  {
+    "question": "How much data was used to train the new model?",
+    "answer": "A large dataset of streamflow information recorded from a total of 2,800 gauge stations provided by the United States Geological Survey, along with weather data and detailed basin information."
+  },
+  {
+    "question": "What improvements were observed in streamflow prediction accuracy?",
+    "answer": "Overall by 30% in approximately 4,000 gauge stations compared to the current version of the NWM."
+  },
+  {
+    "question": "Where does the team's model stand in terms of being considered for use in the next generation framework of NWM?",
+    "answer": "It is highly competitive and already coupled to this operational framework, but not yet selected."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Department of Public Health Sciences' core service in the area of research computing and data management?",
+    "answer": "The Department of Public Health Sciences offers core services in the areas of research computing and data management."
+  },
+  {
+    "question": "Who maintains the Department of Public Health Sciences IT infrastructure and on-site data center?",
+    "answer": "The network and systems administration team maintains the Department of Public Health Sciences IT infrastructure and on-site data center."
+  },
+  {
+    "question": "What does the applications development team design and author?",
+    "answer": "The applications development team designs and authors specialized, custom database-driven applications to collect clinical trial information and provide numerous services to meet the needs of a variety of clients."
+  },
+  {
+    "question": "What is the purpose of the Clinical Trials Application (CTA) in the Department of Public Health Sciences?",
+    "answer": "The Clinical Trials Application (CTA) is a secure, robust, web-based application used for clinical research studies. It is composed of multiple, customizable modules that perform specific functions related to electronic capture of participant data and biospecimens, clinical data management activities, and clinical trial management."
+  },
+  {
+    "question": "What services does the Data Management unit within the Department of Public Health Sciences provide?",
+    "answer": "The Data Management unit collaborates with investigators and their research staff in evaluating the data management needs of their projects and proposing data management procedures and software solutions tailored to their needs. They also offer clinical trial monitoring services."
+  },
+  {
+    "question": "What is the role of project managers within the Department of Public Health Sciences?",
+    "answer": "Project managers focus on ensuring that effective project plans are in place and operational for each trial, working with stakeholders to establish priorities in accordance with applicable project plans, standard operating procedures, ICH/GCP guidelines and regulatory requirements."
+  },
+  {
+    "question": "What is the purpose of the Biostatistics and Bioinformatics, Epidemiology, and Health Services Research Collaboration Request Form?",
+    "answer": "The Biostatistics and Bioinformatics, Epidemiology, and Health Services Research Collaboration Request Form enables PHS to best meet your projects goals. Within two business days of receiving your Request Form, the PHS faculty or staff member handling your project will contact you to schedule an appointment."
+  },
+  {
+    "question": "What kind of funding is provided for grant or contract proposals where PHS personnel will be written into the proposal for future funding?",
+    "answer": "Funding is not required for grant or contract proposals where PHS personnel will be written into the proposal for future funding."
+  },
+  {
+    "question": "What kind of assistance is generally not provided without funding in the Department of Public Health Sciences?",
+    "answer": "Hands-on assistance with data analysis is generally not provided without funding."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can you display data in Minitab?",
+    "answer": "In Minitab, you can display data by selecting 'Data' from the top menu, then choosing 'Display Data...'. In the box labeled 'Columns, constants, and matrices to display', specify the variables that you would like displayed. After that, select 'OK'."
+  },
+  {
+    "question": "What should you do after specifying the variables in Minitab's Display Data dialog box?",
+    "answer": "After specifying the variables in Minitab's Display Data dialog box, you should select 'OK'. The data will be displayed in the session window."
+  },
+  {
+    "question": "How can you display the data contained in a specific dataset (e.g., adaptive.txt) in Minitab?",
+    "answer": "To display the data contained in a specific dataset (e.g., adaptive.txt) in Minitab, you should specify the dataset's name in the 'Columns, constants, and matrices to display' box."
+  },
+  {
+    "question": "Where will the displayed data appear in Minitab?",
+    "answer": "The displayed data will appear in the session window in Minitab."
+  },
+  {
+    "question": "What is an example of using the Display Data function in Minitab?",
+    "answer": "An example of using the Display Data function in Minitab is displaying the data contained in the adaptive.txt dataset."
+  },
+  {
+    "question": "Is it possible to create a correlation matrix in Minitab?",
+    "answer": "Yes, you can create a correlation matrix in Minitab by following a different procedure not detailed in the provided context."
+  },
+  {
+    "question": "Can you find a confidence interval and a prediction interval for the response in Minitab using the Display Data function?",
+    "answer": "No, the Display Data function in Minitab is used to view data, not to calculate confidence intervals or prediction intervals."
+  },
+  {
+    "question": "What other options are available in the 'Data' menu of Minitab besides 'Display Data...?",
+    "answer": "The 'Data' menu in Minitab offers various options such as importing, exporting, and manipulating data, but the specific options depend on the version of Minitab you are using."
+  },
+  {
+    "question": "What is the purpose of the session window in Minitab?",
+    "answer": "The session window in Minitab is where output from various statistical analyses and calculations, including data displays, appear."
+  },
+  {
+    "question": "How can you navigate through different functions or results in Minitab's session window?",
+    "answer": "In Minitab's session window, you can navigate through different functions or results using the arrow keys on your keyboard. Additionally, there are options to save, print, or copy the output."
+  }
+]

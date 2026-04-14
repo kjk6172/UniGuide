@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is MATH 220 Matrices, offering 2-3 credits."
+  },
+  {
+    "question": "What are the topics covered in MATH 220 Matrices?",
+    "answer": "Topics include systems of linear equations, matrix algebra, eigenvalues and eigenvectors, and linear systems of differential equations."
+  },
+  {
+    "question": "Does MATH 220 Matrices meet the Bachelor of Arts degree requirements?",
+    "answer": "Yes, this course meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What is the initial focus of MATH 220 Matrices?",
+    "answer": "The initial portion of the course teaches the fundamentals of solving linear systems, using matrices and fundamental techniques for working with matrices."
+  },
+  {
+    "question": "What is introduced in the first part of MATH 220 Matrices regarding determinants?",
+    "answer": "The determinant of a matrix is introduced as a test for invertibility."
+  },
+  {
+    "question": "What key ideas are developed in the second part of MATH 220 Matrices?",
+    "answer": "In the second part, the key ideas of eigenvector and eigenvalue are developed."
+  },
+  {
+    "question": "What concept is introduced in the latter part of MATH 220 Matrices that is crucial for future linear algebra courses?",
+    "answer": "The concept of a vector space is introduced, which is crucial for future linear algebra courses."
+  },
+  {
+    "question": "Who are some of the students who take MATH 220 Matrices across the university?",
+    "answer": "Students majoring in engineering programs, the sciences, and mathematics often take this course, including those for whom it is a required course in their degree program."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in MATH 220 Matrices?",
+    "answer": "The enforced prerequisites include MATH 110, MATH 140, MATH 140B, MATH 140E, MATH 140G, or MATH 140H."
+  },
+  {
+    "question": "What are the GenEd learning objectives for MATH 220 Matrices?",
+    "answer": "The GenEd learning objectives include Critical and Analytical Thinking and Key Literacies."
+  }
+]

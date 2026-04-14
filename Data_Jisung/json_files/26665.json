@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course STAT 415 about?",
+    "answer": "STAT 415: Introduction to Mathematical Statistics is a course offered by Penn State's Department of Statistics as part of the Online Master of Applied Statistics program. The course notes are designed to help students answer research questions using probability calculations and statistics."
+  },
+  {
+    "question": "What is the source for the number of American internet users?",
+    "answer": "The number of American internet users (230,630,000) in the example comes from World Bank data for 2008."
+  },
+  {
+    "question": "What is 'p-hat' in statistics?",
+    "answer": "'p-hat' is a sample proportion with a caret (^) over it, denoting the proportion in a sample with a particular characteristic."
+  },
+  {
+    "question": "How can we use a confidence interval to help quantify a population parameter?",
+    "answer": "A 'confidence interval' is a range or interval of values that can be used to help quantify the value of a population parameter. It is a range of values that we can be confident contains the true, unknown, population parameter."
+  },
+  {
+    "question": "What are the population parameters and sample statistics addressed in Sections 6 and 7 of the course?",
+    "answer": "In Sections 6 and 7 of the course, we focus on deriving good 'point estimates' and 'confidence intervals' for population parameters such as population mean (\\mu), population variance (\\sigma^2), population proportion (p), and differences between two or more population means, variances, and proportions. The corresponding sample statistics are sample mean (\\bar{x}), sample variance (s^2), sample proportion (\\hat{p}), and differences between two or more sample means and proportions."
+  },
+  {
+    "question": "What is a hypothesis test in statistics?",
+    "answer": "A 'hypothesis test' is a statistical method used to help answer research questions by testing whether the difference in sample statistics would be as large as observed if the difference in population parameters is 0."
+  },
+  {
+    "question": "What are nonparametric methods in statistics?",
+    "answer": "Nonparametric methods in statistics are developed without making assumptions about the distribution of the underlying data. They are used to make statements about population parameters, such as the median, without assuming a particular probability distribution."
+  },
+  {
+    "question": "What is order statistics in statistics?",
+    "answer": "Order statistics are used to determine sample percentiles and confidence intervals for corresponding population percentiles. They are useful for analyzing data without making assumptions about the underlying distribution."
+  },
+  {
+    "question": "What is the Kolmogorov-Smirnov goodness-of-fit test in statistics?",
+    "answer": "The Kolmogorov-Smirnov goodness-of-fit test is a statistical method used to assess whether a set of data follow a particular probability distribution."
+  },
+  {
+    "question": "What is resampling data in statistics?",
+    "answer": "Resampling data is a technique used to learn the distribution of a sample statistic. It involves repeatedly drawing random samples from the original dataset and calculating the corresponding sample statistic."
+  }
+]

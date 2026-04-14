@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What should be entered in the 'Email Address' field during registration?",
+    "answer": "The email address should be entered in the 'Email Address' field during registration."
+  },
+  {
+    "question": "Where can a user find the password recovery option on the LISTSERV website?",
+    "answer": "The password recovery option is located under 'Forgot Password?' on the LISTSERV website."
+  },
+  {
+    "question": "What services may not be available during Penn State IT's daily system tests?",
+    "answer": "One or more services may not be available during Penn State IT's daily system tests between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who maintains the LISTSERV service provided at Penn State?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What should be done if a user encounters any issues or has questions about the LISTSERV website?",
+    "answer": "If a user encounters any issues or has questions about the LISTSERV website, they should direct their comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright year for the Pennsylvania State University's LISTSERV website?",
+    "answer": "The copyright year for the Pennsylvania State University's LISTSERV website is 2020."
+  },
+  {
+    "question": "Is there a specific page on the LISTSERV website dedicated to accessibility issues?",
+    "answer": "Yes, there is a 'PSU Accessibility' link available on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What should be entered in the 'Password' field during registration?",
+    "answer": "The password should be entered in the 'Password' field during registration."
+  }
+]

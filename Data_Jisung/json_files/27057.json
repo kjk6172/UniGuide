@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the graduate-level course being discussed?",
+    "answer": "The course is named 'Designing Experiments'."
+  },
+  {
+    "question": "What topics does the course cover in analysis of variance (ANOVA)?",
+    "answer": "The course covers randomization and blocking, single and multiple factor designs, crossed and nested factors, quantitative and qualitative factors, random and fixed effects, split plot and repeated measures designs, crossover designs, and analysis of covariance (ANCOVA)."
+  },
+  {
+    "question": "What type of course is 'Designing Experiments'?",
+    "answer": "'Designing Experiments' is a cohort-based course, which means that there is an established start and end date, and that students will interact with each other throughout the course."
+  },
+  {
+    "question": "What textbook is primarily used in the 'Designing Experiments' course?",
+    "answer": "The primary textbook for the 'Designing Experiments' course is not specified, but it covers most of the material in Chapters 1-15."
+  },
+  {
+    "question": "What software will students be required to use during the 'Designing Experiments' course?",
+    "answer": "Students will be required to use statistical computer software for many homework assignments and the project, but the specific software is not specified."
+  },
+  {
+    "question": "What are some of the topics covered under Statistical Modeling in 'Designing Experiments'?",
+    "answer": "Under Statistical Modeling in 'Designing Experiments', the course covers Univariate Linear Modeling."
+  },
+  {
+    "question": "What is the scope of Univariate Linear Modeling in 'Designing Experiments'?",
+    "answer": "The scope of Univariate Linear Modeling in 'Designing Experiments' is not specified in detail, but it is one of the topics covered under Statistical Modeling."
+  },
+  {
+    "question": "What role does SAS play in the 'Designing Experiments' course?",
+    "answer": "SAS is mentioned as a statistical computer software that students will be required to use during many homework assignments and the project in the 'Designing Experiments' course, but its specific role is not detailed."
+  },
+  {
+    "question": "What is the duration of the 'Designing Experiments' course?",
+    "answer": "The duration of the 'Designing Experiments' course is not specified."
+  }
+]

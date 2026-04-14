@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the definition of a clinical trial according to federal regulations effective January 21, 2019?",
+    "answer": "A research study in which one or more human subjects are prospectively assigned to one or more interventions (which may include placebo or other control) to evaluate the effects of the interventions on biomedical or behavioral health-related outcomes."
+  },
+  {
+    "question": "Which federal funding agencies share a definition of 'clinical trial' that is codified in federal regulations?",
+    "answer": "A number of federal funding agencies, including the NIH."
+  },
+  {
+    "question": "What does the FDA have oversight over regarding clinical trials?",
+    "answer": "Clinical trials involving investigational drugs, devices, and biologics, and some trials involving approved drugs, devices and biologics."
+  },
+  {
+    "question": "When must an investigator receiving federal funding for a clinical trial post any consent form approved by the IRB?",
+    "answer": "Any time after recruitment closes but not later than 60 days after the last study visit by any subject."
+  },
+  {
+    "question": "Where can investigators post the consent form for a clinical trial approved on or after January 21, 2019?",
+    "answer": "On ClinicalTrials.gov or to a docket folder on Regulations.gov: Docket ID: HHS-OPHS-2018-0021."
+  },
+  {
+    "question": "Who must complete Good Clinical Practice (GCP) training before a study can receive IRB approval?",
+    "answer": "All study team members on any study determined to be a clinical trial."
+  },
+  {
+    "question": "How often does the human subjects training required by the IRB need to be refreshed?",
+    "answer": "Every 3 years."
+  },
+  {
+    "question": "What is the role of the Office for Research Protections (ORP) at Penn State?",
+    "answer": "The ORP ensures that research at the University is conducted in accordance with federal, state, and local regulations and guidelines that protect human participants, animals, students, and personnel involved with research."
+  },
+  {
+    "question": "What should investigators do if they are departing from the University and have a record in ClinicalTrials.gov?",
+    "answer": "Follow a specific process."
+  }
+]

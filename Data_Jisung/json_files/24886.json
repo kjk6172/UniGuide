@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What program is this content about?",
+    "answer": "Master of Data Analytics – Big Data Systems Option"
+  },
+  {
+    "question": "Is the program offered online?",
+    "answer": "Yes, the program is 100% online."
+  },
+  {
+    "question": "What is the application deadline for the program?",
+    "answer": "Apply by November 1 to start on January 12."
+  },
+  {
+    "question": "How many credits are required for this program?",
+    "answer": "The program requires a total of 30 credits."
+  },
+  {
+    "question": "What is the cost per credit for this program?",
+    "answer": "$1,078 per credit."
+  },
+  {
+    "question": "Is the program nationally recognized?",
+    "answer": "Yes, Penn State's graduate IT programs are highly ranked by U.S. News & World Report."
+  },
+  {
+    "question": "What skills and expertise will students gain in this program?",
+    "answer": "Students will learn to apply data analytic methods, data visualization techniques, and data processing technologies to solve business-related problems, design and implement large-scale databases, and explore current and emerging data science technologies."
+  },
+  {
+    "question": "What courses are required for the Big Data Systems Option?",
+    "answer": "Required Courses: DAAN 545 (Data Mining), IE 575 (Foundations of Predictive Analytics), STAT 500 (Applied Statistics). Big Data Systems Option Prescribed Courses: DAAN 822 (Data Collection and Cleaning), DAAN 825 (Large-Scale Database and Warehouse), DAAN 826 (Large-Scale Databases for Real-Time Analytics). Electives can be chosen in consultation with a program adviser."
+  },
+  {
+    "question": "What are some elective courses available in this program?",
+    "answer": "Examples of elective courses include A-I 570 (Deep Learning), A-I 572 (Reinforcement Learning), A-I 574 (Natural Language Processing), A-I 801 (Foundations of Artificial Intelligence), and more."
+  },
+  {
+    "question": "What is the culminating capstone experience for this program?",
+    "answer": "The culminating capstone experience is DAAN 888 (Design and Implementation of Analytics Systems)."
+  }
+]

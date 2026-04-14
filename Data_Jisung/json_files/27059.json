@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course STAT 480 about?",
+    "answer": "STAT 480 is an introductory course that provides students with basic knowledge in programming, data management, and exploratory data analysis using SAS software. The material covered is designed to prepare students for taking the SAS Version 9 Base Programming Certification Exam."
+  },
+  {
+    "question": "What does STAT 481 build on?",
+    "answer": "STAT 481 builds on the skills and tools learned in STAT 480 (Introduction to SAS)."
+  },
+  {
+    "question": "What is the goal of taking both STAT 480 and STAT 481?",
+    "answer": "The goals are to prepare students for taking the SAS Version 9 Base Programming Certification Exam, to increase understanding and programming skills in SAS, to extend knowledge of data management techniques, and to further good programming practices."
+  },
+  {
+    "question": "What is the structure of the SAS programming course?",
+    "answer": "The SAS programming course is a combination of three one-credit classes (STAT 480, 481, and 482), organized into three five-week segments."
+  },
+  {
+    "question": "What does the Statistical Modeling course focus on?",
+    "answer": "The Statistical Modeling course focuses on analysis of variance (ANOVA), including randomization and blocking, single and multiple factor designs, crossed and nested factors, quantitative and qualitative factors, random and fixed effects, split plot and repeated measures designs, crossover designs, and analysis of covariance (ANCOVA)."
+  },
+  {
+    "question": "What is a cohort-based course?",
+    "answer": "A cohort-based course has an established start and end date, and students interact with each other throughout the course."
+  },
+  {
+    "question": "What are the objectives of Univariate Linear Modeling in SAS?",
+    "answer": "Students completing this course should be able to select appropriate methods of multivariate data analysis, write SAS and/or Minitab programs to carry out multivariate data analyses, and interpret results of multivariate data analyses."
+  },
+  {
+    "question": "What is the focus of the Multivariate Methods course in Statistical Modeling?",
+    "answer": "The focus of the Multivariate Methods course in Statistical Modeling is not explicitly mentioned, but it likely involves advanced multivariate data analysis techniques."
+  },
+  {
+    "question": "What design types are covered in the Statistical Modeling course?",
+    "answer": "The Statistical Modeling course covers univariate linear modeling and various designs such as randomization and blocking, single and multiple factor designs, crossed and nested factors, quantitative and qualitative factors, random and fixed effects, split plot and repeated measures designs, crossover designs, and analysis of covariance (ANCOVA)."
+  },
+  {
+    "question": "What is the purpose of taking the SAS Version 9 Base Programming Certification Exam?",
+    "answer": "The purpose of taking the SAS Version 9 Base Programming Certification Exam is to demonstrate proficiency in programming and data management skills using the SAS software application."
+  }
+]

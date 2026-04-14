@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was the engineer's null hypothesis in testing the Brinell hardness of ductile iron?",
+    "answer": "The engineer's null hypothesis was that the mean Brinell hardness of all such ductile iron pieces is equal to 170."
+  },
+  {
+    "question": "What was the engineer's alternative hypothesis in testing the Brinell hardness of ductile iron?",
+    "answer": "The engineer's alternative hypothesis was that the mean Brinell hardness of all such ductile iron pieces is greater than 170."
+  },
+  {
+    "question": "What was the test statistic (t*) for the Brinell hardness of ductile iron?",
+    "answer": "The test statistic (t*) for the Brinell hardness of ductile iron was 1.22."
+  },
+  {
+    "question": "What is the P-value for the Brinell hardness of ductile iron?",
+    "answer": "The P-value for the Brinell hardness of ductile iron is 0.117."
+  },
+  {
+    "question": "Did the engineer reject or fail to reject the null hypothesis for the Brinell hardness of ductile iron?",
+    "answer": "The engineer failed to reject the null hypothesis for the Brinell hardness of ductile iron."
+  },
+  {
+    "question": "What was the biologist's null hypothesis in testing sunflower seedling height?",
+    "answer": "The biologist's null hypothesis was that the mean height of all such sunflower seedlings is equal to 15.7 cm."
+  },
+  {
+    "question": "What was the biologist's alternative hypothesis in testing sunflower seedling height?",
+    "answer": "The biologist's alternative hypothesis was that the mean height of all such sunflower seedlings is less than 15.7 cm."
+  },
+  {
+    "question": "What is the test statistic (t*) for the sunflower seedling height?",
+    "answer": "The test statistic (t*) for the sunflower seedling height was -4.60."
+  },
+  {
+    "question": "What is the P-value for the sunflower seedling height?",
+    "answer": "The P-value for the sunflower seedling height is less than 0.001 (reported as 0.000 by Minitab)."
+  },
+  {
+    "question": "Did the biologist reject or fail to reject the null hypothesis for sunflower seedling height?",
+    "answer": "The biologist rejected the null hypothesis for sunflower seedling height."
+  }
+]

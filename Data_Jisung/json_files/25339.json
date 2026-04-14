@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is biological age, and how does it differ from chronological age?",
+    "answer": "Biological age is a measure of how well one's body is functioning, which differs from chronological age, the amount of time since someone was born. While chronological age can be correlated to disease risk, biological age, which can be slowed or accelerated by environmental or behavioral factors, provides a more precise understanding of a person's risk for certain diseases, including cancers and dementia."
+  },
+  {
+    "question": "What types of tissue samples are necessary for accurate measurements of a person's biological age?",
+    "answer": "According to a new study led by researchers in the Penn State Department of Biobehavioral Health, blood samples are typically necessary for accurate measurements of a person's biological age. This is because epigenetic clocks, tools used to estimate biological age, are most commonly created using blood, not saliva."
+  },
+  {
+    "question": "Why are oral tissue samples less accurate than blood-based samples for estimating biological age?",
+    "answer": "In six of the seven epigenetic clocks tested, the team found that oral tissue resulted in substantially less accurate estimates of biological age than blood-based samples. This is because most popular epigenetic clocks were created using blood samples, and when oral tissue is used instead, the estimates of biological age will not be valid."
+  },
+  {
+    "question": "What are some potential uses for biological age estimates in medical settings?",
+    "answer": "Biological age could be used someday to identify patients who may need medication to delay the onset of an age-related disease due to their advanced biological age. Alternatively, patients with delayed biological age might be better candidates for surgery than other people of the same chronological age."
+  },
+  {
+    "question": "Who led the study that compared the performance of different tissue-sample types for estimating biological age?",
+    "answer": "The study was led by Abner Apsley, a doctoral candidate in the Penn State Molecular, Cellular, and Integrative Biosciences Graduate Program, and his adviser, Idan Shalev, associate professor of biobehavioral health at Penn State."
+  },
+  {
+    "question": "What is an epigenetic clock, and how are they used to estimate biological age?",
+    "answer": "Epigenetic clocks are tools that compare a person's biological age to their chronological age. They are constructed by collecting tissue samples from a large number of people and examining differences in epigenetic markers — specifically DNA methylation — across the lifespan. Using machine learning to identify which epigenetic markers predict chronological age, the researchers can then determine if a person's epigenome, or the set of markers, matches their chronological age."
+  },
+  {
+    "question": "What are some examples of environmental or behavioral factors that can affect biological age?",
+    "answer": "Environmental or behavioral factors that can affect biological age include stressors such as smoking, poor diet, lack of exercise, and exposure to pollutants."
+  },
+  {
+    "question": "What is the significance of the one epigenetic clock in the study created using both blood and cheek swabs?",
+    "answer": "For that clock, the age estimates across different tissues were much more accurate than they were on the other clocks. This suggests that if companies or physicians want to use saliva or cheek swabs to measure biological age, then researchers need to develop epigenetic clocks using those tissues."
+  },
+  {
+    "question": "What institutions contributed to this study, and what was their funding source?",
+    "answer": "Other researchers who contributed to this study include Qiaofeng Ye, Christopher Chiaro, John Kozlosky and Hannah Schreier of the Penn State Department of Biobehavioral Health; Avshalom Caspi, Laura Etzel-House and Karen Sugden of Duke University; Waylon Hastings of Texas A&M University; Christine Heim of the Berlin Institute of Health at Charite; and Jennie Noll and Chad Shenk of the University of Rochester. The National Institute on Aging, National Institute of Environmental Health Sciences, National Institute of Child Health and Human Development, National Center for Advancing Translational Sciences, and the Penn State College of Medicine funded this research."
+  }
+]

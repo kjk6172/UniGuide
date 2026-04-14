@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden on the website for security reasons and needs to be decoded by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare offers performance and security improvements for websites, including hiding email addresses to protect them from spammers."
+  },
+  {
+    "question": "How can I access the IP address of the user trying to access the hidden email address?",
+    "answer": "The IP address of the user is displayed when you click on 'Click to reveal' next to 'Your IP:'."
+  },
+  {
+    "question": "What does the Ray ID represent in the context provided?",
+    "answer": "Ray ID (9839b49c8c929b29) is a unique identifier for a specific request made through Cloudflare's network."
+  },
+  {
+    "question": "What does the 'Click to reveal' feature do in this context?",
+    "answer": "The 'Click to reveal' feature allows you to see the IP address of the user trying to access the hidden email address."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the significance of the IP address displayed when I click 'Click to reveal'?",
+    "answer": "The IP address displayed when you click 'Click to reveal' is the IP address of the user trying to access the hidden email address."
+  }
+]

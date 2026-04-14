@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What material is used in the water-free manufacturing approach for advancing 2D electronics integration?",
+    "answer": "The material used is molybdenum disulfide, a two-dimensional semiconductor."
+  },
+  {
+    "question": "Why are insulating layers added during the process of making ultra-thin materials for next-generation electronic devices?",
+    "answer": "Insulating layers are added to provide electrical insulation and prevent unwanted electrical currents, improving device performance."
+  },
+  {
+    "question": "What is epitaxy in the context of growing materials on a sapphire surface?",
+    "answer": "Epitaxy is a special process where the material follows the pattern of the surface it's grown on, resulting in aligned triangular shapes."
+  },
+  {
+    "question": "What problem does the future of technology face regarding rust and oxidation in semiconductors?",
+    "answer": "Corrosion due to oxidation greatly impedes the longevity and use of parts, especially in the automotive industry. In semiconductors, any corrosion can render atomic-thin materials useless."
+  },
+  {
+    "question": "What is amorphous boron nitride (a-BN) and why is it used in the synthesis process to produce a 'rust-resistant' coating?",
+    "answer": "A non-crystalline form of boron nitride, a-BN is known for its high thermal stability and electrical insulation properties. It is used to avoid water in the processing of creating a rust-resistant coating."
+  },
+  {
+    "question": "What is the primary issue with traditional methods to protect 2D semiconductors from rusting?",
+    "answer": "Traditional methods often use water, which can accelerate the very oxidation they aim to prevent."
+  },
+  {
+    "question": "Why did the team develop a new two-step atomic layer deposition method for coating 2D materials with amorphous boron nitride (a-BN)?",
+    "answer": "The standard single-step process resulted in uneven and discontinuous coatings, which is below the quality electronics need to function properly."
+  },
+  {
+    "question": "What improvement did the team achieve by using amorphous boron nitride (a-BN) in their research?",
+    "answer": "The team achieved a 30% to 100% improvement — depending on the transistor design — in transistor performance compared to devices not utilizing the a-BN."
+  },
+  {
+    "question": "What is the primary focus of researchers regarding amorphous boron nitride's (a-BN) potential as a dielectric material for semiconductor devices?",
+    "answer": "The primary focus is to improve the overall quality of the material and integrate it into complex structures for future electronics."
+  }
+]

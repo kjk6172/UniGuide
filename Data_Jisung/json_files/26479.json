@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the graduate level course?",
+    "answer": "The graduate level course is STAT 501: Regression Methods"
+  },
+  {
+    "question": "Who are the primary authors of the materials for this course?",
+    "answer": "Dr. Laura Simon and Dr. Robert Heckard were the primary authors, but Dr. Andrew Wiesner and Dr. Derek Young have also authored course materials for STAT 501. Most recently, Dr. Iain Pardoe has been instrumental in updating the course materials."
+  },
+  {
+    "question": "What software is used in this course?",
+    "answer": "This course uses Minitab statistical software. Students can use any software they wish for assignments, but most will find it easiest to use Minitab. Examples for the course units will be demonstrated using Minitab."
+  },
+  {
+    "question": "What is used for proctored exams in this course?",
+    "answer": "This course uses Honorlock for proctored exams."
+  },
+  {
+    "question": "What are the two options for the required textbook for this course?",
+    "answer": "The two options for the required textbook are 'Applied Linear Statistical Models' by Kutner, Nachtsheim, and Neter (5th edition) or 'Applied Linear Regression Models' by the same authors, Kutner, Nachtsheim, and Neter (4th edition). Students may use either textbook listed as they are identical."
+  },
+  {
+    "question": "What topics does this graduate level course cover?",
+    "answer": "This graduate level course covers understanding the context for simple linear regression, evaluating simple linear regression models, using a simple linear regression model to estimate and predict likely values, understanding the assumptions that need to be met for a simple linear regression model to be valid, including multiple predictors into a regression model, understanding the assumptions when multiple predictors are included in the regression model, using a multiple linear regression model to estimate and predict likely values, including categorical predictors into a regression model, transforming data to deal with problems identified in the regression model, strategies for building regression models, distinguishing between outliers and influential data points, handling problems typically encountered in regression contexts, alternative methods for estimating a regression line besides using ordinary least squares, understanding regression models in time dependent contexts, and understanding regression models in non-linear contexts."
+  },
+  {
+    "question": "What is the course's focus on data analysis and interpretation?",
+    "answer": "STAT 501 is an applied linear regression course that emphasizes data analysis and interpretation."
+  },
+  {
+    "question": "Which course has topics on analysis of variance and experimental design not covered in this course?",
+    "answer": "The larger 'Applied Linear Statistical Models' textbook includes 16 chapters on analysis of variance and experimental design not covered in this course, however, these topics are covered in STAT 502 where these chapters are required."
+  },
+  {
+    "question": "What is the last updated date for this course?",
+    "answer": "The last updated date for this course is FA23"
+  }
+]

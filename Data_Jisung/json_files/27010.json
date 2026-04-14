@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can you conduct stepwise regression in Minitab?",
+    "answer": "In Minitab, you can conduct stepwise regression by going to Stat >> Regression >> Regression >> Fit Regression Model... and following the provided procedure."
+  },
+  {
+    "question": "What is the role of the Response box in Minitab's stepwise regression?",
+    "answer": "In Minitab, you should specify the response variable in the box labeled 'Response'."
+  },
+  {
+    "question": "Where do you specify all the predictors for a stepwise regression model in Minitab?",
+    "answer": "You specify all the predictors that you want to be considered for the model in the box labeled 'Continuous Predictors'."
+  },
+  {
+    "question": "How do you choose terms to include in every model in Minitab's stepwise regression?",
+    "answer": "You can use the buttons below the box labeled 'Potential terms' to indicate terms to include in every model."
+  },
+  {
+    "question": "What are the default significance levels for entering and removing terms in Minitab's stepwise regression?",
+    "answer": "The default for both 'Alpha to enter' and 'Alpha to remove' significance levels is 0.15 in Minitab's stepwise regression."
+  },
+  {
+    "question": "How can you display the table of model selection details in Minitab's stepwise regression?",
+    "answer": "Check the box labeled 'Display the table of model selection details using the pull-down to select 'Include details for each step'.'"
+  },
+  {
+    "question": "What is the purpose of the 'Alpha to enter' and 'Alpha to remove' significance levels in Minitab's stepwise regression?",
+    "answer": "The 'Alpha to enter' and 'Alpha to remove' significance levels are used to determine which predictors should be included or removed from the model based on their statistical significance."
+  },
+  {
+    "question": "What does the output of Minitab's stepwise regression include?",
+    "answer": "The output of Minitab's stepwise regression includes statistics such as coefficients, P-values, R-squared values, Mallows' Cp, and more."
+  },
+  {
+    "question": "What is the purpose of the example provided regarding cement data?",
+    "answer": "The example provided demonstrates how to perform stepwise regression on a dataset of 13 batches of cement, with the goal of understanding how the composition of cement affects the heat evolved during hardening."
+  }
+]

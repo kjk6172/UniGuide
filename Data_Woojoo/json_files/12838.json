@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the course DS 540?",
+    "answer": "DS 540: Multimedia Analytics"
+  },
+  {
+    "question": "How many credits does DS 540 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the course DS 540 about?",
+    "answer": "This course covers all aspects of multimedia analytics including the foundations, representations, implementations, and applications of extracting patterns from images, video, audio, and related context information for the purpose of prediction, automated discovery, and decision-making."
+  },
+  {
+    "question": "What are some specific topics covered in DS 540?",
+    "answer": "Topics include an overview of multimedia systems, multimedia data representation and compression, image and video analysis, audio analysis, multimedia information retrieval, and advanced topics in multimedia analytics."
+  },
+  {
+    "question": "What is the emphasis of DS 540?",
+    "answer": "Emphasis will be placed on the integrative approach to multimedia analytics, in which the systems can benefit from the synergy of leveraging multiple sensing modalities, including audio, image, video, text, and more."
+  },
+  {
+    "question": "What is the objective of DS 540?",
+    "answer": "The objective of the course is to provide students with a wide range of models and applications that are relevant to their research and development in modern multimedia analytics systems."
+  },
+  {
+    "question": "What is recommended preparation for DS 540?",
+    "answer": "Recommended preparation includes IST 510, basic proficiency in programming (e.g., in Python), and machine learning."
+  },
+  {
+    "question": "What is the title of another course, DS 560?",
+    "answer": "DS 560: Principles of Causal Inference"
+  },
+  {
+    "question": "How many credits does DS 560 have?",
+    "answer": "3 Credits"
+  }
+]

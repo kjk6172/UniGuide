@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is CHEM 130?",
+    "answer": "CHEM 130 is an introductory Chemistry course covering general, organic, and biochemistry principles."
+  },
+  {
+    "question": "How many credits does CHEM 130 have?",
+    "answer": "CHEM 130 has 3 credits."
+  },
+  {
+    "question": "Who is CHEM 130 designed for?",
+    "answer": "CHEM 130 is primarily designed for students in programs that do not require the more theoretical and mathematically oriented general chemistry courses, such as some majors in the colleges of Nursing, Agriculture Sciences, and Health & Human Development."
+  },
+  {
+    "question": "What topics are covered in CHEM 130?",
+    "answer": "Topics include dimensional analysis, atomic structure and periodicity, chemical bonding, molecular structure, states of matter and intermolecular forces, basic gas laws, solutions and solubility, acids, bases and equilibria, reaction stoichiometry and thermodynamics, organic nomenclature, properties of main organic functional groups, structure and function of biological macromolecules, as well as metabolism."
+  },
+  {
+    "question": "What is a prerequisite for enrolling in CHEM 130?",
+    "answer": "Completion or placement beyond MATH 21 or MATH 32 is required to enroll in CHEM 130."
+  },
+  {
+    "question": "Does CHEM 130 fulfill any General Education requirements?",
+    "answer": "Yes, CHEM 130 fulfills the Natural Sciences (GN) General Education requirement."
+  },
+  {
+    "question": "What GenEd Learning Objectives does CHEM 130 address?",
+    "answer": "CHEM 130 addresses Effective Communication, Critical and Analytical Thinking, and Key Literacies GenEd Learning Objectives."
+  },
+  {
+    "question": "Is CHEM 130 appropriate for medical school preparation?",
+    "answer": "No, CHEM 130 is not appropriate for medical school preparation."
+  },
+  {
+    "question": "Can students majoring in chemistry, other natural sciences, or engineering register in CHEM 130?",
+    "answer": "Students majoring in chemistry, other natural sciences, or engineering will normally register in the CHEM 110/112 sequence."
+  },
+  {
+    "question": "What is a suitable prerequisite for the organic chemistry course sequence after CHEM 130?",
+    "answer": "CHEM 130 is a suitable prerequisite for the organic chemistry course sequence CHEM 202/203."
+  }
+]

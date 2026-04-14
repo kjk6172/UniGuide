@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "Geography 583"
+  },
+  {
+    "question": "What degree program is Geography 583 a part of?",
+    "answer": "Penn State Master of Geographic Information Systems degree program."
+  },
+  {
+    "question": "What is the main focus of Geography 583?",
+    "answer": "The course surveys contemporary systems analysis and design methods through case studies, collaborative work, and critical reading/writing. Key topics include designing GISystems, writing proposals, justifying development and implementation, discussing emerging technology trends, and applying different stages of GIS design."
+  },
+  {
+    "question": "What are the learning objectives of Geography 583?",
+    "answer": "Upon successful completion of the course, students will be able to design a GISystem, write a proposal, justify development and implementation, discuss emerging technology trends, apply different stages of GIS design."
+  },
+  {
+    "question": "What is required for this course in terms of materials?",
+    "answer": "Typically, there are no required materials for this course. However, students will find a definitive list in the course syllabus when the course begins."
+  },
+  {
+    "question": "What is the prerequisite for Geography 583?",
+    "answer": "GEOG 484"
+  },
+  {
+    "question": "What are the major assignments in Geography 583?",
+    "answer": "Class participation, individual participation via online discussions, and a term project involving multiple components such as Topic Idea and Literature Search, Needs Assessment and User Analysis, Concept Selection, Wireframe Design, System Architecture, Data Storage, Evaluation, UML Design, Video Presentation, Final Term Project."
+  },
+  {
+    "question": "What percentage of the total course grade is assigned to class participation?",
+    "answer": "15%"
+  },
+  {
+    "question": "What is the term project for Geography 583?",
+    "answer": "The term project involves multiple components that students will create to develop a professional report or proposal."
+  },
+  {
+    "question": "What is the course schedule structure like?",
+    "answer": "The course schedule consists of weekly topics, assignments, and discussions."
+  }
+]

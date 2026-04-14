@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. It can be used to troubleshoot issues with the service."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' indicate?",
+    "answer": "It indicates your current IP address, which is 8.46.37.141, as revealed by the website."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content and optimizing network routing for faster load times."
+  },
+  {
+    "question": "How can I protect my own website with Cloudflare?",
+    "answer": "You can sign up for Cloudflare to protect your own website from malicious traffic and improve its performance."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by filtering out harmful traffic, hiding email addresses, and providing other security measures."
+  }
+]

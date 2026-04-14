@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access the FAQ section on the Digital Commons Network™ website?",
+    "answer": "You can find the FAQ section under the 'About' tab on the Digital Commons Network™ homepage."
+  },
+  {
+    "question": "Where is the login option for my account on the Digital Commons Network™ website?",
+    "answer": "The login option for your account is located at the top right corner of the Digital Commons Network™ homepage."
+  },
+  {
+    "question": "How can I update my contact information or customize my password on the Digital Commons Network™ website?",
+    "answer": "You can do this by logging into your account, navigating to the 'My Account' page, and choosing the 'Edit Profile' option."
+  },
+  {
+    "question": "What should I do if I forget my password on the Digital Commons Network™ website?",
+    "answer": "If you forget your password, there is an option to reset it on the login page. You can also contact the support team for assistance."
+  },
+  {
+    "question": "Is it necessary to create an account to use the services on the Digital Commons Network™ website?",
+    "answer": "Yes, you will need to create an account to access certain features and complete requests on the Digital Commons Network™ website."
+  },
+  {
+    "question": "How can I search content on the Digital Commons Network™ website?",
+    "answer": "You can search content by entering your terms in the search bar, then selecting the context you want to search (in this collection, in this repository, or across all repositories)."
+  },
+  {
+    "question": "What is the Advanced Search option on the Digital Commons Network™ website?",
+    "answer": "The Advanced Search option allows for more specific searches, including options to search by discipline, author, or repository."
+  },
+  {
+    "question": "Can I receive notifications via email or RSS for new content on the Digital Commons Network™ website?",
+    "answer": "Yes, you can choose to receive notifications via email or RSS after performing a search on the Digital Commons Network™ website."
+  },
+  {
+    "question": "What is the purpose of the 'Collections' section on the Digital Commons Network™ website?",
+    "answer": "The 'Collections' section allows users to browse and discover collections of scholarly works organized by various topics or disciplines."
+  },
+  {
+    "question": "What other resources are available on the Digital Commons Network™ website aside from collections and repositories?",
+    "answer": "Other resources include links to Dickinson Law, Penn State Dickinson Law, Law Faculty, Montague Law Library, Pennsylvania Research Commons, and Elsevier."
+  }
+]

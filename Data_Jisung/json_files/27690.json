@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Automated Calorimetry Facility at the Department of Biochemistry and Molecular Biology?",
+    "answer": "The Automated Calorimetry Facility is a research facility that specializes in thermodynamic studies, providing instruments for measuring heat capacity, enthalpy, entropy, and free energy changes associated with various biological processes."
+  },
+  {
+    "question": "What is the Center for Eukaryotic Gene Regulation at the Department of Biochemistry and Molecular Biology?",
+    "answer": "The Center for Eukaryotic Gene Regulation is a research center focusing on understanding the complex mechanisms of gene regulation in eukaryotes, with a goal to uncover new insights into cellular processes, disease pathways, and potential therapeutic targets."
+  },
+  {
+    "question": "What services does the Cryo-Electron Microscopy Facility offer at the Department of Biochemistry and Molecular Biology?",
+    "answer": "The Cryo-Electron Microscopy Facility offers high-resolution structural analysis of biological macromolecules, including proteins and nucleic acids, using cutting-edge cryogenic electron microscopy techniques to visualize their three-dimensional structures."
+  },
+  {
+    "question": "What is the purpose of the Flow Cytometry Facility at the Department of Biochemistry and Molecular Biology?",
+    "answer": "The Flow Cytometry Facility provides instruments for analyzing and sorting single cells based on their physical and chemical properties, enabling researchers to study cell populations, apoptosis, cell cycle analysis, and immunophenotyping."
+  },
+  {
+    "question": "What kind of research is conducted at the X-ray Crystallography Facility at the Department of Biochemistry and Molecular Biology?",
+    "answer": "The X-ray Crystallography Facility specializes in determining the three-dimensional structures of biological macromolecules, such as proteins and nucleic acids, using X-rays to diffract off the crystal lattice and reveal atomic-level details."
+  },
+  {
+    "question": "What are some areas of research covered by the Biochemistry and Enzymology field at the Department of Biochemistry and Molecular Biology?",
+    "answer": "Research in Biochemistry and Enzymology focuses on understanding the chemical reactions that occur within cells, including enzyme kinetics, protein structure and function, metabolic pathways, and bioenergetics."
+  },
+  {
+    "question": "What is the focus of research in Bioinformatics and Genomics at the Department of Biochemistry and Molecular Biology?",
+    "answer": "Research in Bioinformatics and Genomics involves the development and application of computational tools to analyze large-scale genomic data, including genomics, transcriptomics, proteomics, and bioinformatics algorithms for sequence analysis, gene prediction, and functional annotation."
+  },
+  {
+    "question": "What is the scope of research in Biophysics at the Department of Biochemistry and Molecular Biology?",
+    "answer": "Biophysics research at the department encompasses a wide range of topics, including biomolecular structure and dynamics, protein folding and misfolding, membrane biophysics, and biophysical chemistry."
+  },
+  {
+    "question": "What is the primary focus of Cell and Developmental Biology research at the Department of Biochemistry and Molecular Biology?",
+    "answer": "Cell and Developmental Biology research aims to understand the mechanisms that govern cellular growth, differentiation, and development, with a focus on understanding the molecular basis of embryonic development, stem cells, cancer, and regenerative medicine."
+  },
+  {
+    "question": "What kind of research is conducted in Plant Sciences at the Department of Biochemistry and Molecular Biology?",
+    "answer": "Research in Plant Sciences focuses on understanding plant biology at the molecular level, including plant genetics, genomics, proteomics, metabolomics, and cellular processes that are essential for plant growth, development, and stress responses."
+  }
+]

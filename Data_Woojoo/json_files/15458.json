@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the undergraduate bulletin being viewed?",
+    "answer": "2025-2026 edition of the Undergraduate Bulletin"
+  },
+  {
+    "question": "Which program offers a B.S. in Information Technology (University College)?",
+    "answer": "University College"
+  },
+  {
+    "question": "What is the plan code for the B.S. in Information Technology (University College) program?",
+    "answer": "ITSUC_BS"
+  },
+  {
+    "question": "Which campuses offer the Application Development Option for the B.S. in Information Technology (University College)?",
+    "answer": "Abington, Altoona, Beaver, Berks, Brandywine, Lehigh Valley, Schuylkill, Scranton, York"
+  },
+  {
+    "question": "Which campuses offer the Business Applications Option for the B.S. in Information Technology (University College)?",
+    "answer": "Abington, Altoona, Beaver, Berks, Brandywine, DuBois, Greater Allegheny, Hazleton, Lehigh Valley, Mont Alto, New Kensington, Schuylkill, Scranton, Shenango, York"
+  },
+  {
+    "question": "Which campuses offer the Cybersecurity Option for the B.S. in Information Technology (University College)?",
+    "answer": "Altoona, Beaver, Berks, Brandywine, Lehigh Valley, Mont Alto, New Kensington, Schuylkill, Shenango, York"
+  },
+  {
+    "question": "Which campuses offer the Networking Option for the B.S. in Information Technology (University College)?",
+    "answer": "Abington, DuBois, Mont Alto, Shenango"
+  },
+  {
+    "question": "Which campuses offer the Security and Risk Analysis Option for the B.S. in Information Technology (University College)?",
+    "answer": "Altoona, Berks, Brandywine, Lehigh Valley, Schuylkill"
+  },
+  {
+    "question": "Which campuses offer the Specialized Technology Option for the B.S. in Information Technology (University College)?",
+    "answer": "Altoona, Berks, Brandywine, Greater Allegheny, Hazleton, Lehigh Valley, Mont Alto, New Kensington, Schuylkill, Shenango, Wilkes-Barre, York"
+  },
+  {
+    "question": "What is the purpose of the B.S. in Information Technology program at University College?",
+    "answer": "This degree is a broad based technical and theoretical degree that will prepare students to implement and use information technology to realize a variety of goals within and between all types of organizations and businesses (e.g., reliability, accessibility, efficiency, cost reduction, and revenue enhancement). The emphasis is on providing the student with the theoretical frameworks needed to use information technology to solve problems while also providing a set of applied, real-world experiences."
+  }
+]

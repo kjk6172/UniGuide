@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of Lesson 21 in statistics?",
+    "answer": "The main topic of Lesson 21 is 'Run Test' to test whether the distribution functions of two continuous random variables are equal."
+  },
+  {
+    "question": "What does the Run Test help to test in this lesson?",
+    "answer": "The Run Test helps to test the null hypothesis: H0 : F(z)=G(z), which checks if the distribution functions of two continuous random variables are equal."
+  },
+  {
+    "question": "What are the typical alternatives against which the Run Test is used?",
+    "answer": "The Run Test can be used against any of the typical alternatives."
+  },
+  {
+    "question": "Are there any specific conditions about the distributions that must be met for the Run Test to be appropriate?",
+    "answer": "No, other than the requirement that the random variables be continuous, no other conditions about the distributions must be met in order for the Run Test to be an appropriate test."
+  },
+  {
+    "question": "What is the purpose of using the Run Test in this lesson?",
+    "answer": "The purpose of using the Run Test in this lesson is to determine if the distribution functions of two continuous random variables are equal."
+  },
+  {
+    "question": "What is a specific application of the Run Test mentioned in the lesson?",
+    "answer": "A specific application of the Run Test mentioned in the lesson is testing whether a series of observations are random."
+  },
+  {
+    "question": "What does it mean for a series of observations to be 'random' as opposed to showing some trend or cycling?",
+    "answer": "When a series of observations is considered 'random', it implies that there is no discernible pattern, trend, or cycle in the data."
+  },
+  {
+    "question": "What lesson precedes Lesson 21 in statistics?",
+    "answer": "Lesson 20.3 - Tied Observations precedes Lesson 21."
+  },
+  {
+    "question": "What lesson follows Lesson 21 in statistics?",
+    "answer": "Lesson 21.1 - The Run Test is followed by the next section in the course."
+  },
+  {
+    "question": "What is the purpose of the 'Overview' section in this lesson?",
+    "answer": "The 'Overview' section provides a brief summary or introduction to the main topic and content covered in Lesson 21."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the advantages of robust regression methods over ordinary least squares regression?",
+    "answer": "Robust regression methods provide an alternative to least squares regression by requiring less restrictive assumptions. They attempt to dampen the influence of outlying cases in order to provide a better fit to the majority of the data. Outliers have a tendency to pull the least squares fit too far in their direction, receiving more weight than they deserve, leading to distorted estimates of the regression coefficients."
+  },
+  {
+    "question": "What is the role of outliers in robust regression?",
+    "answer": "Outliers have a tendency to pull the least squares fit too far in their direction by receiving much more weight than they deserve. Typically, you would expect that the weight attached to each observation would be on average 1/n in a data set with n observations. However, outliers may receive considerably more weight, leading to distorted estimates of the regression coefficients."
+  },
+  {
+    "question": "What is least absolute deviation (LAD) regression?",
+    "answer": "Least absolute deviation (LAD) regression minimizes the L1-norm of the residuals (i.e., the absolute value of the residuals). It provides an alternative to least squares regression and is sometimes known as Huber's method."
+  },
+  {
+    "question": "What are M-estimators in robust regression?",
+    "answer": "M-estimators attempt to minimize the sum of a chosen function acting on the residuals. They are given by argmin ∑i=1n ρ(εi(β)), where ρ(⋅) is a chosen function related to the likelihood function for a suitable assumed residual distribution."
+  },
+  {
+    "question": "What is the role of the influence function in M-estimators?",
+    "answer": "ψ(⋅) = ρ'(⋅) is called the influence function. It plays a crucial role in the iteratively reweighted least squares (IRLS) method used to estimate the weighted least squares estimate."
+  },
+  {
+    "question": "What are three common functions chosen in M-estimation?",
+    "answer": "Three common functions chosen in M-estimation are Andrews' Sine, Huber's Method, and Tukey's Biweight. Each function has a specific form that determines the weight given to each observation based on its residual."
+  },
+  {
+    "question": "What is the role of iteratively reweighted least squares (IRLS) in M-estimation?",
+    "answer": "Iteratively reweighted least squares (IRLS) is a numerical method used to iteratively estimate the weighted least squares estimate until a stopping criterion is met. It is primarily used to solve the nonlinear equations resulting from the minimization of M-estimators."
+  },
+  {
+    "question": "What is the purpose of the scale-invariant version of the M-estimator?",
+    "answer": "The scale-invariant version of the M-estimator is used to account for the influence of the scale of the residuals. It is given by argmin ∑i=1n ρ(εi(β)/τ), where τ is a measure of the scale."
+  },
+  {
+    "question": "What is the role of the median of residuals in estimating the scale τ?",
+    "answer": "The median of the residuals is used to estimate the scale τ. The formula for an estimate of τ is given by ĥτ = med|ri - ŗr|/0.6745, where ŗr is the median of the residuals."
+  }
+]

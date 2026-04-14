@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript must be enabled in your browser to decode the email addresses on Cloudflare-protected websites."
+  },
+  {
+    "question": "How does Cloudflare protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites by hiding email addresses and other sensitive information, making it difficult for malicious bots to access them."
+  },
+  {
+    "question": "What service does Cloudflare provide for website performance and security?",
+    "answer": "Cloudflare provides a service for website performance and security, as stated by the 'Performance & security by Cloudflare' message on the page."
+  },
+  {
+    "question": "Why can't I access an email address on psu.edu directly?",
+    "answer": "The email address on psu.edu is hidden due to protection provided by Cloudflare, which aims to keep it from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the purpose of the 'Your IP' section on the page?",
+    "answer": "The 'Your IP' section on the page reveals your current IP address, which can be useful for various purposes such as troubleshooting or security checks."
+  },
+  {
+    "question": "What does the Cloudflare Ray ID represent?",
+    "answer": "The Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, which can be useful for troubleshooting and debugging."
+  }
+]

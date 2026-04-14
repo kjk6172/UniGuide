@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the performance of the website."
+  },
+  {
+    "question": "What is my IP as shown by the website?",
+    "answer": "Your IP as shown by the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address hidden on the website due to protection by Cloudflare."
+  },
+  {
+    "question": "What does the website from which I got to this page use for email protection?",
+    "answer": "The website you accessed uses Cloudflare for email protection, which hides email addresses to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "How can I access the hidden email address on the website?",
+    "answer": "To access the hidden email address on the website, you need to enable JavaScript in your browser."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on the website?",
+    "answer": "If you don't enable JavaScript on the website, you won't be able to decode and access the hidden email address."
+  },
+  {
+    "question": "Why does Cloudflare hide email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites to keep them from being accessed by malicious bots, thereby protecting them from spammers and potential cyber threats."
+  }
+]

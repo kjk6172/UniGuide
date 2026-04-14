@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I contact the Website Administrator for assistance with a technical issue on one of your websites?",
+    "answer": "You can contact the Website Administrator by using the provided form, which requires your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What should I do if I need program or research support instead of website assistance?",
+    "answer": "In that case, you should contact the Technical Assistance team instead."
+  },
+  {
+    "question": "Is it mandatory to provide a description of the issue when reporting a website problem?",
+    "answer": "Though not explicitly stated, providing an optional description of the issue might help in resolving the problem more efficiently."
+  },
+  {
+    "question": "What information is required to report a technical issue with one of your websites?",
+    "answer": "To report a website issue, you need to provide your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "Can I contact the Technical Assistance team for help with website issues as well?",
+    "answer": "No, the Technical Assistance team is primarily for program or research support, not website assistance."
+  },
+  {
+    "question": "Is there a specific format to follow when reporting a website issue?",
+    "answer": "The provided form is the recommended method for reporting website issues. It requires your Name, Email, Website Issue, Website Name, and Website Address."
+  },
+  {
+    "question": "What happens if I forget to include the Website Name or Address when reporting a website issue?",
+    "answer": "Leaving out essential information like the Website Name or Address might delay or complicate the resolution process."
+  },
+  {
+    "question": "Can I still contact the Technical Assistance team for help with a website issue if I don't have a specific problem but want to learn more about their services?",
+    "answer": "It is unclear whether the Technical Assistance team can provide general information about their services. It would be best to reach out to them directly for clarification."
+  },
+  {
+    "question": "Is there a time limit for reporting website issues through the provided form?",
+    "answer": "There is no explicit mention of a time limit for reporting website issues through the provided form."
+  }
+]

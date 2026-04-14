@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What did MRSEC researchers study about SARS-CoV-2?",
+    "answer": "MRSEC researchers studied the fundamental properties related to the optical identification of the receptor-binding domain (RBD) of SARS-CoV-2 spike protein."
+  },
+  {
+    "question": "How were Raman modes of SARS-CoV-2 RBD captured?",
+    "answer": "The Raman modes of SARS-CoV-2 RBD were captured by surface-enhanced Raman spectroscopy (SERS) using gold nanoparticles (AuNPs)."
+  },
+  {
+    "question": "How can the Raman spectra of two RBDs be distinguished?",
+    "answer": "The Raman spectra of two RBDs can be easily distinguished using machine learning algorithms with accuracy, precision, recall, and F1 score all over 95%."
+  },
+  {
+    "question": "What are the implications of this study for variant surveillance?",
+    "answer": "This study offers key insights into the optical properties of SARS-CoV-2 RBD that may facilitate variant surveillance by monitoring changes in the RBD protein."
+  },
+  {
+    "question": "Can this analysis approach be extended to other viruses?",
+    "answer": "Yes, this analysis approach can be extended to peptides of a wide range of infectious viruses."
+  },
+  {
+    "question": "What could a future refined SERS-machine learning integrated platform do?",
+    "answer": "A further refined SERS-machine learning integrated platform in the future could differentiate SARS-CoV-2 from other viruses rapidly and accurately, and can identify new strains of SARS-CoV-2 in the early stages to maintain immunity efficacy."
+  },
+  {
+    "question": "What is the IRG developing?",
+    "answer": "The IRG is developing optical sensing based on two-dimensional gold and other metals."
+  },
+  {
+    "question": "Why is understanding the stability of SARS-CoV-2 protein important for the IRG's goals?",
+    "answer": "Understanding the stability of the SARS-CoV-2 protein in contact with metals of different forms is essential to develop reliable and sensitive optical sensing."
+  },
+  {
+    "question": "What is the DOI for this study?",
+    "answer": "The DOI for this study is 10.1021/acsphotonics.2c00456"
+  },
+  {
+    "question": "Which key component of viral infection did the researchers focus on in their study?",
+    "answer": "The researchers focused on the receptor-binding domain (RBD) of SARS-CoV-2 spike protein, a key component of viral infection."
+  }
+]

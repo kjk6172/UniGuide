@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the graduate level course?",
+    "answer": "Univariate Linear Modeling"
+  },
+  {
+    "question": "What is the goal of regression analysis in this context?",
+    "answer": "The goal is to create a mathematical model that best fits sample data, with the ultimate aim of predicting a future value for some dependent variable."
+  },
+  {
+    "question": "Is STAT 501 an applied linear regression course?",
+    "answer": "Yes, it is."
+  },
+  {
+    "question": "What does statistical regression involve in this context?",
+    "answer": "Statistical regression involves determining and using models that explain how a response variable (dependent variable) relates to one or more explanatory variables (predictor variables)."
+  },
+  {
+    "question": "What is the focus of Univariate Linear Modeling?",
+    "answer": "Univariate Linear Modeling focuses on analyzing data with a single dependent variable."
+  },
+  {
+    "question": "Is Univariate Linear Modeling a cohort-based course?",
+    "answer": "Yes, it is. This means that there is an established start and end date, and students will interact throughout the course."
+  },
+  {
+    "question": "What other topics are covered in this course besides Univariate Linear Modeling?",
+    "answer": "Other topics include Designing Experiments, Statistical Modeling, Modeling with R, Multivariate Methods, and Machine Learning."
+  },
+  {
+    "question": "Which computational tool is used for data mining and statistical learning methods in this course?",
+    "answer": "R"
+  },
+  {
+    "question": "What are the goals of data mining and statistical learning methods in this course?",
+    "answer": "The goals can be to build models to predict a quantitative or qualitative output based on a collection of inputs, or simply to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What is the approach of this course towards understanding methodology, motivation, assumptions, strengths, and weaknesses of methods in the field?",
+    "answer": "The course takes an applied approach to understand these aspects of the most widely applicable methods in the field."
+  }
+]

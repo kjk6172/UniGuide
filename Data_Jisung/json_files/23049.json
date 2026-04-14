@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main objective of MATSE 413 - Solid-State Materials?",
+    "answer": "The main course objective is to provide sufficient background for understanding fundamental phenomena in solid state materials at an atomic level, including electronic band structure and electronic transport, vibrational properties of solid state materials, and the motion of charged carriers."
+  },
+  {
+    "question": "What bond types will students be able to classify after completing this course?",
+    "answer": "Students will be able to classify covalent, metallic, and ionic bond types."
+  },
+  {
+    "question": "What is the role of interatomic potentials in this course?",
+    "answer": "Interatomic potentials are used to interpret bond strengths and relate macroscopic properties to their microscopic origin."
+  },
+  {
+    "question": "What Bravais lattice types will students be able to identify after completing this course?",
+    "answer": "Students will be able to identify various Bravais lattice types and recall their symmetries, as well as relate lattices to crystal structures."
+  },
+  {
+    "question": "What is the significance of reciprocal lattices in solid state materials?",
+    "answer": "Reciprocal lattices are constructed for given Bravais lattices and play a crucial role in understanding wave phenomena in solid state materials."
+  },
+  {
+    "question": "What fundamental vibration modes of crystals will students understand after completing this course?",
+    "answer": "Students will understand the fundamental vibration modes of crystals, including lattice vibrations and their dispersion relation in real crystals."
+  },
+  {
+    "question": "What quantized phenomena in solid state materials will students understand after completing this course?",
+    "answer": "Students will understand the physical basics of quantized phenomena in solid state materials, including the photoelectric effect and blackbody radiation."
+  },
+  {
+    "question": "What standard quantum mechanical problems will students be able to solve after completing this course?",
+    "answer": "Students will be able to predict outcomes of the infinite quantum well, finite quantum well, and tunnel effect problems."
+  },
+  {
+    "question": "What experiments will students describe and analyze after completing this course?",
+    "answer": "Students will describe and analyze experiments to determine the electrical conductivity of metals and semiconductors."
+  },
+  {
+    "question": "What materials are recommended for this course?",
+    "answer": "Recommended textbooks include 'Principles of Electronic Materials and Devices' by Safa O. Kasap, 'Solid State Physics' by John Sydney Blakesmore, 'Electronic Properties of Materials' by Rolf E. Hummel, 'Solid State Physics: An Introduction' by P. Hofman, 'Introduction to Solid State Physics' by C. Kittel, 'Electronic Properties of Engineering Materials' by James D. Livingston."
+  }
+]

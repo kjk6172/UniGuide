@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Microsoft 365?",
+    "answer": "Microsoft 365 is a subscription service that includes access to Office applications, cloud services, and other productivity tools."
+  },
+  {
+    "question": "What are some examples of devices offered by Microsoft?",
+    "answer": "Microsoft offers various devices such as Surface Laptop Studio 2, Surface Laptop Go 3, Surface Pro 9, and Surface Laptop 5."
+  },
+  {
+    "question": "What is Copilot in Windows?",
+    "answer": "Copilot in Windows is an AI-powered tool designed to help users complete tasks more efficiently within the Windows operating system."
+  },
+  {
+    "question": "What are some applications available on the Microsoft Store for Windows 11?",
+    "answer": "The Microsoft Store offers various apps for Windows 11, including productivity tools, games, and entertainment apps."
+  },
+  {
+    "question": "What is Microsoft Teams for Education?",
+    "answer": "Microsoft Teams for Education is a collaboration platform designed to help educators and students connect and collaborate remotely."
+  },
+  {
+    "question": "What is Azure for students?",
+    "answer": "Azure for students is a program that provides students with free access to Azure cloud services for learning and development purposes."
+  },
+  {
+    "question": "What is Microsoft Dynamics 365?",
+    "answer": "Microsoft Dynamics 365 is a suite of business applications that helps organizations manage their sales, service, marketing, finance, and operations."
+  },
+  {
+    "question": "What is the Microsoft Power Platform?",
+    "answer": "The Microsoft Power Platform is a low-code platform that enables users to build custom apps, automate workflows, and analyze data."
+  },
+  {
+    "question": "What is Copilot for Microsoft 365?",
+    "answer": "Copilot for Microsoft 365 is an AI-powered tool designed to help users complete tasks more efficiently within the Microsoft 365 suite of applications."
+  },
+  {
+    "question": "What is the Microsoft Store Promise?",
+    "answer": "The Microsoft Store Promise is a guarantee that offers free returns, flexible payment options, and certified refurbished products."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the $3 million grant awarded to Penn State and Northrop Grumman?",
+    "answer": "The focus of the grant is to develop a novel method for integrating gallium nitride, a high-performance semiconductor material, with silicon substrates."
+  },
+  {
+    "question": "What are the benefits of combining gallium nitride and silicon in electronic devices?",
+    "answer": "Combining gallium nitride's ability to handle high voltages and high switching speeds with silicon's wide use in digital electronics will create chips that leverage the strengths of both materials, leading to more efficient power electronics with lower production costs."
+  },
+  {
+    "question": "What is the role of gallium nitride in the new method?",
+    "answer": "Gallium nitride provides superior performance and faster switching speeds for power-intensive applications."
+  },
+  {
+    "question": "What is the role of silicon in the new method?",
+    "answer": "Silicon offers scalability and affordability in the new method."
+  },
+  {
+    "question": "What are the potential applications of the new method?",
+    "answer": "The new method could be ideal for high-demand applications like electric vehicles, power electronics, and data centers."
+  },
+  {
+    "question": "What is the challenge in combining new semiconductor materials with silicon?",
+    "answer": "Silicon is the common platform for microelectronics but it is challenging to combine new semiconductor materials with silicon."
+  },
+  {
+    "question": "What is the solution proposed by the researchers to overcome the challenge?",
+    "answer": "The researchers aim to develop new approaches to densely integrating advanced materials with silicon, using 2D materials as interlayers."
+  },
+  {
+    "question": "What are the potential hurdles in traditional methods of integrating gallium nitride with silicon?",
+    "answer": "Traditional methods can be complex and costly, often requiring interlayers that introduce thermal resistance and limit device performance."
+  },
+  {
+    "question": "What is the goal of the project between Penn State and Northrop Grumman?",
+    "answer": "The project aims to explore integrating gallium nitride directly onto silicon using two-dimensional materials as interlayers."
+  },
+  {
+    "question": "What could be the impact of the team's work on data centers?",
+    "answer": "The team's work could help reduce the energy demand in data centers and contribute to a more sustainable future."
+  }
+]

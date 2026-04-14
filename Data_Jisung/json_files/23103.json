@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the process to sign in to LinkedIn?",
+    "answer": "To sign in to LinkedIn, you need to enter your email or phone number and password. If you have a LinkedIn account but haven't signed up with Apple or passkey, this is the standard method."
+  },
+  {
+    "question": "What is 'Sign in with Apple' on LinkedIn?",
+    "answer": "Sign in with Apple is an option that allows users to sign into LinkedIn using their Apple account instead of entering their email and password."
+  },
+  {
+    "question": "What is 'Sign in with a passkey' on LinkedIn?",
+    "answer": "Sign in with a passkey is another method for signing into LinkedIn, which uses a security key to authenticate the user instead of a password."
+  },
+  {
+    "question": "How can I recover my LinkedIn password if I forget it?",
+    "answer": "If you forget your LinkedIn password, you can click on 'Forgot password?' and follow the instructions to reset it. A one-time link will be sent to your primary email address."
+  },
+  {
+    "question": "What happens when I click 'Keep me logged in' on LinkedIn?",
+    "answer": "When you check 'Keep me logged in', LinkedIn will remember your login details and automatically sign you in whenever you visit the platform."
+  },
+  {
+    "question": "How can I sign up for a new LinkedIn account?",
+    "answer": "To create a new LinkedIn account, click on 'New to LinkedIn?' or 'Join now', agree to the User Agreement, Privacy Policy, and Cookie Policy, and follow the prompts to complete the registration process."
+  },
+  {
+    "question": "What should I do if I don't receive the email for password recovery?",
+    "answer": "If you don't receive the email for password recovery, check your spam folder. If it's still not there, you can click on 'Resend email' to have another one sent."
+  },
+  {
+    "question": "What are the policies I agree to when joining LinkedIn?",
+    "answer": "When you join LinkedIn, you agree to the User Agreement, Privacy Policy, and Cookie Policy. These outline the terms of use, data handling practices, and cookie usage on the platform."
+  },
+  {
+    "question": "What is the purpose of the 'Show' option on LinkedIn?",
+    "answer": "The 'Show' option on LinkedIn is likely used to reveal hidden content or details within a profile or page. However, without specific context, it's hard to provide an accurate answer."
+  }
+]

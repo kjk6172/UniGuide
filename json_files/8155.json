@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Research Security?",
+    "answer": "Research security safeguards the research enterprise from actions that could harm national security or economic competitiveness. It protects the U.S research enterprise from theft, foreign interference, and ethical violations."
+  },
+  {
+    "question": "What is disclosure management in the context of research security?",
+    "answer": "Disclosure management ensures transparency regarding researchers' affiliations and financial interests. It is important to disclose outside activities and interests as well as Other Support/Current & Pending Support to comply with U.S. federal regulations."
+  },
+  {
+    "question": "What should faculty, staff, and students do when traveling for University purposes?",
+    "answer": "Faculty, staff, and students traveling for University purposes (regardless of the funding source) must record international travel in the Global Safety Network database at least 30 days prior to departure."
+  },
+  {
+    "question": "What are the essential steps for successful international collaborations?",
+    "answer": "The essential steps for successful international collaborations include risk assessments, navigating U.S. federal compliance, and following export control guidance."
+  },
+  {
+    "question": "What are export controls in the context of research security?",
+    "answer": "Export controls are federal regulations that restrict the sharing or shipment of certain sensitive technologies, data, software, and materials to protect national security and foreign policy interests."
+  },
+  {
+    "question": "What countries are designated as 'Countries of Concern'?",
+    "answer": "The U.S. State Department designates China, Iran, North Korea, and Russia as ‘foreign countries of concern'. This designation also includes entities located outside these countries but owned, controlled, or subject to their jurisdiction."
+  },
+  {
+    "question": "Why does collaborating with individuals or entities from 'Countries of Concern' require caution?",
+    "answer": "Collaborations with individuals or entities from ‘Countries of Concern' require caution due to U.S. export control laws, potential risks, increased scrutiny by federal funding agencies, and malign foreign talent recruitment programs."
+  },
+  {
+    "question": "Can I conduct research with individuals or entities from China, Iran, North Korea, or Russia?",
+    "answer": "Collaborations with individuals or entities from these ‘countries of concern' require a Research Security and Export Control review due to U.S. export control laws and potential risks."
+  },
+  {
+    "question": "Can I continue to collaborate with a former graduate student or postdoc who is now affiliated with a university in one of the countries of concern (China, Iran, North Korea, or Russia)?",
+    "answer": "Any ongoing or new collaboration with individuals now located at institutions in China, Iran, North Korea, or Russia is subject to U.S. export control laws and potential security risks."
+  },
+  {
+    "question": "What should I do if my research falls within a designated critical or emerging technology area?",
+    "answer": "If your research falls within a designated critical or emerging technology area, please contact the Research Security Program at research-security-orp@psu.edu to determine if a review is necessary before sharing any sensitive information or materials."
+  }
+]

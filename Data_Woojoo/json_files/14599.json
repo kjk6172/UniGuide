@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the accounting faculty members at this institution?",
+    "answer": "The accounting faculty members are Khaled Abdou, Mike Simon, Lolita Paff, and Shahid Khan."
+  },
+  {
+    "question": "Which faculty member specializes in both Business and Economics?",
+    "answer": "Sudip Ghosh specializes in both Business and Economics."
+  },
+  {
+    "question": "Who are the computer science faculty members at this institution?",
+    "answer": "The computer science faculty member is Robert Zambanini."
+  },
+  {
+    "question": "Which faculty member specializes in Agricultural Economics?",
+    "answer": "Janelle Larson specializes in Agricultural Economics."
+  },
+  {
+    "question": "Who are the engineering faculty members at this institution?",
+    "answer": "The engineering faculty members are Amir Barakati, Azar Eslam Panah, Katherine Hauser, Shiyoung Lee, Dale Litwhiler, Joe Mahoney, Rungun Nathan, Matthey Rhudy, Ed Sauer, Marietta Scanlon, Allison Singles, and Terry Speicher. Robert Zambanini also teaches in the engineering department."
+  },
+  {
+    "question": "Who are the faculty members specializing in Management Information Systems?",
+    "answer": "The faculty member specializing in Management Information Systems is Sadan Kulturel-Konak."
+  },
+  {
+    "question": "Which faculty member specializes in Marketing?",
+    "answer": "Ada Leung specializes in Marketing."
+  },
+  {
+    "question": "Who are the faculty members in the Information Sciences and Technology department, excluding computer science?",
+    "answer": "The faculty members in the Information Sciences and Technology department, excluding computer science, are Michael Bartolacci, William Bowers, Abdullah Konak, Cliff Maurer, Mahdi Nasereddin."
+  },
+  {
+    "question": "Who are the faculty members specializing in Financial Services?",
+    "answer": "The faculty members specializing in Financial Services are Khaled Abdou and Sudip Ghosh."
+  },
+  {
+    "question": "Which faculty member teaches in both the Hospitality Management and Business departments?",
+    "answer": "Jinyoung Im teaches in both the Hospitality Management and Business departments."
+  }
+]

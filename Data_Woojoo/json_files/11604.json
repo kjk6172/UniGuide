@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's domain name?",
+    "answer": "LISTS.PSU.EDU"
+  },
+  {
+    "question": "Who provides and maintains this service?",
+    "answer": "Information Technology at Penn State."
+  },
+  {
+    "question": "What is the email address for comments and questions?",
+    "answer": "lsvmaint@psu.edu"
+  },
+  {
+    "question": "When does Penn State IT test systems daily?",
+    "answer": "Between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What is the purpose of the L-LABST listserv?",
+    "answer": "Not explicitly stated, but it seems to be related to the LER School Faculty & Staff."
+  },
+  {
+    "question": "How can one log in to this service?",
+    "answer": "Login is required, but no specific login process is detailed on the provided context."
+  },
+  {
+    "question": "What is the email address for L-LABST listserv owners?",
+    "answer": "One owner example provided: Owner whv <whv@example.com> (William H. Vogt)"
+  },
+  {
+    "question": "Where can one find the LISTSERV home page?",
+    "answer": "LISTS.PSU.EDU"
+  },
+  {
+    "question": "What is the copyright owner of the website?",
+    "answer": "Copyright 2020, The Pennsylvania State University"
+  },
+  {
+    "question": "Is there any information about accessibility on the website?",
+    "answer": "Yes, there is a link to PSU Accessibility."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Do the data suggest that a linear function is adequate in describing the relationship between skin cancer mortality and latitude?",
+    "answer": "Yes, it appears as if the relationship between latitude and skin cancer mortality is indeed linear."
+  },
+  {
+    "question": "Do the resulting data suggest that a linear function is adequate in describing the relationship between the length and weight of an alligator?",
+    "answer": "No, don't you think a curved function would more adequately describe the trend?"
+  },
+  {
+    "question": "Do the resulting data that appear in the following plot suggest that a linear function is adequate in describing the relationship between iron content and weight loss due to corrosion?",
+    "answer": "Yes, as in the first example, our visual inspection of the data suggests that a linear model would be adequate in describing the trend between iron content and weight loss due to corrosion."
+  },
+  {
+    "question": "Is a linear function adequate in describing the relationship between income and time to the first child?",
+    "answer": "No, the data displays a curvilinear relationship."
+  },
+  {
+    "question": "Is a linear function adequate in describing the relationship between age and length of bluegill fish?",
+    "answer": "Probably not, because the growth pattern seems steeper than the fitted line for ages 1-4 and then length seems to level out for ages 5-6."
+  },
+  {
+    "question": "Is a linear function adequate in describing the relationship between age and Gesell adaptive scores?",
+    "answer": "The linear function describes the relationship reasonably well for most of the data points but seems strongly influenced by the point for age = 42 at the far right and the point with score = 120 at the top does not seem to fit the overall trend very well."
+  },
+  {
+    "question": "What is the condition that the first simple linear regression model concerns?",
+    "answer": "The mean of the response at each predictor value should be a linear function of the predictor."
+  },
+  {
+    "question": "How can we get a good feel for the linearity condition in simple linear regression?",
+    "answer": "We can get a good feel for this condition just by looking at a simple scatter plot."
+  },
+  {
+    "question": "What is the dataset used to study the relationship between skin cancer mortality and latitude?",
+    "answer": "Skin Cancer dataset"
+  },
+  {
+    "question": "What is the dataset containing the lengths and ages of bluegill fish?",
+    "answer": "Blue Gills dataset"
+  }
+]

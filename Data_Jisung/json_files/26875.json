@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the population model for a multiple linear regression with p-1 x-variables?",
+    "answer": "The population model for a multiple linear regression model that relates a y-variable to p-1 x-variables is written as yi=β0+β1xi,1+β2xi,2+…+βp-1xi,p-1+εi. The subscript i refers to the ith individual or unit in the population."
+  },
+  {
+    "question": "What does the term 'linear' mean in 'multiple linear regression'?",
+    "answer": "The term 'linear' in 'multiple linear regression' refers to the fact that the model is linear in the parameters, β0, β1, ..., βp-1. This means that each parameter multiplies an x-variable, while the regression function is a sum of these 'parameter times x-variable' terms."
+  },
+  {
+    "question": "How many x-variables and beta parameters does the model include?",
+    "answer": "The model includes p-1 x-variables, but p regression parameters (beta) because of the intercept term β0."
+  },
+  {
+    "question": "What do the estimates of the β parameters represent?",
+    "answer": "The estimates of the β parameters are the values that minimize the sum of squared errors for the sample. Each β parameter represents the change in the mean response, E(y), per unit increase in the associated predictor variable when all the other predictors are held constant."
+  },
+  {
+    "question": "What is the formula for MSE and what does it estimate?",
+    "answer": "τ2=SSE/(n-p) estimates σ2, the variance of the errors. In the formula, n = sample size, p = number of β parameters in the model (including the intercept), and SSE = sum of squared errors."
+  },
+  {
+    "question": "What is a predicted value calculated as?",
+    "answer": "δyi=b0+b1xi,1+b2xi,2+…+bp-1xi,p-1, where the b values come from statistical software and the x-values are specified by us."
+  },
+  {
+    "question": "What is a residual term calculated as?",
+    "answer": "ei=yi-δyi, the difference between an actual and a predicted value of y."
+  },
+  {
+    "question": "What should a plot of residuals versus predicted values ideally resemble?",
+    "answer": "A plot of residuals (vertical) versus predicted values (horizontal) ideally should resemble a horizontal random band. Departures from this form indicate difficulties with the model and/or data."
+  },
+  {
+    "question": "What is the Coefficient of Determination, R-squared, and Adjusted R-squared?",
+    "answer": "R2=SSR/SSTO represents the proportion of variation in y (about its mean) 'explained' by the multiple linear regression model with predictors, x1, x2, .... Adjusted R2=1-(n-1)/(n-p)(1-R2), and is useful for model building purposes."
+  },
+  {
+    "question": "How can we determine whether a particular x-variable is making a useful contribution to the model?",
+    "answer": "Within a multiple regression model, we may want to know whether a particular x-variable is making a useful contribution to the model. To determine this, we can test H0:βi=0 vs HA:βi≠0 for each x-variable in the model."
+  }
+]

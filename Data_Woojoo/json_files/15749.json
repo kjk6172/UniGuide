@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access the PowerPoint templates provided by Penn State University?",
+    "answer": "You can access the PowerPoint templates by opening PowerPoint from the locally installed PowerPoint app on your computer, clicking on ‘New' in the left navigation, and then selecting ‘Penn State University.' Alternatively, you can use the web-based version of Office 365 by opening a new presentation, clicking on ‘Office Templates,' and then selecting ‘The Pennsylvania State University.'"
+  },
+  {
+    "question": "Where can I find the Microsoft Word templates for meeting agendas, name badges, and name tent cards provided by Penn State?",
+    "answer": "You can access the Microsoft Word templates by opening Word from the locally installed Word app on your computer, clicking ‘New' in the navigation, and then selecting ‘The Pennsylvania State University.' Unfortunately, these templates are not accessible from the Microsoft 365 Cloud version of Word at this time."
+  },
+  {
+    "question": "How can I submit a service request for IT help at Penn State?",
+    "answer": "You can submit a service request by visiting the Information Systems and Services (ISS) website and clicking on ‘Submit a Service Request.'"
+  },
+  {
+    "question": "What are some guidelines and best practices for borrowing technology equipment at Penn State?",
+    "answer": "Some guidelines and best practices for borrowing technology equipment at Penn State include reviewing the guidelines and best practices available on the ISS Intranet, ensuring that you have a valid Penn State ID, and following all checkout procedures."
+  },
+  {
+    "question": "What should I do if my technology equipment is lost, stolen, or compromised at Penn State?",
+    "answer": "If your technology equipment is lost, stolen, or compromised at Penn State, you should report it to the appropriate authorities and contact Information Systems and Services (ISS) for assistance."
+  },
+  {
+    "question": "What resources are available for promoting accessibility at Penn State?",
+    "answer": "Penn State provides a variety of resources and statements for accessibility related to print and digital materials, as well as events. Please refer to these resources when considering any sort of promotional materials."
+  },
+  {
+    "question": "What are some communication request options available at Penn State?",
+    "answer": "Some communication request options available at Penn State include submitting a service request through the Information Systems and Services (ISS) website, using Office 365 Help for Teams, OneDrive, SharePoint, Canvas Help, and Wireless support."
+  },
+  {
+    "question": "What are some guidelines and resources available for getting started with Adobe Express at Penn State?",
+    "answer": "Some guidelines and resources available for getting started with Adobe Express at Penn State include the Getting Started with Adobe Express guide, Image Release Agreement, Photography Tips, Tips for supplying a portrait or video, Photography for website components, Feature Image - Photo Breakout, Banner Image - Photo Breakout, Story Image - Spotlight Component, Image Card - Photo Breakout, Quote, Callout, Call to Action, and Link Group Components, Video Component - Photo Breakout, Call to Action - Photo Breakout."
+  },
+  {
+    "question": "What are some community guidelines for official Penn State social media accounts?",
+    "answer": "Some community guidelines for official Penn State social media accounts include the Community guidelines for official Penn State social media accounts."
+  },
+  {
+    "question": "What is an Instagram Takeover Agreement at Penn State?",
+    "answer": "An Instagram Takeover Agreement at Penn State is a document that outlines the terms and conditions for a guest or external user to take over the control of a college's official Instagram account for a specific period."
+  }
+]

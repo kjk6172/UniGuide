@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of comparing means of two dependent populations?",
+    "answer": "Comparing the means of two dependent populations is useful when a researcher is interested in determining whether the mean of one population (e.g., first-born twins' IQ) differs from another related population (e.g., second-born twins' IQ). To do this, they consider independent measurements of the differences between the two populations."
+  },
+  {
+    "question": "How can we remove the dependence between X and Y in a dependent population comparison?",
+    "answer": "By subtracting the two measurements Xi and Yi for each pair of twins i, we can create independent measurements Di = Xi - Yi."
+  },
+  {
+    "question": "What is the null hypothesis when comparing means of dependent populations?",
+    "answer": "The null hypothesis involves a single mean, denoted as μD, which is the mean of the differences (μD = μX - μY = 0)."
+  },
+  {
+    "question": "What is the test statistic used for comparing means of dependent populations?",
+    "answer": "When testing the null hypothesis H0: μD = μ0 against any alternative hypotheses, we compare the test statistic t = (bar(d) - μ0) / (sD / sqrt(n)) to a t-distribution with n - 1 degrees of freedom."
+  },
+  {
+    "question": "What is an example of comparing means of dependent populations?",
+    "answer": "An example is comparing the mean cholesterol levels reported by two laboratories (Lab 1 and Lab 2) for blood samples from the same set of people."
+  },
+  {
+    "question": "What are the critical values for rejecting the null hypothesis at the α=0.01 level when comparing means of dependent populations?",
+    "answer": "The critical region approach tells us to reject the null hypothesis if t > t0.005,9 = 3.25 or if t < -3.25."
+  },
+  {
+    "question": "What is the p-value approach for comparing means of dependent populations?",
+    "answer": "In this case, the p-value is calculated as 2 * P(T9 < -6.73). If the p-value is less than or equal to α (e.g., 0.01), we reject the null hypothesis."
+  },
+  {
+    "question": "What does Minitab output show for comparing means of dependent populations?",
+    "answer": "Minitab output includes the test statistic, p-value, and confidence intervals to help determine if there is a statistically significant difference between the means."
+  },
+  {
+    "question": "What is the conclusion from Example 10-3 in the given context?",
+    "answer": "In Example 10-3, there is a statistically significant difference at the α=0.01 level in the (population) mean cholesterol levels reported by Lab 1 and Lab 2."
+  }
+]

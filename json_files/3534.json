@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is political polarization and how does it affect legislation in the United States?",
+    "answer": "Political polarization refers to a state of extreme division between opposing sides, particularly in politics. In the context of the U.S., increased polarization can slow down the legislative process, making the passage of fewer but higher-stakes public laws likelier."
+  },
+  {
+    "question": "How many votes were held in the United States House of Representatives in 2023?",
+    "answer": "The United States House of Representatives held more than 700 votes in 2023."
+  },
+  {
+    "question": "What is punctuated equilibrium theory and how does it relate to political polarization in the U.S.?",
+    "answer": "Punctuated equilibrium theory is an idea that suggests periods of stasis or incremental changes occur over time in the American policy process, followed by occasional bigger punctuations like the passage of significant laws. As polarization increases in the U.S., these dynamics of stasis and punctuation have become more exaggerated."
+  },
+  {
+    "question": "What did the researchers focus on for their study on political polarization and policymaking?",
+    "answer": "The researchers focused on budget bills and public laws passed from 1948 through 2020, using a five-year moving average approach to calculate kurtosis (distribution of periods of stasis and punctuation) over time."
+  },
+  {
+    "question": "What is the correlation between polarization and periods of stasis and punctuation in policymaking?",
+    "answer": "The researchers found a correlation between increased polarization and longer periods of stasis, as well as the passage of fewer bills but with larger-scale changes."
+  },
+  {
+    "question": "What is the significance of understanding that government still works during periods of stasis in policymaking?",
+    "answer": "Understanding that government continues to function even during periods of stasis in policymaking is important for maintaining a healthy democracy, as it counters the belief that the government isn't doing anything for its citizens."
+  },
+  {
+    "question": "What are the researchers currently working on regarding polarization and its effects on policymaking?",
+    "answer": "The researchers are currently working on a book that examines polarization and its effects on policymaking in more detail."
+  },
+  {
+    "question": "Why is it concerning when people believe the government isn't doing anything for them?",
+    "answer": "Believing that the government isn't doing anything for them can lead to support for divisive candidates who take advantage of and perpetuate this problematic belief, which can be detrimental to a healthy democracy."
+  },
+  {
+    "question": "What factors did the researchers consider in their study on political polarization and policymaking?",
+    "answer": "The researchers considered factors such as divided government when conducting additional analyses to see if they could account for exaggerated patterns in the data."
+  }
+]

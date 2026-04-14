@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the null hypothesis in testing whether a sample represents a population when the population is 60% female and 40% male?",
+    "answer": "The null hypothesis is that the proportion of females in the population (p_F) equals 0.60."
+  },
+  {
+    "question": "What is the alternative hypothesis in testing whether a sample represents a population when the population is 60% female and 40% male?",
+    "answer": "The alternative hypothesis is that the proportion of females in the population (p_F) does not equal 0.60."
+  },
+  {
+    "question": "What is the symbol used to represent the number of females selected from a sample when testing whether a sample represents a population?",
+    "answer": "The symbol used to represent the number of females selected from a sample (Y_1) follows a binomial distribution with n trials and probability of success p_1."
+  },
+  {
+    "question": "What is the expected value of Y_1, the number of females selected from a sample when testing whether a sample represents a population?",
+    "answer": "The expected value of Y_1 (E(Y_1)) is np_1."
+  },
+  {
+    "question": "What is the variance of Y_1, the number of females selected from a sample when testing whether a sample represents a population?",
+    "answer": "The variance of Y_1 (Var(Y_1)) is np_1(1-p_1)."
+  },
+  {
+    "question": "What is the symbol used to represent the number of males selected from a sample when testing whether a sample represents a population?",
+    "answer": "The number of males selected from a sample (Y_2) follows a binomial distribution with n trials and probability of success p_2, which is equal to 1 - p_1."
+  },
+  {
+    "question": "What is the expected value of Y_2, the number of males selected from a sample when testing whether a sample represents a population?",
+    "answer": "The expected value of Y_2 (E(Y_2)) is np_2, where p_2 = 1 - p_1."
+  },
+  {
+    "question": "What is the test statistic used to determine if the observed data fits the assumed probability model when testing whether a sample represents a population?",
+    "answer": "The test statistic used is the chi-square goodness-of-fit statistic (Q_1), which is defined as Q_1 = Σ(OBSERVED - EXPECTED)^2 / EXPECTED."
+  },
+  {
+    "question": "What is the significance level used in Example 16-2 to test whether a sample represents a population?",
+    "answer": "The significance level used in Example 16-2 is 0.05."
+  }
+]

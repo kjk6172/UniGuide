@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research article?",
+    "answer": "Adverse events associated with robotic-assistance in total hip arthroplasty: an analysis based on the FDA MAUDE database"
+  },
+  {
+    "question": "Who are the authors of the research article?",
+    "answer": "S. Bradley Graefe, Gregory J. Kirchner, Natalie K. Pahapill, Hannah H. Nam, Mark L. Dunleavy, Nikkole Haines"
+  },
+  {
+    "question": "What is the journal in which the research article was published?",
+    "answer": "HIP International"
+  },
+  {
+    "question": "In what year was the research article published?",
+    "answer": "2024"
+  },
+  {
+    "question": "What is the product class used for MDR identification in this study?",
+    "answer": "orthopaedic stereotaxic equipment"
+  },
+  {
+    "question": "What was the most common reported complication in the study?",
+    "answer": "Intraoperative hardware failure (304/546, 55.7%)"
+  },
+  {
+    "question": "What was the second most common reported complication in the study?",
+    "answer": "Inaccurate cup placement (63, 11.5%)"
+  },
+  {
+    "question": "What percentage of reports involved abandoning the robot?",
+    "answer": "13.0% (71/521)"
+  },
+  {
+    "question": "What was the average surgical delay in minutes, as reported in this study?",
+    "answer": "17.9 (range 1–60) minutes"
+  },
+  {
+    "question": "What is the DOI of the research article?",
+    "answer": "https://doi.org/10.1177/11207000241263315"
+  }
+]

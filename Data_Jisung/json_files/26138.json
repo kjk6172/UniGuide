@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the critical value approach in hypothesis testing?",
+    "answer": "The critical value approach involves determining 'likely' or 'unlikely' by determining whether or not the observed test statistic is more extreme than would be expected if the null hypothesis were true. It entails comparing the observed test statistic to some cutoff value, called the 'critical value.'"
+  },
+  {
+    "question": "What are the four steps involved in using the critical value approach for any hypothesis test?",
+    "answer": "Specify the null and alternative hypotheses, Using the sample data and assuming the null hypothesis is true, calculate the value of the test statistic, Determine the critical value by finding the value of the known distribution of the test statistic such that the probability of making a Type I error — which is denoted 'alpha' (greek letter 'alpha') and is called the 'significance level of the test' — is small (typically 0.01, 0.05, or 0.10), Compare the test statistic to the critical value."
+  },
+  {
+    "question": "What is the test statistic used for conducting a hypothesis test for the population mean?",
+    "answer": "To conduct the hypothesis test for the population mean μ, we use the t-statistic: t* = (bar(x) - μ) / (s / sqrt(n)) which follows a t-distribution with n - 1 degrees of freedom."
+  },
+  {
+    "question": "What is the significance level of a test and why is it important?",
+    "answer": "The significance level of a test, denoted 'alpha' (greek letter 'alpha'), is the probability of making a Type I error. It is important because it determines the threshold for rejecting or not rejecting the null hypothesis."
+  },
+  {
+    "question": "What happens if the test statistic is more extreme than the critical value in a right-tailed test?",
+    "answer": "If the test statistic is more extreme in the direction of the alternative than the critical value, we reject the null hypothesis in favor of the alternative hypothesis."
+  },
+  {
+    "question": "What happens if the test statistic is less extreme than the critical value in a left-tailed test?",
+    "answer": "If the test statistic is less extreme than the critical value in a left-tailed test, we do not reject the null hypothesis."
+  },
+  {
+    "question": "What are the critical values for a two-tailed test and how are they determined?",
+    "answer": "For a two-tailed test, there are two critical values: one for the left-tail denoted -t(α/2, n - 1) and one for the right-tail denoted t(α/2, n - 1). The value -t(α/2, n - 1) is the t-value such that the probability to the left of it is α/2, and the value t(α/2, n - 1) is the t-value such that the probability to the right of it is α/2."
+  },
+  {
+    "question": "What is the rejection region in a hypothesis test?",
+    "answer": "The rejection region is the area in the distribution where the observed test statistic would be considered extreme, and therefore lead to rejecting the null hypothesis."
+  },
+  {
+    "question": "How can statistical software or a t-table be used in hypothesis testing?",
+    "answer": "Statistical software or a t-table can be used to find the critical value for a given significance level and degrees of freedom, which is necessary for comparing the test statistic to the critical value."
+  }
+]

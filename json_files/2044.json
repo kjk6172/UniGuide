@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Where is accessible parking available on campus?",
+    "answer": "Accessible parking is available across campus."
+  },
+  {
+    "question": "What should be displayed along with a valid Penn State parking permit for accessible parking?",
+    "answer": "A state-issued Americans with Disabilities Act (ADA) parking placard or license plate."
+  },
+  {
+    "question": "How can one find the locations and pathways of accessible parking on campus?",
+    "answer": "View Map"
+  },
+  {
+    "question": "Who should register for a Penn State faculty/staff or student parking permit?",
+    "answer": "Faculty, staff, or students"
+  },
+  {
+    "question": "What email address should an individual send a copy of their ADA placard ID card to?",
+    "answer": "[email protected]"
+  },
+  {
+    "question": "Who provides instructions for purchasing a supplemental parking permit if required?",
+    "answer": "Transportation Services"
+  },
+  {
+    "question": "What are the options for daily visitor parking and where can one find more information about rates, payments, and availability?",
+    "answer": "Daily Parking Permits"
+  },
+  {
+    "question": "Where can one find information on accessible parking for campus events like Intercollegiate Athletics, the Bryce Jordan Center, and the Center for the Performing Arts?",
+    "answer": "Event Parking page"
+  },
+  {
+    "question": "What pages should be visited for full details on accessing ADA parking at the University Park campus and getting around campus using free Campus Shuttle or CATABUS Loops and Links?",
+    "answer": "['Accessible Parking Procedures - University Park page', 'free Campus Shuttle or the CATABUS Loops and Links']"
+  }
+]

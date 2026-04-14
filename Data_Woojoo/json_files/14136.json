@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the e-mail address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does Cloudflare do to hide email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites by encoding them, making it difficult for malicious bots to access them directly."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites from malicious activities?",
+    "answer": "Cloudflare protects websites from malicious activities by providing performance, security, and threat protection services."
+  },
+  {
+    "question": "How can I reveal my IP address on this page?",
+    "answer": "Your IP address is revealed as '2604:fa00:123:82:4d7c:147e:2082:b21e'."
+  },
+  {
+    "question": "What does the Cloudflare Ray ID represent?",
+    "answer": "The Cloudflare Ray ID is a unique identifier for a request that passed through Cloudflare's network. In this case, it is '9839d3a6ed6893b6'."
+  },
+  {
+    "question": "What does the phrase 'Performance & security by Cloudflare' mean?",
+    "answer": "The phrase 'Performance & security by Cloudflare' indicates that the website is protected and optimized for performance by Cloudflare."
+  }
+]

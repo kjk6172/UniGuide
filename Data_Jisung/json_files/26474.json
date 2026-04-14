@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named MATH 230: Calculus and Vector Analysis."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 4 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers three-dimensional analytic geometry, vectors in space, partial differentiation, double and triple integrals, and integral vector calculus."
+  },
+  {
+    "question": "Who cannot enroll in this course for credit?",
+    "answer": "Students who have passed either Math 231 or MATH 232 may not schedule Math 230 or MATH 230H for credit."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "The enforced prerequisite at enrollment for this course is MATH 141 or MATH 141B or MATH 141E or MATH 141G or MATH 141H."
+  },
+  {
+    "question": "Which degree program requires MATH 230?",
+    "answer": "MATH 230 is a part of the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Are there any alternate prerequisites for MATH 141?",
+    "answer": "Yes, there are alternate prerequisites for MATH 141 which include MATH 141B, MATH 141E, MATH 141G, and MATH 141H."
+  },
+  {
+    "question": "What happens if a student has passed Math 231 or Math 232?",
+    "answer": "If a student has passed either Math 231 or Math 232, they may not schedule Math 230 or MATH 230H for credit."
+  },
+  {
+    "question": "What are the course codes for Honors Calculus and Vector Analysis?",
+    "answer": "The code for Honors Calculus and Vector Analysis is MATH 230H."
+  },
+  {
+    "question": "Can students who have passed Math 231 or Math 232 enroll in the honors version of this course?",
+    "answer": "No, students who have passed either Math 231 or Math 232 may not schedule MATH 230H for credit."
+  }
+]

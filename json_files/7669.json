@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What molecule did the human immune system evolutionarily co-opt from another biological process?",
+    "answer": "The Joining chain (J chain)"
+  },
+  {
+    "question": "What is the function of the J chain in the human immune system?",
+    "answer": "It assembles and stabilizes immunoglobin A (IgA) and immunoglobin M (IgM) antibodies, regulates their structures, and is required for their movement across mucus-producing tissue lining body structures with external exposure."
+  },
+  {
+    "question": "Where did the J chain originate from before it was co-opted by the immune system?",
+    "answer": "The CXCL chemokines, a specific family of proteins that regulate the ability of white blood cells to move throughout the body."
+  },
+  {
+    "question": "Which university did Martin F. Flajnik earn his undergraduate degree in biology?",
+    "answer": "Penn State"
+  },
+  {
+    "question": "What is the primary function of biological systems that can behave as siblings?",
+    "answer": "Borrowing something and never giving it back."
+  },
+  {
+    "question": "Which gene family was responsible for directing cells to move to the right location at the right time before the immune system co-opted it?",
+    "answer": "The CXCL chemokines"
+  },
+  {
+    "question": "What is the significance of this research finding for future therapeutics?",
+    "answer": "It may help open design pathways for personalized immune responses."
+  },
+  {
+    "question": "Which two types of antibodies does the J chain assemble and stabilize?",
+    "answer": "Immunoglobin M (IgM) and immunoglobin A (IgA)"
+  },
+  {
+    "question": "What is the significance of the second exon in both the J chain gene and the CXCL chemokine genes?",
+    "answer": "They encode the same sequence, known as the classical tripeptide Cysteine-X-Cysteine."
+  },
+  {
+    "question": "What is the implication of the bonds between the Cysteine molecules encoded by the second exon in each gene?",
+    "answer": "A chemokine can change its structure, to a large extent, and take on a new function."
+  }
+]

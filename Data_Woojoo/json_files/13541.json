@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the graduate program in Bioinformatics and Genomics?",
+    "answer": "The title of the graduate program is 'Bioinformatics and Genomics'."
+  },
+  {
+    "question": "Where are the courses for this program offered?",
+    "answer": "Courses for this program are offered at Hershey and University Park campuses."
+  },
+  {
+    "question": "What degrees can be conferred in this program?",
+    "answer": "Degrees that can be conferred are Doctor of Philosophy (Ph.D.) and Master of Science (M.S.). A joint M.D./Ph.D. with the College of Medicine is also available."
+  },
+  {
+    "question": "Who leads the Graduate Program in Bioinformatics and Genomics?",
+    "answer": "David Koslicki is the Program Head for the Graduate Program in Bioinformatics and Genomics."
+  },
+  {
+    "question": "What are the admission requirements for this program?",
+    "answer": "Applicants must complete the J. Jeffrey and Ann Marie Fox Graduate School application, pay an application fee, submit official transcripts from all post-secondary institutions attended, complete BG-specific questions on the Graduate Application, provide names and contact information for three references, and apply for a U.S. visa (international applicants only). Successful applicants generally will have a minimum 3.5 on a 4.0 scale junior/senior undergraduate grade point average, and will have completed course work in both quantitative and life science subjects."
+  },
+  {
+    "question": "What are the English proficiency test scores required for international applicants?",
+    "answer": "International applicants must have a minimum TOEFL total score of 90 with a 19 on the speaking section for the Internet-based test (iBT). Successful applicants generally have a minimum score of 100 (including 23 on the speaking component) on the Internet-based test."
+  },
+  {
+    "question": "What are the degree requirements for the Master of Science (M.S.) in Bioinformatics and Genomics?",
+    "answer": "For the M.S., a minimum of 30 credits at the 400, 500, 600, or 800 level and a 3.0 overall GPA are required. At least 18 credits in the 500 and 600 series combined (thesis option) or 500 series alone (internship plus scholarly paper option) must be included in the program. Students will indicate their preference for completing either a thesis or an internship plus a scholarly paper as part of their M.S. training."
+  },
+  {
+    "question": "What are the required courses for all Bioinformatics and Genomics master's degree students?",
+    "answer": "Required courses include BGEN 551 (Genomics), MCIBS 554 (Foundations in Data Driven Life Sciences), one of three statistics courses, BMMB 852 (Applied Bioinformatics), BIOL 405 (Molecular Evolution), BGEN 541 (Critical Analysis of Bioinformatics and Genomics Research Topics), BGEN 590 (Colloquium), MCIBS 591 (Ethics, Rigor, Reproducibility and Conduct of Research in the Life Sciences), and one elective credit chosen from a list of approved classes maintained by the graduate program office."
+  },
+  {
+    "question": "What is the culminating experience for students choosing the M.S. with thesis option?",
+    "answer": "Students choosing the M.S. with thesis option must complete original laboratory research (a minimum of 6 credits of BGEN 600) that culminates in a thesis. The thesis must be accepted by the advisers and/or committee members, the head of the graduate program, and the Graduate School, and the student must pass a thesis defense."
+  }
+]

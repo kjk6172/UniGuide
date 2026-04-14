@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done through a process called Email Protection, which obscures the actual email address and requires JavaScript to be enabled in the browser to decode it."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (9837df59f8d5d6a3 in this case) is a unique identifier assigned to each request that passes through the Cloudflare network. It helps with debugging and identifying specific requests."
+  },
+  {
+    "question": "What IP address was used to access the page?",
+    "answer": "The IP address used to access the page was 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was the email address hidden on the page?",
+    "answer": "The email address was hidden to prevent it from being accessed by malicious bots."
+  },
+  {
+    "question": "What is required to decode the hidden email address?",
+    "answer": "To decode the hidden email address, JavaScript needs to be enabled in the browser."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare provides a service that protects websites from various threats and improves their performance by acting as a reverse proxy between the visitor's browser and the website's hosting server."
+  },
+  {
+    "question": "What happens if JavaScript is not enabled in the browser?",
+    "answer": "If JavaScript is not enabled in the browser, the hidden email address will remain obscured and cannot be decoded."
+  }
+]

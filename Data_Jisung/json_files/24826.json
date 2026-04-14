@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What program offers $100 credit for the first 30 days and free access to over 30 Azure products for students?",
+    "answer": "Microsoft Azure for Students"
+  },
+  {
+    "question": "What additional credits will Microsoft offer to participating teams in the prototype and MVP phases of the challenge?",
+    "answer": "Additional credits based on team needs and goals."
+  },
+  {
+    "question": "What other benefits do students get when they sign up for Azure for Students besides free services and credit?",
+    "answer": "Access to free developer tools (formerly Imagine) and learning content within the Azure portal."
+  },
+  {
+    "question": "What is Cognitive Services in Microsoft Azure?",
+    "answer": "Cognitive Services brings AI within reach of every developer, offering APIs for embedding advanced face algorithms, speech recognition, search capabilities, etc., into apps."
+  },
+  {
+    "question": "What does the Face API offer developers in Microsoft Azure?",
+    "answer": "The cloud-based Face API provides access to advanced face algorithms for attribute detection and recognition."
+  },
+  {
+    "question": "What is Azure AI Gallery in Microsoft Azure?",
+    "answer": "Azure AI Gallery enables the community of developers and data scientists to share their analytics solutions."
+  },
+  {
+    "question": "Where can students access and manage the free services, tools, and learning content provided by the Azure for Students offer?",
+    "answer": "Azure Education Hub"
+  },
+  {
+    "question": "What is Microsoft Learn in the context of Microsoft Azure?",
+    "answer": "Microsoft Learn provides a growing set of Learning Paths delivered free of charge."
+  },
+  {
+    "question": "What is the Microsoft Professional Program in the context of Microsoft Azure?",
+    "answer": "The Microsoft Professional Program helps individuals gain technical job-ready skills and real-world experience through online courses, hands-on labs, and expert instruction."
+  },
+  {
+    "question": "What contest is designed to help students take the first steps towards creating the next big thing and offers up to $100,000 (US) in prize money?",
+    "answer": "Imagine Cup"
+  }
+]

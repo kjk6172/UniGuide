@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named ACCTG 472: Intermediate Financial Accounting II"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What subject does the course focus on?",
+    "answer": "The course focuses on Intermediate Financial Accounting II."
+  },
+  {
+    "question": "What are some specific topics covered in this course?",
+    "answer": "Topics include off-balance-sheet financing, special issues in cost capitalization, liabilities, and equities; matching; funds flow statements; statement analysis; inflation accounting."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in this course?",
+    "answer": "The enforced prerequisite at enrollment is either ACCTG 371 or ACCTG 471."
+  },
+  {
+    "question": "How many credits are required as a prerequisite for ACCTG 472?",
+    "answer": "The prerequisite for ACCTG 472 is 3 credits, which can be fulfilled by either ACCTG 371 or ACCTG 471."
+  },
+  {
+    "question": "What are the potential topics covered in ACCTG 371 or ACCTG 471?",
+    "answer": "The context does not provide specific details about the topics covered in ACCTG 371 or ACCTG 471. However, since they are prerequisites for ACCTG 472, it is likely that they cover foundational concepts in financial accounting."
+  },
+  {
+    "question": "What is the purpose of off-balance-sheet financing?",
+    "answer": "Off-balance-sheet financing refers to financial transactions or obligations that are not recorded on a company's balance sheet. The purpose can include reducing the apparent level of debt, improving liquidity ratios, and avoiding regulatory restrictions."
+  },
+  {
+    "question": "What is the significance of matching in financial accounting?",
+    "answer": "Matching is the principle that recognizes revenues and expenses in the same period they are incurred. This helps to provide a more accurate representation of a company's performance during a specific reporting period."
+  }
+]

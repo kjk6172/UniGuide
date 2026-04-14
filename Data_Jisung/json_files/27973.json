@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the program being discussed?",
+    "answer": "The program being discussed is the Bachelor of Science in Cybersecurity Analytics and Operations in the College of Information Sciences and Technology (IST)"
+  },
+  {
+    "question": "Where can students study this program?",
+    "answer": "Students can study this program at any Penn State Campus, with the end campus being Abington."
+  },
+  {
+    "question": "What is Cybersecurity Analytics and Operations?",
+    "answer": "Cybersecurity Analytics and Operations is a field that deals with the protection of computer systems, networks, programs, and data from attacks and unauthorized access. It includes the development of cyber defense tools to protect critical infrastructure as well as the analysis and mitigation of cyber threats."
+  },
+  {
+    "question": "What skills do high performing cyber analysts have?",
+    "answer": "High performing cyber analysts have a strong mathematical and computational background. They often employ computer programming and scripting to solve problems and integrate existing tools. They analyze the data they are presented with from intrusion detection sensors, firewalls, and anti-malware tools."
+  },
+  {
+    "question": "What do cybersecurity professionals protect?",
+    "answer": "Cybersecurity professionals protect organizations, companies, healthcare institutions, and government agencies from the loss of confidential data."
+  },
+  {
+    "question": "How many credits are required for the B.S. degree in Cybersecurity Analytics and Operations?",
+    "answer": "For the B.S. degree in Cybersecurity Analytics and Operations, a minimum of 123 credits is required."
+  },
+  {
+    "question": "What are some courses required for the major in Cybersecurity Analytics and Operations?",
+    "answer": "Some courses required for the major in Cybersecurity Analytics and Operations include CYBER 221, CYBER 262, CYBER 342W, CYBER 362, CYBER 366, CYBER 440, CYBER 451, CYBER 454, CYBER 456, IST 210, IST 220, IST 230, IST 432, IST 495, SRA 111, SRA 211, SRA 231, SRA 311, SRA 365."
+  },
+  {
+    "question": "What is the purpose of the General Education curriculum in this program?",
+    "answer": "The General Education curriculum provides the opportunity for students to acquire transferable skills necessary to be successful in the future and to thrive while living in interconnected contexts. It aids students in developing intellectual curiosity, a strengthened ability to think, and a deeper sense of aesthetic appreciation."
+  },
+  {
+    "question": "What is the Cultures Requirement for this program?",
+    "answer": "The Cultures Requirement for this program is 6 credits."
+  }
+]

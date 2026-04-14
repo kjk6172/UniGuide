@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access the FAQ section?",
+    "answer": "The FAQ section can be accessed by clicking on 'About' from the homepage, then selecting 'FAQ'."
+  },
+  {
+    "question": "What is required to complete a request on this platform?",
+    "answer": "To complete a request, you need to create an account which is fast and free."
+  },
+  {
+    "question": "Where can I update my contact information or customize my password?",
+    "answer": "You can update your contact information or customize your password by logging in to your 'My Account' page and choosing 'Edit Profile'."
+  },
+  {
+    "question": "What are the search options available on this platform?",
+    "answer": "The search options include searching within a specific series, repository, or across all repositories. Advanced Search is also available."
+  },
+  {
+    "question": "What is 'Digital Commons Network™'?",
+    "answer": "Digital Commons Network™ is the platform that hosts this website. It is provided by Elsevier."
+  },
+  {
+    "question": "What are the available collections on this platform?",
+    "answer": "Collections include Disciplines, Authors, Dickinson Law Authors, Author Corner, Dickinson Law Links, and Pennsylvania Research Commons."
+  },
+  {
+    "question": "Who operates Penn State Dickinson Law?",
+    "answer": "Penn State Dickinson Law is operated by Penn State University."
+  },
+  {
+    "question": "Where can I find information about the Montague Law Library?",
+    "answer": "Information about the Montague Law Library can be found under 'Dickinson Law Links' on the homepage."
+  },
+  {
+    "question": "What is the purpose of the 'Author FAQ' section?",
+    "answer": "The 'Author FAQ' section provides information and answers to frequently asked questions for authors who contribute to this platform."
+  },
+  {
+    "question": "How can I get notified about updates via email or RSS?",
+    "answer": "You can get notified about updates by selecting the 'Notify me via email or RSS' option during your search."
+  }
+]

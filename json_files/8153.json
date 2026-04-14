@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is responsible for reviewing research and teaching activities involving the use of materials that have the potential to pose a danger to health and safety at Penn State?",
+    "answer": "The Institutional Biosafety Committee (IBC)"
+  },
+  {
+    "question": "What is the primary responsibility of the Institutional Biosafety Committee (IBC) at Penn State?",
+    "answer": "To review research and teaching activities involving the use of materials that have the potential to pose a danger to the health and safety of researchers and the community as defined by Penn State Policy RP11"
+  },
+  {
+    "question": "Who should anyone utilizing regulated biohazardous materials in teaching or research at Penn State submit proposed use to for review and approval?",
+    "answer": "Institutional Biosafety Committee (IBC)"
+  },
+  {
+    "question": "What is the email address for contacting the Institutional Biosafety Committee (IBC) at Penn State?",
+    "answer": "ORP-Biosafety@psu.edu"
+  },
+  {
+    "question": "What federal policy changes to Dual Use Research of Concern (DURC) have been paused as of May 2025?",
+    "answer": "Planned May 2025 policy changes to DURC have been paused, and the IRE will review research involving DURC on a case-by-case basis"
+  },
+  {
+    "question": "What is required for federally funded researchers who work with synthetic nucleic acids and benchtop nucleic acid synthesis equipment starting from April 2025?",
+    "answer": "They will need to procure these materials from suppliers that adhere to the Framework for Nucleic Acid Synthesis Screening"
+  },
+  {
+    "question": "What is the updated University Policy RP11 regarding the use of regulated and biohazardous materials in research and instruction at Penn State?",
+    "answer": "It has been updated to clarify when Institutional Biosafety Committee (IBC) review is required and to better align the University Park and College of Medicine IBCs"
+  },
+  {
+    "question": "What type of biological biospecimens require submission to the IBC for review at Penn State?",
+    "answer": "Biological biospecimens (e.g., saliva, blood, urine, feces, rumen contents, raw milk, or unfixed tissues) collected from animals, including invertebrates, requiring handling conditions above Biosafety Level 1 are considered a regulated material and must be submitted to the IBC for review"
+  },
+  {
+    "question": "What is the purpose of the CATS Safety Submission Training at Penn State?",
+    "answer": "To give an overview of how to create and submit a protocol to the IBC for review. Participants will learn the basic steps to create and submit a biosafety protocol"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the email address."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does the 'Cloudflare Ray ID' represent in the context provided?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a request that passed through a specific data center."
+  },
+  {
+    "question": "What is the IP address shown in the context?",
+    "answer": "The IP address shown is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for websites protected by Cloudflare?",
+    "answer": "Cloudflare provides performance and security for websites protected by them."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' statement mean in the context provided?",
+    "answer": "It means that the website is protected by Cloudflare, providing both performance and security benefits."
+  },
+  {
+    "question": "Why might a website owner choose to protect their site with Cloudflare?",
+    "answer": "A website owner might choose to protect their site with Cloudflare to enhance its performance and security."
+  },
+  {
+    "question": "What does the 'You must enable Javascript in your browser in order to decode the e-mail address' statement mean?",
+    "answer": "This statement means that JavaScript needs to be enabled in the browser to decode and view the email address on a Cloudflare-protected website."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the Program Co-Coordinator for Information Technology at the faculty?",
+    "answer": "Wei-Fan Chen"
+  },
+  {
+    "question": "What are Wei-Fan Chen's roles in the faculty?",
+    "answer": "Professor, Information Technology (x2)"
+  },
+  {
+    "question": "Who is another Program Co-Coordinator for Information Technology at the faculty?",
+    "answer": "Brian Reese"
+  },
+  {
+    "question": "What is Brian Reese's role in the faculty?",
+    "answer": "Lecturer, Information Technology"
+  },
+  {
+    "question": "What section of the website provides information about careers in Information Technology?",
+    "answer": "Careers in Information Technology"
+  },
+  {
+    "question": "Where can one find a sample of courses offered in the Information Technology program?",
+    "answer": "Information Technology Course Sampler"
+  },
+  {
+    "question": "What section of the website provides information about the faculty members for Information Technology?",
+    "answer": "Information Technology Faculty"
+  },
+  {
+    "question": "Are there multiple professors listed for Information Technology on the website?",
+    "answer": "Yes, two are mentioned: Wei-Fan Chen and (implicitly) Brian Reese"
+  },
+  {
+    "question": "Is there a section dedicated to the faculty members of Computer Science on the website?",
+    "answer": "No, only Information Technology faculty members are listed"
+  },
+  {
+    "question": "What is one key difference between Wei-Fan Chen and Brian Reese's roles in the faculty?",
+    "answer": "While both are Program Co-Coordinators for Information Technology, Wei-Fan Chen is also a Professor of Information Technology twice, whereas Brian Reese is listed as a Lecturer of Information Technology"
+  }
+]

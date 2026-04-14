@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's title?",
+    "answer": "The website's title is not explicitly stated, but it can be inferred as 'LISTSERV Archives - Penn State IT'."
+  },
+  {
+    "question": "Where can users log in to access the LISTSERV web interface?",
+    "answer": "Users can log in at <https://lists.psu.edu>."
+  },
+  {
+    "question": "What is the purpose of the 'Login Required' section on the website?",
+    "answer": "The 'Login Required' section indicates that users need to log in to access certain parts of the LISTSERV web interface."
+  },
+  {
+    "question": "What services might not be available during Penn State IT's system tests between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "One or more services may not be available during Penn State IT's system tests between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "How can users contact for comments and questions about the service?",
+    "answer": "Users can contact <lsvmaint@psu.edu> for comments and questions about the service."
+  },
+  {
+    "question": "What is the copyright owner of the website?",
+    "answer": "The copyright owner of the website is 'The Pennsylvania State University'."
+  },
+  {
+    "question": "Where can users find the privacy and legal statements on the website?",
+    "answer": "Users can find the privacy and legal statements by clicking on the link provided at the bottom of the page."
+  },
+  {
+    "question": "What is the purpose of the 'Register' section on the website?",
+    "answer": "The 'Register' section allows users to subscribe or unsubscribe from the LISTSERV service."
+  },
+  {
+    "question": "How can users recover their password if they forget it?",
+    "answer": "Users can click on the 'Forgot Password?' link to recover their password."
+  },
+  {
+    "question": "What is the home page of the LISTSERV service?",
+    "answer": "The home page of the LISTSERV service is at <https://lists.psu.edu>."
+  }
+]

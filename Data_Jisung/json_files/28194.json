@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What type of event were gravitational waves detected on April 25, 2019?",
+    "answer": "The event was likely a collision of two neutron stars."
+  },
+  {
+    "question": "How many times is the combined mass of the merged bodies in GW190425 compared to the mass of our sun?",
+    "answer": "The combined mass is about 3.4 times the mass of our sun."
+  },
+  {
+    "question": "What is unusual about the mass of GW190425 compared to known binary neutron star systems in our galaxy?",
+    "answer": "GW190425 has a larger total mass than any other known neutron star binaries."
+  },
+  {
+    "question": "What are neutron stars and how do they form?",
+    "answer": "Neutron stars are the dense remnants of dying stars that undergo catastrophic explosions as they collapse at the end of their lives. They can form in binary systems of massive stars or when two separately formed neutron stars come together within a dense stellar environment."
+  },
+  {
+    "question": "What happened during the collision of two neutron stars?",
+    "answer": "When two neutron stars spiral together, they undergo a violent merger that sends gravitational shudders through the fabric of space and time."
+  },
+  {
+    "question": "Why did the April 2019 merger not result in any light being detected?",
+    "answer": "The collision produced an object with an unusually high mass, which could have made it difficult for light to be emitted."
+  },
+  {
+    "question": "What is multi-messenger astronomy and why is it significant?",
+    "answer": "Multi-messenger astronomy is the study of different types of signals from cosmic events, such as gravitational waves and light. The first observation of a neutron star-neutron star merger marked the first time that both gravitational waves and light were detected from the same cosmic event."
+  },
+  {
+    "question": "What is the significance of GW190425 for future gravitational-wave observations?",
+    "answer": "GW190425 could point towards a new class of binary neutron star systems and suggest that more data and new models are needed to explain its unexpectedly high mass."
+  },
+  {
+    "question": "What is the role of Penn State in LIGO research?",
+    "answer": "Penn State researchers are part of the LIGO Scientific Collaboration, which includes approximately 1,300 scientists from around the world. The university's LIGO group developed an analysis that was used to detect and alert on gravitational-wave events in near real time."
+  },
+  {
+    "question": "What is the significance of the April 2019 event for multi-messenger astronomy?",
+    "answer": "Although the April 2019 merger did not result in any light being detected, through an analysis of the gravitational-wave data, researchers have learned that the collision produced an object with an unusually high mass. This could provide valuable information for future multi-messenger astronomy observations."
+  }
+]

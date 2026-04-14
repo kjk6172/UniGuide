@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is leading the research team for the $1 million grant to revolutionize metal additive manufacturing?",
+    "answer": "Christopher Kube, associate professor of engineering science and mechanics at Penn State"
+  },
+  {
+    "question": "Which universities are represented in the research team?",
+    "answer": "Penn State and Northwestern University"
+  },
+  {
+    "question": "What is the goal of the research project?",
+    "answer": "Develop a method to detect, measure, and localize porosity defects inside 3D-printed metal parts while they are being made."
+  },
+  {
+    "question": "How will acoustic sensors and ultrasonic microphones be used in the research?",
+    "answer": "They will be used to detect and measure pores during the print process."
+  },
+  {
+    "question": "What is the unique aspect of the research?",
+    "answer": "Collaboration with Tao Sun and the Advanced Photon Source (APS) at Argonne National Laboratory."
+  },
+  {
+    "question": "How do these advancements aim to improve efficiency, quality control, and reliability of 3D-printed metal parts?",
+    "answer": "They enable accurate and viable downstream modeling of microstructure and mechanical properties like part strength."
+  },
+  {
+    "question": "Where will the technique be developed and demonstrated?",
+    "answer": "At Penn State and at APS"
+  },
+  {
+    "question": "How does this grant correspond to the SURGE program's goals?",
+    "answer": "It is part of a revolution in 3D printing supported by DARPA."
+  },
+  {
+    "question": "What are some of the areas of research at the intersection of which the Kube, Beese, Argüelles and Sun research groups collaborate?",
+    "answer": "Advanced manufacturing, material science, acoustics, and synchrotron X-ray research."
+  },
+  {
+    "question": "What is the timeframe for the research project?",
+    "answer": "The project is a two-year grant."
+  }
+]

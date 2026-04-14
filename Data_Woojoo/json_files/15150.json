@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is WFS 408: Mammalogy"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "Which department does this course belong to?",
+    "answer": "This course belongs to the WFS department."
+  },
+  {
+    "question": "What is the enforced prerequisite for this course at enrollment?",
+    "answer": "The enforced prerequisite for this course at enrollment is BIOL 110."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Topics covered in this course include Identification, Systematics, Characteristics, Adaptations, Ecology, Behavior, Natural History and Conservation, and Socio-Economic Aspects of Mammals."
+  },
+  {
+    "question": "How many credits does BIOL 110 have?",
+    "answer": "The number of credits for BIOL 110 is not specified in the provided context."
+  },
+  {
+    "question": "What department does BIOL 110 belong to?",
+    "answer": "The department that BIOL 110 belongs to is not specified in the provided context."
+  },
+  {
+    "question": "Are there any other prerequisites for WFS 408 besides BIOL 110?",
+    "answer": "No additional prerequisites for WFS 408 are mentioned in the provided context."
+  },
+  {
+    "question": "What is the focus of WFS 408: Mammalogy?",
+    "answer": "The focus of WFS 408: Mammalogy is on the identification, systematics, characteristics, adaptations, ecology, behavior, natural history and conservation, and socio-economic aspects of mammals."
+  },
+  {
+    "question": "What is the purpose of BIOL 110 as a prerequisite for WFS 408?",
+    "answer": "The purpose of BIOL 110 as a prerequisite for WFS 408 is not specified in the provided context."
+  }
+]

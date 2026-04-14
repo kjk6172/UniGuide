@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in to the LISTSERV web interface?",
+    "answer": "Logging in to the LISTSERV web interface allows access to its features, such as managing subscriptions, sending emails to lists, and viewing archives."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found under the 'LISTSERV Archives' section on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How do I register for a new account on LISTSERV?",
+    "answer": "Registration can be done by clicking on the 'Register' button, providing an email address and password, and confirming the registration through the provided instructions."
+  },
+  {
+    "question": "What should I do if I forget my password for LISTSERV?",
+    "answer": "If you forget your password, you can click on the 'Forgot Password?' link to recover it."
+  },
+  {
+    "question": "Where is the LISTS.PSU.EDU home page located?",
+    "answer": "The LISTS.PSU.EDU home page can be found at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV systems?",
+    "answer": "The LISTSERV systems are provided and maintained by Information Technology at Penn State, with daily testing conducted between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What happens during the testing period for LISTSERV systems?",
+    "answer": "During the testing period (5:00 a.m. to 7:00 a.m.), one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about LISTSERV?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements for LISTSERV?",
+    "answer": "The privacy and legal statements for LISTSERV can be found under the 'Privacy and Legal Statements' section on the LISTSERV home page."
+  },
+  {
+    "question": "Who owns the copyright for LISTSERV?",
+    "answer": "The copyright for LISTSERV is owned by The Pennsylvania State University, as indicated by the ©Copyright 2020 statement on the website."
+  }
+]

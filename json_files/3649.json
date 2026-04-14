@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the new study led by researchers at Penn State?",
+    "answer": "The study focuses on how insecticides, even sublethal doses, can negatively affect pollinators by disrupting the mating process."
+  },
+  {
+    "question": "Which journal did the study get published in?",
+    "answer": "The study was published in the journal Science of The Total Environment."
+  },
+  {
+    "question": "What is imidacloprid, and why is it significant in this study?",
+    "answer": "Imidacloprid is a neonicotinoid that is among the most widely used insecticides globally. The study looked at its effects on bumble bees."
+  },
+  {
+    "question": "What were the findings regarding successful mating in bumble bees?",
+    "answer": "Exposure to imidacloprid reduced successful mating in bumble bees and altered the chemical signaling of both males and gynes."
+  },
+  {
+    "question": "How did the study impact on sperm viability in males and lipid storage in gynes?",
+    "answer": "The study negatively impacted both sperm viability in males and lipid storage in gynes."
+  },
+  {
+    "question": "What could be the implications of these findings for future research and pesticide use in agroecosystems?",
+    "answer": "The findings could help drive future research and help evaluate the costs and benefits of pesticide use in agroecosystems."
+  },
+  {
+    "question": "Why are pollinators such as bees facing global declines?",
+    "answer": "Pollinators are facing global declines due to multiple factors, including pesticides — including neonicotinoids — among the key suspects."
+  },
+  {
+    "question": "How do pesticides affect pollinators according to Etya Amsalem?",
+    "answer": "According to Etya Amsalem, pesticide effects on pollinators have been studied extensively, but the focus usually has been on obvious short-term impacts. The interest for this study was in examining fitness outcomes that are not immediately apparent and take time to influence population health and size."
+  },
+  {
+    "question": "What were the findings regarding the effect of imidacloprid on male bees?",
+    "answer": "Exposure to imidacloprid reduced the total amount of sperm and sperm viability in males by 41% and 7%, respectively."
+  },
+  {
+    "question": "Who helped support this research, and who were the co-authors of the paper?",
+    "answer": "The U.S. Department of Agriculture's National Institute of Food and Agriculture helped support this research. Cameron Murray and Freddy Purnell — who were both undergraduate research assistants at Penn State at the time of study — also co-authored this paper."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who engages in research on big data?",
+    "answer": "Engineering Faculty"
+  },
+  {
+    "question": "What is one of the topics researched by the engineering faculty in the area of artificial intelligence?",
+    "answer": "Artificial Intelligence"
+  },
+  {
+    "question": "Which topic does the engineering faculty research related to cybersecurity?",
+    "answer": "Cybersecurity"
+  },
+  {
+    "question": "What is one of the areas researched by the engineering faculty in the context of the Internet of Things?",
+    "answer": "Internet of Things"
+  },
+  {
+    "question": "In what field does the engineering faculty conduct research on data analysis?",
+    "answer": "Data Analysis"
+  },
+  {
+    "question": "What is one of the topics researched by the engineering faculty in the area of software engineering?",
+    "answer": "Software Engineering"
+  },
+  {
+    "question": "Which topic does the engineering faculty research related to data mining?",
+    "answer": "Data Mining"
+  },
+  {
+    "question": "What is one of the areas researched by the engineering faculty in the context of system modeling and simulation?",
+    "answer": "System Modeling and Simulation"
+  },
+  {
+    "question": "In what field does the engineering faculty conduct research on engineering creativity?",
+    "answer": "Engineering Creativity"
+  },
+  {
+    "question": "What is one of the topics researched by the management faculty in the area of organizational behavior?",
+    "answer": "Organizational Behavior"
+  }
+]

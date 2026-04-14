@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is prompt engineering?",
+    "answer": "Prompt engineering is the process of designing effective inputs — or ‘prompts' — that guide AI systems like ChatGPT to produce better responses."
+  },
+  {
+    "question": "Who led research on HRScene at Penn State?",
+    "answer": "Yusen Zhang, a computer science doctoral candidate, led research on HRScene."
+  },
+  {
+    "question": "What is the purpose of GReaTerPrompt?",
+    "answer": "GReaTerPrompt is a user-friendly and open-source toolkit built on the GReaTer method, which enables models to automatically generate and refine prompts for a wide range of tasks."
+  },
+  {
+    "question": "What are some real-world applications that could benefit from GReaTer?",
+    "answer": "Real-world applications that could benefit include AI-powered tutors, writing assistants, customer support agents and any tool that needs to adapt quickly to different users or topics without manual reprogramming."
+  },
+  {
+    "question": "What is HRScene used for?",
+    "answer": "HRScene is a new benchmark developed to evaluate how well modern vision-language models can understand high-resolution, information-dense images with millions of pixels."
+  },
+  {
+    "question": "What are the potential impacts of accurate and efficient high-resolution image processing?",
+    "answer": "The potential impact spans many scientific and social domains, including healthcare, agriculture, environmental science, public safety, and astronomy."
+  },
+  {
+    "question": "Who are the co-authors at Penn State for these AI optimization papers?",
+    "answer": "The co-authors at Penn State include Wenpeng Yin, assistant professor of computer science; Yusen Zhang, a computer science doctoral candidate who led research on HRScene; Sarkar Snigdha Sarathi Das, a computer science doctoral candidate who led research on GReaTer; Wenliang Zheng, a third-year computer science undergraduate student who led research on GreaTerPrompt; doctoral candidates Ryo Kamoi, Xiaoxin Lu, Nan Zhang, Ranran Haoran Zhang, Hao Zhou, Zhuoyang Zou, Shu Zhao, Vipul Gupta and Renze Lou; and graduate students Avitej Iyer and Aashrith Madasu."
+  },
+  {
+    "question": "What conferences will the papers be published at?",
+    "answer": "The papers are set to be published at the 63rd Annual Meeting of the Association for Computational Linguistics, the 2025 International Conference on Computer Vision, and the 13th International Conference on Learning Representations."
+  },
+  {
+    "question": "What is the key strategy for everyday users to write better prompts for an AI system?",
+    "answer": "The key strategies are to be clear, specific and goal-oriented — don't be afraid to try multiple prompt versions to refine the results."
+  }
+]

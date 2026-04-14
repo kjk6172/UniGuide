@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the new technique that allows for technicolor imaging of degenerative joint disease?",
+    "answer": "The new technique is a photon-counting CT scanner that uses novel contrast agents to observe multiple biological processes, revealing evidence of osteoarthritis."
+  },
+  {
+    "question": "What two proteins are the contrast agents targeting in osteoarthritis?",
+    "answer": "The contrast agents are targeting aggrecan and aggrecanase in cartilage tissue."
+  },
+  {
+    "question": "What is the advantage of using a photon-counting CT scanner over traditional CT scanners?",
+    "answer": "A photon-counting CT scanner has a far wider ability to separate various components at a higher resolution and in designated colors compared to traditional CT scanners."
+  },
+  {
+    "question": "What are the two K-edge metal nanoprobes made of?",
+    "answer": "The two K-edge metal nanoprobes are made of praseodymium and hafnium."
+  },
+  {
+    "question": "What is the role of aggrecan in cartilage tissue?",
+    "answer": "Aggrecan helps provide structure and the ability to bear weight to cartilage, and it is abundant in healthy joints and in early stages of osteoarthritis."
+  },
+  {
+    "question": "What is the role of aggrecanase in cartilage tissue?",
+    "answer": "Aggrecanase cleaves aggrecan and limits cartilage's abilities, and it is abundant in the late stages of osteoarthritis."
+  },
+  {
+    "question": "What is the advantage of using K-edge imaging for disease progression tracking?",
+    "answer": "K-edge imaging can potentially be used to image multiple biological targets, thus enabling disease progression tracking over time by measuring the ratio of protein expression."
+  },
+  {
+    "question": "What are some clinical applications of photon-counting CT scanning?",
+    "answer": "Photon-counting CT scanning offers several clinical applications derived from such advantages as immunity to electronic noise and high-resolution imaging without compromising quantum efficiency."
+  },
+  {
+    "question": "What is the significance of the research in detecting critical stages of osteoarthritis before symptom development?",
+    "answer": "The research has the potential to determine the success of this field, as it shows the ability to detect critical stages of osteoarthritis before symptom development and clinical presentation with advanced stages."
+  },
+  {
+    "question": "Who are some contributors from Penn State to the research?",
+    "answer": "Some contributors from Penn State include Nivetha Gunaseelan, Dipanjan Pan, Pranay Saha, Teresa Aditya, Parikshit Moitra, and Fadia Kamal."
+  }
+]

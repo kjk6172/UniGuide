@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who was the first person to 'see' an atom?",
+    "answer": "Erwin W. Müller"
+  },
+  {
+    "question": "Where did Erwin W. Müller work when he 'saw' an atom for the first time?",
+    "answer": "Osmond Laboratory on Penn State's University Park campus"
+  },
+  {
+    "question": "What tool did Erwin W. Müller use to 'see' tungsten atoms in 1955?",
+    "answer": "Field ion microscope"
+  },
+  {
+    "question": "What was the significance of Erwin W. Müller's work on atomic resolution imaging?",
+    "answer": "Müller's work helped jumpstart a revolution in resolution. Since 1955, atomic resolution imaging has advanced to not only being able to visualize individual atoms, but also to perform electron microscopy to reveal the crystal structure of materials at the atomic scale; atomic spectroscopy to determine atomic-bonding and elemental compositions of materials; and surface reconstruction to visualize how atoms interact in 3D."
+  },
+  {
+    "question": "Who was Kanwar Bahadur, and what role did he play in Erwin W. Müller's work?",
+    "answer": "Kanwar Bahadur was Müller's graduate student at the time who experimented with using liquid nitrogen to cool the tungsten tip of the field ion microscope to try and increase the resolution to finally achieve atomic resolution."
+  },
+  {
+    "question": "How did the field ion microscope work?",
+    "answer": "The field ion microscope worked by taking a sharp metal tip — made of tungsten for these first images — and placing it an ultra-high glass vacuum chamber. The chamber was then backfilled with helium gas, and the tip was cooled with liquid nitrogen. Once cooled, a positive voltage was applied to the tip and tungsten ions were repelled from the tip. Collecting these ions via a phosphor screen resulted in a magnified image at an atomic resolution of individual atoms."
+  },
+  {
+    "question": "Who is Mauricio Terrones, and what is his significance in the context of Erwin W. Müller's work?",
+    "answer": "Mauricio Terrones is George A. and Margaret M. Downsbrough Head of the Department of Physics, Evan Pugh University Professor, and professor of chemistry and of materials science and engineering at Penn State. He stated that Müller's work helped jumpstart a revolution in resolution."
+  },
+  {
+    "question": "What is the Materials Characterization Laboratory at Penn State?",
+    "answer": "The Materials Characterization Laboratory at Penn State hosts researchers studying chemistry, physics and more, who continue to push the boundaries and applications of atomic and nanoscale resolution imaging."
+  },
+  {
+    "question": "Who invented the atom probe field ion microscope?",
+    "answer": "John A. Panitz and Erwin W. Müller"
+  },
+  {
+    "question": "What accolades did Erwin W. Müller receive for his work?",
+    "answer": "Müller was elected to the National Academy of Engineering and the National Academy of Sciences."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the two alternative methods for testing whether a linear association exists between predictor x and response y in a simple linear regression model?",
+    "answer": "The two alternative methods are the t-test for the slope and the analysis of variance (ANOVA) F-test."
+  },
+  {
+    "question": "How can we translate the research question 'Is there a (linear) relationship between skin cancer mortality and latitude?' into a statistical procedure?",
+    "answer": "We could estimate the regression line and then use the t-test to determine if the slope, β1, of the population regression line, is 0."
+  },
+  {
+    "question": "What are the hypotheses for the linear lack of fit test?",
+    "answer": "H0: There is no lack of linear fit.\nHA: There is a lack of linear fit."
+  },
+  {
+    "question": "What is one objective upon completion of Lesson 2: SLR Model Evaluation?",
+    "answer": "Upon completion, you should be able to calculate confidence intervals and conduct hypothesis tests for the population intercept β0 and population slope β1 using Minitab's regression analysis output."
+  },
+  {
+    "question": "What is the ratio used in the analysis of variance F-test to conduct the test?",
+    "answer": "The ratio used is MSR/MSE (Mean Square Regression divided by Mean Square Error)."
+  },
+  {
+    "question": "What scientific questions can be answered with the analysis of variance F-test?",
+    "answer": "Scientific questions that can be answered include whether there is a linear relationship between a predictor x and a response y."
+  },
+  {
+    "question": "What is the difference between the t-test and the F-test for testing H0: β1 = 0?",
+    "answer": "The t-test tests the null hypothesis for a single sample, while the F-test compares two samples."
+  },
+  {
+    "question": "What does the linear lack of fit test provide evidence against?",
+    "answer": "The linear lack of fit test provides evidence against linearity."
+  },
+  {
+    "question": "What is the decomposition of the error sum of squares in the derivation of the linear lack of fit test?",
+    "answer": "The error sum of squares is decomposed into a component due to the predictor x and a component due to random error."
+  },
+  {
+    "question": "What does the t-test for testing that β1 = 0, the F-test for testing that β1 = 0, and the t-test for testing that ρ = 0 yield similar results?",
+    "answer": "They all provide information about whether there is a linear relationship between predictor x and response y."
+  }
+]

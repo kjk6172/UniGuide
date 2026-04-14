@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What do the parameters b0 and b1 estimate in the simple linear regression model?",
+    "answer": "In the simple linear regression model, the parameter b0 estimates the population intercept (β0), while the parameter b1 estimates the population slope (β1)."
+  },
+  {
+    "question": "How is the least squares regression line estimated from a sample of data?",
+    "answer": "The least squares regression line is estimated by finding the line that minimizes the sum of the squared differences between the observed data points and the predicted values."
+  },
+  {
+    "question": "What is the population regression line in the simple linear regression model?",
+    "answer": "The population regression line (μY=E(Y)=β0 + β1x) summarizes the trend between the predictor x and the mean of the responses (μY)."
+  },
+  {
+    "question": "What is the simple linear regression model?",
+    "answer": "The simple linear regression model consists of four conditions: Linear Function, Independence, Normally Distributed errors, and Equal variances. These conditions are often remembered by the mnemonic 'LINE'."
+  },
+  {
+    "question": "What is the error in the simple linear regression model?",
+    "answer": "The error (εi) in the simple linear regression model represents the difference between the observed response and the predicted value from the least squares regression line."
+  },
+  {
+    "question": "Why do we need assumptions in the simple linear regression model?",
+    "answer": "We need assumptions in the simple linear regression model to make inferences about the population parameters (β0 and β1) based on a sample of data."
+  },
+  {
+    "question": "What does it mean for errors to be independently distributed?",
+    "answer": "Errors are said to be independently distributed if the error for one observation is not related to the error for another observation."
+  },
+  {
+    "question": "Why do we assume equal variances in the simple linear regression model?",
+    "answer": "We assume equal variances (denoted σ2) in the simple linear regression model because it simplifies the estimation and testing procedures, and helps ensure that the residuals are normally distributed."
+  },
+  {
+    "question": "What is the purpose of the least squares regression line?",
+    "answer": "The least squares regression line is used to estimate the population regression line (μY=E(Y)=β0 + β1x) based on a sample of data."
+  },
+  {
+    "question": "What does it mean for errors to be normally distributed in the simple linear regression model?",
+    "answer": "We assume that the errors (εi) are normally distributed because this assumption simplifies the estimation and testing procedures, and helps ensure that the residuals are normally distributed."
+  }
+]

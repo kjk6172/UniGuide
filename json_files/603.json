@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the lab's current research in NLP?",
+    "answer": "The lab is currently working on application of NLP techniques to education, such as automated content analysis of students' summaries for their understanding of a text or curriculum; on NLP and knowledge exploration, such as analysis of whether a knowledge source is relevant to an input natural language question; and dialogue policies that adapt continuously based on interaction properties."
+  },
+  {
+    "question": "What department does the lab collaborate with?",
+    "answer": "The lab collaborates with faculty and students in many departments."
+  },
+  {
+    "question": "How can one contact the lab?",
+    "answer": "One can contact the lab at nlp.at.pennstate@gmail.com"
+  },
+  {
+    "question": "What are some examples of questions directed at computational models of language use that the lab addresses?",
+    "answer": "To address these and other questions directed at computational models of language use, the lab collaborates with faculty and students in many departments."
+  },
+  {
+    "question": "What is the goal of the research on automated content analysis of students' summaries?",
+    "answer": "The goal of the research on automated content analysis of students' summaries is to assess their understanding of a text or curriculum."
+  },
+  {
+    "question": "What is the aim of the research on NLP and knowledge exploration?",
+    "answer": "The aim of the research on NLP and knowledge exploration is to analyze whether a knowledge source is relevant to an input natural language question."
+  },
+  {
+    "question": "What does the research on dialogue policies entail?",
+    "answer": "The research on dialogue policies involves creating policies that adapt continuously based on interaction properties."
+  },
+  {
+    "question": "How can one learn more about the lab's work?",
+    "answer": "One can learn more by visiting the lab's website."
+  },
+  {
+    "question": "What is the email address for the lab?",
+    "answer": "The email address for the lab is nlp.at.pennstate@gmail.com"
+  },
+  {
+    "question": "What kind of questions can be addressed by the lab's computational models of language use?",
+    "answer": "The lab addresses a wide range of questions directed at computational models of language use, such as those related to education, knowledge exploration, and dialogue policies."
+  }
+]

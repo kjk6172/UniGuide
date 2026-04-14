@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is R?",
+    "answer": "R is a language and environment for statistical computing and graphics."
+  },
+  {
+    "question": "Where can I obtain a copy of the R applications?",
+    "answer": "R is free software - see The R Project for Statistical Computing website for the terms of use. You can download the most recent version from their site, and you will need to choose a 'CRAN Mirror'."
+  },
+  {
+    "question": "How do I launch R programs?",
+    "answer": "In R, you can enter each line of code at the prompt in a step-by-step approach. You may also save R programs as simple text files to open in a separate window so that you can enter multiple lines of code at once and save your commands."
+  },
+  {
+    "question": "What are some popular commands used to read data into R?",
+    "answer": "Two popular commands used in examples presented are read.table and scan."
+  },
+  {
+    "question": "What is a development environment for R?",
+    "answer": "The development environment is the application that you will use to open, edit, and execute R programs. We recommend one called RStudio."
+  },
+  {
+    "question": "How do I install RStudio?",
+    "answer": "You need to have R installed first. Then download RStudio from the RStudio Website, select the installer link that corresponds to your operating system (e.g., Windows, Mac OSX)."
+  },
+  {
+    "question": "Where can I find help understanding a command or its syntax in R?",
+    "answer": "If you need help understanding a command or its syntax, type either ?command or help(command) and R will display the help available on this topic."
+  },
+  {
+    "question": "What are some helpful resources for learning more about R?",
+    "answer": "The Department of Statistics offers two 1 credit online courses, STAT 484: Topics in R: Statistical Language and STAT 485 - Intermediate Topics in R Statistical Language. DataCamp offers a free Introduction to R course and many additional courses with a subscription."
+  },
+  {
+    "question": "What is Swirl?",
+    "answer": "Swirl: Learn R, in R."
+  }
+]

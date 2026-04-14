@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is an autoclave?",
+    "answer": "An autoclave, also known as a steam sterilizer, is scientific equipment used by biology and other life science laboratories for sterilizing research materials and decontaminating waste."
+  },
+  {
+    "question": "What are the A.S.M.E. specifications for autoclaves?",
+    "answer": "Autoclaves must be manufactured to American Society of Mechanical Engineers (A.S.M.E.) specifications."
+  },
+  {
+    "question": "Who certifies autoclaves in Pennsylvania?",
+    "answer": "Autoclaves must be inspected and certified by the Pennsylvania Department of Labor and Industry (L & I)."
+  },
+  {
+    "question": "What is the inspection requirement for new autoclaves?",
+    "answer": "All new autoclaves must be inspected prior to operation."
+  },
+  {
+    "question": "Are there any exemptions from L & I inspection for autoclaves?",
+    "answer": "Autoclaves with chambers less than 5 cubic feet in size that run off of house steam are exempt from L & I inspection. Autoclaves of that size that have their own steam generator built in must still be inspected."
+  },
+  {
+    "question": "What is the inspection requirement for autoclaves larger than 5 cubic feet?",
+    "answer": "All autoclaves larger than 5 cubic feet, regardless of steam source, must be inspected by L & I."
+  },
+  {
+    "question": "Who should be contacted for additional information on autoclaves?",
+    "answer": "For additional information, contact EHS."
+  },
+  {
+    "question": "How can one find quick links related to laboratory and research safety?",
+    "answer": "Quick Links can be found on the website for additional resources related to laboratory and research safety."
+  },
+  {
+    "question": "Who is the contact person for the department of laboratory and research safety?",
+    "answer": "Diann Stedman is the contact person for the department of laboratory and research safety. Her email is [email protected] and her phone number is 814-865-6391."
+  },
+  {
+    "question": "Where can one find information on contact lens use in chemical environments?",
+    "answer": "Information on contact lens use in chemical environments can be found under the 'Additional Information' section of the website."
+  }
+]

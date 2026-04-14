@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How do you perform a Z-test for a single proportion in Minitab using the lung cancer example?",
+    "answer": "Under the Stat menu, select Basic Statistics, and then 1 Proportion.... Click on the radio button labeled Summarized data. In the box labeled Number of events, type in the number of successes or events of interest, and in the box labeled Number of trials, type in the sample size n. Click on the box labeled Perform hypothesis test, and in the box labeled Hypothesized proportion, type in the value of the proportion assumed in the null hypothesis. Click on the button labeled Options... In the pop-up window that appears, for the box labeled Alternative, select either less than, greater than, or not equal depending on the direction of the alternative hypothesis. Click on the box labeled Use test and interval based on normal distribution. Then, click OK to return to the main pop-up window."
+  },
+  {
+    "question": "What information should be entered in the boxes labeled Events and Trials when performing a Z-test for comparing two population proportions in Minitab?",
+    "answer": "In the boxes labeled Events, type in the number of successes or events of interest for both the First and Second samples. And in the boxes labeled Trials, type in the size n1 of the First sample and the size n2 of the Second sample."
+  },
+  {
+    "question": "What is the default value for the box labeled Test difference when performing a Z-test for comparing two population proportions in Minitab?",
+    "answer": "The default value is 0.0, which means that we are interested in testing for the equality of the population proportions."
+  },
+  {
+    "question": "What does the box labeled Alternative represent when performing a Z-test for comparing two population proportions in Minitab?",
+    "answer": "The box labeled Alternative represents the direction of the alternative hypothesis. You can select either less than, greater than, or not equal depending on the research question."
+  },
+  {
+    "question": "What does the output 'Test of P = 0.9 vs p < 0.9' mean in Minitab?",
+    "answer": "This output means that Minitab is testing whether the population proportion (P) is equal to 0.9 against the alternative hypothesis that it is less than 0.9."
+  },
+  {
+    "question": "What does the output 'Sample X N Sample P 1 128 150 0.853333' mean in Minitab?",
+    "answer": "This output means that in the first sample, there were 128 successes or events of interest out of a total of 150 trials, resulting in a sample proportion of 0.853333."
+  },
+  {
+    "question": "What does the output '95% Upper Bound' represent in Minitab?",
+    "answer": "The 95% Upper Bound represents the upper limit of the 95% confidence interval for the population proportion."
+  },
+  {
+    "question": "What does the output 'Z-Value' represent in Minitab?",
+    "answer": "The Z-Value represents the standardized test statistic used to test the null hypothesis against the alternative hypothesis."
+  },
+  {
+    "question": "What does the output 'P-Value' represent in Minitab?",
+    "answer": "The P-Value represents the probability of observing a test statistic as extreme or more extreme than the one calculated, assuming that the null hypothesis is true. A smaller P-Value provides evidence against the null hypothesis."
+  },
+  {
+    "question": "What does the output 'Difference = p (1) - p (2)' represent in Minitab?",
+    "answer": "This output represents the difference between the sample proportions of the First and Second samples."
+  }
+]

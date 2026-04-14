@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website that provides LISTSERV services?",
+    "answer": "The website for LISTSERV services is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who maintains and provides this LISTSERV service?",
+    "answer": "Information Technology at Penn State maintains and provides this LISTSERV service."
+  },
+  {
+    "question": "What happens during the time period between 5:00 a.m. and 7:00 a.m.?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "How can I log in to the LISTSERV service?",
+    "answer": "You can log in to the LISTSERV service by clicking on the 'Log In' button on the website."
+  },
+  {
+    "question": "What are some options for searching the LISTSERV archives?",
+    "answer": "Options for searching the LISTSERV archives include sorting by date/time (most recent first or chronological), subject (A-Z or Z-A), substring, subject line contains, author's address, since a specific date, until a specific date."
+  },
+  {
+    "question": "Where can I find the home page of L-PSUPARK?",
+    "answer": "The home page of L-PSUPARK can be found by clicking on 'L-PSUPARK Home' on the website."
+  },
+  {
+    "question": "What is the email address to direct comments and questions about this service?",
+    "answer": "Comments and questions about this service should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Where can I find the privacy and legal statements for this service?",
+    "answer": "The privacy and legal statements for this service can be found on the website under 'Privacy and Legal Statements'."
+  },
+  {
+    "question": "What is the copyright information for the website?",
+    "answer": "The copyright information for the website is ©Copyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "What is PSU Accessibility on this website?",
+    "answer": "PSU Accessibility refers to accessibility features or guidelines related to the Penn State website."
+  }
+]

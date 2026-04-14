@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the Master's degree program?",
+    "answer": "Master of Artificial Intelligence"
+  },
+  {
+    "question": "How many credits are required for this Master's degree?",
+    "answer": "33 credits"
+  },
+  {
+    "question": "Can the course work be completed online?",
+    "answer": "Yes, 100% of the course work can be completed online."
+  },
+  {
+    "question": "What is the application deadline for this program?",
+    "answer": "Apply by November 15 to start on January 12"
+  },
+  {
+    "question": "How much does each credit cost?",
+    "answer": "$1,078 per credit"
+  },
+  {
+    "question": "Is this program nationally recognized?",
+    "answer": "Yes, our graduate IT programs are highly ranked by U.S. News & World Report."
+  },
+  {
+    "question": "What skills will students gain from this program?",
+    "answer": "Students can form intelligent systems, explore new frontiers in AI and machine learning, drive the design, development, and deployment of AI and ML products, communicate major issues of AI and its applications, discriminate between state-of-the-art techniques in neural network architecture, machine learning, deep learning, and collective intelligence."
+  },
+  {
+    "question": "What are some of the core courses offered in this program?",
+    "answer": "A-I 570: Deep Learning, A-I 574: Natural Language Processing, A-I 801: Foundations of Artificial Intelligence, A-I 804: Ethics of Artificial Intelligence, A-I 879: Machine Vision"
+  },
+  {
+    "question": "What is the capstone course for this program?",
+    "answer": "A-I 894: Research Topic"
+  },
+  {
+    "question": "Can students earn graduate certificates along the way to their Master of Artificial Intelligence degree?",
+    "answer": "Yes, students can earn up to three related graduate certificates."
+  }
+]

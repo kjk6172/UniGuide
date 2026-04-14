@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is benefiting from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID: 98380b57ff618d9b?",
+    "answer": "The Cloudflare Ray ID is a unique identifier for a specific request that helps in troubleshooting and tracking issues related to the performance and security of the website."
+  },
+  {
+    "question": "What does 'Your IP: 8.46.37.141' represent?",
+    "answer": "It represents your public IP address as seen by Cloudflare."
+  },
+  {
+    "question": "What is the function of Cloudflare in hiding email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why does a website need protection similar to Cloudflare's?",
+    "answer": "A website needs protection like Cloudflare's to improve its performance, enhance security, and protect sensitive information such as email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the significance of 'Click to reveal' in the context provided?",
+    "answer": "The 'Click to reveal' option allows users to view the hidden email address by clicking on it, after enabling JavaScript in their browser."
+  }
+]

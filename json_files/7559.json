@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is hydrogen spillover and what could it lead to in terms of clean energy technology?",
+    "answer": "Hydrogen spillover is a phenomenon where small metal nanoparticles, anchored on a thermally stable oxide like silica, facilitate the transfer of hydrogen atom-like equivalents from the metal to the oxide. This understanding may lead to more efficient and effective hydrogen storage for clean energy use."
+  },
+  {
+    "question": "What is the significance of the Penn State-led research team's discovery about hydrogen spillover?",
+    "answer": "The team discovered the molecular mechanism underpinning hydrogen spillover, providing an opportunity to better understand and develop hydrogen activation and storage. They also demonstrated that their unique gold-on-titania system can effectively, efficiently, and reversibly break apart hydrogen molecules at higher temperatures that require less energy."
+  },
+  {
+    "question": "What is the conventional method for hydrogen storage and what are its drawbacks?",
+    "answer": "Conventional hydrogen storage requires significant amounts of energy to keep the hydrogen cool enough to remain a liquid. This method has high energy requirements and space consumption."
+  },
+  {
+    "question": "What is the role of entropy in hydrogen spillover systems?",
+    "answer": "Entropy represents the unavailable thermal energy needed to move a process forward. In hydrogen-spillover systems, entropy is important because it helps drive the separation of protons and electrons, which are key components of the hydrogen atom equivalents."
+  },
+  {
+    "question": "What is 'fizz adsorption' and how does it affect hydrogen spillover measurements?",
+    "answer": "Fizz adsorption refers to the fuzzy, sticky bonding that conceals true adsorption and masks what's driving the spillover: thermal energy or entropy. Previous researchers could measure the amount adsorbed accurately because weak adsorption on the oxide masked the amount of spillover from the metal."
+  },
+  {
+    "question": "What is the significance of the gold-on-titania system in understanding hydrogen spillover?",
+    "answer": "The gold-on-titania system was chosen because it requires almost no thermal energy to initiate a reaction with hydrogen, and it only activates that reaction at the interface with titanium oxide substrate. This allows for accurate measurement of all spillover produced."
+  },
+  {
+    "question": "What are the researchers planning to investigate next in terms of hydrogen storage?",
+    "answer": "The researchers plan to investigate material types that could facilitate better hydrogen storage."
+  },
+  {
+    "question": "Who funded the research and what were the key findings published in Nature Catalysis?",
+    "answer": "The Department of Energy's Basic Energy Sciences Program, the National Science Foundation, and the Research Corporation for Science Advancement supported this work. The key findings were published in Nature Catalysis."
+  },
+  {
+    "question": "Who are the co-authors from Penn State's Department of Chemical Engineering?",
+    "answer": "The co-authors from Penn State's Department of Chemical Engineering include Akbar Mahdavi-Shakib, a postdoctoral scholar at the time of the research; Tae Yong Yun, doctoral candidate; Robert Rioux, Friedrich G. Helfferich Professor of Chemical Engineering."
+  },
+  {
+    "question": "What is the significance of science being a self-correcting process in relation to hydrogen spillover research?",
+    "answer": "Science is a self-correcting process — if you find something that doesn't make sense, you work to figure it out. In the case of hydrogen spillover, researchers had known about the phenomenon for a long time but didn't have the right system to quantify and understand it until now."
+  }
+]

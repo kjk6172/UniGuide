@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a matrix?",
+    "answer": "A matrix is a rectangular collection of numbers, generally denoted as bold capital letters. For example: A = \\begin{pmatrix} 1 & -5 & 4\\ 2 & 5 & 3 \\end{pmatrix}"
+  },
+  {
+    "question": "What does the dimension of a matrix represent?",
+    "answer": "The dimension of a matrix is expressed as number of rows × number of columns. For example, a 4 x 3 matrix."
+  },
+  {
+    "question": "How are elements in a matrix referred to?",
+    "answer": "Elements in a matrix can be referred to by subscripts, with the row first and the column second. For example, b2,1 = 5 and b1,3 = 4."
+  },
+  {
+    "question": "What is a row vector?",
+    "answer": "A row vector is a matrix with only one row."
+  },
+  {
+    "question": "What is a column vector?",
+    "answer": "A column vector is a matrix with only one column."
+  },
+  {
+    "question": "What is an ordinary number in the context of matrices?",
+    "answer": "An ordinary number can be thought of as a 1 x 1 matrix, also known as a scalar."
+  },
+  {
+    "question": "Can you provide examples of scalars?",
+    "answer": "Examples of scalars are shown below: E = \\pi and F = 6"
+  },
+  {
+    "question": "What is a 2 by 3 matrix example given in the context?",
+    "answer": "A = \\begin{pmatrix} 1 & -5 & 4\\ 2 & 5 & 3 \\end{pmatrix}"
+  },
+  {
+    "question": "What is a 4 dimensional row vector example given in the context?",
+    "answer": "C = \\begin{pmatrix} 2 & 7 & -3 & 5 \\end{pmatrix}"
+  },
+  {
+    "question": "What is a 5 dimensional column vector example given in the context?",
+    "answer": "D = \\begin{pmatrix} 2 \\9 \\-3 \\3\\  6\\end{pmatrix}"
+  }
+]

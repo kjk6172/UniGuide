@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in to the LISTSERV web interface?",
+    "answer": "Logging in allows access to various features of the LISTSERV service, such as managing subscriptions, sending emails to lists, and viewing archives."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found under the 'LISTSERV Archives' section on the LISTSERV web interface."
+  },
+  {
+    "question": "How do I register for a new account on LISTSERV?",
+    "answer": "Registration can be done by clicking on the 'Register' button on the LISTSERV home page, providing an email address and password."
+  },
+  {
+    "question": "What should I do if I forget my password for LISTSERV?",
+    "answer": "There is a 'Forgot Password?' option available on the registration page. Clicking on it will guide you through the process of resetting your password."
+  },
+  {
+    "question": "What is the URL for the LISTSERV home page?",
+    "answer": "The LISTSERV home page can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State, with daily system tests conducted between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "How can I contact for comments or questions about the LISTSERV service?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements related to the LISTSERV service?",
+    "answer": "The privacy and legal statements can be found on the LISTSERV web interface under the 'Privacy and Legal Statements' section."
+  },
+  {
+    "question": "Is there any copyright information available for the LISTSERV service?",
+    "answer": "Yes, the copyright information states that ©Copyright 2020 belongs to The Pennsylvania State University."
+  },
+  {
+    "question": "What is PSU Accessibility related to the LISTSERV service?",
+    "answer": "PSU Accessibility refers to accessibility guidelines and standards followed by The Pennsylvania State University, which may apply to the LISTSERV service as well."
+  }
+]

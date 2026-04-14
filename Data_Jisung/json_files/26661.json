@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of data mining and statistical learning methods?",
+    "answer": "The focus of data mining and statistical learning methods is understanding large, complex datasets. In some cases, the goal is to build models that predict a quantitative or qualitative output based on a collection of inputs. In others, the aim is to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What does this course offer in terms of understanding methodology?",
+    "answer": "This course offers an applied approach to understand the methodology of the most widely applicable methods in the field of data mining and statistical learning."
+  },
+  {
+    "question": "What are the key areas covered in the 'Modeling with R' section?",
+    "answer": "The 'Modeling with R' section covers topics such as univariate linear modeling, multivariate methods, machine learning, and time series methods."
+  },
+  {
+    "question": "What is the main subject of the 'Univariate Linear Modeling' topic?",
+    "answer": "The 'Univariate Linear Modeling' topic focuses on building models using a single variable."
+  },
+  {
+    "question": "What makes time series data intriguing and complicated?",
+    "answer": "Time series data is intriguing because it provides information over time, but it is also complicated due to the complexities involved in analyzing trends and making predictions or forecasts."
+  },
+  {
+    "question": "What types of fields often involve time series data?",
+    "answer": "Time series data is frequently found in financial, medical, and weather-related fields."
+  },
+  {
+    "question": "What does this course provide regarding time series methods?",
+    "answer": "This course provides students with a basic understanding of the nature and processes used to analyze time series data."
+  },
+  {
+    "question": "What is the initial step in being able to confidently understand trends within time series data?",
+    "answer": "The initial step in being able to confidently understand trends within time series data is gaining a basic understanding of the nature and processes used to analyze such data."
+  },
+  {
+    "question": "What are some examples of output variables in data mining and statistical learning methods?",
+    "answer": "Output variables can be either quantitative (e.g., continuous numerical values) or qualitative (e.g., categorical labels)."
+  },
+  {
+    "question": "What is the goal of some data mining and statistical learning methods without a specific output variable?",
+    "answer": "The goal of some data mining and statistical learning methods without a specific output variable is to find relationships and structure from the data."
+  }
+]

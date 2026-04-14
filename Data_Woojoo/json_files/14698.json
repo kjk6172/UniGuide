@@ -1,0 +1,34 @@
+[
+  {
+    "question": "How can I find a specific faculty or staff member?",
+    "answer": "You can search for a specific faculty or staff member in the Faculty and Staff Directory."
+  },
+  {
+    "question": "What is the contact number for the college switchboard?",
+    "answer": "The college switchboard can be contacted at 814-949-5000, Monday through Friday from 8:00 a.m.–5:00 p.m."
+  },
+  {
+    "question": "Where can I find information about Academic Affairs?",
+    "answer": "Information about Academic Affairs can be found by contacting 814-949-5756."
+  },
+  {
+    "question": "What is the contact number for the Robert E. Eiche Library?",
+    "answer": "The Robert E. Eiche Library can be contacted at 814-949-5256."
+  },
+  {
+    "question": "Where can I find information about the Honors Program, Instructional Design, and Planning and Institutional Research?",
+    "answer": "Information about these departments can be found by contacting 814-949-5209."
+  },
+  {
+    "question": "What is the contact number for the Student Success Center?",
+    "answer": "The Student Success Center can be contacted at 814-940-3343."
+  },
+  {
+    "question": "Where can I find information about Wilbur K. Kraybill Academic Advising Center, New Student Orientation (NSO), Internships, Student Disability Resources, Study Away Programs, Tutoring, Writing Commons, Veterans Education Benefits, and Academic Degrees?",
+    "answer": "Information about these departments can be found on the respective links provided in the context."
+  },
+  {
+    "question": "What is the contact number for the Bookstore, Bursar, Campus Relations, Chancellor's Office, Development and Alumni Relations, Diversity, Equity, Inclusion, and Belonging, Global Programs, Enrollment Management (Admissions), Financial Aid, High School Dual Enrollment Program, Kids' College, Facilities and Operations, Finance Office, Housing and Food Services, Human Resources, Information Technology, Intercollegiate Athletics, Recreation (Intramurals, Club Sports, etc.), Strategic Communications, Student Affairs, Career Services, Health and Wellness Center, Health Services (Counseling and Psychological Services, Health Education, Off-campus Living), Residence Life, Student Accountability and Conflict Response, Student Leadership and Involvement, University Police, and Workforce Development?",
+    "answer": "The contact numbers for these departments can be found in the context provided."
+  }
+]

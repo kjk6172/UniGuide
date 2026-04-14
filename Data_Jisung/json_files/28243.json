@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the minimum number of credits in quantification required for baccalaureate degree programs at Penn State?",
+    "answer": "All Penn State baccalaureate degree programs require a minimum of six credits in quantification."
+  },
+  {
+    "question": "What are the GQ courses available at Penn State?",
+    "answer": "GQ courses are available in mathematics, statistics, computer science, and philosophy."
+  },
+  {
+    "question": "Which mathematics course is most science/engineering programs require for Penn State students?",
+    "answer": "Most science/engineering programs require MATH 140."
+  },
+  {
+    "question": "What mathematics course are some liberal arts/professional programs (particularly business-focused programs) requiring at Penn State?",
+    "answer": "Some liberal arts/professional programs (particularly business-focused programs) require MATH 110."
+  },
+  {
+    "question": "What is the mathematics assessment that new first-year students who have not successfully completed a high school calculus course are required to take at Penn State?",
+    "answer": "The web-based mathematics assessment called ALEKS."
+  },
+  {
+    "question": "How does the ALEKS score determine placement in mathematics courses for new first-year students at Penn State?",
+    "answer": "If a student has not yet earned college credit for the prerequisite course, the ALEKS score is used to determine placement in mathematics courses."
+  },
+  {
+    "question": "Can students who have successfully completed a high school calculus course enroll in MATH 110 or MATH 140 at Penn State?",
+    "answer": "Students who have successfully completed a high school calculus course will automatically be eligible to enroll in MATH 110 or MATH 140 (placement determined by the '76-100 Score' column in the table below)."
+  },
+  {
+    "question": "What is the ALEKS placement for STAT 200 at Penn State?",
+    "answer": "For a 0-13 ALEKS score, the required GQ course for Your Intended Major is STAT 200. For a 76-100 score, the required GQ course for Your Intended Major is MATH 140."
+  },
+  {
+    "question": "What should students do if they are concerned that they may not be prepared for success in the more advanced mathematics courses at Penn State?",
+    "answer": "Students concerned that they may not be prepared for success in the more advanced courses or who have not taken a math course recently are encouraged to take the ALEKS placement and discuss the results with their academic adviser as part of their NSO process."
+  }
+]

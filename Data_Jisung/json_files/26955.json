@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is multicollinearity in the context of regression analysis?",
+    "answer": "Multicollinearity exists whenever two or more predictors in a regression model are moderately or highly correlated."
+  },
+  {
+    "question": "Why can't researchers always avoid multicollinearity by controlling the predictors?",
+    "answer": "Researchers often can't control the predictors, especially in observational studies where they observe values as they occur for the people in their random sample."
+  },
+  {
+    "question": "What are the two types of multicollinearity?",
+    "answer": "The two types of multicollinearity are structural multicollinearity and data-based multicollinearity. Structural multicollinearity is caused by creating new predictors from other predictors, while data-based multicollinearity is a result of a poorly designed experiment, reliance on observational data, or the inability to manipulate the system on which the data are collected."
+  },
+  {
+    "question": "Which type of multicollinearity is more troublesome?",
+    "answer": "Data-based multicollinearity is the more troublesome of the two types of multicollinearity."
+  },
+  {
+    "question": "What is an example of data-based multicollinearity in a blood pressure study?",
+    "answer": "In a blood pressure study, data-based multicollinearity exists when there are high correlations between predictors such as age, weight, and body surface area."
+  },
+  {
+    "question": "How can matrix plots and correlation matrices help identify multicollinearity?",
+    "answer": "Matrix plots and correlation matrices can help identify multicollinearity by showing relationships between the response and predictors as well as among the predictors."
+  },
+  {
+    "question": "What is the impact of multicollinearity on regression analysis?",
+    "answer": "The impact of multicollinearity on regression analysis includes unstable estimates, inflated variance, and difficulty in interpreting the results."
+  },
+  {
+    "question": "Why is data-based multicollinearity more common than structural multicollinearity?",
+    "answer": "Data-based multicollinearity is more common because it occurs most often in observational studies, which are the type of studies where regression analyses most frequently take place."
+  },
+  {
+    "question": "Why is it important to understand the impact of multicollinearity on regression analysis?",
+    "answer": "It is important to understand the impact of multicollinearity on regression analysis because it can lead to unstable estimates, inflated variance, and difficulty in interpreting the results."
+  }
+]

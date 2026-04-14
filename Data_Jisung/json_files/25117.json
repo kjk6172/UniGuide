@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What resource connects students to advising and other support to track their progress in an online, asynchronous educational mode?",
+    "answer": "Starfish"
+  },
+  {
+    "question": "What are some alternatives to Starfish for communicating with students in an online, asynchronous educational mode?",
+    "answer": "GroupMe, Remind, WhatsApp, Microsoft Teams"
+  },
+  {
+    "question": "Can students customize how they receive Canvas notifications?",
+    "answer": "Yes, students can add their mobile number to receive push notifications."
+  },
+  {
+    "question": "What is one strategy for encouraging students to interact with each other in an online, asynchronous educational mode?",
+    "answer": "Design opportunities for students to interact with one another."
+  },
+  {
+    "question": "What study found about 20% of total Canvas usage was mobile access?",
+    "answer": "A study at UCF in 2018"
+  },
+  {
+    "question": "How can engagement help mitigate cheating behavior in an academic context?",
+    "answer": "Engagement can mitigate cheating behavior."
+  },
+  {
+    "question": "What is one way to help students understand the behaviors and practices in accordance with Penn State academic integrity and student conduct policies and expectations?",
+    "answer": "Deterrence"
+  },
+  {
+    "question": "What service does Penn State use for proctored exams?",
+    "answer": "Examity (previously contracted, reviewing contracts with a new vendor)"
+  },
+  {
+    "question": "What tool can be used for drafts and for students to check their work without sending submitted assignments to the repository?",
+    "answer": "Turnitin"
+  },
+  {
+    "question": "What are some issues with using Course Hero and other 'Clearing House' sites in an academic context?",
+    "answer": "It can be tricky to detect if students have used such sites to help them complete assigned work, and it is complicated because student-created materials are their property."
+  }
+]

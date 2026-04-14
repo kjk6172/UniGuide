@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the NASA-funded project that a team of undergraduate students at Penn State's Student Space Programs Laboratory (SSPL) is working on?",
+    "answer": "The project is titled 'Lunar Forge: Producing Metal Products on the Moon.'"
+  },
+  {
+    "question": "What is the goal of the Lunar Forge project?",
+    "answer": "The goal is to create and process construction materials, like concrete and metal, directly on the moon using lunar-sourced materials."
+  },
+  {
+    "question": "What material is the Penn State team developing a portable microwave system to smelt?",
+    "answer": "The team is developing a system to smelt ilmenite, a common metal found in lunar sediment."
+  },
+  {
+    "question": "Who is leading the SSPL team for the NASA project?",
+    "answer": "Sven Bilén, director of SSPL and professor of engineering design, electrical engineering and aerospace engineering."
+  },
+  {
+    "question": "What is the title of the proposal submitted by the SSPL team for the NASA project?",
+    "answer": "'Smelting with Microwave Energy for Lunar Technologies System for In-Situ Resource Processing,' or SMELT for short."
+  },
+  {
+    "question": "What is the aim of the SMELT device?",
+    "answer": "The aim is to direct microwave radiation into a chamber containing the ilmenite, heating it to a critical temperature so that it melts together."
+  },
+  {
+    "question": "Who is co-advising the student group alongside Bilén for the NASA project?",
+    "answer": "Aleksandra Radlińska, associate professor of civil engineering."
+  },
+  {
+    "question": "What are some additional constraints when sending the SMELT device to the moon?",
+    "answer": "Additional constraints include maximizing its energy efficiency while minimizing the overall weight and size of the system."
+  },
+  {
+    "question": "When will the team present their prototype and compete for honorary awards?",
+    "answer": "The team will present their prototype and compete at the 2023 BIG Idea Competition Forum in Cleveland, Ohio, in November."
+  }
+]

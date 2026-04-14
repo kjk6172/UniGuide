@@ -1,0 +1,42 @@
+[
+  {
+    "question": "If my family's financial situation has changed after submitting the FAFSA, can I be eligible for additional financial aid?",
+    "answer": "Yes, you may be eligible for additional financial aid through a special circumstance evaluation if your family's financial situation has changed in a subsequent completed tax year."
+  },
+  {
+    "question": "What are some examples of special circumstances that might qualify me for additional financial aid?",
+    "answer": "Examples include loss of job by the parent listed on the FAFSA, death to a parent or spouse, decrease in family income, high out-of-pocket medical expenses."
+  },
+  {
+    "question": "Will completing a special circumstance evaluation increase my Federal Pell Grant amount?",
+    "answer": "No, if you are already receiving the maximum amount of the Federal Pell Grant, this review would not increase your financial aid eligibility."
+  },
+  {
+    "question": "Can my cost of attendance be adjusted for a special circumstance?",
+    "answer": "Yes, on a case-by-case basis, your cost of attendance may be adjusted to account for a special circumstance. Examples include tuition expenses at an elementary or secondary school, medical expenses not covered by insurance, child or dependent care expenses, severe disability of the student or other member of the student's household."
+  },
+  {
+    "question": "What is an unusual circumstance in terms of financial aid eligibility?",
+    "answer": "An unusual circumstance can include situations such as parental abandonment or estrangement, parental incarceration, human trafficking, legally granted refugee or asylum status."
+  },
+  {
+    "question": "Can I qualify for a dependency override if my parents refuse to support me?",
+    "answer": "No, students whose parents refuse to support them are not eligible for a dependency override. However, the student may be eligible to receive dependent level Direct Unsubsidized loans."
+  },
+  {
+    "question": "What should I do if I need to contact Student Aid regarding a change to my financial circumstances?",
+    "answer": "Have your most recent completed tax documents available when you call and ask your student (if applicable) to grant you delegated access to financial aid information."
+  },
+  {
+    "question": "What resources does Penn State provide for students experiencing food or housing insecurity, counseling support, or basic assistance?",
+    "answer": "Penn State provides resources such as Case Manager, Basic Needs Assistance, Lion's Pantry, FDRL Free Food Map, and Fostering Lions."
+  },
+  {
+    "question": "What should I do if I am a dependent student with an unusual circumstance?",
+    "answer": "If you have an unusual circumstance, you may qualify for a dependency override. Contact the Office of Student Aid to discuss your situation with an adviser."
+  },
+  {
+    "question": "What is the purpose of the special circumstance evaluation in terms of financial aid?",
+    "answer": "The special circumstance evaluation determines if you are eligible for additional financial aid due to a change in your family's financial situation or unusual circumstances."
+  }
+]

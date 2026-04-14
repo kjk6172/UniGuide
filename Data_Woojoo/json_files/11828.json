@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the listserv discussed in the context?",
+    "answer": "TEI-TRANSFER-TEST"
+  },
+  {
+    "question": "Where can messages for this listserv be sent?",
+    "answer": "TEI-TRANSFER-TEST@LISTS.PSU.EDU"
+  },
+  {
+    "question": "What is the purpose of this listserv?",
+    "answer": "It is a test list for transfer to PSU, primarily used for testing purposes."
+  },
+  {
+    "question": "Who can see the list of members of this listserv?",
+    "answer": "Any member of any TEI list can see who is a member of this list."
+  },
+  {
+    "question": "What are the default distribution keywords for this listserv?",
+    "answer": "Daily-Threshold-- 50, Ack-- No, Digest-- Yes,Same,Daily, Mail-Via-- DISTRIBUTE, Newsgroups-- None, Prime-- Yes, Sender-- ???."
+  },
+  {
+    "question": "What is the policy for error handling in this listserv?",
+    "answer": "It is a test list. Do not send important things to this list. It will be assimilated. Resistance is futile."
+  },
+  {
+    "question": "What are the available options for viewing archived posts on this listserv?",
+    "answer": "Use Forum View, Enter Date Range"
+  },
+  {
+    "question": "What is the starting point for selecting a date range to view archived posts?",
+    "answer": "The user can select any month from January to December."
+  },
+  {
+    "question": "Who maintains this listserv service?",
+    "answer": "Information Technology at Penn State"
+  }
+]

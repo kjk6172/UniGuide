@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the different classifications for individuals associated with the website?",
+    "answer": "The website categorizes individuals into Courtesy Appointments, Emeritus/Emerita/Emeritx Faculty and retired Professors, Faculty, Graduate Students, Lab Managers, Post-Doctoral Scholars, Research Faculty, and Staff."
+  },
+  {
+    "question": "What is the purpose of the 'Filter by Program Area' feature on the website?",
+    "answer": "The 'Filter by Program Area' feature allows users to narrow down the list of individuals based on their research focus areas, which include Adult Clinical, Child Clinical, Clinical, Cognitive, Developmental, Industrial/Organizational, and Social."
+  },
+  {
+    "question": "Can users remove all filters applied on the website?",
+    "answer": "Yes, users can remove all filters applied by clicking the 'Remove filters' option."
+  },
+  {
+    "question": "Who are Emeritus/Emerita/Emeritx Faculty and retired Professors?",
+    "answer": "Emeritus/Emerita/Emeritx Faculty and retired Professors are individuals who have held faculty positions but are no longer actively teaching or conducting research."
+  },
+  {
+    "question": "What is the difference between Faculty and Research Faculty?",
+    "answer": "Faculty members are typically involved in both teaching and research, while Research Faculty primarily focus on research and scholarship."
+  },
+  {
+    "question": "What role do Lab Managers play within the context of the website?",
+    "answer": "Lab Managers are individuals responsible for managing laboratory operations and resources."
+  },
+  {
+    "question": "Who are Post-Doctoral Scholars in the context of the website?",
+    "answer": "Post-Doctoral Scholars are individuals who have completed their doctoral degrees and are conducting additional research or training under the supervision of a faculty member."
+  },
+  {
+    "question": "What is the role of Graduate Students within the context of the website?",
+    "answer": "Graduate Students are individuals pursuing advanced degrees, such as Master's or Doctoral degrees, and may be involved in research under the supervision of faculty members."
+  },
+  {
+    "question": "What is the purpose of Courtesy Appointments on the website?",
+    "answer": "Courtesy Appointments are temporary appointments given to individuals who are not regular employees but contribute significantly to the department or program."
+  },
+  {
+    "question": "What does the 'Staff' category represent on the website?",
+    "answer": "The 'Staff' category includes individuals who work for the organization in various support roles, such as administrative assistants, IT specialists, and financial managers."
+  }
+]

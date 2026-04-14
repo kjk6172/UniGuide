@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who programmed a computer to interpret facial expressions and improve social skills?",
+    "answer": "Ehsan Hoque, an assistant professor of computer science at the University of Rochester"
+  },
+  {
+    "question": "What is MACH (My Automated Conversation coach) and what does it do?",
+    "answer": "MACH is a virtual businesswoman programmed to recognize the user's expressions, statements, body language, intonation, and eye contact. She nods, smiles, and asks questions."
+  },
+  {
+    "question": "What is RocSpeak and how does it differ from MACH?",
+    "answer": "RocSpeak is a pared-down, mobile version of the MACH program. It records video and sends users a report on various aspects of their interpersonal performance, such as speed of speech, pitch, and smile intensity. Unlike MACH, it does not have an animated assistant."
+  },
+  {
+    "question": "Who won the 'Best Design' award with a robot that could see, hear, and recognize people?",
+    "answer": "Hoque's senior design project team at Penn State Behrend"
+  },
+  {
+    "question": "For what purpose was Hoque's computer program useful according to MIT Technology Review?",
+    "answer": "The program can be particularly useful for people with Asperger's syndrome, sales and customer service reps, students prepping for class presentations or job applicants rehearsing for an interview."
+  },
+  {
+    "question": "What motivated Hoque to create the MACH program and then RocSpeak?",
+    "answer": "Hoque is the primary caretaker for his brother, who has Down syndrome. This provided additional motivation to create the MACH program, and then RocSpeak."
+  },
+  {
+    "question": "How many people have used the MACH program since its debut in 2015?",
+    "answer": "More than 20,000 people"
+  },
+  {
+    "question": "What recognition did Hoque receive from MIT Technology Review?",
+    "answer": "MIT Technology Review chose Hoque as one of the top 35 innovators under the age of 35."
+  },
+  {
+    "question": "Where can users access RocSpeak at no cost?",
+    "answer": "RocSpeak is available at no cost online."
+  },
+  {
+    "question": "What did an audience member ask Hoque after his demonstration of a computer program that could gauge a user's mood?",
+    "answer": "An audience member approached him, asking if he might expand the program to create some sort of automated program that he could use at home to practice making eye contact and improve his social skills."
+  }
+]

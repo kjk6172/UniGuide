@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What happens if a course taken within 20 years of when it is added to a student's Penn State record has multiple evaluations with different effective dates?",
+    "answer": "The student will receive the evaluation that corresponds with the effective dates in which they took the course."
+  },
+  {
+    "question": "What does an end date of 12/31/9999 indicate for a course evaluation at Penn State?",
+    "answer": "The course evaluation will never change."
+  },
+  {
+    "question": "How are terms defined at Penn State for credit awarding purposes?",
+    "answer": "Spring term = January 1-April 30, Summer term = May 1-July 31, Fall term = August 1-December 31, Winter term (if offered) = December 1-31."
+  },
+  {
+    "question": "What happens if a course taken more than 20 years prior to when it is added to a student's Penn State record has multiple evaluations with different effective dates?",
+    "answer": "The student will be awarded general credit in the relevant academic discipline, regardless of displayed effective dates."
+  },
+  {
+    "question": "What does a direct equivalent mean for an incoming course at Penn State?",
+    "answer": "An incoming course is a direct equivalent to a Penn State course (ex. ENGL 015)."
+  },
+  {
+    "question": "What are the different general education categories for incoming courses at Penn State?",
+    "answer": "XFRGA - Arts Courses, XFRGH - Humanities Courses, XFRGHW - Health and Wellness Courses, XFRGN - Natural Sciences Courses, XFRGS - Social and Behavioral Sciences Courses, XFRGQ - General Quantification Courses, XFRGWS - General Writing/Speaking Courses, XFRIL - International Cultures Courses, XFRUS - United States Cultures Courses."
+  },
+  {
+    "question": "What happens to courses with multiple attributes and Inter-Domain courses at Penn State?",
+    "answer": "They may fulfill more than one general education requirement."
+  },
+  {
+    "question": "What does a level designation mean for an incoming course that is not a direct equivalent at Penn State?",
+    "answer": "An incoming course that is not a direct equivalent that has been assigned a level designation (XFR000, XFR100, XFR200, XFR300, and XFR400)."
+  },
+  {
+    "question": "What happens to an incoming course that cannot be used in any area and does not meet the standard of a Penn State transfer course?",
+    "answer": "It is considered Non-Transferable."
+  }
+]

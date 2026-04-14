@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security services for websites, including email protection and bot defense."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on a website?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "How does Cloudflare protect websites from malicious bots and spammers?",
+    "answer": "Cloudflare offers various security measures, including email protection, to defend websites against malicious bots and spammers."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's bot defense?",
+    "answer": "Cloudflare's bot defense aims to protect websites from malicious bots and spammers."
+  },
+  {
+    "question": "Why are email addresses hidden on a website protected by Cloudflare?",
+    "answer": "Email addresses are hidden on a website protected by Cloudflare to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites from malicious activities?",
+    "answer": "Cloudflare offers various security measures, including email protection and bot defense, to protect websites from malicious activities."
+  }
+]

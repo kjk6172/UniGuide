@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, helping with troubleshooting and debugging issues."
+  },
+  {
+    "question": "What is the IP address shown when I click to reveal it?",
+    "answer": "The IP address shown when you click to reveal it is 8.46.37.141, which may represent the user's IP address or Cloudflare's IP address."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both performance and security enhancements provided by Cloudflare."
+  },
+  {
+    "question": "How can I protect my own website with Cloudflare?",
+    "answer": "To protect your own website with Cloudflare, you need to sign up for their services."
+  },
+  {
+    "question": "What does Cloudflare do to improve the performance of a website?",
+    "answer": "Cloudflare improves the performance of a website by caching static content closer to users, optimizing web assets, and reducing latency."
+  }
+]

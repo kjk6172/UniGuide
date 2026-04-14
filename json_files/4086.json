@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Dr. Pamela Brian's current position?",
+    "answer": "Dr. Pamela Brian is an Associate Professor."
+  },
+  {
+    "question": "Which department does Dr. Pamela Brian belong to?",
+    "answer": "Dr. Pamela Brian belongs to the Department of Radiology."
+  },
+  {
+    "question": "What is Dr. Pamela Brian's h-index as per Scopus?",
+    "answer": "Dr. Pamela Brian's h-index is 141."
+  },
+  {
+    "question": "How many citations does Dr. Pamela Brian have on Scopus?",
+    "answer": "Dr. Pamela Brian has 6 citations on Scopus."
+  },
+  {
+    "question": "What is the h-index calculation method for Dr. Pamela Brian?",
+    "answer": "The h-index for Dr. Pamela Brian is calculated based on number of publications stored in Pure and citations from Scopus."
+  },
+  {
+    "question": "In what years did Dr. Pamela Brian start and end her research activity as per the provided context?",
+    "answer": "Dr. Pamela Brian's research activity started in 2005 and ended in 2022."
+  },
+  {
+    "question": "What are the options for network visualization on Dr. Pamela Brian's profile?",
+    "answer": "The options for network visualization on Dr. Pamela Brian's profile are Fingerprint, Network, Research output, Prizes, Similar Profiles, and Collaboration."
+  },
+  {
+    "question": "What is the minimum collaboration level in the network diagram?",
+    "answer": "The minimum collaboration level in the network diagram is 1."
+  },
+  {
+    "question": "How can one view collaboration details in the network diagram?",
+    "answer": "One can view collaboration details in the network diagram by clicking on a line in the diagram."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the college whose website content is being used?",
+    "answer": "The college is the Earth and Mineral Sciences (EMS) at Pennsylvania State University."
+  },
+  {
+    "question": "What are the different main menu categories on the EMS website?",
+    "answer": "The main menu categories on the EMS website are About, Academics, Undergraduate, Graduate, Faculty/Research, News/Events, Alumni, Giving."
+  },
+  {
+    "question": "What can a visitor find under the 'About' menu category?",
+    "answer": "Under the 'About' menu category, visitors can find information about who they are, meet the dean, mission, vision, and strategic plan, leadership, graduate and undergraduate enrollment, degrees awarded, history, administrative structure, excellence rankings, faculty honors and awards, accreditation, 125th Anniversary, strategic initiatives, distance and online learning, diversity, equity, and inclusion, sustainability, visit/contact us, EMS Museum & Art Gallery."
+  },
+  {
+    "question": "What programs of study can be found under the 'Academics' menu category?",
+    "answer": "Under the 'Academics' menu category, visitors can find information about finding a program of study, bachelor's degree, master's degree, doctoral program, undergraduate certificate, graduate certificate, minors, online programs."
+  },
+  {
+    "question": "What departments are listed under the 'Academics' menu category?",
+    "answer": "The departments listed under the 'Academics' menu category are John and Willie Leone Family Department of Energy and Mineral Engineering, Department of Geography, Department of Geosciences, Department of Materials Science and Engineering, Department of Meteorology and Atmospheric Science."
+  },
+  {
+    "question": "What resources can be found under the 'Undergraduate' menu category?",
+    "answer": "Under the 'Undergraduate' menu category, visitors can find information about why EMS, top reasons to choose EMS, what can I study, meet our students, welcome message from the dean, where our graduates go, prospective student events, admissions and aid, academic advising, orientation/first-year experience, academic planning, progress, and requirements, international student resources, academic advisers, academic integrity, academic integrity: undergraduates, integrity at Penn State, beyond the classroom, clubs and organizations, EMS living learning community options, honors, exhibitions, and award competitions, internships & career resources, study abroad/study away, undergraduate research, resources for undergrads, Ryan Family Student Center, faculty Senate petition support, equity opportunities for undergraduates, tutoring and academic assistance, graduation & commencement, Fletcher L. Byrom Earth and Mineral Sciences Library, library subject guides, media commons - one button studio, news for undergraduates."
+  },
+  {
+    "question": "What can be found under the 'Graduate' menu category?",
+    "answer": "Under the 'Graduate' menu category, visitors can find information about why EMS for grad school, find a program of study, graduate student profiles, learn more, contact graduate staff, request individual visit, admissions and aid, how to apply to graduate school, assistantships, awards, scholarships, and fellowships."
+  },
+  {
+    "question": "What academic resources can be found under the 'Faculty/Research' menu category?",
+    "answer": "Under the 'Faculty/Research' menu category, visitors can find information about faculty honors and awards, endowed faculty positions, faculty directory, meet our faculty, academic resources, academic integrity - graduate students, graduate student - adviser mentorship, dates and deadlines, research exhibitions, commencement information."
+  },
+  {
+    "question": "What can be found under the 'News/Events' menu category?",
+    "answer": "Under the 'News/Events' menu category, visitors can find news, subscribe to e-news, social media, calendar, featured events, lecture series."
+  }
+]

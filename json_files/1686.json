@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the search function on the academic website?",
+    "answer": "The search function allows users to find content, sites, departments, or people within Penn State."
+  },
+  {
+    "question": "How can I view the results of a search on the academic website without JavaScript?",
+    "answer": "Users can view the results at Google."
+  },
+  {
+    "question": "What happens if I don't find what I was looking for using the search function?",
+    "answer": "If no results are found, a message stating 'Your search yielded no results.' will be displayed."
+  },
+  {
+    "question": "Is there an alternative to the search function on the academic website?",
+    "answer": "Yes, users can try the Penn State Search to search all Penn State sites, departments, or people."
+  },
+  {
+    "question": "How do I use the Penn State Search?",
+    "answer": "Users enter their keywords in the Penn State Search bar."
+  },
+  {
+    "question": "Can I search for specific content using the academic website's search function?",
+    "answer": "Yes, users can search for specific content, sites, departments, or people."
+  },
+  {
+    "question": "What should I do if I encounter an issue with the search function on the academic website?",
+    "answer": "Users can try refreshing the page or contacting the website's support team for assistance."
+  },
+  {
+    "question": "Is there a way to improve my search results on the academic website?",
+    "answer": "Using specific and relevant keywords can help improve search results."
+  },
+  {
+    "question": "Can I save my search results on the academic website for later reference?",
+    "answer": "The context does not provide information about saving search results."
+  },
+  {
+    "question": "What happens if I enter keywords that are not related to Penn State in the search function?",
+    "answer": "If users enter keywords unrelated to Penn State, they may not find any relevant results."
+  }
+]

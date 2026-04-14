@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the calculus course designed for students in earth and mineral sciences?",
+    "answer": "MATH 140G: Calculus with Earth and Mineral Sciences Applications I"
+  },
+  {
+    "question": "How many credits does MATH 140G have?",
+    "answer": "The course is worth 4 credits."
+  },
+  {
+    "question": "What topics are covered in MATH 140G?",
+    "answer": "Topics include limits of functions, continuity; the definition of the derivative, various rules for computing derivatives (such as the product rule, quotient rule, and chain rule), implicit differentiation, higher-order derivatives, solving related rate problems, applications of differentiation such as curve sketching, optimization problems, and Newton's method; the definition of the definite integral, computation of areas, the Fundamental Theorem of Calculus, integration by substitution, and various applications of integration such as computation of areas between two curves, volumes of solids, and work."
+  },
+  {
+    "question": "What are the enforced prerequisites for MATH 140G?",
+    "answer": "The enforced prerequisite at enrollment is Math 22 and Math 26 or Math 26 and satisfactory performance on the mathematics placement examination or Math 40 or Math 41 or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "In which field is MATH 140G primarily designed for?",
+    "answer": "MATH 140G is primarily designed for students in the earth and mineral sciences and related fields."
+  },
+  {
+    "question": "Which Bachelor of Arts program does MATH 140G fall under?",
+    "answer": "MATH 140G falls under the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What is the GenEd Learning Objective: Crit and Analytical Think associated with MATH 140G?",
+    "answer": "The GenEd Learning Objective: Crit and Analytical Think for MATH 140G is not specified."
+  },
+  {
+    "question": "What is the GenEd Learning Objective: Key Literacies associated with MATH 140G?",
+    "answer": "The GenEd Learning Objective: Key Literacies for MATH 140G is not specified."
+  },
+  {
+    "question": "Is there a second or third course in the calculus sequence designed for students in earth and mineral sciences?",
+    "answer": "Yes, there are two more courses in the calculus sequence designed for students in earth and mineral sciences."
+  },
+  {
+    "question": "What is the purpose of the Fundamental Theorem of Calculus in MATH 140G?",
+    "answer": "The purpose of the Fundamental Theorem of Calculus in MATH 140G is to provide a connection between differentiation and integration, making it possible to compute definite integrals using antiderivatives."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is the custom login page temporarily unavailable?",
+    "answer": "The custom login page is temporarily down for maintenance."
+  },
+  {
+    "question": "What will happen in 10 seconds?",
+    "answer": "You will be redirected to a standard login page to access your portal."
+  },
+  {
+    "question": "Where will you be redirected if not automatically?",
+    "answer": "You can click 'here' to access the standard login page."
+  },
+  {
+    "question": "What is the purpose of the standard login page?",
+    "answer": "The standard login page is used as an alternative for accessing your portal during maintenance on the custom login page."
+  },
+  {
+    "question": "How long will the custom login page be down for maintenance?",
+    "answer": "The duration of the maintenance on the custom login page was not specified in the provided context."
+  },
+  {
+    "question": "Is it necessary to take any action after being redirected to the standard login page?",
+    "answer": "No additional actions are required once you've been redirected to the standard login page."
+  },
+  {
+    "question": "What happens if I don't click 'here' when not automatically redirected?",
+    "answer": "Clicking 'here' will direct you to the standard login page, but if you choose not to, you can still access it through your browser."
+  },
+  {
+    "question": "Will the custom login page be restored after maintenance?",
+    "answer": "Based on the provided context, it is assumed that the custom login page will be restored following the maintenance period."
+  },
+  {
+    "question": "What should I do if I encounter issues with either the custom or standard login pages?",
+    "answer": "If you experience any issues, you may need to contact your portal administrator for assistance."
+  }
+]

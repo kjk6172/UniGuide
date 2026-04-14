@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the formula for the least squares regression line?",
+    "answer": "σ̅̇_i = a + b(x_i - δx)"
+  },
+  {
+    "question": "What are the least squares estimates for intercept 'a' and slope 'b'?",
+    "answer": "a = δy, b = ȡσ̅̇̆̇̂̊̂(x_i - δx)^2 / σ̅̇̆̇̂̊̂(x_i - δx)"
+  },
+  {
+    "question": "What is the advantage of using the formula: σ̅̇_i = a + b(x_i - δx) over σ̅̇_i = a_1 + bx_i?",
+    "answer": "The intercept 'a' in the former formula is the predicted value of the response 'y' when the predictor 'xi' equals the average of the 'xi' values, which is more meaningful."
+  },
+  {
+    "question": "How do we minimize Q to find the least squares regression line?",
+    "answer": "By taking the derivative of Q with respect to 'a' and 'b', setting it to 0, and then solving for 'a' and 'b'."
+  },
+  {
+    "question": "What is the assumption relied on for the calculations of least squares regression line?",
+    "answer": "The relationship between the response 'y' and the predictor 'x' is linear."
+  },
+  {
+    "question": "Is there an alternative formula for the slope 'b' of the least squares regression line?",
+    "answer": "Yes, b = ȡσ̅̇̆̇̂̊̂(x_i - δx)y_i / σ̅̇̆̇̂̊̂(x_i - δx)^2"
+  },
+  {
+    "question": "What is the proof for the alternative formula of the slope 'b'?",
+    "answer": "The proof is left as an exercise."
+  },
+  {
+    "question": "Why might one appreciate having a simpler calculation formula for the least squares regression line?",
+    "answer": "For example, if stranded on a desert island and in need of finding the least squares regression line for the relationship between the depth of the tide and the time of day."
+  },
+  {
+    "question": "What is the relationship between the slope 'b' and the sample correlation coefficient 'r'?",
+    "answer": "This information was not provided in the context."
+  }
+]

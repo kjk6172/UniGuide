@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Course Description search tool used for?",
+    "answer": "The Course Description search tool provides the course subject, number, title, and description of courses that have been offered at Penn State."
+  },
+  {
+    "question": "How can I search for courses prior to Fall 2016?",
+    "answer": "Use the 'Course Description Search - Prior to Fall 2016'."
+  },
+  {
+    "question": "Where can I find course descriptions for courses offered after Fall 2016?",
+    "answer": "Use the 'Course Description Search - Fall 2016 to Present'."
+  },
+  {
+    "question": "What is the location of the Shields Building Lobby?",
+    "answer": "664 Curtin Road, University Park, PA 16802"
+  },
+  {
+    "question": "Who can I contact for any comments or suggestions about accessibility improvements on the Office of the University Registrar's websites?",
+    "answer": "registrar@psu.edu"
+  },
+  {
+    "question": "What is the contact email for the Office of the University Registrar?",
+    "answer": "esc@psu.edu"
+  },
+  {
+    "question": "What year does the provided decade range end with?",
+    "answer": "1950"
+  },
+  {
+    "question": "Which semesters are available for search in the Course Description search tool?",
+    "answer": "Fall, Spring, Summer, Winter"
+  },
+  {
+    "question": "What is the purpose of the 'Course Subject' and 'Course Number' fields in the Course Description search tool?",
+    "answer": "These fields allow you to search for specific courses."
+  }
+]

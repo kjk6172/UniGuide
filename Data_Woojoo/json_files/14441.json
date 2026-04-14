@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is IST 140?",
+    "answer": "IST 140 is a first course in concepts and skills for application development."
+  },
+  {
+    "question": "How many credits does IST 140 have?",
+    "answer": "IST 140 has 3 credits."
+  },
+  {
+    "question": "What is the purpose of IST 140?",
+    "answer": "The emphasis of this course is on learning to translate practical problems through domain analysis into software applications usable in a human or organizational context."
+  },
+  {
+    "question": "What kind of programs does IST 140 cover?",
+    "answer": "Applications might include programs to help run a business, manage personal information, or provide entertainment."
+  },
+  {
+    "question": "What skills will students learn in IST 140?",
+    "answer": "Students will learn application development concepts including problem solving using computer programming; how to recognize the need for different types of data and how to use data of different types to represent an application's information; application testing and debugging; basic computer organization; and the basics of operating systems."
+  },
+  {
+    "question": "Who is IST 140 designed for?",
+    "answer": "IST 140 is designed for students without prior computer programming experience who will use computer languages and tools to develop applications in their later courses and future careers."
+  },
+  {
+    "question": "What prerequisite is enforced for IST 140?",
+    "answer": "Enforced Prerequisite at Enrollment: C or better in Math 21 or placement above the level of Math 21 in the mathematics placement test."
+  },
+  {
+    "question": "What is recommended as preparation for IST 140?",
+    "answer": "Recommended Preparation: Math 22"
+  },
+  {
+    "question": "How does IST 140 approach application development?",
+    "answer": "The course focuses on the knowledge needed to create applications that use high level programming languages, combining original code with existing code libraries and application programming interfaces (APIs)."
+  },
+  {
+    "question": "What is the role of Math 22 in IST 140?",
+    "answer": "Math 22 is recommended as preparation for IST 140."
+  }
+]

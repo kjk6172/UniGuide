@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites and offers a service for website owners to protect their sites from various threats, including spamming."
+  },
+  {
+    "question": "How can I enable JavaScript in my browser to decode the email address?",
+    "answer": "To decode the email address on a website protected by Cloudflare, you need to enable JavaScript in your browser."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses and offering a service for website owners to secure their sites."
+  },
+  {
+    "question": "Why does the website require JavaScript to decode the email address?",
+    "answer": "The website requires JavaScript to decode the email address because it is protected by Cloudflare, which uses JavaScript to reveal the hidden email addresses."
+  },
+  {
+    "question": "What service does Cloudflare offer for website owners to protect their sites from spammers?",
+    "answer": "Cloudflare offers a service that hides email addresses on websites and helps protect them from various threats, including spamming."
+  },
+  {
+    "question": "Why do some websites display hidden email addresses protected by Cloudflare?",
+    "answer": "Some websites display hidden email addresses protected by Cloudflare to prevent them from being accessed by malicious bots and spammers."
+  }
+]

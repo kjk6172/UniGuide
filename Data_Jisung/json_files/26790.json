@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the power of the hypothesis test if the true population mean were μm=108?",
+    "answer": "The power, that is, the probability of rejecting the null hypothesis when μm=108, is 0.6406."
+  },
+  {
+    "question": "What is the power of the hypothesis test if the true population mean were μm=112?",
+    "answer": "The power when μm=112 is 0.9131."
+  },
+  {
+    "question": "What is the power of the hypothesis test if the true population mean were μm=116?",
+    "answer": "The power when μm=116 is 0.9909."
+  },
+  {
+    "question": "What does the power of a hypothesis test depend on?",
+    "answer": "The power of a hypothesis test depends on the value of the parameter being investigated, in this case, the mean μm."
+  },
+  {
+    "question": "How does the power of the hypothesis test change as the actual mean μm moves further away from the null mean μm=100?",
+    "answer": "The power of the hypothesis test increases as the actual mean μm moves further away from the null mean μm=100."
+  },
+  {
+    "question": "What is the power function of the hypothesis test?",
+    "answer": "If we use the standard notation K(μm) to denote the power function, as it depends on μm, we have: K(μm) = 1- χ ( z ), where z = ( 106.58 - μm ) / ( 16 / −° 16 )."
+  },
+  {
+    "question": "What happens to the power of the hypothesis test if we were to change our willingness to commit a Type I error?",
+    "answer": "A decrease in σ causes an increase in β, and at least theoretically, a decrease in β causes an increase in σ. The only way that σ and β can be decreased simultaneously is by increasing the sample size n."
+  },
+  {
+    "question": "What is the observed sample mean when σ=0.01?",
+    "answer": "The observed sample mean is 109.304."
+  },
+  {
+    "question": "What is the power when μm=108 and σ=0.01?",
+    "answer": "The power when μm=108 and σ=0.01 is 0.3722."
+  }
+]

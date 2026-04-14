@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How do you perform a two-sample t-test in Minitab when the data are entered in two columns?",
+    "answer": "Enter the data in two columns, then go to Stat > Basic Statistics > 2-Sample t... In the pop-up window that appears, select Samples in different columns. Specify the name of the First variable and the Second variable. For the two-sample (pooled) t-test, click on the box labeled Assume equal variances. Click OK to return to the main pop-up window."
+  },
+  {
+    "question": "What is the alternative hypothesis for a two-sample t-test in Minitab?",
+    "answer": "In the Options... pop-up window, select either less than, greater than, or not equal depending on the direction of the alternative hypothesis."
+  },
+  {
+    "question": "How do you specify the name of the variables in a two-sample t-test in Minitab when the data are entered in one column with a grouping variable in a second column?",
+    "answer": "Specify the name of the Samples variable (Prey, for example) and the name of the Subscripts (grouping) variable (Group, for example)."
+  },
+  {
+    "question": "What is the pooled standard deviation used in a two-sample t-test in Minitab?",
+    "answer": "The pooled standard deviation used in a two-sample t-test in Minitab is 2.2266."
+  },
+  {
+    "question": "How do you interpret the P-Value in a two-sample t-test output in Minitab?",
+    "answer": "The P-Value in a two-sample t-test output in Minitab represents the probability of observing a test statistic as extreme as the calculated value, given that the null hypothesis is true. A small P-value (typically less than 0.05) suggests that the data provide evidence to reject the null hypothesis."
+  },
+  {
+    "question": "What does the Estimate for difference in a two-sample t-test output in Minitab represent?",
+    "answer": "The Estimate for difference in a two-sample t-test output in Minitab represents the difference between the means of the two samples."
+  },
+  {
+    "question": "What does the 95% CI for difference in a two-sample t-test output in Minitab represent?",
+    "answer": "The 95% CI for difference in a two-sample t-test output in Minitab represents the range of values within which the true difference between the means of the two samples is likely to fall 95% of the time, given the data and assumptions."
+  },
+  {
+    "question": "What does T-Value represent in a two-sample t-test output in Minitab?",
+    "answer": "T-Value represents the test statistic used to compare the difference between the means of the two samples to the hypothesized difference (usually 0)."
+  },
+  {
+    "question": "What is the null hypothesis for a two-sample t-test?",
+    "answer": "The null hypothesis for a two-sample t-test is that there is no significant difference between the means of the two populations."
+  }
+]

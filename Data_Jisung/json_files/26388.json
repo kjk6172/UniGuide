@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What mathematical operations are required for STAT 200?",
+    "answer": "The following mathematical operations are required for STAT 200: Addition, Subtraction, Division, Multiplication, Radicals (i.e., square roots), Exponents, Summations (\\( \\\\sum \\)), Factorials (!). The ability to perform these operations in the appropriate order is also necessary."
+  },
+  {
+    "question": "What is the order of operations when performing a series of mathematical operations?",
+    "answer": "When performing a series of mathematical operations, begin with those inside parentheses or brackets. Next, calculate any exponents or square roots. This is followed by multiplication and division, and finally, addition and subtraction."
+  },
+  {
+    "question": "How do you simplify $(5+\\dfrac{9}{3})^{2}$?",
+    "answer": "(5+\frac{9}{3})^{2} =(5+3)^{2} &&\\text{(Parentheses first, 9/3)}\\ =8^{2}&&\\text{(Add inside parentheses)}\\ =64 &&\\text{(Square 8)}"
+  },
+  {
+    "question": "How do you simplify $\\dfrac{5+6+7}{3}$?",
+    "answer": "\\frac{5+6+7}{3} =\\frac{18}{3} &&\\text{(Simplify the numerator)}\\ =6 &&\\text{(Divide)}"
+  },
+  {
+    "question": "How do you simplify $\\dfrac{2^{2}+3^{2}+4^{2}}{3-1}$?",
+    "answer": "\\frac{2^{2}+3^{2}+4^{2}}{3-1} =\\frac{4+9+16}{2} &&\\text{(Exponents in the numerator)}\\ =\\frac{29}{2} &&\\text{(Simplify the numerator)}\\ =14.5 &&\\text{(Divide)}"
+  },
+  {
+    "question": "What is the notation for summing a series of numbers?",
+    "answer": "The notation for summing a series of numbers is \\[\\sum x_{i}\\]"
+  },
+  {
+    "question": "What is the formula for factorials?",
+    "answer": "A factorial is a mathematical operation in which you multiply the given number by all of the positive whole numbers less than it. In other words \\(n!=n \times (n-1) \times … \times 2 \times 1\\)"
+  },
+  {
+    "question": "What is the value of 0!?",
+    "answer": "0! = 1"
+  },
+  {
+    "question": "What should students do if they score below 100% on the STAT 200 Algebra Self-Assessment?",
+    "answer": "If students score below 100% on the STAT 200 Algebra Self-Assessment, they should consider further review of these materials and are strongly encouraged to take MATH 021 or an equivalent course."
+  }
+]

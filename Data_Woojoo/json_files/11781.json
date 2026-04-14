@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website's domain name?",
+    "answer": "The website's domain name is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can I find the LISTSERV web interface?",
+    "answer": "You can access the LISTSERV web interface by logging in."
+  },
+  {
+    "question": "What services might not be available during certain hours?",
+    "answer": "One or more services may not be available between 5:00 a.m. and 7:00 a.m., as Penn State IT tests systems during this time."
+  },
+  {
+    "question": "How can I subscribe or unsubscribe to a listserv?",
+    "answer": "You can subscribe or unsubscribe by registering on the website."
+  },
+  {
+    "question": "What information is required for registration?",
+    "answer": "For registration, you need an email address and password."
+  },
+  {
+    "question": "Is there a way to recover a forgotten password?",
+    "answer": "Yes, there's a 'Forgot Password?' option available on the website."
+  },
+  {
+    "question": "Who maintains and provides this service?",
+    "answer": "This service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I direct comments and questions about the service?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the website?",
+    "answer": "The copyright information for the website is ©Copyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "Is there any accessibility statement for the website?",
+    "answer": "Yes, there's a PSU Accessibility statement on the website."
+  }
+]

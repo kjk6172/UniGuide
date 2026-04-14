@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the program code for the General Engineering degree at Penn State?",
+    "answer": "GE_BS"
+  },
+  {
+    "question": "Which campuses offer the Applied Materials Option in the General Engineering program?",
+    "answer": "DuBois"
+  },
+  {
+    "question": "What is the minimum number of credits required for the Bachelor of Science degree in General Engineering?",
+    "answer": "127"
+  },
+  {
+    "question": "Which courses are required to be completed with a C or better for the General Engineering program?",
+    "answer": "Prescribed Courses"
+  },
+  {
+    "question": "What is the name of the course that introduces digital systems in the Multidisciplinary Engineering Design Option?",
+    "answer": "CMPEN 271"
+  },
+  {
+    "question": "Which courses are included in the General Education requirements for the Major in General Engineering?",
+    "answer": "9 credits of GN courses, 6 credits of GQ courses, 3 credits of GS courses, 9 credits of GWS courses."
+  },
+  {
+    "question": "What is the name of the course that covers engineering design and analysis with CAD in the Engineering Design and Innovation Option?",
+    "answer": "EDSGN 468"
+  },
+  {
+    "question": "Which courses are included in the Additional Courses for the Major in General Engineering?",
+    "answer": "Select 1 credit of First-Year Seminar, ECON 102 or ECON 104, ENGL 15 or ENGL 30H, ENGL 202C or ENGL 202D, one of EMCH 407, ENCH 461, ENGR 350."
+  },
+  {
+    "question": "Which courses are included in the Supporting Courses and Related Areas for the Major in General Engineering?",
+    "answer": "Select 4 credits in General Technical Electives, in consultation with an adviser, from the program approved list."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What year were you born?",
+    "answer": "Select from the provided dropdown"
+  },
+  {
+    "question": "Which country are you from?",
+    "answer": "Select from the provided list of countries"
+  },
+  {
+    "question": "Are you interested in undergraduate or graduate studies?",
+    "answer": "Select 'Undergraduate' or 'Graduate'"
+  },
+  {
+    "question": "Which undergraduate degree programs are you interested in?",
+    "answer": "Select from the provided list of undergraduate degree programs"
+  },
+  {
+    "question": "Which graduate degree programs are you interested in?",
+    "answer": "Select from the provided list of graduate degree programs"
+  },
+  {
+    "question": "What is your primary concentration for Art B.F.A.?",
+    "answer": "Select from Ceramics, Drawing/Painting, New Media, Photography, Printmaking, or Sculpture"
+  },
+  {
+    "question": "What is your primary concentration for Theatre B.F.A.?",
+    "answer": "Select from Stage Management, Design + Technology: Costume Design, Design + Technology: Lighting, Design + Technology: Scenic Design, Design + Technology: Sound, or Design + Technology: Technical Direction"
+  },
+  {
+    "question": "What is your primary concentration for Music MA?",
+    "answer": "Select from MA – Musicology, MA – Music Theory, or MA – Music Theory and History"
+  },
+  {
+    "question": "What is your primary concentration for Music MM?",
+    "answer": "Select from MM – Composition/Theory, MM – Band/Wind Ensemble Conducting, MM – Choral Conducting, MM – Orchestral Conducting, MM – Performance, MM – Pedagogy and Performance (piano), or MM – Pedagogy and Performance (voice)"
+  },
+  {
+    "question": "What is your primary instrument/studio area in the School of Music?",
+    "answer": "Select from Bassoon, Cello, Clarinet, Composition, Conducting, Double Bass, Euphonium, Flute, French Horn, Guitar, Oboe, Percussion, Piano, Saxophone, Trombone, Trumpet, Tuba, Viola, Violin, Voice"
+  }
+]

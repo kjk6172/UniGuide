@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What vegetables were studied in the research?",
+    "answer": "Cruciferous vegetables like radish, broccoli, and kale"
+  },
+  {
+    "question": "Why are microgreens popular?",
+    "answer": "They contain high concentrations of health-promoting compounds"
+  },
+  {
+    "question": "What is the main challenge with microgreens?",
+    "answer": "They are highly perishable and lose nutritional value quickly"
+  },
+  {
+    "question": "What did the study aim to achieve?",
+    "answer": "To boost the impact and accessibility of microgreens by preserving key nutrients"
+  },
+  {
+    "question": "How does hot air drying affect total phenolic content in radish microgreens?",
+    "answer": "Radish microgreens retained 91% of their total phenolic content after drying at 113 degrees Fahrenheit and 79% after drying at 149 F. Those dried at 203 F retained 100%."
+  },
+  {
+    "question": "What was the bioaccessibility of vitamin B2 after drying at 149 F?",
+    "answer": "Vitamin B2 was more bioaccessible after being dried at 149 F than at other temperatures"
+  },
+  {
+    "question": "Which nutrients were stable at all drying temperatures according to the study?",
+    "answer": "Vitamins B1 and B9 were stable at all drying temperatures"
+  },
+  {
+    "question": "What did metabolomic analysis reveal about different drying methods?",
+    "answer": "It showed that different drying methods led to different overall chemical profiles"
+  },
+  {
+    "question": "How does hot air drying compare to freeze-drying in terms of equipment and cost?",
+    "answer": "Hot air drying is more practical, especially in low-resource areas, but requires less expensive equipment compared to freeze-drying"
+  },
+  {
+    "question": "What could the results from this study help with according to Joshua Lambert?",
+    "answer": "Results could help in making nutrient-dense microgreen powders more accessible and sustainable, especially for areas lacking refrigeration or advanced drying technology"
+  }
+]

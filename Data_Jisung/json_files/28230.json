@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "HCDD 311: Object-Oriented Design and Software Applications"
+  },
+  {
+    "question": "How many credits does HCDD 311 have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "Which department offers HCDD 311?",
+    "answer": "HCDD is the department that offers HCDD 311."
+  },
+  {
+    "question": "What is the purpose of HCDD 311?",
+    "answer": "The course aims to provide students with a background in object-oriented design and application development."
+  },
+  {
+    "question": "Which option in the Baccalaureate degree in Information Sciences and Technology does HCDD 311 belong to?",
+    "answer": "HCDD 311 belongs to the Application Design & Development option in the Baccalaureate degree in Information Sciences and Technology."
+  },
+  {
+    "question": "When is HCDD 311 typically taken?",
+    "answer": "The course is normally taken in the 5th or 6th semester."
+  },
+  {
+    "question": "What are the fundamentals students will learn in HCDD 311?",
+    "answer": "Students will learn the fundamentals of object-oriented analysis, design, and modeling."
+  },
+  {
+    "question": "What skills will students develop in HCDD 311?",
+    "answer": "Students will apply design concepts and develop the skills necessary to bring an idea through the different phases of the application development lifecycle."
+  },
+  {
+    "question": "What is expected from students upon completion of HCDD 311?",
+    "answer": "Upon completion of this course, students will be able to apply object-oriented design principles using object-oriented modeling and programming languages, show how object-oriented principles increase the quality of complex applications, and begin development of the team skills necessary when developing complex systems."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for HCDD 311?",
+    "answer": "The enforced prerequisite at enrollment for HCDD 311 is a C or better in IST 242 or CMPSC 221."
+  }
+]

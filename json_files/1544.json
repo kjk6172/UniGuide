@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can employees update their banking information for salary deposit?",
+    "answer": "Employees must use Workday to update banking information. Sign into your WorkDay account to access payment elections."
+  },
+  {
+    "question": "What form is issued only to Foreign Nationals who have received tax treaty benefits or have had Federal Income Tax withheld for a Fellowship or Scholarship?",
+    "answer": "The 1042-S Form"
+  },
+  {
+    "question": "Where can current employees print a copy of their pay stub?",
+    "answer": "Current Employees may print a copy of their pay stub from WorkDay."
+  },
+  {
+    "question": "When is the W-2 for tax purposes provided to every employee?",
+    "answer": "The form is provided to every employee for income tax filing. The form represents a tax year and is issued by January 31 of the following year."
+  },
+  {
+    "question": "Where can I find a list of all Internal Revenue Service (IRS) forms, instructions, schedules, and publications?",
+    "answer": "A list of all Internal Revenue Service (IRS) forms, instructions, schedules, and publications can be found at the IRS forms list"
+  },
+  {
+    "question": "What form should be completed and submitted to the Pennsylvania Department of Revenue by every PA employee?",
+    "answer": "The PA-40 PENNSYLVANIA INCOME TAX RETURN"
+  },
+  {
+    "question": "What form should be completed and submitted to Payroll by U.S. citizens or Resident Aliens who are living and working in another country to qualify for exemption from federal income tax?",
+    "answer": "IRS Form 673"
+  },
+  {
+    "question": "What form authorizes the University to make the appropriate withholdings for Federal Income Tax?",
+    "answer": "W-4 EMPLOYEE'S WITHHOLDING ALLOWANCE CERTIFICATE (FORM W-4)"
+  },
+  {
+    "question": "What form is used to authorize or change a payroll deduction with deposit to the Penn State Federal Credit Union?",
+    "answer": "Credit Union Deduction - Penn State Federal Deposit & Distribution of PSU Payroll Deduction"
+  },
+  {
+    "question": "What card is used by all campuses for full-time employees to have United Way contributions deducted from their paychecks during annual fall campaigns?",
+    "answer": "UNITED WAY CAMPAIGN PAYROLL DEDUCTION CARD"
+  }
+]

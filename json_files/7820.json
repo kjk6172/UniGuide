@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is one of the academic departments at Campus Directory?",
+    "answer": "Business"
+  },
+  {
+    "question": "Which option is available under the Business department?",
+    "answer": "Accounting Option"
+  },
+  {
+    "question": "What is another academic department at Campus Directory?",
+    "answer": "Health Sciences"
+  },
+  {
+    "question": "Which field falls under Health Sciences?",
+    "answer": "Kinesiology"
+  },
+  {
+    "question": "What is one of the administrative departments at Campus Directory?",
+    "answer": "Academic Affairs"
+  },
+  {
+    "question": "Which service does Academic Affairs provide?",
+    "answer": "Academic Advising"
+  },
+  {
+    "question": "What is another academic department at Campus Directory?",
+    "answer": "Nursing"
+  },
+  {
+    "question": "Which department provides Tutoring Services?",
+    "answer": "Instructional Design Services"
+  },
+  {
+    "question": "What is one of the academic departments under Social Sciences?",
+    "answer": "Psychology"
+  },
+  {
+    "question": "Which department offers Undergraduate Research?",
+    "answer": "Undergraduate Research"
+  }
+]

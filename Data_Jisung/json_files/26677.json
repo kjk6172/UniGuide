@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the definition of the length of a confidence interval?",
+    "answer": "The length of a confidence interval is simply the difference in the two endpoints. That is: Length = U − L"
+  },
+  {
+    "question": "Why are we most interested in obtaining confidence intervals that are as narrow as possible?",
+    "answer": "A narrower confidence interval provides a more specific range of the magnitude of the population mean."
+  },
+  {
+    "question": "What is the formula for the length of the Z-interval for a mean?",
+    "answer": "Length = 2z_{\\alpha/2}\\(\\frac{\\sigma}{\\sqrt{n}}\\)"
+  },
+  {
+    "question": "How does the population standard deviation affect the length of the Z-interval for a mean?",
+    "answer": "As the population standard deviation decreases, the length of the interval decreases. However, we have no control over the population standard deviation."
+  },
+  {
+    "question": "How does the sample size affect the length of the Z-interval for a mean?",
+    "answer": "As the sample size increases, the length of the interval decreases. The moral of the story is to select as large of a sample as you can afford."
+  },
+  {
+    "question": "How does the confidence level affect the length of the Z-interval for a mean?",
+    "answer": "As the confidence level decreases, the length of the interval decreases. However, there is a tradeoff as we want a high confidence level but not so high as to produce such a wide interval as to be useless."
+  },
+  {
+    "question": "What is the most common confidence level used?",
+    "answer": "95% is the most common confidence level used."
+  },
+  {
+    "question": "Why is it important to have a narrower confidence interval for a 95% confidence level compared to a 90% confidence level?",
+    "answer": "For a 95% confidence level, z = 1.96, whereas for a 90% confidence level, z = 1.645. This means that the interval for the 95% confidence level will be narrower."
+  },
+  {
+    "question": "What is the advantage of having a narrower confidence interval?",
+    "answer": "A narrower confidence interval provides a more specific range of the magnitude of the population mean, making it more useful and informative."
+  }
+]

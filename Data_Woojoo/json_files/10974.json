@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where can I find laptops for 7-day loan at Penn State?",
+    "answer": "Laptops are available for 7-day loan at the Pattee Library. A valid PSU ID is required."
+  },
+  {
+    "question": "What is the overdue fee for a laptop borrowed from Pattee Library?",
+    "answer": "The overdue fee for a laptop borrowed from Pattee Library is $25.00 per day. If not returned within 4 days after due date, an additional $2,500 may be assessed."
+  },
+  {
+    "question": "What happens to the files saved on a borrowed laptop when it's returned?",
+    "answer": "Upon return, any file saved to the laptop during use will be deleted. It is recommended to always make copies of your work before returning the laptop."
+  },
+  {
+    "question": "Where can I find basic calculators for 24-hour checkout at Penn State?",
+    "answer": "Basic calculators are available for 24-hour checkout at the Common Services Desk."
+  },
+  {
+    "question": "What type of calculators are available to borrow at the Life Sciences Library?",
+    "answer": "The Life Sciences Library has two basic calculators and one scientific calculator available for 4-hour checkout."
+  },
+  {
+    "question": "Where can I find calculators for patron use at Penn State?",
+    "answer": "Calculators for patron use are available at the Physical and Mathematical Sciences Library for a 4-hour checkout."
+  },
+  {
+    "question": "What type of calculators are available to borrow at the Earth and Mineral Sciences Library?",
+    "answer": "Scientific and Graphing calculators are available for 4-hour checkout at the Earth and Mineral Sciences Library."
+  },
+  {
+    "question": "Where can I find scientific and graphing calculators to borrow at the Engineering Library?",
+    "answer": "Scientific and Graphing calculators are available for a 4-hour loan at the Engineering Library."
+  },
+  {
+    "question": "What is the contact information for Common Services at Penn State's Pattee Library?",
+    "answer": "Common Services can be reached at W107 Pattee Library, 96 Curtin Road, University Park, PA 16802-1800, phone: 814-865-5429, email: ul-common-services@psu.edu."
+  },
+  {
+    "question": "What printing services are available in the Penn State libraries?",
+    "answer": "Printing services are available in the Penn State libraries, but specific details were not provided in the context."
+  }
+]

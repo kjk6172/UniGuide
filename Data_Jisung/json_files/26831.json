@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the size of the dataset used for analyzing the relationship between teen birth rate and poverty level in the United States?",
+    "answer": "The dataset has a size of n = 51, which includes data from the 50 states and the District of Columbia."
+  },
+  {
+    "question": "What are the variables used for analyzing the relationship between teen birth rate and poverty level in the United States?",
+    "answer": "The variables are y = the year 2002 birth rate per 1000 females aged 15 to 17, and x = poverty rate."
+  },
+  {
+    "question": "What does the plot of the data show for the relationship between teen birth rate and poverty level?",
+    "answer": "The plot shows a generally linear relationship with a positive slope. As the poverty level increases, the birth rate for 15 to 17-year-old females tends to increase as well."
+  },
+  {
+    "question": "What is the equation of the regression line for the relationship between teen birth rate and poverty level?",
+    "answer": "\\hat{y} = 4.267 + 1.373x"
+  },
+  {
+    "question": "What does the slope (value=1.373) in the regression equation for teen birth rate and poverty level represent?",
+    "answer": "The slope represents that the 15 to 17-year-old birth rate increases by 1.373 units, on average, for each unit (one percent) increase in the poverty rate."
+  },
+  {
+    "question": "What does the intercept (value=4.267) in the regression equation for teen birth rate and poverty level represent?",
+    "answer": "The intercept represents that if there were states with a poverty rate = 0, the predicted average for the 15 to 17-year-old birth rate would be 4.267 for those states."
+  },
+  {
+    "question": "What does the value of s tell us in the context of the teen birth rate and poverty level data?",
+    "answer": "The value of s tells us roughly the average difference between the y-values of individual observations and predictions of y based on the regression line."
+  },
+  {
+    "question": "What does the value of R² represent in the context of the teen birth rate and poverty level data?",
+    "answer": "The value of R² can be interpreted to mean that poverty rates 'explain' 53.3% of the observed variation in the 15 to 17-year-old average birth rates of the states."
+  },
+  {
+    "question": "What is a potential issue with using a simple linear regression model for the lung function data of children between 6 and 10 years old?",
+    "answer": "A potential issue is that the variance of individual y-values from the regression line increases as age increases, which is called non-constant variance."
+  }
+]

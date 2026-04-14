@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's service."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier for a request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues."
+  },
+  {
+    "question": "What does the 'Your IP:' section reveal?",
+    "answer": "The 'Your IP:' section reveals your public IP address, which is used to identify your device on the internet."
+  },
+  {
+    "question": "How can I access the email address hidden by Cloudflare?",
+    "answer": "You cannot directly access the email address as it has been encrypted and hidden by Cloudflare's service to prevent spamming and malicious activities."
+  },
+  {
+    "question": "What does Cloudflare do for website protection?",
+    "answer": "Cloudflare provides a suite of services that protect websites from various threats, including DDoS attacks, malicious traffic, and bot attacks. It also improves the performance of websites by caching content and optimizing delivery."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email encryption?",
+    "answer": "Cloudflare encrypts email addresses on protected websites to prevent them from being accessed by malicious bots, spammers, and hackers."
+  }
+]

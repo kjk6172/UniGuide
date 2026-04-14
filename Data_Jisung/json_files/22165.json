@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's security measures."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are on is protected and optimized for performance by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does 'Your IP' refer to in the context of this website?",
+    "answer": "Your IP refers to your Internet Protocol address, which is used to identify your device on a network."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites but not others?",
+    "answer": "Email addresses may be hidden on some websites to protect them from spammers and malicious bots. Not all websites use Cloudflare or similar services for this purpose."
+  },
+  {
+    "question": "Can I access the actual email address if I have the IP address?",
+    "answer": "No, simply knowing the IP address does not provide access to the actual email address. The IP address is only used to identify the device making the request."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What was the research about in Daniel (1999) study?",
+    "answer": "The research aimed to determine if a baby's birth weight was related to his or her mother's smoking habits during pregnancy."
+  },
+  {
+    "question": "What were the potential predictors for this study?",
+    "answer": "The potential predictors were the length of gestation and the smoking status of the mother."
+  },
+  {
+    "question": "What was the first-order model formulated for these data?",
+    "answer": "y_i=\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\boldsymbol{\\epsilon}_i"
+  },
+  {
+    "question": "How do the independent error terms follow in this model?",
+    "answer": "The independent error terms (\\boldsymbol{\\epsilon}_i) follow a normal distribution with mean 0 and equal variance \\sigma^{2}."
+  },
+  {
+    "question": "Do the two predictors — the length of gestation and the smoking behavior of the mother — interact in this model?",
+    "answer": "No, the two predictors have additive effects on the response, as exhibited by the parallelness of the lines in the plot."
+  },
+  {
+    "question": "How does the mean birth weight change for each additional week of gestation?",
+    "answer": "For each additional week of gestation, the mean birth weight is predicted to increase by 143 grams."
+  },
+  {
+    "question": "What is the difference in mean birth weight between babies born to smoking mothers and non-smoking mothers for a fixed length of gestation?",
+    "answer": "The mean birth weight of babies born to smoking mothers is predicted to be 245 grams lower than the mean birth weight of babies born to non-smoking mothers."
+  },
+  {
+    "question": "What does it mean when a regression model contains additive effects?",
+    "answer": "A regression model contains additive effects if the response function can be written as a sum of functions of the predictor variables."
+  },
+  {
+    "question": "What is the response function for the birth weights of babies in this study?",
+    "answer": "\\\\mu_y=(\beta_0)+(\beta_1x_{i1})+(\beta_2x_{i2})\""
+  }
+]

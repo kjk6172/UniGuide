@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is an outlier in the context of data observations?",
+    "answer": "An outlier is a data observation that has a response value that is very different from the predicted value based on a model."
+  },
+  {
+    "question": "What is leverage in the context of data observations?",
+    "answer": "Leverage refers to an observation having a particularly unusual combination of predictor values, especially when one predictor has a very different value for that observation compared with all the other data observations."
+  },
+  {
+    "question": "What is the difference between outliers and high-leverage observations?",
+    "answer": "Outliers are observations with extreme response values, while high-leverage observations have unusual combinations of predictor values. An observation can be both an outlier and have high leverage."
+  },
+  {
+    "question": "What are studentized residuals or internally studentized residuals?",
+    "answer": "Studentized residuals, also known as internally studentized residuals, are a measure used to detect outlying y values in regression analyses."
+  },
+  {
+    "question": "What are deleted residuals or PRESS prediction errors?",
+    "answer": "Deleted residuals, also known as PRESS prediction errors, are a measure used to identify potentially influential data points in regression analyses."
+  },
+  {
+    "question": "What is the purpose of studentized deleted residuals or externally studentized residuals?",
+    "answer": "Studentized deleted residuals, also known as externally studentized residuals, are used to further assess the influence of a data point on the regression model."
+  },
+  {
+    "question": "What is DFFITS in the context of data analysis?",
+    "answer": "DFFITS is a measure used to detect potentially influential data points by comparing the change in fit when that observation is left out of the model."
+  },
+  {
+    "question": "What is Cook's distance measure?",
+    "answer": "Cook's distance measure is another method for identifying and quantifying the influence of a data point on a regression model."
+  },
+  {
+    "question": "How can you identify influential data points in a dataset?",
+    "answer": "Influential data points can be identified using measures such as leverages, residuals, studentized residuals, deleted residuals, DFFITS, and Cook's distance measure."
+  },
+  {
+    "question": "Where can I find the data sets used in Lesson 11 for further analysis?",
+    "answer": "The data sets used in Lesson 11 can be found in the STAT501_Lesson11.zip file."
+  }
+]

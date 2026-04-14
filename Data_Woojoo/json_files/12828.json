@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is COMP 505 at Penn State about?",
+    "answer": "COMP 505 is a course titled 'Theory of Computation'. It covers topics in discrete mathematics, discrete probability, first order logic, and models of computation. The prerequisite for this course is CMPSC463."
+  },
+  {
+    "question": "What are the topics covered in COMP 511 at Penn State?",
+    "answer": "COMP 511 is a course titled 'Design and Analysis of Algorithms'. It covers amortized analysis, graph algorithms, NP-complete problems, approximation algorithms, parallel algorithms. The prerequisite for this course is CMPSC463."
+  },
+  {
+    "question": "What does COMP 512 at Penn State focus on?",
+    "answer": "COMP 512 is a course titled 'Advanced Operating Systems'. It studies the principles and practice of distributed system design, including communication, synchronization, processes, file systems, and memory management. The prerequisite for this course is CMPSC472."
+  },
+  {
+    "question": "What is COMP 513 about at Penn State?",
+    "answer": "COMP 513 is a course titled 'Formal Methods for Software Engineering'. It covers object-oriented software development, formal specification techniques, related CASE tools, software re-use, verification and validation, transformational development. The prerequisites for this course are CMPSC487W and COMP 511 or permission of the program."
+  },
+  {
+    "question": "What is COMP 516 at Penn State about?",
+    "answer": "COMP 516 is a course titled 'Advanced Programming Languages'. It covers programming paradigms and styles, object-oriented programming, formal semantics, programming language design. The prerequisite for this course is CMPSC460."
+  },
+  {
+    "question": "What is COMP 517 about at Penn State?",
+    "answer": "COMP 517 is a course titled 'Computer Security'. It provides an introduction to the area of computer security and current issues associated with computer security. The prerequisite for this course is MATH 315."
+  },
+  {
+    "question": "What are the advanced topics in COMP 519 at Penn State?",
+    "answer": "COMP 519 is a course titled 'Advanced Topics in Database Management Systems'. It covers concurrency control, crash recovery, query processing, semantic data models, advanced file access, distributed database systems, performance, case studies, and advanced applications. The prerequisites for this course are CMPSC430 and MATH 315."
+  },
+  {
+    "question": "What is COMP 520 about at Penn State?",
+    "answer": "COMP 520 is a course titled 'Artificial Intelligence'. It covers problem solving, knowledge representation, language understanding, perception, learning, and artificial neural networks. The prerequisite for this course is CMPSC463."
+  },
+  {
+    "question": "What does COMP 524 cover at Penn State?",
+    "answer": "COMP 524 is a course titled 'Evolutionary Computation'. It covers topics in evolutionary algorithms and genetic algorithms. The prerequisite for this course is COMP 511 or permission of the program."
+  },
+  {
+    "question": "What is COMP 545 about at Penn State?",
+    "answer": "COMP 545 is a course titled 'Computer Architecture'. It covers cache, pipelining, memory design, interconnection networks, and multiprocessor systems. The prerequisite for this course is CMPSC312."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What Scholarship did you receive?",
+    "answer": "Reference the subject line of your email notification."
+  },
+  {
+    "question": "Major",
+    "answer": "Enter your major here."
+  },
+  {
+    "question": "Anticipated Graduation Year",
+    "answer": "Enter your anticipated graduation year here."
+  },
+  {
+    "question": "Hometown",
+    "answer": "City and State/Province."
+  },
+  {
+    "question": "Email Address",
+    "answer": "Use your PSU email address."
+  },
+  {
+    "question": "Why did you choose Penn State?",
+    "answer": "Answer this question to explain why you chose Penn State."
+  },
+  {
+    "question": "How has scholarship support impacted you and your family?",
+    "answer": "Describe how the scholarship support has affected you and your family."
+  },
+  {
+    "question": "Has scholarship assistance allowed you to pursue other activities on/off campus?",
+    "answer": "If yes, provide details about those activities such as student organizations, sports, and community service."
+  },
+  {
+    "question": "What message would you like to send to the donor(s) who made this award possible?",
+    "answer": "Write a personal message for the donor expressing your gratitude."
+  },
+  {
+    "question": "Who is your role model and how would you describe their impact on your life?",
+    "answer": "Identify someone who inspires you and explain their influence."
+  }
+]

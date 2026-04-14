@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "Department of Geosciences"
+  },
+  {
+    "question": "Where can I find information about the department's mission and strategic plan?",
+    "answer": "Under 'About', then 'Mission and Strategic Plan'"
+  },
+  {
+    "question": "How can I apply for undergraduate programs in Geosciences?",
+    "answer": "Under 'Undergraduate', then 'Admissions and Aid', then 'How to Apply'"
+  },
+  {
+    "question": "Where can I find a list of the department's faculty members?",
+    "answer": "Under 'Research', then 'Faculty Directory'"
+  },
+  {
+    "question": "What are some research focus areas in the Department of Geosciences?",
+    "answer": "Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, etc. (Under 'Research Main Menu - Col 2', 'Research Focus Areas')"
+  },
+  {
+    "question": "Where can I find information about upcoming recruitment sessions for the department?",
+    "answer": "Under 'News & Events', then 'Upcoming Recruitment Sessions'"
+  },
+  {
+    "question": "How can I subscribe to the department's e-newsletter?",
+    "answer": "Under 'News & Events', then 'Subscribe to e-news'"
+  },
+  {
+    "question": "Where can I find information about alumni awards and recognition?",
+    "answer": "Under 'Alumni', then 'Awards and Recognition'"
+  },
+  {
+    "question": "How can I update my contact information with the department's alumni relations team?",
+    "answer": "Under 'Alumni', then 'Update Contact Information'"
+  },
+  {
+    "question": "Where can I find a list of student organizations in the Department of Geosciences?",
+    "answer": "Under 'Graduate Student Resources', then 'Student Organizations'"
+  }
+]

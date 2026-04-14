@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is SAS?",
+    "answer": "SAS is a business intelligence and predictive analytics software, recognized as the leader in this field."
+  },
+  {
+    "question": "Where can I obtain a copy of SAS?",
+    "answer": "Information regarding obtaining a copy of SAS can be found on the Statistical Software page. Please note that the SAS Student License and Media expires annually in June."
+  },
+  {
+    "question": "Can SAS be accessed through Penn State's WebLabs service?",
+    "answer": "Yes, but there are limitations to how it may be used in the web-based environment. Students are strongly advised to have access to a local copy of SAS."
+  },
+  {
+    "question": "How do I launch SAS programs in STAT courses at Penn State?",
+    "answer": "You may find a 'Launch SAS' button to download the relevant SAS program and open it automatically using the SAS application installed on your local computer. Alternatively, you might be presented with a link to the SAS program file."
+  },
+  {
+    "question": "How do I configure my browser to open SAS files automatically?",
+    "answer": "The process involves specifying and registering with your Windows operating system all of the file types that SAS will use within the SAS application. Be sure to select the option for opening all files that have the file extension '.sas' with your SAS application."
+  },
+  {
+    "question": "What are datasets in the context of the lesson?",
+    "answer": "Datasets are presented within the context of the lesson, usually found within the narrative of an example as regular links. The links are the text or data files where the data is stored."
+  },
+  {
+    "question": "Where can educators find free e-learning and training resources for SAS?",
+    "answer": "Educators can access these resources through the SAS Educator Portal by creating a SAS Profile using their .EDU email address."
+  },
+  {
+    "question": "Where can students find free e-learning and training resources for SAS?",
+    "answer": "Students can access these resources through the SAS Skill Builder Portal by creating a SAS Profile using their .EDU email address."
+  },
+  {
+    "question": "What should I do if the configuration has not been specified and my browser displays the text of the SAS program in a new window?",
+    "answer": "Copy and paste the text of this SAS program file into your SAS Program Editor window."
+  }
+]

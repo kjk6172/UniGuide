@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the software help section?",
+    "answer": "Software Help: Time & Series Autocorrelation"
+  },
+  {
+    "question": "Where can I find the zip file containing all the data sets used in this help section?",
+    "answer": "The zip file is named STAT501_Topic 2 and can be found on the website."
+  },
+  {
+    "question": "What are the names of the four text files included in the data set zip file?",
+    "answer": "The text files included in the data set zip file are employee.txt, google_stock.txt, blaisdell.txt, and earthquakes.txt."
+  },
+  {
+    "question": "What is the name of the next page after 'T.2.5.3 - Spectral Analysis'?",
+    "answer": "The next page is 'Minitab Help: Time Series & Autocorrelation'"
+  },
+  {
+    "question": "Is there a separate help section for R commands in this lesson?",
+    "answer": "Yes, the next two pages cover both Minitab and R commands."
+  },
+  {
+    "question": "What is the title of the page that covers R commands for time series autocorrelation?",
+    "answer": "R Help: Time Series & Autocorrelation (not explicitly mentioned in the context, but can be inferred as it's the counterpart to Minitab Help)"
+  },
+  {
+    "question": "What is the name of the help section that covers procedures for time series autocorrelation using Minitab?",
+    "answer": "Minitab Help: Time Series & Autocorrelation"
+  },
+  {
+    "question": "Is there a specific lesson number associated with this help section on time series autocorrelation?",
+    "answer": "The context does not provide explicit information about the lesson number, but it can be inferred that it's part of STAT501 Topic 2."
+  },
+  {
+    "question": "What is the name of the topic this help section on time series autocorrelation belongs to?",
+    "answer": "The help section on time series autocorrelation belongs to STAT501 Topic 2."
+  },
+  {
+    "question": "What is the purpose of the 'Previous' and 'Next' links provided in the context?",
+    "answer": "The 'Previous' and 'Next' links are navigation tools to move between different sections or pages within the help section."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are some recent developments in social science research driven by new data sets?",
+    "answer": "Many exciting recent developments in social science research have been driven by the availability of new data sets where the size and complexity of the data require the development of new statistical methods, such as models for network data, data privacy, and very high-dimensional regression analysis."
+  },
+  {
+    "question": "How is the Department of Statistics involved in social science collaborations at Penn State?",
+    "answer": "The Department of Statistics is involved in numerous social science collaborations across campus, with many of these collaborations providing opportunities for graduate students to study the application of statistics to solving important problems in the social sciences."
+  },
+  {
+    "question": "What is the Social Data Analytics (SODA) program at Penn State?",
+    "answer": "The Social Data Analytics (SODA) program brings together PhD students, undergraduates, and faculty in statistics and disciplines like political science and sociology, with opportunities for students to work with multiple faculty on ‘rotations' so they are exposed to a variety of interesting research problems."
+  },
+  {
+    "question": "Who is Aleksandra Slavkovic and what are her areas of interest?",
+    "answer": "Aleksandra Slavkovic is a Professor of Statistics and the Associate Dean for Research in the Eberly College of Science. Her areas of interest include Statistical Data Privacy, Differential Privacy, Algebraic Statistics, Discrete Distributions, and Application of Statistics to Information & Social Sciences."
+  },
+  {
+    "question": "Who is Maggie Niu and what are her areas of interest?",
+    "answer": "Maggie Niu is an Associate Professor and the Director of the Statistical Consulting Center. Her areas of interest include Bayesian Statistics, Latent Variable Models, Multivariate Analysis, and Network Models."
+  },
+  {
+    "question": "Who is David Hunter and what are his areas of interest?",
+    "answer": "David Hunter is a Professor Emeritus of Statistics. His areas of interest include Computational Statistics, Network Analysis, and Mixture Models."
+  },
+  {
+    "question": "Who is Michael Schweinberger and what is his position at Penn State?",
+    "answer": "Michael Schweinberger is a Professor of Statistics. His email address is mus47@psu.edu."
+  },
+  {
+    "question": "Who is Yogasudha Veturi and what are her areas of interest?",
+    "answer": "Yogasudha Veturi is an Assistant Professor. Her areas of interest include Multi-omic data integration, Statistical genetics, and Biomedical informatics."
+  },
+  {
+    "question": "Who is Runze Li and what are his areas of interest?",
+    "answer": "Runze Li is the Eberly Family Chair Professor in Statistics and the Chair of Graduate Studies. His areas of interest include Feature Screening and Selection, Analysis of High-Dimensional Complex Data, Statistical Applications, Non-parametrics, and Bioinformatics."
+  }
+]

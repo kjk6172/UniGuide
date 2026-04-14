@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is IST 310: Digital Media Metrics, offering 3 credits."
+  },
+  {
+    "question": "What is the main focus of this course?",
+    "answer": "The course focuses on the analysis of audience data for traditional and new media to create metrics for advertising, content marketing, and audience analysis."
+  },
+  {
+    "question": "How has the marketplace changed due to digital media?",
+    "answer": "The emergence of a converged marketplace where all media are now digital has created enormous opportunities for advertising, promotions, and content distribution. The marketplace has become much more competitive but simultaneously, the availability of data has increased significantly."
+  },
+  {
+    "question": "What will students learn in this course?",
+    "answer": "Students will learn the methods of collecting, analyzing, and utilizing audience data for traditional and new media. They will cover fundamentals of traditional media audience analysis, web metrics, social media metrics, data capture for new media, and the use of metrics in pricing models."
+  },
+  {
+    "question": "What is the purpose of using metrics in this course?",
+    "answer": "The use of metrics in this course serves to monitor traffic, conversions, revenue generation, evaluate advertising campaigns, and design content distribution strategies."
+  },
+  {
+    "question": "Which data sources for digital media audience analysis will be covered in the course?",
+    "answer": "The course covers data sources with a special focus on Google Analytics."
+  },
+  {
+    "question": "What is the significance of passing this course?",
+    "answer": "Students passing this class would be able to pass the Google Analytics Individual Qualification test."
+  },
+  {
+    "question": "What are some examples of media covered in this course?",
+    "answer": "The course covers traditional broadcast media, websites, social media, and the transformation of these practices in the newly digitized and converged multiplatform, multiscreen environment."
+  },
+  {
+    "question": "How does the course help media practitioners in the new digital environment?",
+    "answer": "The course helps media practitioners by providing a familiarity with audience data, metrics, and dimensions which are essential for success in the new digital environment."
+  },
+  {
+    "question": "Why is the availability of data important in the digital marketplace?",
+    "answer": "The availability of data in the digital marketplace allows for much more precise and segmented distribution of messages and content, making it possible to reach specific target audiences effectively."
+  }
+]

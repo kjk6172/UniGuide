@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the key to developing quantum electronics according to the researchers at Penn State?",
+    "answer": "The key to developing quantum electronics may have a few kinks, specifically the precise control needed to fabricate and operate such devices."
+  },
+  {
+    "question": "What are kink states in the context of this research?",
+    "answer": "Kink states are electrical conduction pathways at the edge of semiconducting materials."
+  },
+  {
+    "question": "How can researchers regulate the flow of electrons in a quantum system using kink states?",
+    "answer": "By controlling the formation of the kink states, researchers can regulate the flow of electrons in a quantum system."
+  },
+  {
+    "question": "What is the potential application of the kink states as per the research?",
+    "answer": "The potential application of the kink states is to construct a quantum interconnect network for carrying quantum information on-chip over long distances."
+  },
+  {
+    "question": "Which material does the quantum device in this research use?",
+    "answer": "The quantum device in this research is built with a material known as Bernal bilayer graphene."
+  },
+  {
+    "question": "What is the quantum valley Hall effect and how does it relate to kink states?",
+    "answer": "The quantum valley Hall effect refers to the phenomenon of electrons occupying different 'valley' states — identified based on their energy in relation to their momentum — also move in opposing forward and backward directions. Kink states are manifestations of the quantum valley Hall effect."
+  },
+  {
+    "question": "What is the key technical advancement of the current study as per Ke Huang?",
+    "answer": "The key technical advancement of the current study is the incorporation of a graphite/hexagonal boron nitride stack as a global gate."
+  },
+  {
+    "question": "Can the quantization of the kink states survive at higher temperatures?",
+    "answer": "Yes, the researchers found that the quantization of the kink states remains even when the temperature is raised to several tens of Kelvin."
+  },
+  {
+    "question": "What are some quantum electronics widgets built by the Zhu lab?",
+    "answer": "Some quantum electronics widgets built by the Zhu lab include valve, waveguide, beam splitter, and the switch they built in this research."
+  },
+  {
+    "question": "What is the next goal of the Zhu lab as per Jun Zhu?",
+    "answer": "The next goal of the Zhu lab is to demonstrate how electrons behave like coherent waves when traveling on the kink state highways."
+  }
+]

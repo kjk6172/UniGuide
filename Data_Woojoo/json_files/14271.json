@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is Intermediate Financial Accounting I"
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers theory and practice issues in income concepts and value measurement, GAAP, revenues, costs, assets, liabilities, and equities."
+  },
+  {
+    "question": "What is the purpose of the course?",
+    "answer": "The purpose of the course is to provide students with an understanding of generally accepted accounting principles and procedures so that they properly account for and present information in financial statements prepared for external users."
+  },
+  {
+    "question": "Which asset areas are covered in the course?",
+    "answer": "The course covers cash, receivables, inventory, plant assets, natural resources, and intangibles."
+  },
+  {
+    "question": "What skills should students acquire from this course?",
+    "answer": "Students should acquire an understanding of the accounting issues relating to the covered asset areas, evaluate alternative accounting methods, apply appropriate generally accepted accounting principles and procedures, understand transaction analysis, recording, classification, summarization, and reporting procedures in the accounting cycle, and demonstrate written communication skills required of accountants."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "The enforced prerequisite at enrollment is either ACCTG 211 or ACCTG 311."
+  },
+  {
+    "question": "What does GAAP stand for in the context of this course?",
+    "answer": "In the context of this course, GAAP stands for Generally Accepted Accounting Principles."
+  },
+  {
+    "question": "What is the focus of the financial statements that students should understand?",
+    "answer": "The focus of the financial statements that students should understand is information related to the covered asset areas."
+  },
+  {
+    "question": "Why is written communication important in this course?",
+    "answer": "Written communication skills are important in this course because they are required of accountants."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the main topic on the academic website?",
+    "answer": "Regulated Medical Waste Management"
+  },
+  {
+    "question": "What are the sub-topics under 'Regulated Medical Waste Management' in the main navigation?",
+    "answer": "[Biosafety, Requirements/Guidelines, Training, Additional Information, University Park Regulated Medical Waste Pickup Schedule, Campus Regulated Medical Waste Pickup Procedure, Laboratory and Research Safety, Laboratory Safety Week, Requirements/Guidelines (again), SY29 - Infectious Waste Disposal]"
+  },
+  {
+    "question": "What is the topic under 'Requirements/Guidelines' that is not a sub-topic?",
+    "answer": "SY29 - Infectious Waste Disposal"
+  },
+  {
+    "question": "What are some quick links available on the website?",
+    "answer": "[In Case of Emergency, Report a Safety Issue, Training Satisfaction Survey, Program Snapshots, Safety Data Sheets]"
+  },
+  {
+    "question": "Who can be contacted for more information or emergencies regarding this topic?",
+    "answer": "Beata Clapp at [email protected] or 814-865-6391"
+  },
+  {
+    "question": "What is the schedule for University Park Regulated Medical Waste Pickup?",
+    "answer": "The specific pickup schedule is not provided in the context, but it can be found under 'University Park Regulated Medical Waste Pickup Schedule' in the main navigation."
+  },
+  {
+    "question": "What is the procedure for Campus Regulated Medical Waste Pickup?",
+    "answer": "The specific procedure is not provided in the context, but it can be found under 'Campus Regulated Medical Waste Pickup Procedure' in the main navigation."
+  },
+  {
+    "question": "What safety events are highlighted on the website?",
+    "answer": "Laboratory Safety Week"
+  },
+  {
+    "question": "Are there any training or educational resources available on the website?",
+    "answer": "Yes, under 'Training' in the main navigation."
+  }
+]

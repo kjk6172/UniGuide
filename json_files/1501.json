@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where can I find the Audited Financial Statements for The Pennsylvania State University fiscal year ended June 30 from 2015 to 2024 in PDF format?",
+    "answer": "[PDF format] 2015, 2014, ..., 2024"
+  },
+  {
+    "question": "Where can I find the OMB Uniform Guidance / Circular A-133 Audit Report for The Pennsylvania State University fiscal year ended June 30 from 2013 to 2024 in PDF format?",
+    "answer": "[PDF format] 2014, ..., 2024*"
+  },
+  {
+    "question": "Where can I find the Right To Know Law Report for The Pennsylvania State University from 2012 to 2024 in PDF format?",
+    "answer": "[PDF format] 2012, ..., 2024"
+  },
+  {
+    "question": "Where can I find the report of contracts in excess of $5,000 for the purchase of all goods and third-party services by Penn State from 2023 to 2024?",
+    "answer": "2024, 2023"
+  },
+  {
+    "question": "Where can I find the links to the Pennsylvania Auditor General's report for the statement of appropriations earned for the Pennsylvania State University from 2008 to 2009?",
+    "answer": "2009, 2008"
+  },
+  {
+    "question": "What is the disclaimer for the copies of audits and investigative reports posted on the Commonwealth's website by the Pennsylvania Department of the Auditor General?",
+    "answer": "The copies of audits and investigative reports posted on the Commonwealth's website are unsigned. Therefore, although they are identical to the signed versions in every other respect, they are not final, official documents and should not be treated as such."
+  },
+  {
+    "question": "What type of financial information regarding employees is required for public disclosure at Penn State under the Right to Know Law?",
+    "answer": "Financial information regarding employees is required for public disclosure. Among the employees listed within the filing, only the compensation of University officers is paid from funds provided principally by tuition and/or Commonwealth appropriation."
+  },
+  {
+    "question": "Which self-supporting entities at Penn State do not use funding from Commonwealth appropriations or student tuition?",
+    "answer": "The compensation of the other employees is provided from self-supporting entities (Penn State's Milton S. Hershey Medical Center or Intercollegiate Athletics) that do not use funding from Commonwealth appropriations or student tuition."
+  },
+  {
+    "question": "What is PA Act 29: Section 1505 regarding Penn State?",
+    "answer": "Pennsylvania requires Penn State to provide a report of contracts in excess of $5,000 for the purchase of all goods and third-party services. The state requires that Penn State file these with the appropriate governmental entities and make them publicly available."
+  },
+  {
+    "question": "What is the purpose of the Right to Know Law at Penn State?",
+    "answer": "Under the Right to Know Law, Penn State is required to report the salaries of certain employees and information that would be required if Penn State were subject to the filing of IRS Form 990 (Return of Organization Exempt from Income Tax), which includes the compensation of the University's officers and salaries of the twenty-five highest-paid non-officer employees."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the life sciences and where can I visit related departments?",
+    "answer": "The life sciences investigate the structure and function of living things, from molecules to entire ecosystems. You can visit the Biochemistry and Molecular Biology Department or the Biology Department."
+  },
+  {
+    "question": "What are the physical sciences and where can I find related departments?",
+    "answer": "The physical sciences encompass the experimental, theoretical, and computational study of physical phenomena in our universe, involving matter, energy, and their interactions. You can visit the Astronomy and Astrophysics Department, Chemistry Department, or Physics Department."
+  },
+  {
+    "question": "What are the mathematical sciences and where can I find related departments?",
+    "answer": "The mathematical sciences are organized around principles of logical reasoning and computation that are crucial tools in science and engineering. You can visit the Mathematics Department or the Statistics Department."
+  },
+  {
+    "question": "What are the interdisciplinary sciences and where can I find related programs?",
+    "answer": "The interdisciplinary sciences provide a diverse perspective on broad-based study, connecting areas like mathematics, chemistry, biology, and physics. You can find related programs such as Premedicine Degree, Premedical-Medical Program, Integrative Science Degree, or Science BS/MBA Program."
+  },
+  {
+    "question": "How many majors are offered across the four disciplines?",
+    "answer": "Sixteen majors are offered across the four disciplines: Life Sciences, Physical Sciences, Mathematical Sciences, and Interdisciplinary Sciences."
+  },
+  {
+    "question": "What is the purpose of the 'Explore all programs' option?",
+    "answer": "The 'Explore all programs' option allows you to learn more about the courses and requirements for all programs offered across the four disciplines."
+  },
+  {
+    "question": "What does the Biochemistry and Molecular Biology Department focus on?",
+    "answer": "The Biochemistry and Molecular Biology Department focuses on the study of the structure, function, and interactions of biological molecules."
+  },
+  {
+    "question": "What does the Biology Department focus on?",
+    "answer": "The Biology Department focuses on the study of living organisms and their interactions with each other and their environments."
+  },
+  {
+    "question": "What does the Astronomy and Astrophysics Department focus on?",
+    "answer": "The Astronomy and Astrophysics Department focuses on the study of celestial objects, space, and physical phenomena beyond Earth's atmosphere."
+  },
+  {
+    "question": "What does the Chemistry Department focus on?",
+    "answer": "The Chemistry Department focuses on the study of matter, its properties, structure, the transformations it undergoes, and the energy that is released or absorbed during these transformations."
+  }
+]

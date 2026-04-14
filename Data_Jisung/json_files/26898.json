@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are some tests for checking if the regression errors have constant variance?",
+    "answer": "There are various tests that can be performed on the residuals to check if the regression errors have constant variance. These include visually interpreting residuals versus fitted values plots, F-Test, Modified Levene Test, Breusch-Pagan Test, and Bartlett's Test."
+  },
+  {
+    "question": "How is the F-Test for checking constant variance conducted?",
+    "answer": "The F-Test partitions the residuals of observations into two groups - one consisting of residuals associated with the lowest predictor values and the other consisting of those belonging to the highest predictor values. The test statistic, F²*, is distributed according to a ;_{n=1,n=2;} distribution. If F²*> F<sub>n=1,n=2;1-:, then reject the null hypothesis and conclude that there is statistically significant evidence that the variance is not constant."
+  },
+  {
+    "question": "What is the Modified Levene Test for checking constant variance?",
+    "answer": "The modified Levene test (also known as the Brown-Forsythe test) does not require the error terms to be normally distributed and is a nonparametric test. The test statistic, L², is approximately distributed according to an ;<sub1,n=1+n=2-2> distribution."
+  },
+  {
+    "question": "What is the Breusch-Pagan Test for checking constant variance?",
+    "answer": "The Breusch-Pagan test (also known as the Cook-Weisberg score test) assumes that the error terms are normally distributed with <mbox>E(<epsilon>)=0 and <mbox>Var(<epsilon>)=<sigma><sup2>i (i.e., nonconstant variance). The test statistic, X²*, is distributed according to a ;<sub1> degree of freedom (;<sub1>) distribution."
+  },
+  {
+    "question": "What is Bartlett's Test for checking constant variance?",
+    "answer": "Bartlett's test is another test that can be used to check for constant variance. The test statistic, B, is distributed according to a ;<subg-1> distribution. If B> ;<subg-1;1-:, then reject the null hypothesis and conclude that there is statistically significant evidence that the variance is not constant."
+  },
+  {
+    "question": "What is required for Bartlett's Test to be reliable?",
+    "answer": "Bartlett's test is highly sensitive to the normality assumption, so if the residuals do not appear normal (even after transformations), then this test should not be used. Instead, the Levene test is the alternative to Bartlett's test which is less sensitive to departures from normality."
+  },
+  {
+    "question": "How are the sample variances calculated for the various tests?",
+    "answer": "For these procedures, the sample variance of group i is given by: <equation>\begin{equation*} s_{i}^{2}=\frac{<sum>_{j=1}^{n=i}(e_{i,j}-\bar{e}_{i,·})^{2}}{n=i-1} </equation> where e<subi,j> is the j·th residual from group i."
+  },
+  {
+    "question": "What is the pooled variance?",
+    "answer": "The pooled variance is given by: <equation>\begin{equation*} s_{p}^{2}=\frac{<sum>_{i=1}^{g}(n=i-1)s_{i}^{2}}{n-g} </equation>"
+  },
+  {
+    "question": "What is the objective of the modified Levene test?",
+    "answer": "The objective of the modified Levene test is to perform the following hypothesis test: H<sub0>: the variance is constant, H<subA>: the variance is not constant."
+  }
+]

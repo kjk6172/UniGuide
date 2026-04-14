@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the four conditions that comprise the multiple linear regression model?",
+    "answer": "The four conditions are Linearity, Independence, Normally Distributed errors, Equal variances (denoted σ^2), and the errors being independent normal random variables with mean zero and constant variance, σ^2."
+  },
+  {
+    "question": "What does the linearity condition in multiple linear regression imply?",
+    "answer": "The linearity condition implies that the mean of the response at each set of values of the predictors is a linear function of the predictors, or equivalently, the mean of the error at each set of values of the predictors is zero."
+  },
+  {
+    "question": "What does the independence condition in multiple linear regression imply?",
+    "answer": "The independence condition implies that the errors are independent."
+  },
+  {
+    "question": "What does the normally distributed errors condition in multiple linear regression imply?",
+    "answer": "The normally distributed errors condition implies that the errors at each set of values of the predictors are Normally distributed."
+  },
+  {
+    "question": "What does the equal variances condition in multiple linear regression imply?",
+    "answer": "The equal variances condition implies that the errors at each set of values of the predictors have Equal variances (denoted σ^2)."
+  },
+  {
+    "question": "How can we assess whether these conditions hold for a multiple linear regression model applied to a particular sample dataset?",
+    "answer": "We can assess whether these conditions hold by looking at the estimated errors, i.e., the residuals, 5_i = y_i-ωε_i."
+  },
+  {
+    "question": "What are the residuals in multiple linear regression?",
+    "answer": "The residuals are the estimated errors, i.e., the difference between the observed response values (y_i) and the predicted response values (ωε_i)."
+  },
+  {
+    "question": "What is the significance of assessing whether these conditions hold for a multiple linear regression model?",
+    "answer": "Assessing whether these conditions hold helps to determine if the multiple linear regression model is appropriate for the given dataset and if the assumptions are met, the results will be more reliable."
+  },
+  {
+    "question": "What happens if the assumptions of multiple linear regression are not met?",
+    "answer": "If the assumptions of multiple linear regression are not met, the results may not be reliable and the model may not accurately represent the relationship between the predictors and response variable."
+  },
+  {
+    "question": "What is the next topic after discussing the MLR Model Assumptions?",
+    "answer": "The next topic is Assessing the Model Assumptions."
+  }
+]

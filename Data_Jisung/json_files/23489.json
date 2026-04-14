@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Microsoft 365?",
+    "answer": "Microsoft 365 is a subscription service that includes access to Office applications, cloud services, and other productivity tools."
+  },
+  {
+    "question": "What are some examples of devices offered by Microsoft?",
+    "answer": "Examples of devices offered by Microsoft include Surface Laptop Studio 2, Surface Laptop Go 3, Surface Pro 9, and Surface Laptop 5."
+  },
+  {
+    "question": "What is Microsoft Copilot?",
+    "answer": "Microsoft Copilot is an AI-powered tool designed to help users complete tasks more efficiently within the Microsoft 365 suite."
+  },
+  {
+    "question": "What are Windows 11 apps available in the Microsoft Store?",
+    "answer": "Windows 11 apps available in the Microsoft Store include various productivity, entertainment, and communication apps."
+  },
+  {
+    "question": "What is the Microsoft Store Promise?",
+    "answer": "The Microsoft Store Promise guarantees a high-quality shopping experience with flexible payment options, certified refurbished products, and customer support."
+  },
+  {
+    "question": "What is Microsoft Teams for Education?",
+    "answer": "Microsoft Teams for Education is a collaboration tool designed to help educators and students communicate and collaborate more effectively."
+  },
+  {
+    "question": "What is Microsoft 365 Education?",
+    "answer": "Microsoft 365 Education is a suite of productivity tools, including Office applications, Teams, and OneNote, designed specifically for educational institutions."
+  },
+  {
+    "question": "What is the Microsoft Cloud?",
+    "answer": "The Microsoft Cloud refers to Microsoft's collection of cloud services, including Azure, Dynamics 365, and Microsoft 365."
+  },
+  {
+    "question": "What is Copilot for Microsoft 365?",
+    "answer": "Copilot for Microsoft 365 is an AI-powered tool that helps users complete tasks more efficiently within the Microsoft 365 suite, similar to Microsoft Copilot."
+  },
+  {
+    "question": "What is Azure for students?",
+    "answer": "Azure for students is a program offering free access to Azure cloud services and resources for educational purposes."
+  }
+]

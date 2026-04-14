@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the Information Assurance and IT Security policy at Penn State?",
+    "answer": "To establish an institution-wide security program designed to ensure the confidentiality, integrity, and availability of The Pennsylvania State University's information assets from unauthorized access, loss, alteration, or damage while supporting the open, information-sharing needs of our academic culture."
+  },
+  {
+    "question": "What is Availability in the context of this policy?",
+    "answer": "Ensuring that information is ready and suitable for use."
+  },
+  {
+    "question": "Who oversees the Office of Information Security at Penn State?",
+    "answer": "The Chief Information Security Officer."
+  },
+  {
+    "question": "What is Confidentiality in the context of this policy?",
+    "answer": "Ensuring that information is not disclosed to unauthorized individuals."
+  },
+  {
+    "question": "What are the four levels of Information Classification at Penn State?",
+    "answer": "Restricted, High, Moderate, and Low."
+  },
+  {
+    "question": "What is considered as Institutional Data in this policy?",
+    "answer": "Information created, collected, maintained, transmitted, or recorded by or for the University to conduct University business, including, but not limited to, information in paper, electronic, audio, or visual formats."
+  },
+  {
+    "question": "What is a Security Incident according to this policy?",
+    "answer": "An adverse, or potentially adverse event/action in an information system and/or a network that poses a threat to computer or network security in respect to the confidentiality, integrity, and availability of information."
+  },
+  {
+    "question": "Who are considered as Security Staff according to this policy?",
+    "answer": "Penn State employees who have information security listed as part of their official duties."
+  },
+  {
+    "question": "What is the scope of this Information Assurance and IT Security policy at Penn State?",
+    "answer": "This policy is applicable to all members of the Penn State community, and applies to all locations and operations of the University, except for Penn State Health and The Pennsylvania College of Technology, which will follow separate policies."
+  }
+]

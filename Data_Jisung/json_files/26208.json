@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the symbol ∑ used for in mathematics?",
+    "answer": "The symbol ∑ (summation) is used to denote a sum of a sequence."
+  },
+  {
+    "question": "How can you write the sum of the first n natural numbers using special sums?",
+    "answer": "α_1 + α_2 + ≠ + α_n = ∑=1^n i = n(n+1)/2"
+  },
+  {
+    "question": "What is the formula for the sum of the squares of the first n natural numbers?",
+    "answer": "α_1^2 + α_2^2 + ≠ + α_n^2 = ∑=1^n i^2 = n(n+1)(2n+1)/6"
+  },
+  {
+    "question": "What is the Binomial Theorem and how can it be used to expand powers of x + y?",
+    "answer": "(x + y)^n = ∑=0^n {n × Choose i} x^(n-i)y^i, where {n × Choose i} = n!/(n-i)!i!"
+  },
+  {
+    "question": "What is the formula for {n × Choose i}?",
+    "answer": "{n × Choose i} = n(n-1)(n-2)≠≠(n-i-1)/i!"
+  },
+  {
+    "question": "What is an infinite series and how can you find its sum?",
+    "answer": "An infinite series is a sequence where n is infinite. The sum of the series can be found by considering the partial sums, S_n = ∑=1^n a_i. If the sequence of partial sums converges to S, then the series converges to S."
+  },
+  {
+    "question": "What are the conditions for a geometric series to converge?",
+    "answer": "A geometric series converges if |r| < 1, where r is the common ratio. If |r| ≠= 1, then the series diverges."
+  },
+  {
+    "question": "What is a special case of the geometric series and what is its formula?",
+    "answer": "χ(1-x) = 1 + x + x^2 + x^3 + ≠ for -1 < x < 1"
+  },
+  {
+    "question": "What is the Taylor (or Maclaurin) series of e^x and what are its convergence conditions?",
+    "answer": "∑=0^∞ η^i/i! = 1 + x + x^2/(2!) + x^3/(3!) + ≠ for -1 ≠= x ≠= 1 converges to e^x"
+  },
+  {
+    "question": "Does the series χ/3 - χ/6 + χ/12 - χ/24 + ≠ converge? If so, to what limit?",
+    "answer": "This is a geometric series with a = χ/3 and r = -χ/2. Therefore, it converges to 2/9."
+  }
+]

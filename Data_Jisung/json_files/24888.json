@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in tracking and troubleshooting issues related to the performance and security of the website."
+  },
+  {
+    "question": "What is my IP as shown by the website?",
+    "answer": "Your IP as shown by the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because the decoding process relies on JavaScript."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites by hiding email addresses and other sensitive information, making it difficult for malicious bots to access them."
+  },
+  {
+    "question": "How can I benefit from using Cloudflare on my website?",
+    "answer": "By using Cloudflare on your website, you can enjoy improved performance and enhanced security features that protect your website from various threats."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser while accessing the website?",
+    "answer": "If you don't enable JavaScript in your browser while accessing the website, you may not be able to view or interact with certain elements that rely on JavaScript for their functionality."
+  }
+]

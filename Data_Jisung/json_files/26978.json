@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the difference between robust regression methods and resistant regression methods?",
+    "answer": "Robust regression methods aim to dampen the influence of outlying cases, while resistant regression methods use estimates that are not influenced by any outliers. This difference comes from the definition of resistant statistics, which are measures of the data that are not influenced by outliers."
+  },
+  {
+    "question": "How do resistant regression methods handle extreme values in data?",
+    "answer": "Resistant regression methods accomplish this by trimming the data, which 'trims' extreme values from either end (or both ends) of the range of data values."
+  },
+  {
+    "question": "What are order statistics in the context of resistant regression methods?",
+    "answer": "Order statistics are simply defined as the data values arranged in increasing order. The minimum and maximum of a data set are its first and last order statistic, respectively."
+  },
+  {
+    "question": "What is the least quantile of squares method in resistant regression?",
+    "answer": "The least quantile of squares method minimizes the squared order residual and is formally defined by σ−1δβηS2(β), where β is the parameter vector, S2(β) is the sum of squared residuals, and δβη is the Pth percentile of the empirical data."
+  },
+  {
+    "question": "What is the least median of squares method in resistant regression?",
+    "answer": "The least median of squares method is a specific case of the least quantile of squares method where p = 0.5 (i.e., the median) and is called the least median of squares method."
+  },
+  {
+    "question": "What does the least trimmed sum of squares method in resistant regression minimize?",
+    "answer": "The least trimmed sum of squares method minimizes the sum of the h smallest squared residuals and is formally defined by σ−1δβηS2(β), where S2(β) is the sum of squared residuals, h <= n, and β is the parameter vector."
+  },
+  {
+    "question": "What does the least trimmed sum of absolute deviations method in resistant regression minimize?",
+    "answer": "The least trimmed sum of absolute deviations method minimizes the sum of the h smallest absolute residuals and is formally defined by σ−1δβη|ε(β)|(i), where |ε(β)|(i) is the ith absolute residual, h <= n, and β is the parameter vector."
+  },
+  {
+    "question": "What are breakdown values in the context of robust regression methods?",
+    "answer": "Breakdown values are a measure of the proportion of contamination (due to outlying observations) that an estimation method can withstand and still maintain to be robust against the outliers."
+  },
+  {
+    "question": "What is efficiency in the context of robust regression methods?",
+    "answer": "Efficiency is a measure of an estimator's variance relative to another estimator (when it is the smallest it can possibly be, then the estimator is said to be 'best')."
+  }
+]

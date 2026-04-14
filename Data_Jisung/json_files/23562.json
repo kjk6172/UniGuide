@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does the 'Ray ID' represent in the given context?",
+    "answer": "The Ray ID (9838d0f769d79bd3) is a unique identifier for a request that went through Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown in the given context?",
+    "answer": "The IP address shown (8.46.37.141) is the user's IP address as revealed by the website protected by Cloudflare."
+  },
+  {
+    "question": "Who provides performance and security for the website in the given context?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare hides email addresses on a website and provides other security measures to protect it from malicious bots."
+  },
+  {
+    "question": "How can I hide my IP address while browsing the web?",
+    "answer": "Using a service like Cloudflare can help hide your IP address while browsing the web, but it's primarily used to protect websites from malicious bots."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' statement in the given context?",
+    "answer": "The 'Click to reveal' statement indicates that the IP address (8.46.37.141) is initially hidden and can be revealed by clicking on it."
+  }
+]

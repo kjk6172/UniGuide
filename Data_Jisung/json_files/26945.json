@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are the two measures used to help identify outliers in regression analysis?",
+    "answer": "The two measures used to help identify outliers in regression analysis are residuals and studentized residuals (or internally studentized residuals)."
+  },
+  {
+    "question": "How are ordinary residuals defined for each observation?",
+    "answer": "Ordinary residuals are defined for each observation as the difference between the observed and predicted responses: \n\ne_i=y_i-\\hat{y}_i"
+  },
+  {
+    "question": "What is the major problem with ordinary residuals?",
+    "answer": "The major problem with ordinary residuals is that their magnitude depends on the units of measurement, making it difficult to use them as a way of detecting unusual y values."
+  },
+  {
+    "question": "How can we eliminate the units of measurement from ordinary residuals?",
+    "answer": "We can eliminate the units of measurement by dividing the residuals by an estimate of their standard deviation, thereby obtaining what is known as studentized residuals (or internally studentized residuals)."
+  },
+  {
+    "question": "What does the studentized residual for a given data point depend on?",
+    "answer": "The studentized residual for a given data point depends not only on the ordinary residual but also on the size of the mean square error (MSE) and the leverage hii."
+  },
+  {
+    "question": "What is the threshold value for an observation to be considered an outlier based on its internally studentized residual?",
+    "answer": "An observation with an internally studentized residual that is larger than 3 (in absolute value) is generally deemed an outlier."
+  },
+  {
+    "question": "Why should we care about outliers in regression analysis?",
+    "answer": "Outliers can have a significant impact on our regression analyses, particularly by inflating the mean square error (MSE), which affects the width of all confidence and prediction intervals."
+  },
+  {
+    "question": "What aspect of the regression analysis changes substantially because of the existence of an outlier?",
+    "answer": "The mean square error (MSE) is substantially inflated by the presence of the outlier, which causes a detrimental increase in the width of all confidence and prediction intervals."
+  },
+  {
+    "question": "What are leverages hii?",
+    "answer": "Leverages hii are used to help identify extreme x values. They measure the influence of each data point on the fit of the regression line."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of Google Calendar?",
+    "answer": "Google Calendar brings all your calendars together in one place, allowing you to manage work, personal life, and everything in between."
+  },
+  {
+    "question": "How can I add a task in Google Calendar?",
+    "answer": "You can add a task from right in Google Calendar, Gmail, or the Google Tasks app."
+  },
+  {
+    "question": "How can I set a due date for a task in Google Calendar?",
+    "answer": "Pick the day or time you'll want to complete the task by when adding or editing the task."
+  },
+  {
+    "question": "Can I share my calendar with others?",
+    "answer": "Yes, you can create a calendar that's accessible to everyone in your organization (or a subset of users)."
+  },
+  {
+    "question": "What are the premium features available on Google Workspace Business and Enterprise plans?",
+    "answer": "Premium features include Time Insights, Appointment Schedules, RSVP options, Working location, Working hours, and more."
+  },
+  {
+    "question": "Can I migrate my calendar data from other platforms to Google Calendar?",
+    "answer": "Yes. Calendar migration options are available for many types of calendars, including both Microsoft and IBM."
+  },
+  {
+    "question": "How can I ensure the security of my information in Google Calendar?",
+    "answer": "Your Google Account comes with built-in security designed to detect and block threats like spam, phishing, and malware. Plus, you can always control your privacy settings in your Google Account."
+  },
+  {
+    "question": "Can I create a booking page for others to book time with me?",
+    "answer": "Yes! Anyone with a personal Google account can create one booking page that allows others to book time with you. Workspace subscribers get access to premium features."
+  },
+  {
+    "question": "Can I add meeting rooms and resources like projectors to my event in Google Calendar?",
+    "answer": "Yes, if you have a Google Account through your work, school, or other group."
+  },
+  {
+    "question": "Where can I find help and support for Google Calendar?",
+    "answer": "Browse tips and step-by-step guides made for both new users and power users in the Help center. You can also get live support from a team of Google experts."
+  }
+]

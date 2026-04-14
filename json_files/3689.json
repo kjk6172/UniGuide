@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What bacteria and virus combination causes sterility in male insects?",
+    "answer": "Wolbachia and a virus that it carries"
+  },
+  {
+    "question": "How does this microbial combination manipulate sperm?",
+    "answer": "By hijacking their sperm messenger molecules"
+  },
+  {
+    "question": "What could the findings of this study lead to?",
+    "answer": "Improved techniques to control populations of agricultural pests and insects that carry diseases like Zika and dengue to humans."
+  },
+  {
+    "question": "Which journal published the study?",
+    "answer": "Science"
+  },
+  {
+    "question": "Who is one of the leaders of the research team?",
+    "answer": "Seth Bordenstein"
+  },
+  {
+    "question": "What happens when a male with Wolbachia mates with a female without it?",
+    "answer": "The sperm are rendered lethal to the fertilized eggs, causing their death."
+  },
+  {
+    "question": "How does Wolbachia block pathogenic RNA viruses?",
+    "answer": "By blocking pathogenic RNA viruses such as Zika, dengue and chikungunya virus"
+  },
+  {
+    "question": "What do the prophage WO genes of Wolbachia code for?",
+    "answer": "Proteins that interfere with normal development of sperm cells."
+  },
+  {
+    "question": "What is the impact of these proteins on sperm development?",
+    "answer": "They can cleave messenger molecules called long non-coding RNA, which sets the stage to interfere with downstream development and function of the sperm."
+  },
+  {
+    "question": "What could this knowledge be used for in the future?",
+    "answer": "To fine tune methods of population control with Wolbachia that are already in use, and perhaps emulate the technique without Wolbachia or virus proteins in the long-term."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What form is used for deferment payment due to economic hardship (unemployment, temporary total disability)?",
+    "answer": "Economic Deferment Application"
+  },
+  {
+    "question": "For what purpose can you use the Continuing your Education Deferment Application?",
+    "answer": "For deferment due to enrollment in at least half-time basis, internship/residency, rehabilitation training, graduate fellowship."
+  },
+  {
+    "question": "What is the Volunteering Deferment Application for?",
+    "answer": "For deferment due to Peace Corps or Public Health Service."
+  },
+  {
+    "question": "What form should you use for deferment due to military service, or post demobilization?",
+    "answer": "Military Deferment Application"
+  },
+  {
+    "question": "What is the Request for Cancellation Application used for?",
+    "answer": "To determine whether or not you may be eligible for a cancellation."
+  },
+  {
+    "question": "For what types of cancellations can you apply using the Application for Partial Cancellation (Teaching)?",
+    "answer": "teaching low-income students, Math, Science, Foreign Languages, Bilingual Education Teacher, Faculty Members at a Tribal College or University, Handicapped/Special Ed Teacher, Librarian."
+  },
+  {
+    "question": "What types of cancellations can be applied for using the Application for Partial Cancellation (Public Service)?",
+    "answer": "fire fighter, law enforcement/correction officer, nurse/medical technician, military."
+  },
+  {
+    "question": "For what types of cancellations can you apply using the Application for Partial Cancellation (Child Service)?",
+    "answer": "child/family service agency cancellation, speech language pathologist, staff in a Pre-K, child care or Headstart program, early intervention service provider."
+  },
+  {
+    "question": "What is the Total Permanent Disability Loan Discharge Application for?",
+    "answer": "For permanent total disability."
+  },
+  {
+    "question": "What form should you use to request a deferment on your federal loan(s) while receiving cancer treatment?",
+    "answer": "Cancer Treatment Deferment Request"
+  }
+]

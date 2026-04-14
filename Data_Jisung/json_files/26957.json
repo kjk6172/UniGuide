@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What happens when predictor variables are correlated in a regression analysis?",
+    "answer": "When predictor variables are correlated, the estimated regression coefficient of any one variable depends on which other predictor variables are included in the model. This can lead to seemingly different scientific conclusions."
+  },
+  {
+    "question": "What is the effect of multicollinearity on the precision of the estimated regression coefficients?",
+    "answer": "When predictor variables are correlated, the precision of the estimated regression coefficients decreases as more predictor variables are added to the model."
+  },
+  {
+    "question": "What is the moral of the story when estimated coefficients don't make sense in a regression analysis?",
+    "answer": "Think long and hard about what might have caused the results. Consider all extraneous variables that could influence the system under study."
+  },
+  {
+    "question": "What is the implication of increased standard errors of estimated slopes in a regression analysis?",
+    "answer": "Increased standard errors lead to wider confidence intervals and hence less precise estimates of the slope parameters."
+  },
+  {
+    "question": "How does the presence of correlated predictors affect the 'best fitting' plane through data points in a regression analysis?",
+    "answer": "When predictor variables are highly correlated, the estimated coefficients and hence the 'best fitting' plane can change significantly, leading to less precise estimates."
+  },
+  {
+    "question": "What is an example of a situation where multicollinearity can have a significant impact on the conclusions drawn from a regression analysis?",
+    "answer": "A pharmaceutical company's regression of territory sales on territory population and per capita income. The competitor's market penetration was not included in the original model but was later deemed to be strongly positively correlated with territory population, greatly affecting the conclusions arising from the regression analysis."
+  },
+  {
+    "question": "What is the relationship between the standard errors of estimated coefficients and confidence intervals?",
+    "answer": "Increased standard errors lead to wider confidence intervals."
+  },
+  {
+    "question": "Why does the presence of correlated predictors make it difficult to interpret the estimated regression coefficient of a particular variable?",
+    "answer": "When interpreting an estimated coefficient, one must keep in mind that when increasing the correlated predictor, other factors associated with increased blood pressure (for example) may also be increasing."
+  },
+  {
+    "question": "What is the primary characteristic of data with nearly perfectly uncorrelated predictors that helps to keep the estimated coefficients and standard errors small?",
+    "answer": "The predictor values are spread out and anchored in each of the four corners, providing a solid base over which to draw the response plane."
+  },
+  {
+    "question": "What is the impact of multicollinearity on the 'best fitting' plane through data points in a regression analysis with nearly perfectly uncorrelated predictors?",
+    "answer": "Even if the responses vary somewhat from sample to sample, the plane cannot change all that much because of the solid base provided by the spread-out and anchored predictor values."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is an empirical distribution function?",
+    "answer": "An empirical distribution function (EDF) is the fraction of sample observations less than or equal to a given value x. It is defined as: F_n(x) = number of observations less than or equal to x / total number of observations."
+  },
+  {
+    "question": "How does the empirical distribution function look like for a step function?",
+    "answer": "For the case in which no two observations are equal, the EDF is a 'step' function that jumps 1/n in height at each observation x. For the cases in which two (or more) observations are equal, the EDF is a 'step' function that jumps n_k/n in height at each observation x_k, where n_k is the number of observations at x_k."
+  },
+  {
+    "question": "Can you provide an example for calculating the empirical distribution function?",
+    "answer": "Yes. For a random sample of 8 people who swam in the past month, with counts: 0, 1, 2, 2, 4, 6, 6, 7, the EDF is calculated as follows: F_n(x) = 0 for x < 0, 1/8 for 0 <= x < 1, 2/8 for 1 <= x < 2, 4/8 for 2 <= x < 4, 5/8 for 4 <= x < 6, 7/8 for 6 <= x < 7, and 1 for x >= 7."
+  },
+  {
+    "question": "What is the Kolmogorov-Smirnov test statistic?",
+    "answer": "The Kolmogorov-Smirnov (KS) test statistic is used to test whether an empirical distribution fits a hypothesized distribution well. It is defined as: D_n = sup_x [ |F_n(x)-F_0(x)| ], where F_n(x) is the empirical distribution function, F_0(x) is the hypothesized distribution function, and sup_x denotes the least upper bound of all pointwise differences |F_n(x)-F_0(x)|."
+  },
+  {
+    "question": "What does the Kolmogorov-Smirnov test statistic tell us?",
+    "answer": "The KS test statistic tells us whether to reject or not reject the null hypothesis that the cumulative distribution function F(x) equals some hypothesized distribution function F_0(x). If D_n is too large, we reject the null hypothesis."
+  },
+  {
+    "question": "Why does the KS test statistic make sense?",
+    "answer": "As the sample size n approaches infinity, the empirical distribution function F_n (x) converges, with probability 1 and uniformly in x, to the theoretical distribution function F(x). Therefore, if there is a large difference between the empirical distribution F_n (x) and the hypothesized distribution F_0 (x), it would suggest that the empirical distribution does not equal the hypothesized distribution."
+  },
+  {
+    "question": "How do we compute the KS test statistic?",
+    "answer": "We only need to check the KS test statistic at the sample values, since they are the only points at which the supremum can occur. We record the value F_n(y_n)-F_0(y_n) for x >= y_n and F_0(y_1) for x < y_1, and ignore checking any other value x."
+  },
+  {
+    "question": "What is a binomial random variable?",
+    "answer": "A binomial random variable is a discrete random variable that describes the number of successes in a sequence of independent Bernoulli trials with the same probability of success p. The probability mass function (PMF) of a binomial random variable X with n trials and probability of success p is given by P(X=k) = C(n, k) * p^k * (1-p)^(n-k), where C(n, k) is the number of combinations of n items taken k at a time."
+  },
+  {
+    "question": "What is the rule for computing the KS test statistic?",
+    "answer": "For each ordered observation y_k, compute the differences |F_n(y_k)-F_0(y_k)| and |F_n(y_{k-1})-F_0(y_k)|. The largest of these is the KS test statistic."
+  }
+]

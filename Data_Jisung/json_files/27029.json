@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How do you perform a linear regression analysis using Minitab?",
+    "answer": "To perform a linear regression analysis in Minitab, follow these steps: Select Stat >> Regression >> Regression >> Fit Regression Model, specify the response and predictor(s), select desired residual plots, run the regression, and then choose OK. After running the regression, you can back up to the Main Menu."
+  },
+  {
+    "question": "What is required to perform a standard residual plot in Minitab?",
+    "answer": "To perform a standard residual plot in Minitab, follow the steps for performing a linear regression analysis and select the desired residual plots under Graphs."
+  },
+  {
+    "question": "How does Minitab handle replicates of data during a linear regression analysis?",
+    "answer": "Minitab automatically recognizes replicates of data and produces the Lack of Fit test with Pure error by default."
+  },
+  {
+    "question": "How can you get a prediction interval in Minitab after running a linear regression analysis?",
+    "answer": "To obtain a prediction interval, select Stat >> Regression >> Regression >> Predict, specify the response and either individual values or a column name containing multiple x values, choose Options to specify the Confidence level (default is 95%), and then select OK."
+  },
+  {
+    "question": "What is Regression Through the Origin in Minitab?",
+    "answer": "Regression Through the Origin refers to fitting an RTO model in Minitab by clicking Model and unchecking Include the constant term in the model."
+  },
+  {
+    "question": "What data set is used as an example for performing a multiple linear regression analysis?",
+    "answer": "The iqsize.txt data set containing IQ, brain size, height, and weight of 38 college students is used as an example for performing a multiple linear regression analysis."
+  },
+  {
+    "question": "What are the predictors and response in the given example?",
+    "answer": "In the given example, PIQ is treated as the response, and Brain, Height, and Weight are treated as the predictors."
+  },
+  {
+    "question": "How can you request a lack of fit test during a linear regression analysis in Minitab?",
+    "answer": "To request a lack of fit test during a linear regression analysis in Minitab, simply run the regression as usual."
+  },
+  {
+    "question": "What is the purpose of the Fits and Diagnostics for Unusual Observations section in the resulting Minitab output?",
+    "answer": "The Fits and Diagnostics for Unusual Observations section in the resulting Minitab output provides information about the fit of the regression model, including residuals, standard residuals, and unusual observations."
+  },
+  {
+    "question": "How can you predict the PIQ of a randomly selected college student with specific brain size, height, and weight using the given example?",
+    "answer": "To predict the PIQ of a randomly selected college student with specific brain size (90), height (70), and weight (150) using the given example, use the regression equation provided in the output: PIQ = 111.4 + 2.060 Brain - 2.73 Height + 0.001 Weight."
+  }
+]

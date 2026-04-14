@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spam."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spam and other cyber threats."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary for decoding the hidden email addresses on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "This phrase indicates that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (983bedcaf9a205ea) is a unique identifier used to trace and manage network traffic within Cloudflare's infrastructure."
+  },
+  {
+    "question": "What does 'Your IP: Click to reveal 8.46.37.141' mean?",
+    "answer": "This statement displays the Internet Protocol (IP) address of the device you are using to access the website, which is masked as 'Click to reveal' for privacy reasons."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites by hiding email addresses and implementing various security measures such as DDoS protection, firewall rules, and bot management to prevent attacks from malicious bots."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare for a website owner?",
+    "answer": "By using Cloudflare, website owners can enjoy improved performance, enhanced security, and protection against various cyber threats, including spam, DDoS attacks, and malicious bots."
+  },
+  {
+    "question": "What is the significance of the phrase 'You are unable to access this email address psu.edu'?",
+    "answer": "This statement indicates that the email address associated with the domain psu.edu cannot be accessed directly due to Cloudflare's protection measures, which hide email addresses on protected websites."
+  }
+]

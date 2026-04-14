@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I get help if my machine is running slow?",
+    "answer": "Submit a support ticket to have a technician take a look and diagnosis the issue."
+  },
+  {
+    "question": "What happens when my machine is older than four years?",
+    "answer": "The Asset Management team will proactively reach out to you during a replacement cycle and assess your technology needs, order and configure the device, and set it up in your office."
+  },
+  {
+    "question": "What are the cloud-based storage solutions for files?",
+    "answer": "OneDrive, GSuite, and ICDS. ITLA recommends that you store general personal and collaboration files in OneDrive."
+  },
+  {
+    "question": "How are emails backed up at Penn State Office 365?",
+    "answer": "Your emails are automatically backed up and saved in the cloud. There is no need to back up email data."
+  },
+  {
+    "question": "Where can I find instructions for backing up browser bookmarks on Google Chrome?",
+    "answer": "Follow the link provided for Google Chrome."
+  },
+  {
+    "question": "Where can I find instructions for backing up browser bookmarks on Mozilla Firefox?",
+    "answer": "Follow the link provided for Mozilla Firefox."
+  },
+  {
+    "question": "Where can I find instructions for backing up browser bookmarks on Microsoft Edge?",
+    "answer": "Follow the link provided for Microsoft Edge."
+  },
+  {
+    "question": "How can I install common software like Microsoft Office and Adobe Creative cloud on the new machine?",
+    "answer": "Common software can be installed from the Intelligent Hub or accessed with the Horizon Virtual Desktop."
+  },
+  {
+    "question": "What should I do if I have specialty software needs during a replacement cycle?",
+    "answer": "During your consultation with the Asset Management team, please let them know about any software you've previously had to submit a purchase order to procure."
+  }
+]

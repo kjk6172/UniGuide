@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary function of the website?",
+    "answer": "The primary function of the website is to provide content related to various topics, such as easy dinners and fashion."
+  },
+  {
+    "question": "How can users navigate through autocomplete results on the website?",
+    "answer": "Users can navigate through autocomplete results using up and down arrows to review and enter to select. On touch devices, exploration can be done by touch or swipe gestures."
+  },
+  {
+    "question": "What options are available for logged-in users on the website?",
+    "answer": "Logged-in users have access to additional features such as Pin Builder."
+  },
+  {
+    "question": "Is there a search bar on the website? If so, what can it be used for?",
+    "answer": "Yes, there is a search bar on the website. Users can use it to search for content related to various topics like easy dinners, fashion, etc."
+  },
+  {
+    "question": "What feature allows users to save specific content on the website?",
+    "answer": "The Pin Builder feature allows users to save specific content on the website."
+  },
+  {
+    "question": "Is there a way for new users to create an account on the website?",
+    "answer": "Yes, new users can sign up to create an account on the website."
+  },
+  {
+    "question": "What is the purpose of the autocomplete feature on the website?",
+    "answer": "The autocomplete feature helps users find relevant content by suggesting possible search terms as they type."
+  },
+  {
+    "question": "Can users access the website's content without logging in?",
+    "answer": "Yes, users can access the website's content without logging in."
+  },
+  {
+    "question": "What is the purpose of the 'Log in' button on the website?",
+    "answer": "The 'Log in' button allows existing users to access their accounts and any saved content or additional features available only to logged-in users."
+  },
+  {
+    "question": "What information can be found on the homepage of the website?",
+    "answer": "On the homepage, users can find various topics like easy dinners, fashion, etc., along with options for searching, logging in, and signing up."
+  }
+]

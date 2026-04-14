@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is MGMT 418?",
+    "answer": "MGMT 418 is an advanced course in project management focusing on a more in-depth approach to project planning and scheduling, as well as resource management."
+  },
+  {
+    "question": "What are the key topics covered in MGMT 418?",
+    "answer": "The course covers accurate project planning using various techniques such as CPM, PERT, simulation, linear programming, and other optimization methods. It also addresses resource management within the context of planning and discusses different types of project risks and techniques for analyzing and managing these risks."
+  },
+  {
+    "question": "What software packages are used in MGMT 418?",
+    "answer": "Software packages used in MGMT 418 include MS Project, simulation, and Analytic Hierarchical Process (AHP)."
+  },
+  {
+    "question": "What is the enforced prerequisite for enrollment in MGMT 418?",
+    "answer": "The enforced prerequisite for enrollment in MGMT 418 is SCM 301, and one of MGMT 409, MGMT 410, or BA 421."
+  },
+  {
+    "question": "What is the focus of MGMT 418?",
+    "answer": "The focus of MGMT 418 is on hand-on and problem-based learning, with the role of the instructor being to demonstrate these analytical techniques through classroom exercises and assignments."
+  },
+  {
+    "question": "How many credits does MGMT 418 offer?",
+    "answer": "MGMT 418 offers 3 credits."
+  },
+  {
+    "question": "What are the benefits of various planning and resource management techniques discussed in MGMT 418?",
+    "answer": "Students will learn about the benefits of various planning and resource management techniques, including when each method is most useful and the advantages and disadvantages of each technique."
+  },
+  {
+    "question": "What types of project risks are discussed in MGMT 418?",
+    "answer": "Students will learn about different types of project risks, such as technical risks, schedule risks, cost risks, and scope risks."
+  },
+  {
+    "question": "How do students apply the techniques learned in MGMT 418 to their projects?",
+    "answer": "Students will learn how to apply these techniques to their own projects by practicing them through classroom exercises and assignments."
+  },
+  {
+    "question": "What is the purpose of using simulation and linear programming in MGMT 418?",
+    "answer": "Simulation and linear programming are used in MGMT 418 as techniques for accurate project planning, scheduling, and resource management."
+  }
+]

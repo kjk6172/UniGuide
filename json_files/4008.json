@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What degree program is the information about?",
+    "answer": "Mechanical Engineering (M.S.)"
+  },
+  {
+    "question": "What does the MS ME degree program prepare students for?",
+    "answer": "leadership roles in engineering research and product design/development."
+  },
+  {
+    "question": "What areas will students learn to conduct original research in through the MS ME program?",
+    "answer": "materials, manufacturing, thermo-fluids, control systems and design"
+  },
+  {
+    "question": "What opportunities are available for students in addition to enhanced research capabilities in the MS ME program?",
+    "answer": "flexible schedules ideal for working professionals, internships, and opportunities to work with faculty on research through assistantships and part-time positions."
+  },
+  {
+    "question": "What is the degree conferred upon completion of the MS ME program?",
+    "answer": "M.S. ME"
+  },
+  {
+    "question": "What information is required for application to the MS ME program?",
+    "answer": "First name, Last name, Address, Address 2, City/Town, State/Province, ZIP/Postal Code, Country"
+  },
+  {
+    "question": "What states are listed as options for the State/Province field in the application?",
+    "answer": "Alabama to Wyoming, plus 'Other...' and 'None -' (for countries outside the U.S.)"
+  },
+  {
+    "question": "What is the minimum required information for the Country field in the application if not listed as an option?",
+    "answer": "Afghanistan to Zimbabwe, plus Åland Islands and 'Other...' (for countries not listed)"
+  },
+  {
+    "question": "What additional information might be requested during the application process for the MS ME program?",
+    "answer": "E-mail, Phone, Anticipated Start"
+  },
+  {
+    "question": "What are some possible semester options for starting a graduate program?",
+    "answer": "Fall, Spring, Year"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who was recently elected to the National Academy of Engineering?",
+    "answer": "Dr. John Mauro"
+  },
+  {
+    "question": "What is one of the highest professional distinctions accorded to an engineer?",
+    "answer": "Membership in the National Academy of Engineering (NAE)"
+  },
+  {
+    "question": "Why was Dr. Mauro selected for membership in the NAE?",
+    "answer": "For developing and applying data-driven models and machine learning that enable high-strength, damage-resistant glasses"
+  },
+  {
+    "question": "How many members were elected to the NAE in 2022?",
+    "answer": "133 (111 US and 22 international)"
+  },
+  {
+    "question": "What is the title of a textbook written by Dr. Arun Varshneya & Dr. John Mauro?",
+    "answer": "Fundamentals of Inorganic Glasses, Third Edition"
+  },
+  {
+    "question": "Where is Penn State's Edward Steidle building located?",
+    "answer": "Not specified in the context provided"
+  },
+  {
+    "question": "What kind of research does Penn State conduct in the field of glass science?",
+    "answer": "Both theoretical and experimental approaches to understand glass properties"
+  },
+  {
+    "question": "What is the name of the person who designed the website?",
+    "answer": "Rebecca Welch"
+  },
+  {
+    "question": "What are the two distinct mechanisms for microstructural evolution of droplet phase separation in calcium aluminosilicate glasses?",
+    "answer": "Lifshitz-Slozof-Wagner-type kinetics at low droplet phase fractions and a diffusion-controlled pseudo-coalescence mechanism at higher phase fractions"
+  },
+  {
+    "question": "What is the rate-limiting step for the coarsening process in calcium aluminosilicate glasses?",
+    "answer": "Calcium diffusion through the matrix"
+  }
+]

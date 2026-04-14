@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the national cybersecurity event being hosted by Penn State's Competitive Cyber Security Organization?",
+    "answer": "SillyCTF"
+  },
+  {
+    "question": "When will SillyCTF be held?",
+    "answer": "March 29, from 8 a.m. to 8 p.m."
+  },
+  {
+    "question": "Where will SillyCTF be held?",
+    "answer": "The event will be held virtually."
+  },
+  {
+    "question": "Who can participate in SillyCTF?",
+    "answer": "SillyCTF is open to everyone, but college students with an '.edu' email address can win prizes."
+  },
+  {
+    "question": "What are Capture the Flag (CTF) competitions?",
+    "answer": "Capture the Flag competitions simulate real-world cybersecurity scenarios where participants try to find and exploit vulnerabilities in a system in order to capture a hidden piece of information, or flag. They are used in industry and academia to help participants develop and refine their cybersecurity skills in a safe, controlled setting."
+  },
+  {
+    "question": "What categories will SillyCTF challenges cover?",
+    "answer": "SillyCTF challenges will cover cryptography, forensics, and reverse engineering."
+  },
+  {
+    "question": "Which Penn State student organization is hosting SillyCTF?",
+    "answer": "The Penn State Competitive Cyber Security Organization (CCSO)"
+  },
+  {
+    "question": "What is the goal of CCSO?",
+    "answer": "CCSO provides members with an academic outlet to pursue and refine their cyber defense and security skills, collaborate with members of other technology-related clubs, expand their technical understanding, and participate in various cybersecurity competitions."
+  },
+  {
+    "question": "What was the inspiration for SillyCTF?",
+    "answer": "The idea for SillyCTF came after CCSO placed third in the Global Collegiate Penetration Testing Competition in January."
+  },
+  {
+    "question": "Who is the competition organizer of SillyCTF?",
+    "answer": "Asa Reynolds, who is also pursuing a master's degree in cybersecurity analytics and operations in the College of IST."
+  }
+]

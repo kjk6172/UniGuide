@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I drive to Eisenhower Auditorium?",
+    "answer": "Directions for driving to Eisenhower Auditorium are not provided in the context."
+  },
+  {
+    "question": "How can I drive to Recital Hall?",
+    "answer": "Directions for driving to Recital Hall are not provided in the context."
+  },
+  {
+    "question": "Is there any public transportation available to get to University Park?",
+    "answer": "Yes, there are a number of bus routes available to get to University Park."
+  },
+  {
+    "question": "Where can I find the bus schedule for Centre Area Transportation Authority?",
+    "answer": "You can visit the Centre Area Transportation Authority website and select ‘Bus Schedule' in the button menu."
+  },
+  {
+    "question": "How can I use the Trip Planner option on the myStop website?",
+    "answer": "Use the Trip Planner option on the myStop website for assistance choosing the best route and locating the nearest stop."
+  },
+  {
+    "question": "How can I use the myStop mobile app?",
+    "answer": "You can use the myStop mobile app for assistance choosing the best route and locating the nearest stop."
+  },
+  {
+    "question": "What should I do if I need help choosing the best bus route and finding the nearest stop?",
+    "answer": "Use the Trip Planner option on the myStop website or mobile app for assistance."
+  },
+  {
+    "question": "Where can I find information about the nearest bus stop once I have chosen a route?",
+    "answer": "The Trip Planner option on the myStop website or mobile app will provide you with information about the nearest stop."
+  },
+  {
+    "question": "Is there any other way to find a bus route near me besides visiting the Centre Area Transportation Authority website?",
+    "answer": "No additional methods for finding a bus route are mentioned in the context."
+  },
+  {
+    "question": "What is the name of the mobile app that provides assistance with choosing the best bus route and locating the nearest stop?",
+    "answer": "The name of the mobile app is myStop."
+  }
+]

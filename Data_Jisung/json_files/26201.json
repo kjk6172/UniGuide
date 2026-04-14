@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the critical value approach in hypothesis testing?",
+    "answer": "The critical value approach involves determining 'likely' or 'unlikely' by comparing the observed test statistic to a cutoff value, called the 'critical value'. If the test statistic is more extreme than the critical value, then the null hypothesis is rejected in favor of the alternative hypothesis. If the test statistic is not as extreme as the critical value, then the null hypothesis is not rejected."
+  },
+  {
+    "question": "What are the four steps involved in using the critical value approach to conducting any hypothesis test?",
+    "answer": "Specify the null and alternative hypotheses, calculate the value of the test statistic assuming the null hypothesis is true, determine the critical value by finding the value of the known distribution of the test statistic such that the probability of making a Type I error is small (typically 0.01, 0.05, or 0.10), and compare the test statistic to the critical value."
+  },
+  {
+    "question": "What is the formula for the t-statistic in hypothesis testing?",
+    "answer": "The formula for the t-statistic in hypothesis testing for the population mean μ is: t* = (x̄ - μ) / (s / sqrt(n))."
+  },
+  {
+    "question": "What does the significance level of a test represent?",
+    "answer": "The significance level of a test, denoted by Greek letter 'α' (alpha), is the probability of making a Type I error. It represents the maximum acceptable probability of rejecting a true null hypothesis."
+  },
+  {
+    "question": "What are the three types of hypothesis tests in terms of tails?",
+    "answer": "The three types of hypothesis tests are right-tailed, left-tailed, and two-tailed. Right-tailed tests involve a single tail to the right of the mean, left-tailed tests involve a single tail to the left of the mean, and two-tailed tests involve both tails."
+  },
+  {
+    "question": "What is the critical value for a right-tailed test with a significance level of 0.05 and 14 degrees of freedom?",
+    "answer": "The critical value for a right-tailed test with a significance level of 0.05 and 14 degrees of freedom is t0.05,14 = 1.7613."
+  },
+  {
+    "question": "What is the critical value for a left-tailed test with a significance level of 0.05 and 14 degrees of freedom?",
+    "answer": "The critical value for a left-tailed test with a significance level of 0.05 and 14 degrees of freedom is -t0.05,14 = -1.7613."
+  },
+  {
+    "question": "What are the critical values for a two-tailed test with a significance level of 0.025 and 14 degrees of freedom?",
+    "answer": "The critical value for a two-tailed test with a significance level of 0.025 and 14 degrees of freedom is -t(0.025/2,14) = -2.1448 and t(0.025/2,14) = 2.1448."
+  },
+  {
+    "question": "What does it mean to reject the null hypothesis in favor of the alternative hypothesis?",
+    "answer": "Rejecting the null hypothesis in favor of the alternative hypothesis means that there is sufficient evidence to support the alternative hypothesis over the null hypothesis. This implies that the data provides strong evidence against the assumptions made by the null hypothesis."
+  }
+]

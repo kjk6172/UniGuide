@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of transforming y values in a simple linear regression model?",
+    "answer": "Transforming y values should be considered when non-normality and/or unequal variances are problems with the model. The transformation may also help to 'straighten out' a curved relationship."
+  },
+  {
+    "question": "What data set is used as an example for log-transforming only the response in simple linear regression?",
+    "answer": "The Mammal Gestation Data is used as an example for log-transforming only the response in a simple linear regression model."
+  },
+  {
+    "question": "What is the nature of the relationship between gestation length (y) and birthweight (x) in the mammal gestation data?",
+    "answer": "The natural logarithm of the length of gestation is positively linearly related to birthweight."
+  },
+  {
+    "question": "Is there a linear association between mammalian birth weight and length of gestation?",
+    "answer": "Yes, there is significant evidence at the 0.05 level to conclude that there is a linear association between the mammalian birthweight and the natural logarithm of the length of gestation."
+  },
+  {
+    "question": "What is the expected gestation length of a new 50 kg mammal?",
+    "answer": "The predicted gestation length of a 50 kg mammal is 330 days. However, a 95% prediction interval suggests that the gestation length could be between 197.3 and 552.2 days."
+  },
+  {
+    "question": "What is the expected change in length of gestation for each one-pound increase in birth weight?",
+    "answer": "The predicted median gestation changes by a factor of 1.01046 for each one-unit increase in birthweight."
+  },
+  {
+    "question": "What is the slope of the population line, beta_1, for the mammalian birthweight and gestation data?",
+    "answer": "The slope of the population line, beta_1, cannot be known but can be estimated as 0.01041."
+  },
+  {
+    "question": "What is the range of the 95% confidence interval for beta_1 in the mammalian birthweight and gestation data?",
+    "answer": "The 95% confidence interval for beta_1 is (0.0065, 0.0143)."
+  },
+  {
+    "question": "What is the effect on the gestation length if there is a 10-kilogram increase in birth weight?",
+    "answer": "The median gestation will increase by a factor between 1.072 and 1.149 for each 10-kilogram increase in birth weight."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the website for LISTSERV?",
+    "answer": "The website for LISTSERV is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "Information Technology at Penn State provides and maintains the LISTSERV service."
+  },
+  {
+    "question": "What is the purpose of the LISTSERV web interface?",
+    "answer": "The LISTSERV web interface allows users to log in, access archives, subscribe or unsubscribe, and perform other related tasks."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What happens during Penn State IT's system tests?",
+    "answer": "During Penn State IT's system tests between 5:00 a.m. and 7:00 a.m., one or more services may not be available."
+  },
+  {
+    "question": "How can users contact for comments and questions about LISTSERV?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements related to LISTSERV?",
+    "answer": "The privacy and legal statements for LISTSERV can be found on the website."
+  },
+  {
+    "question": "What is the copyright information for LISTSERV?",
+    "answer": "The copyright information for LISTSERV states that it belongs to The Pennsylvania State University in 2020."
+  },
+  {
+    "question": "What is the purpose of the 'Forgot Password?' link on the LISTSERV registration page?",
+    "answer": "The 'Forgot Password?' link allows users to reset their password if they have forgotten it."
+  }
+]

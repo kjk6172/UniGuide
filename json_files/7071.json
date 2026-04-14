@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is replacing Duo as Penn State's identity verification system?",
+    "answer": "Microsoft Multifactor Authentication (MFA)"
+  },
+  {
+    "question": "By when should most students enroll in Microsoft MFA?",
+    "answer": "Before May 8"
+  },
+  {
+    "question": "Where can students enroll in Microsoft MFA?",
+    "answer": "accounts.psu.edu/mfa"
+  },
+  {
+    "question": "What will happen if a student does not enroll in Microsoft MFA by their deadline?",
+    "answer": "They will not be able to register for classes, retrieve grades, or access any secure University-affiliated sites and services."
+  },
+  {
+    "question": "How many students have already enrolled in Microsoft MFA?",
+    "answer": "More than 33,000 students"
+  },
+  {
+    "question": "Is it necessary to uninstall Duo now?",
+    "answer": "No, there may be some systems and services within the University that still require it."
+  },
+  {
+    "question": "What are the benefits of transitioning to Microsoft MFA for the University?",
+    "answer": "It enables the University to reduce costs by aligning with other Microsoft tools it's already using, streamline service management, and enhance Penn State's security posture."
+  },
+  {
+    "question": "Where can students find step-by-step enrollment instructions for Microsoft MFA?",
+    "answer": "On the Knowledge Base at MFA: Microsoft Authenticator Enrollment"
+  },
+  {
+    "question": "Where can students find frequently asked questions about Microsoft MFA?",
+    "answer": "On the Knowledge Base at MFA: Common and Frequently Asked Questions About Microsoft MFA"
+  },
+  {
+    "question": "Where can students find more information about Multifactor Authentication at Penn State?",
+    "answer": "On the Knowledge Base at MFA: Finding Help with Multifactor Authentication – Master List of Knowledge Base Articles"
+  }
+]

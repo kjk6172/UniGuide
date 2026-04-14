@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the total sum of squares (SSTO) in an analysis of variance?",
+    "answer": "The total sum of squares (SSTO) is the sum of the squared differences between each data point y and the mean of all data points, y-bar."
+  },
+  {
+    "question": "What are the two components into which SSTO is broken down?",
+    "answer": "SSTO is broken down into regression sum of squares (SSR) and error sum of squares (SSE)."
+  },
+  {
+    "question": "What does a large component of SSR suggest about the relationship between predictor x and response y?",
+    "answer": "A large component of SSR suggests that there is a linear association between the predictor x and the response y."
+  },
+  {
+    "question": "How can the decomposition of SSTO be visualized geometrically?",
+    "answer": "The distance y_i-y-bar is decomposed into the sum of two distances, hat(y)_i-y-bar and y_i-hat(y)_i."
+  },
+  {
+    "question": "What is SSR in terms of the squared differences between predicted values and the mean?",
+    "answer": "SSR is the sum of the squared differences between the predicted values hat(y)_i and the mean, (hat(y)_i - y-bar)^2."
+  },
+  {
+    "question": "What is SSE in terms of the squared differences between data points and predicted values?",
+    "answer": "SSE is the sum of the squared differences between the data points y_i and the predicted values hat(y)_i, (y_i - hat(y)_i)^2."
+  },
+  {
+    "question": "What is the relationship between SSTO, SSR, and SSE?",
+    "answer": "SSTO = SSR + SSE."
+  },
+  {
+    "question": "What are the degrees of freedom associated with SSTO, SSR, and SSE?",
+    "answer": "(n-1) is the degree of freedom associated with SSTO, (1) is the degree of freedom associated with SSR, and (n-2) is the degree of freedom associated with SSE."
+  },
+  {
+    "question": "What is the sample variance numerator?",
+    "answer": "The sample variance numerator is SSTO."
+  },
+  {
+    "question": "What is the denominator of the sample variance and why is (n-1) the degree of freedom associated with SSTO?",
+    "answer": "(n-1) is the denominator of the sample variance. This is because n-1 degrees of freedom are used to estimate the variance from a sample of size n."
+  }
+]

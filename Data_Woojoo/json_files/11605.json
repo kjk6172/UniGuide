@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provider for the LISTSERV?",
+    "answer": "The service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can I find the home page of the LISTSERV?",
+    "answer": "You can access the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What are the options available in the LISTSERV Archives?",
+    "answer": "Options include Show Latest Messages, and browsing through specific months from December 2022 to May 2016."
+  },
+  {
+    "question": "How can I log into the LISTSERV?",
+    "answer": "You can log in to the LISTSERV by clicking on the 'Log In' button on the website."
+  },
+  {
+    "question": "What is the email address for comments and questions related to the LISTSERV?",
+    "answer": "You can direct comments and questions to lsvmaint@psu.edu"
+  },
+  {
+    "question": "Is there a specific time when the LISTSERV systems are tested?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "What formats are available for the LISTSERV feeds?",
+    "answer": "The available feed formats are ATOM, RSS1, and RSS2."
+  },
+  {
+    "question": "What is the copyright owner of the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  },
+  {
+    "question": "Where can I find the privacy and legal statements for the LISTSERV?",
+    "answer": "You can find the privacy and legal statements by clicking on the 'Privacy and Legal Statements' link on the website."
+  },
+  {
+    "question": "What is the purpose of the PSU Accessibility link on the LISTSERV website?",
+    "answer": "The PSU Accessibility link provides information about accessibility at Penn State."
+  }
+]

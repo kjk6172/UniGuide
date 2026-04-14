@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who can receive Principal Investigator (PI) accounts and subject hour allotments in the Psychology Department's Subject Pool system?",
+    "answer": "Only University Park Psychology faculty members can receive PI accounts and subject hour allotments."
+  },
+  {
+    "question": "How are subject hour allocations determined for Principal Investigators (PIs) in the Subject Pool system?",
+    "answer": "Subject hour allocations are made to PIs based on the requests received. While every attempt will be made to accommodate requests, the subject pool coordinator may adjust allotments downward depending on demand."
+  },
+  {
+    "question": "Who is responsible for dividing subject hour allocations among the studies for which a Principal Investigator (PI) is responsible?",
+    "answer": "It is the responsibility of the PI to divide these allocations among the studies for which they are responsible, and to track the use of hours."
+  },
+  {
+    "question": "Who can have Researcher accounts in the Psychology Department's Subject Pool system?",
+    "answer": "ALL individuals with researcher accounts listed in the subject pool system must be graduate students, undergraduate students, or laboratory staff members who have completed the IRB web-based training and passed the online quiz."
+  },
+  {
+    "question": "What information is required to request a Researcher account in the Subject Pool system?",
+    "answer": "To request researcher accounts, a faculty member needs to send the researcher's name (first and last) and Penn State email ID to the subject pool administrator."
+  },
+  {
+    "question": "What is the policy regarding Researcher accounts in the Subject Pool system?",
+    "answer": "Each semester, PIs will be asked to request Researcher accounts, even for individuals continuing from one semester to another. Researcher accounts that are not associated with a current request will be purged."
+  },
+  {
+    "question": "What steps are involved in adding new studies to the Subject Pool system?",
+    "answer": "New studies are added by PIs or researchers, but a new study will not be active or visible to participants until it has been approved. The basic steps for adding new studies include logging in, choosing 'Add a New Study,' completing the form, and contacting the subject pool administrator."
+  },
+  {
+    "question": "What materials are required for a new study to be approved in the Subject Pool system?",
+    "answer": "For a study to be approved, the following materials must be on file with the subject pool administrator: IRB Approval, Consent Form, Debriefing Form, Study Title used in Subject Pool."
+  },
+  {
+    "question": "What is the policy regarding online studies hosted by an external server in the Subject Pool system?",
+    "answer": "All on-line studies must be hosted by an external server (e.g., survey monkey, psychdata). Students may sign up for on-line studies using the subject pool website, but credit is not automatically granted when the student completes an externally hosted on-line study."
+  },
+  {
+    "question": "What is required for use of the Subject Pool system regarding IRB approval and debriefing forms?",
+    "answer": "All studies using the subject pool must have IRB approval. In addition, use of the subject pool requires that participants receive a written 'debriefing' that describes the purpose of the study at a level appropriate for introductory psychology students."
+  }
+]

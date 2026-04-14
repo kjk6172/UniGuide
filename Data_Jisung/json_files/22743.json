@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary function of the website?",
+    "answer": "The primary function of the website is to provide content related to various topics, such as easy dinners and fashion."
+  },
+  {
+    "question": "How can users search for specific content on the website?",
+    "answer": "Users can search for specific content by typing their query into the search bar located at the top of the page."
+  },
+  {
+    "question": "What is the purpose of the autocomplete feature on the website?",
+    "answer": "The autocomplete feature suggests possible searches as users type, making it easier and faster to find relevant content."
+  },
+  {
+    "question": "How can users navigate through the autocomplete suggestions?",
+    "answer": "Users can navigate through the autocomplete suggestions using the up and down arrows or touch gestures on a touchscreen device."
+  },
+  {
+    "question": "What are the two main actions users can perform after logging in to the website?",
+    "answer": "After logging in, users can either create a new pin or build upon an existing one."
+  },
+  {
+    "question": "What is the Pin Builder and what does it do?",
+    "answer": "The Pin Builder is a tool that allows users to create and customize their own pins on the website. Users can add images, descriptions, and links to their pins."
+  },
+  {
+    "question": "What is the purpose of the 'Sign up' option on the website?",
+    "answer": "The 'Sign up' option allows new users to create an account on the website, giving them access to additional features such as saving and organizing their pins."
+  },
+  {
+    "question": "What is the difference between logging in and signing up on the website?",
+    "answer": "Logging in refers to existing users accessing their accounts, while signing up refers to new users creating an account for the first time."
+  },
+  {
+    "question": "What is the purpose of the 'easy dinners' category on the website?",
+    "answer": "The 'easy dinners' category provides recipes and meal ideas that are quick and simple to prepare, making it easier for users to find dinner inspiration."
+  },
+  {
+    "question": "What is the purpose of the fashion category on the website?",
+    "answer": "The fashion category provides content related to current fashion trends, style tips, and outfit ideas, catering to users interested in fashion."
+  }
+]

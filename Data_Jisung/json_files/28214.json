@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the placement policy for introductory or general chemistry courses at Penn State?",
+    "answer": "Placement into introductory or general chemistry courses is based on a student's prior background in chemistry, their intended major, and the results of the mathematics placement test, as indicated by their ALEKS score."
+  },
+  {
+    "question": "What are the requirements for most science and engineering programs regarding chemistry courses?",
+    "answer": "Most science and engineering programs require CHEM 110 and/or CHEM 112."
+  },
+  {
+    "question": "What is CHEM 110 at Penn State?",
+    "answer": "CHEM 110 is the first semester of a two-semester, comprehensive general chemistry sequence. It builds on students' prior background in chemistry and involves significant mathematical manipulation and requires algebra proficiency."
+  },
+  {
+    "question": "What programs require CHEM 130 at Penn State?",
+    "answer": "Some programs in the Colleges of Nursing, Health and Human Development, and Agriculture Sciences require CHEM 130."
+  },
+  {
+    "question": "What is the enforced prerequisite for CHEM 110 at Penn State?",
+    "answer": "The enforced prerequisite for CHEM 110 is completion of, or placement beyond MATH 22."
+  },
+  {
+    "question": "What is the enforced prerequisite for CHEM 130 at Penn State?",
+    "answer": "The enforced prerequisite for CHEM 130 is completion of, or placement beyond MATH 21."
+  },
+  {
+    "question": "Can a student receive credit for both CHEM 110 and CHEM 130 at Penn State?",
+    "answer": "Students may only receive credit for either CHEM 110 or CHEM 130. Please consult the academic plan for your intended major carefully before scheduling one of these courses."
+  },
+  {
+    "question": "What is the ALEKS score range for students who have taken chemistry in 11th or 12th grade, or honors or AP chemistry?",
+    "answer": "For students who have taken chemistry in 11th or 12th grade, or honors or AP chemistry, the ALEKS score ranges from 46% to 60%."
+  },
+  {
+    "question": "What is the ALEKS score range for students with no high school chemistry, or chemistry more than two years ago?",
+    "answer": "For students with no high school chemistry, or chemistry more than two years ago, the ALEKS score is 45% or less."
+  },
+  {
+    "question": "What are the course options for students who have successfully completed a high school calculus course?",
+    "answer": "For students who have successfully completed a high school calculus course, the course options include CHEM 130 or CHEM 110."
+  }
+]

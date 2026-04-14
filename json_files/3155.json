@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the tuition rate per credit hour for Pennsylvania residents in Fall 2025/Spring 2026?",
+    "answer": "$1,195"
+  },
+  {
+    "question": "What is the tuition rate per credit hour for out-of-state residents and students holding visas in Fall 2025/Spring 2026?",
+    "answer": "$1,992"
+  },
+  {
+    "question": "What is the student initiated fee per semester for 9 or more credits in Fall 2025/Spring 2026?",
+    "answer": "$80"
+  },
+  {
+    "question": "What is the student initiated fee per semester for 5 to less than 9 credits in Fall 2025/Spring 2026?",
+    "answer": "$60"
+  },
+  {
+    "question": "What is the student initiated fee per semester for less than 5 credits in Fall 2025/Spring 2026?",
+    "answer": "$40"
+  },
+  {
+    "question": "What is the tuition rate per credit hour for Pennsylvania residents in Fall 2026/Spring 2027?",
+    "answer": "$1,207"
+  },
+  {
+    "question": "What is the tuition rate per credit hour for out-of-state residents and students holding visas in Fall 2026/Spring 2027?",
+    "answer": "$2,032"
+  },
+  {
+    "question": "Is the student initiated fee per semester for 9 or more credits the same in Fall 2026/Spring 2027 as in Fall 2025/Spring 2026?",
+    "answer": "Yes, it is $80."
+  },
+  {
+    "question": "Is the student initiated fee per semester for 5 to less than 9 credits the same in Fall 2026/Spring 2027 as in Fall 2025/Spring 2026?",
+    "answer": "Yes, it is $60."
+  },
+  {
+    "question": "Is the student initiated fee per semester for less than 5 credits the same in Fall 2026/Spring 2027 as in Fall 2025/Spring 2026?",
+    "answer": "Yes, it is $40."
+  }
+]

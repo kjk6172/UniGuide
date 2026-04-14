@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the definition of statistics?",
+    "answer": "Statistics is the art and science of using sample data to make generalizations about populations."
+  },
+  {
+    "question": "What skills should students who complete a statistical modeling course be able to demonstrate?",
+    "answer": "Students who successfully complete a statistical modeling course should be able to critically consume statistically-based results reported in popular media, recognize questions for which the investigative process in statistics would be useful, produce and interpret graphical displays and numerical summaries, recognize and explain the central role of variability and randomness in the field of statistics, use statistical models to address a research question, conduct and interpret the results from hypothesis tests and confidence intervals, use and interpret the results from StatKey and Minitab Express, select appropriate methods of multivariate data analysis, write SAS and/or Minitab programs to carry out multivariate data analyses, and interpret results of multivariate data analyses."
+  },
+  {
+    "question": "What is the purpose of a hypothesis test in statistical modeling?",
+    "answer": "The purpose of a hypothesis test in statistical modeling is to make a decision about whether there is evidence to support or reject a specific claim or theory based on sample data."
+  },
+  {
+    "question": "What is the role of randomness in designing studies and drawing conclusions?",
+    "answer": "The central role of randomness in designing studies and drawing conclusions is to ensure that the results are unbiased and generalizable to the population."
+  },
+  {
+    "question": "What is the difference between a univariate linear model and multivariate methods?",
+    "answer": "A univariate linear model deals with one dependent variable and one or more independent variables, while multivariate methods deal with multiple dependent variables and multiple independent variables."
+  },
+  {
+    "question": "What is the purpose of data mining and statistical learning methods?",
+    "answer": "The purpose of data mining and statistical learning methods is to understand large, complex datasets and build models to predict a quantitative or qualitative output based on a collection of inputs."
+  },
+  {
+    "question": "What are time series data and why are they intriguing yet complicated?",
+    "answer": "Time series data are a sequence of data points, measured typically at successive times, spaced at uniform time intervals. They are intriguing yet complicated because they provide insights into trends over time, but analyzing such data requires specialized techniques."
+  },
+  {
+    "question": "What programming languages are used in the course 'Statistical Modeling'?",
+    "answer": "The programming languages used in the course 'Statistical Modeling' are SAS and R."
+  },
+  {
+    "question": "What is the structure of the course 'Statistical Modeling'?",
+    "answer": "The course 'Statistical Modeling' is organized into three five-week segments, with each segment focusing on a different aspect of statistical modeling. The first segment covers hypothesis testing and confidence intervals, the second segment covers univariate linear modeling, and the third segment covers multivariate methods."
+  },
+  {
+    "question": "What is the purpose of the course 'Designing Experiments'?",
+    "answer": "The purpose of the course 'Designing Experiments' is to teach students how to select appropriate methods of multivariate data analysis, given multivariate data and study objectives."
+  }
+]

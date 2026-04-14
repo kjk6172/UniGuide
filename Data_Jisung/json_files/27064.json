@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is MyResource at Penn State?",
+    "answer": "MyResource is a 24/7 student resource hub that delivers crucial resources and answers related to academics, basic needs, careers, belonging, engagement, mental health, wellness, and safety at Penn State."
+  },
+  {
+    "question": "How can MyResource enhance my college experience?",
+    "answer": "MyResource virtual assistant enhances your college experience by providing resources and answers whenever you need them, making it easier to navigate through your academic journey."
+  },
+  {
+    "question": "How can I share feedback about MyResource?",
+    "answer": "You can share feedback with the MyResource team by submitting it via email."
+  },
+  {
+    "question": "What is 'Share Your Experience' in the context of MyResource?",
+    "answer": "Share Your Experience refers to a feature where students can submit their experiences or thoughts about MyResource, helping to ensure its effectiveness and accuracy."
+  },
+  {
+    "question": "How can I submit a question or issue via email using MyResource?",
+    "answer": "You can submit your question or issue via email by using the 'Submit Question or Issue via Email' feature on MyResource."
+  },
+  {
+    "question": "What is MyResource's Privacy Policy about?",
+    "answer": "MyResource's Privacy Policy describes how they collect and use personal information that they collect from or about you when you use MyResource."
+  },
+  {
+    "question": "How can I learn more about MyResource's Privacy Policy?",
+    "answer": "You can learn more about MyResource's Privacy Policy by clicking on the 'Learn more about Privacy' link."
+  },
+  {
+    "question": "What are the terms and conditions for using MyResource?",
+    "answer": "The terms and conditions for using MyResource can be found by clicking on the 'MyResource Terms and Conditions' link."
+  },
+  {
+    "question": "What kind of information does MyResource provide?",
+    "answer": "MyResource provides information about Penn State, including academic support, mental health and well-being, career services, cultural and advocacy services, and links to other support, services, and information related to Penn State."
+  },
+  {
+    "question": "What is MyResource?",
+    "answer": "MyResource is a GenAI assistant designed to help students with answers to questions about Penn State information and services, as well as providing access to resources for academic support, mental health and well-being, career services, cultural and advocacy services, and information and links to other support, services, and information about Penn State."
+  }
+]

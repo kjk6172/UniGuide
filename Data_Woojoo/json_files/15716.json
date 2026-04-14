@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in a browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare provides performance and security services for websites, including hiding email addresses to protect them from spammers."
+  },
+  {
+    "question": "Why are email addresses hidden on a Cloudflare-protected website?",
+    "answer": "Email addresses are hidden on a Cloudflare-protected website to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "Cloudflare Ray ID (983b13afc839cc98) is a unique identifier for a specific request that Cloudflare processes."
+  },
+  {
+    "question": "What can be inferred about the IP address provided?",
+    "answer": "The IP address provided (2604:fa00:123:82:4d7c:147e:2082:b21e) is an IPv6 address, which is a type of Internet Protocol address used to identify devices on a network."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' statement mean?",
+    "answer": "The statement 'Performance & security by Cloudflare' indicates that the website is using Cloudflare for both performance optimization and security enhancement."
+  },
+  {
+    "question": "Why might a website choose to use Cloudflare?",
+    "answer": "A website may choose to use Cloudflare to protect it from malicious bots, hide email addresses, and improve its overall performance and security."
+  }
+]

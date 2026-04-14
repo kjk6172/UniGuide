@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "STAT 415: Introduction to Mathematical Statistics"
+  },
+  {
+    "question": "Who is the primary author of the materials for this course?",
+    "answer": "Dr. Laura Simon"
+  },
+  {
+    "question": "What are the main topics covered in STAT 415?",
+    "answer": "Theoretical treatment of statistical inference, including sufficiency, estimation, testing, regression, analysis of variance, and chi-square tests."
+  },
+  {
+    "question": "Which textbook is primarily used for this course?",
+    "answer": "Hogg, R.V., and Tanis, E.A. (2020). Probability and Statistical Inference, 10th Edition, Pearson. The course will primarily cover chapters 6-10."
+  },
+  {
+    "question": "What is the ISBN-13 for the textbook?",
+    "answer": "978-0135189399"
+  },
+  {
+    "question": "Is this the global edition of the textbook?",
+    "answer": "No, this is NOT the global edition."
+  },
+  {
+    "question": "What are the course goals for STAT 415?",
+    "answer": "To develop a theoretical understanding of estimation, hypothesis testing, nonparametric methods, and basic Bayesian methods."
+  },
+  {
+    "question": "What software is required for this course?",
+    "answer": "Students must have immediate access to an external trackpad and stylus, Minitab 17 or higher statistical software package, and may use other mainstream statistical packages such as SAS, SPSS, and R. The methods in the course will be demonstrated only using Minitab."
+  },
+  {
+    "question": "What proctoring software is used for exams in this course?",
+    "answer": "This course uses Honorlock for proctored exams."
+  },
+  {
+    "question": "Is there a prerequisite for STAT 415?",
+    "answer": "Yes, the only official requirement is having successfully completed STAT 414. However, if you had trouble with any of the calculus methods used in STAT 414, such as differentiation, integration, series, and limits, you might want to review these methods again before the course begins."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It refers to the services provided by Cloudflare that aim to improve website performance and provide security."
+  },
+  {
+    "question": "What is the purpose of the IP address shown on the page (8.46.37.141)?",
+    "answer": "The IP address displayed indicates the user's Internet Protocol address, which can be used to identify the device or network from which the user is accessing the internet."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context provided?",
+    "answer": "Ray ID (98397cbc9b4f38ac) is a unique identifier assigned to each request that passes through Cloudflare's network, which can be used for troubleshooting and tracking purposes."
+  },
+  {
+    "question": "What does the website worldcampus.psu.edu use Cloudflare for?",
+    "answer": "worldcampus.psu.edu uses Cloudflare to protect its email addresses from being accessed by malicious bots and improve its overall performance and security."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript on my browser while accessing a website protected by Cloudflare?",
+    "answer": "If you don't enable JavaScript on your browser, you may not be able to decode the hidden email addresses or fully access certain features of websites protected by Cloudflare."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer for website owners?",
+    "answer": "Signing up for Cloudflare offers benefits such as improved website performance, enhanced security, and protection against malicious bots, among others."
+  }
+]

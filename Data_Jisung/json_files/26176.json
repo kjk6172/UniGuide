@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I add symbols to a document in Microsoft Word for Windows?",
+    "answer": "Select the document, go to the 'Insert' tab on the ribbon, select 'Symbols', find the symbol you want and choose 'Insert'. If the desired symbol is not available, click on 'More Symbols'."
+  },
+  {
+    "question": "How can I add symbols to a document in Microsoft Word for Mac or Office 365?",
+    "answer": "Select the document, go to the 'Insert' tab on the ribbon, select 'Advanced Symbols', find the symbol you want and choose 'Insert'."
+  },
+  {
+    "question": "How do I insert subscript text in Microsoft Word for Windows, Mac, or Office 365?",
+    "answer": "On the 'Home' tab, select 'Subscript'."
+  },
+  {
+    "question": "How do I insert superscript text in Microsoft Word for Windows, Mac, or Office 365?",
+    "answer": "On the 'Home' tab, select 'Superscript'."
+  },
+  {
+    "question": "Where can I find common mathematical characters and operators in Microsoft Word?",
+    "answer": "Use the 'Math Symbols' section to browse common mathematical characters and operators."
+  },
+  {
+    "question": "How do I insert equation objects in Microsoft Word?",
+    "answer": "Select the 'Insert' tab on the ribbon, select 'Equation'."
+  },
+  {
+    "question": "Can equations be added to documents created in Microsoft Word?",
+    "answer": "Yes, equations can be inserted using the 'Equation' option under the 'Insert' tab."
+  },
+  {
+    "question": "Where can I find resources on how to use the Math Editor in Canvas?",
+    "answer": "View 'How do I use the Math Editor in the Rich Content Editor' in the Canvas guides."
+  },
+  {
+    "question": "Can equations be added to discussion posts, quizzes, and assignments in Canvas?",
+    "answer": "Yes, equations can be added to discussion posts, quizzes, and assignments in Canvas."
+  }
+]

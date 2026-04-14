@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is ECON 302 Intermediate Microeconomic Analysis, offering 3 credits."
+  },
+  {
+    "question": "What level of microeconomic theory does this course teach?",
+    "answer": "This course teaches microeconomic theory at an intermediate undergraduate level."
+  },
+  {
+    "question": "What is the mathematical approach taken in this course?",
+    "answer": "The course takes a more mathematical approach to teaching microeconomics."
+  },
+  {
+    "question": "What are some major components of the course?",
+    "answer": "Major components of the course include constrained maximization, the theory of the consumer, the theory of the producer, general equilibrium, market structures, and game theory."
+  },
+  {
+    "question": "What is the goal of this course for students?",
+    "answer": "The goal of this course is to give students the fundamentals of microeconomics that will be applied widely to upper level courses in economics."
+  },
+  {
+    "question": "How does the course begin?",
+    "answer": "The course begins by developing a model of consumer behavior."
+  },
+  {
+    "question": "What are some applications of the consumer's demand model investigated in this course?",
+    "answer": "Applications include income and substitution effects of a price change, as well as the determination of relative prices in a general equilibrium framework."
+  },
+  {
+    "question": "What is discussed after the supply side of the market is discussed?",
+    "answer": "After discussing the supply side, the theory of the firm is developed, and students will explore firm behavior and welfare analysis in various market settings including perfectly competitive markets, monopoly, and oligopoly with strategic interaction between firms."
+  },
+  {
+    "question": "What kind of subject is economics according to the course description?",
+    "answer": "Economics is an analytical subject."
+  },
+  {
+    "question": "What are two GenEd learning objectives for this course?",
+    "answer": "The GenEd learning objectives for this course include Critical and Analytical Thinking, and Key Literacies."
+  }
+]

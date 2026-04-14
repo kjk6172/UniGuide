@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course title?",
+    "answer": "Statistical Inference"
+  },
+  {
+    "question": "Who is this course intended for?",
+    "answer": "Graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "Is this a cohort-based course?",
+    "answer": "Yes, it is cohort-based which means that there is an established start and end date, and that you will interact with other students throughout the course."
+  },
+  {
+    "question": "What are the objectives of completing this course?",
+    "answer": "Upon completion of this course students will appreciate and understand the role of statistics in their own field of study, develop an ability to apply appropriate statistical methods to summarize and analyze data for some of the more routine experimental settings, make sense of data and be able to report the results in appropriate table or statistical terms for inclusion in their thesis or paper, perform appropriate statistical techniques using Minitab and interpret the results/outputs."
+  },
+  {
+    "question": "Who are the primary users of statistics?",
+    "answer": "Researchers, government agencies like the Census Bureau and the Bureau of Labor Statistics, companies like the automakers and drug industry, etc."
+  },
+  {
+    "question": "What will students gain from this course?",
+    "answer": "Students will have plenty of practice in analyzing data from a variety of areas and should be well prepared for problem-solving involving statistics in the rest of their college courses, as well as gaining an understanding of the role of statistics in their daily life."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "The course covers probability, common distributions, statistical methods, data analysis, confidence intervals, hypothesis testing, p-values, and more."
+  },
+  {
+    "question": "What skills will students develop from this course?",
+    "answer": "Students will develop an ability to apply appropriate statistical methods to summarize and analyze data for some of the more routine experimental settings, perform appropriate statistical techniques using Minitab, and interpret the results/outputs."
+  },
+  {
+    "question": "What is the role of computers in applying statistical methods?",
+    "answer": "Users of statistics make extensive use of the computer in applying statistical methods to their problems. So will you!"
+  },
+  {
+    "question": "What are some areas where students will analyze data from?",
+    "answer": "Students will analyze data from a variety of areas."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the organization discussed in the context?",
+    "answer": "The Center for Nanoscale Science"
+  },
+  {
+    "question": "Which NSF program provides support for The Center for Nanoscale Science?",
+    "answer": "NSF MRSEC Program"
+  },
+  {
+    "question": "What is the grant number provided by the NSF MRSEC Program to The Center for Nanoscale Science?",
+    "answer": "DMR-2011839"
+  },
+  {
+    "question": "Which university provides additional support to The Center for Nanoscale Science?",
+    "answer": "Penn State University"
+  },
+  {
+    "question": "What is the name of the institute at Penn State University that supports The Center for Nanoscale Science?",
+    "answer": "Materials Research Institute"
+  },
+  {
+    "question": "Which state does the Davey Laboratory, where The Center for Nanoscale Science is located, belong to?",
+    "answer": "Pennsylvania"
+  },
+  {
+    "question": "What is the postal code of University Park, PA where The Center for Nanoscale Science is located?",
+    "answer": "16802"
+  },
+  {
+    "question": "What is the contact number for general inquiries about The Center for Nanoscale Science?",
+    "answer": "863-0007"
+  },
+  {
+    "question": "What are the email addresses for general and website inquiries about The Center for Nanoscale Science?",
+    "answer": "[mri-info@psu.edu, mri-web@psu.edu]"
+  },
+  {
+    "question": "Which funding source provides support for the Pennsylvania Ben Franklin Technology Development Fund?",
+    "answer": "Not specified in the provided context"
+  }
+]

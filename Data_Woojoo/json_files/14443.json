@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is IST 210?",
+    "answer": "IST 210 is a course titled 'Organization of Data' that offers an introduction to the concept of databases, including their storage, manipulation, evaluation, and display."
+  },
+  {
+    "question": "How many credits does IST 210 have?",
+    "answer": "IST 210 has 3 credits."
+  },
+  {
+    "question": "What is the recommended preparation for IST 210?",
+    "answer": "IST 110 is recommended as preparation for IST 210."
+  },
+  {
+    "question": "Why is understanding database concepts important in modern IT applications and systems?",
+    "answer": "Understanding the fundamental knowledge on the design and management of 'data' is required for virtually any IT professionals, as it enables them to derive right requirements for database applications, analyze and develop effective designs, and react to new needs."
+  },
+  {
+    "question": "What skills will students acquire upon taking IST 210?",
+    "answer": "Upon taking IST 210, students should be able to understand the database concepts and acquire practical skills to analyze and implement a well-defined database design."
+  },
+  {
+    "question": "What topics are covered in IST 210?",
+    "answer": "IST 210 provides an introduction to physical database design, data modeling, relational model, logical database design, SQL query language, and instructors' choices on database applications and advanced concepts."
+  },
+  {
+    "question": "What will students learn to use in IST 210?",
+    "answer": "Students will learn to use a real-world commercial or open-source database management system."
+  },
+  {
+    "question": "What is the aim of IST 210?",
+    "answer": "IST 210 aims to prepare students for obtaining fundamental understanding on the database concepts and practical skills to analyze and implement a well-defined database design."
+  },
+  {
+    "question": "How does IST 210 relate to the 'Big Data' era?",
+    "answer": "Modern IT professionals should be able to guide a company in the best use of diverse database-related technologies and applications toward the 'Big Data' era, and upon taking IST 210, students should understand the implications and future directions of databases and database technologies."
+  },
+  {
+    "question": "What is the role of IT professionals in a business setting regarding databases?",
+    "answer": "In a business setting, IT professionals should be able to talk to clients to derive right requirements for database applications, ask the right questions about the nature of their entities and relationships, analyze and develop an effective design to address business constraints, and react to existing database designs as new needs arise."
+  }
+]

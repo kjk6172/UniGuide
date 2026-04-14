@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the affiliated researchers specializing in Metal Casting at Penn State's Institute of Energy and the Environment?",
+    "answer": "Robert Voigt (Professor, Marcus Department of Industrial and Manufacturing Engineering) and Guha Manogharan (Associate Professor, Mechanical Engineering)"
+  },
+  {
+    "question": "What are Robert Voigt's top research keywords in Metal Casting?",
+    "answer": "Cast Iron, Foundry, Nodular Iron, Ductile Iron, Oxidation Reaction"
+  },
+  {
+    "question": "What are Guha Manogharan's top research keywords related to Metal Additive Manufacturing?",
+    "answer": "Additive Manufacturing, Metal Additive Manufacturing, Ti-6Al-4V (Ti64), Binder Jetting, 3D Sand Printing"
+  },
+  {
+    "question": "How can Penn State faculty and researchers become affiliates of the Institute of Energy and the Environment?",
+    "answer": "They are invited to become an affiliate of IEE."
+  },
+  {
+    "question": "What is the purpose of the Institute of Energy and the Environment's 'Affiliated Researchers' section?",
+    "answer": "It showcases Penn Staters who have a connection to or an interest in the work of the Institute of Energy and the Environment."
+  },
+  {
+    "question": "How many search results were displayed for Metal Casting?",
+    "answer": "2"
+  },
+  {
+    "question": "What is the function of the 'Researcher Search' feature on the Institute of Energy and the Environment's website?",
+    "answer": "It allows users to search for researchers based on keywords such as 'water', 'John Smith', etc."
+  },
+  {
+    "question": "What action can be taken to clear the search results in the 'Researcher Search' feature?",
+    "answer": "Clicking 'Clear'"
+  },
+  {
+    "question": "Is it possible to search for researchers based on their name or a specific topic like 'water'?",
+    "answer": "Yes, the 'Researcher Search' feature allows users to search for researchers based on keywords such as 'John Smith' or 'water'."
+  },
+  {
+    "question": "What is the minimum number of objects in the JSON array returned by this response?",
+    "answer": "10"
+  }
+]

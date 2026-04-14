@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the mean weight, μ, of all American women aged 18-24?",
+    "answer": "To estimate μ, a confidence interval for μ using λy, the average weight of a random sample of American women aged 18-24, would be reasonable."
+  },
+  {
+    "question": "What is the weight, y, of an individual American woman aged 18-24?",
+    "answer": "To predict y, a prediction interval for y using λy, the average weight of a random sample of American women aged 18-24, would be reasonable."
+  },
+  {
+    "question": "What is the mean response μY when the predictor value is xh?",
+    "answer": "Answering this question entails estimating the mean response μY when the predictor value is xh."
+  },
+  {
+    "question": "What value will a new response ynew be when the predictor value is xh?",
+    "answer": "Answering this question entails predicting the response ynew when the predictor value is xh."
+  },
+  {
+    "question": "What is the average life expectancy for individuals who smoke 2 packs of cigarettes a day?",
+    "answer": "Estimating a mean"
+  },
+  {
+    "question": "What is the lung function of an individual 80-year-old woman with emphysema?",
+    "answer": "Predicting a new response"
+  },
+  {
+    "question": "What is the typical weight of women who are 65 inches tall?",
+    "answer": "Estimating a mean"
+  },
+  {
+    "question": "What is the expected (mean) mortality rate due to skin cancer for all locations at 40 degrees north latitude?",
+    "answer": "Estimating a mean response μY"
+  },
+  {
+    "question": "What is the predicted mortality rate for one individual location at 40 degrees north, say at Chambersburg, Pennsylvania?",
+    "answer": "Predicting a new response ynew"
+  }
+]

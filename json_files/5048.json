@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who designed the medical face shields that are being used in three states?",
+    "answer": "The face shields were designed in part by Jason Williams, an assistant teaching professor of engineering at Penn State Behrend."
+  },
+  {
+    "question": "How many locally produced medical face shields have been shipped to hospitals and healthcare workers in three states?",
+    "answer": "More than 50,000 locally produced medical face shields have been shipped."
+  },
+  {
+    "question": "What is the daily production capacity of these face shields?",
+    "answer": "The companies are producing 5,000 shields every day."
+  },
+  {
+    "question": "Which department reported a critical shortage of protective equipment for medical workers, including face shields?",
+    "answer": "The Pennsylvania Department of Health has reported a critical shortage."
+  },
+  {
+    "question": "What was the original design configuration for these face shields?",
+    "answer": "The original design was configured for a 3D printer, requiring a minimum build time of three hours for every frame."
+  },
+  {
+    "question": "How long does it take to produce a face shield using injection molding compared to the original design?",
+    "answer": "Injection molding cuts the production time to less than 40 seconds."
+  },
+  {
+    "question": "Which companies are involved in the production, assembly, and logistics of these face shields?",
+    "answer": "Port Erie Plastics built the mold. Munot Plastics is producing the shields. Bliley Technologies is assembling the shields and managing logistics and distribution. Lake Erie Transport is shipping orders at a reduced rate."
+  },
+  {
+    "question": "Which organizations have ordered large quantities of these face shields?",
+    "answer": "The Cleveland Clinic has ordered 100,000 kits. The Office of Emergency Management in Ohio's Cuyahoga County ordered 10,000 more. Rozensweig is working with a purchasing group that plans to distribute face shields to nursing homes, doctor's offices, and other healthcare sites in Pennsylvania, Ohio, and Michigan."
+  },
+  {
+    "question": "Who provided funding for the production molds for these face shields?",
+    "answer": "The Erie County Gaming Revenue Authority provided a grant of $6,700 for the production mold. An additional $15,600 from ECGRA will provide a second mold for the headband that secures the face shield."
+  }
+]

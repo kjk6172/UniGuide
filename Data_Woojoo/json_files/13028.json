@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name and credit value of the course?",
+    "answer": "The course is named 'INTAF 853: Engineering, Law, and Policy Systems' and it carries 3 credits."
+  },
+  {
+    "question": "What does this course explore?",
+    "answer": "This course explores the relationship between engineering, policy, and law, focusing on how new technologies transform public and private spaces."
+  },
+  {
+    "question": "What are some examples of new technologies mentioned in the course description?",
+    "answer": "Examples of new technologies mentioned include driverless cars and AI-powered systems."
+  },
+  {
+    "question": "How does each new technology relate to the larger system according to the course?",
+    "answer": "Each new technology represents a system within that larger, higher-order system."
+  },
+  {
+    "question": "What will shape and be shaped by the public policies of local, state, national, and global policymaking systems as per the course?",
+    "answer": "The transformation of spaces and the interaction of these once-separate systems will be shaped by, and in turn will shape, the public policies of local, state, national, and global policymaking systems."
+  },
+  {
+    "question": "What are the two objectives of this interdisciplinary course?",
+    "answer": "The first objective is to consider the classic engineering problem of integrating subsystems into a larger, higher-order system. The second objective is to consider traditional legal and policymaking institutions as constrained optimization problems."
+  },
+  {
+    "question": "What systems does the course consider in addition to physical systems?",
+    "answer": "The course considers social, legal, and political systems in addition to physical systems."
+  },
+  {
+    "question": "What legal and political constraints must engineering solutions satisfy to come online according to the course?",
+    "answer": "Engineering solutions must satisfy the legal and political constraints identified in the course in order to come online."
+  },
+  {
+    "question": "Is this course cross-listed with any other course?",
+    "answer": "Yes, this course is cross-listed with LPE 853."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MKTG 474: Marketing Analytics"
+  },
+  {
+    "question": "How many credits is the course worth?",
+    "answer": "The course is worth 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the MKTG (Marketing) department."
+  },
+  {
+    "question": "What is the goal of Marketing Analytics as introduced in this course?",
+    "answer": "The goal of Marketing Analytics, as introduced in this course, is to extract true insights about the marketing environment using analytical models and properly organized empirical data."
+  },
+  {
+    "question": "What areas does the course cover in terms of analytical tools?",
+    "answer": "The course covers segmentation, targeting and positioning, satisfaction management, customer lifetime analysis, customer choice, product and price decisions using conjoint analysis, and text analysis and search analytics."
+  },
+  {
+    "question": "What approach is this course based on?",
+    "answer": "This course is based on the Marketing Engineering approach."
+  },
+  {
+    "question": "Which software is used in this course?",
+    "answer": "Excel software is used in this course."
+  },
+  {
+    "question": "What kind of projects will students work on in this course?",
+    "answer": "Students will apply the tools studied to actual business situations and conduct a group project involving primary data collection and analysis."
+  },
+  {
+    "question": "What will students be familiar with at the conclusion of this course?",
+    "answer": "At the conclusion of this course, students will be familiar with some of the more common marketing analytics tools."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisites for enrolling in this course are MKTG 330 and MKTG 342."
+  }
+]

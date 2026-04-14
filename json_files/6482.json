@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of RealResponse at Penn State?",
+    "answer": "RealResponse is a secure system that allows for real-time, anonymous communication via text, mobile app or web. It enables users to submit concerns or reports and receive follow-up information or resources while protecting their identity."
+  },
+  {
+    "question": "How can students report potential issues at Penn State?",
+    "answer": "Students can use RealResponse to report potential issues anonymously via text, mobile app, or web."
+  },
+  {
+    "question": "What happens when a report is submitted through RealResponse?",
+    "answer": "Penn State takes appropriate action on every report. Providing details about your concerns helps the team responsible conduct a thorough review."
+  },
+  {
+    "question": "Can the person who reported a concern know the results of the review?",
+    "answer": "In most cases, findings and any subsequent action must remain confidential and won't be shared with the person who reported the concern. That doesn't mean nothing was done, just that the results of the review are being kept confidential."
+  },
+  {
+    "question": "What is the phone number for sending anonymous texts to RealResponse?",
+    "answer": "+1 888-778-8173"
+  },
+  {
+    "question": "How can faculty report potential issues at Penn State?",
+    "answer": "Faculty can use RealResponse to report potential issues anonymously via text, mobile app, or web."
+  },
+  {
+    "question": "Can staff report potential issues at Penn State anonymously?",
+    "answer": "Yes, staff can use RealResponse to report potential issues anonymously via text, mobile app, or web."
+  },
+  {
+    "question": "What is the process for volunteers to report potential issues at Penn State?",
+    "answer": "Volunteers can use RealResponse to report potential issues anonymously via text, mobile app, or web."
+  },
+  {
+    "question": "Who should report concerns if they are not part of the Penn State community?",
+    "answer": "If someone is not part of the Penn State community but still wants to report a concern, they can use RealResponse. However, they should select 'Other, Non-Penn State' as their role."
+  }
+]

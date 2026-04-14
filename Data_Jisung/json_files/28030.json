@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named MATH 425: Introduction to Operations Research."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the nature of operations research covered in this course?",
+    "answer": "The nature of operations research covered includes problem formulation, model construction, deriving solutions from models, allocation problems, general linear allocation problem, and inventory problems."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisites for enrolling in this course are MATH 141 and MATH 220."
+  },
+  {
+    "question": "Which degree program is this course associated with?",
+    "answer": "This course is associated with the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What are the topics covered in MATH 425?",
+    "answer": "The topics covered in MATH 425 include nature of operations research, problem formulation, model construction, deriving solution from models, allocation problems, general linear allocation problem, and inventory problems."
+  },
+  {
+    "question": "What are the prerequisites for MATH 141 and MATH 220?",
+    "answer": "The prerequisites for MATH 141 and MATH 220 are not specified in the provided context."
+  },
+  {
+    "question": "What is the purpose of MATH 425 in the Bachelor of Arts: Quantification program?",
+    "answer": "The purpose of MATH 425 in the Bachelor of Arts: Quantification program is not specified in the provided context."
+  },
+  {
+    "question": "What is the total number of prerequisites for MATH 425?",
+    "answer": "There are two enforced prerequisites for MATH 425: MATH 141 and MATH 220."
+  },
+  {
+    "question": "What is the significance of MATH 141 and MATH 220 in the context of MATH 425?",
+    "answer": "MATH 141 and MATH 220 are enforced prerequisites for enrolling in MATH 425."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the prerequisite course for STAT 414 - Introduction to Probability Theory?",
+    "answer": "Matrix Algebra"
+  },
+  {
+    "question": "Which courses require a working knowledge of Matrix algebra as a prerequisite, according to the Department of Statistics website?",
+    "answer": "STAT 414, STAT 501, STAT 504, and STAT 505"
+  },
+  {
+    "question": "What is the purpose of the self-assessment exam in Matrix Algebra Review on the Department of Statistics website?",
+    "answer": "To help students assess whether their current knowledge meets the expectations of instructors in certain courses, and to identify areas for further review if necessary"
+  },
+  {
+    "question": "What topics are covered in M.1 - Matrix Definitions in the Matrix Algebra Review?",
+    "answer": "Required for STAT 414, STAT 501, STAT 504, and STAT 505"
+  },
+  {
+    "question": "What is the recommended score on the self-assessment exam for students to feel confident in their understanding of Matrix algebra?",
+    "answer": "70% or more (21 questions correct)"
+  },
+  {
+    "question": "What should students do if they score below 70% on the self-assessment exam in Matrix Algebra Review?",
+    "answer": "Consider further review of these materials and take a course like MATH 220 or an equivalent course at a local college or community college"
+  },
+  {
+    "question": "What is the purpose of the self-assessment exam solutions in Matrix Algebra Review?",
+    "answer": "To help students determine their score and identify areas for improvement"
+  },
+  {
+    "question": "Are these Matrix Algebra Review materials a complete treatment of the ideas and methods used in Matrix algebra?",
+    "answer": "No, they are intended as an 'early warning signal' for students"
+  },
+  {
+    "question": "What is the implication if a student struggles with the concepts and methods presented in the Matrix Algebra Review materials?",
+    "answer": "They will indeed struggle in the courses above that expect this foundation"
+  },
+  {
+    "question": "What is the significance of the sections 5.1, 5.4 being required and 5.2, 5.3 being recommended in Advanced Topics (M.5) of Matrix Algebra Review?",
+    "answer": "Students are strongly encouraged to review sections 5.1 and 5.4, while it is beneficial but not essential to review sections 5.2 and 5.3"
+  }
+]

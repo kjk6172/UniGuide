@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the impact of leaving a necessary interaction term out of a regression model?",
+    "answer": "Leaving a necessary interaction term out of a regression model can lead to erroneous conclusions, as shown in this example. The analysis may yield parallel lines instead of intersecting lines, which do not fit the data well and result in incorrect answers to research questions."
+  },
+  {
+    "question": "What is the regression equation for a model with no interaction term?",
+    "answer": "\"y = 4.55 - 0.025 x + 1.10 group\""
+  },
+  {
+    "question": "What are the predictors in the regression model with no interaction term?",
+    "answer": "The predictors are quantitative predictor 'x' and qualitative group predictor 'group', where 0 denotes the first group and 1 denotes the second group."
+  },
+  {
+    "question": "What is the regression equation for a model with an interaction term?",
+    "answer": "\"y = 10.1 - 1.04 x - 10.1 group + 2.03 groupx\""
+  },
+  {
+    "question": "What is the difference between the models with and without an interaction term?",
+    "answer": "The model with an interaction term allows the slopes of the lines to be different, resulting in a better fit for the data."
+  },
+  {
+    "question": "What is the P-value for testing H0: β1 = 0 (is x related to y) when using the model with no interaction term?",
+    "answer": "The P-value is 0.831, which suggests insufficient evidence at the 0.05 level to conclude that x is related to y."
+  },
+  {
+    "question": "What is the P-value for testing H0: β2 = 0 (is there a treatment effect) when using the model with no interaction term?",
+    "answer": "The P-value is 0.125, which suggests insufficient evidence at the 0.05 level to conclude that there is a treatment effect."
+  },
+  {
+    "question": "What is the P-value for testing H0: β12 = 0 (is there an interaction between x and the group) when using the model with an interaction term?",
+    "answer": "The P-value is < 0.001, which suggests strong evidence at the 0.05 level to reject the null hypothesis and conclude that there is indeed an interaction between x and the group."
+  },
+  {
+    "question": "Why should statisticians never interpret the main effect in the presence of an interaction?",
+    "answer": "In the presence of an interaction, it doesn't make sense to talk about the effect of x on y without taking into account the group, and it doesn't make sense to talk about differences in the two groups without taking into account x."
+  }
+]

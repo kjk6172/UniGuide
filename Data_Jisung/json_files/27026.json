@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I generate random data in Minitab?",
+    "answer": "You can generate random data in Minitab by using the 'Calc' > 'Random Data' > 'Normal' procedure. This will allow you to create a normal distribution of data."
+  },
+  {
+    "question": "What information do I need to provide when generating random data in Minitab?",
+    "answer": "When generating random data in Minitab, you need to specify the number of rows of data, the column name(s) where you want Minitab to store the data, and the mean and standard deviation of your desired normal distribution."
+  },
+  {
+    "question": "What is the default mean and standard deviation for a normal distribution when using Minitab?",
+    "answer": "The default mean and standard deviation for a normal distribution in Minitab is the standard normal distribution with mean = 0 and standard deviation = 1."
+  },
+  {
+    "question": "How can I generate multiple columns of random data in Minitab?",
+    "answer": "To generate multiple columns of random data in Minitab, you need to enter the column names separated by commas in the 'Store in Column(s):' box."
+  },
+  {
+    "question": "How do I obtain the generated data in Minitab?",
+    "answer": "The new data will appear in the worksheet window after you select 'OK'."
+  },
+  {
+    "question": "What is an example of generating multiple columns of random data in Minitab?",
+    "answer": "An example of generating multiple columns of random data in Minitab is to first generate a column of 200 random numbers from a standard normal distribution with a mean of 0 and a standard deviation of 1. Then, generate 20 more columns, each containing 200 random numbers from a standard normal distribution with the same parameters."
+  },
+  {
+    "question": "What are the resulting data in Minitab worksheet after generating multiple columns of random data?",
+    "answer": "After generating multiple columns of (standard) normally distributed data, each column will appear in separate columns in the worksheet."
+  },
+  {
+    "question": "Is there a video review available for generating random data in Minitab?",
+    "answer": "Yes, there is a video review available that demonstrates how to generate random data in Minitab. The review covers finding an F-based P-value and obtaining a sample correlation as well."
+  },
+  {
+    "question": "How can I access the video review for generating random data in Minitab?",
+    "answer": "You can access the video review for generating random data in Minitab by clicking on the 'Video Review' button and navigating through the available options."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's protection service."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including protecting against malicious traffic and optimizing website speed."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (983960e6282438ac) is a unique identifier for a specific request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal in the context provided?",
+    "answer": "The 'Your IP' section reveals the IP address of the user accessing the website, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' statement mean?",
+    "answer": "The statement means that the website is protected and optimized for performance by Cloudflare's services."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to protect them from being accessed by malicious bots and spammers, as well as to prevent email harvesting by third parties."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's website protection service?",
+    "answer": "Cloudflare's website protection service aims to protect websites from malicious traffic and optimize their performance."
+  }
+]

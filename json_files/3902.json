@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research article?",
+    "answer": "National trends in catheter angiography and cerebrovascular imaging in a group of privately insured patients in the US"
+  },
+  {
+    "question": "Who are the authors of the research article?",
+    "answer": "Francis Jareczek, Kyle Tuohy, Edeanya Agbese, Ephraim Church, Kevin Cockroft, Scott Simon, Douglas L. Leslie, D. Andrew Wilkinson"
+  },
+  {
+    "question": "What is the journal where the research article was published?",
+    "answer": "Journal of neurointerventional surgery"
+  },
+  {
+    "question": "What is the DOI of the research article?",
+    "answer": "10.1136/jnis-2024-022296"
+  },
+  {
+    "question": "What are the ASJC codes for this research article?",
+    "answer": "Surgery, Clinical Neurology"
+  },
+  {
+    "question": "What is the overall utilization trend of DSA, CTA, and MRA in the study?",
+    "answer": "DSA use decreased slightly while CTA use increased by ninefold. MRA and DSA use decreased, from 289 to 275 claims, and from 38 to 29 claims per 100 000 enrollees, respectively, while CTA use increased from 31 to 286 claims per 100 000 enrollees."
+  },
+  {
+    "question": "What is the geographic trend in DSA utilization?",
+    "answer": "The trends differed by geographic region."
+  },
+  {
+    "question": "What proportion of DSA procedures were inpatient studies?",
+    "answer": "Nearly half of DSA procedures but <25% of non-invasive imaging were inpatient studies."
+  },
+  {
+    "question": "What is the trend in the types of performing proceduralists for DSA?",
+    "answer": "DSA performed by neurosurgeons increased from 0.5 to 4.1 while those performed by radiologists decreased from 7.2 to 4.0 studies per 100 000 enrollees."
+  },
+  {
+    "question": "What are the possible reasons for the change in imaging utilization trends?",
+    "answer": "The reasons for this change are likely complex and may reflect more aggressive imaging for stroke, increased detection of incidental findings, and increased quality of non-invasive imaging."
+  }
+]

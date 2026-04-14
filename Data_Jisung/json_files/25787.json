@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the orientation course for first-year graduate students in Psychology at this university?",
+    "answer": "The orientation course for first-year graduate students in Psychology is PSY 501, Seminar in General Psychology."
+  },
+  {
+    "question": "Which course provides an overview of analysis techniques for psychological data?",
+    "answer": "Analysis of Psychological Data I (PSY 507) provides an overview of analysis techniques for psychological data."
+  },
+  {
+    "question": "What is the prerequisite for taking Analysis of Psychological Data II?",
+    "answer": "The prerequisite for taking Analysis of Psychological Data II is graduate standing in Psychology and completion of PSY 507."
+  },
+  {
+    "question": "What course offers a critical review of readings on a topic of current interest within psychology?",
+    "answer": "Seminar in Contemporary Psychology (PSY 511) offers a critical review of readings on a topic of current interest within psychology."
+  },
+  {
+    "question": "What course addresses writing grants to support research and research training, including an overview of grant mechanisms and the funding process?",
+    "answer": "Grant-writing (PSY 597D) addresses writing grants to support research and research training."
+  },
+  {
+    "question": "Which course covers contemporary psychological theory, research, and methodology in relation to clinical psychology?",
+    "answer": "Seminar in Clinical Problems (PSY 540) covers contemporary psychological theory, research, and methodology in relation to clinical psychology."
+  },
+  {
+    "question": "What is the prerequisite for taking Psychopathology (PSY 542)?",
+    "answer": "The prerequisite for taking Psychopathology (PSY 542) is completion of PSY 412."
+  },
+  {
+    "question": "What course covers experimental and quasi-experimental designs, methodological problems, and techniques of experimental control in clinical psychology research?",
+    "answer": "Research Design in Clinical Psychology (PSY 543) covers experimental and quasi-experimental designs, methodological problems, and techniques of experimental control in clinical psychology research."
+  },
+  {
+    "question": "What course focuses on understanding the basics of quantitative genetics theory with a focus on the interplay of genes and environment?",
+    "answer": "Developmental Behavior Genetics (PSY 529) focuses on understanding the basics of quantitative genetics theory with a focus on the interplay of genes and environment."
+  },
+  {
+    "question": "What course provides an introduction to theories, current issues, and critical psychological research findings relating to social and emotional development?",
+    "answer": "Fundamentals of Social Development (PSY 547) provides an introduction to theories, current issues, and critical psychological research findings relating to social and emotional development."
+  }
+]

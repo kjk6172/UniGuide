@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who leads the Jackson's Electronics Research Group?",
+    "answer": "Dr. Thomas Jackson"
+  },
+  {
+    "question": "What is the main focus of Jackson's Electronics Research Group?",
+    "answer": "The group studies fabrication and applications of ZnO thin film transistors (TFTs) for various applications such as flexible electronics, integration with electroceramic devices, temperature sensors, FeFET memories, and more."
+  },
+  {
+    "question": "What technique is used to fabricate ZnO TFTs in the Jackson's Electronics Research Group?",
+    "answer": "Low-temperature plasma enhanced atomic layer deposition (PEALD)"
+  },
+  {
+    "question": "On what substrates are ZnO TFTs fabricated using PEALD?",
+    "answer": "Various substrates including borosilicate glass and flexible polymeric substrates."
+  },
+  {
+    "question": "What other type of TFTs does the group study for flexible electronics?",
+    "answer": "2D transition metal chalcogenide (TMDs) TFTs"
+  },
+  {
+    "question": "What technologies are used by the group to build semiconductor devices and investigate their potential applications?",
+    "answer": "A wide variety of microfabrication, lithography, and microfluidic technologies."
+  },
+  {
+    "question": "What are some potential applications of the semiconductor devices built by the group?",
+    "answer": "Potential applications as sensors and more."
+  },
+  {
+    "question": "Are there any specific applications of ZnO TFTs mentioned in the context?",
+    "answer": "Flexible electronics, integration with electroceramic devices, temperature sensors, FeFET memories, and more."
+  },
+  {
+    "question": "What is the purpose of studying 2D transition metal chalcogenide (TMDs) TFTs for flexible electronics?",
+    "answer": "Not explicitly stated in the context, but it can be inferred that they are also being studied for flexible electronics."
+  },
+  {
+    "question": "What is the significance of Dr. Thomas Jackson's research group?",
+    "answer": "The group focuses on the fabrication and applications of ZnO thin film transistors (TFTs) and 2D transition metal chalcogenide (TMDs) TFTs for various applications such as flexible electronics, temperature sensors, FeFET memories, and more."
+  }
+]

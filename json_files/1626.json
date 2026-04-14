@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the home page of the website?",
+    "answer": "Home"
+  },
+  {
+    "question": "Where can I find information about current employees?",
+    "answer": "Current Employees"
+  },
+  {
+    "question": "What section discusses benefits on the website?",
+    "answer": "Benefits"
+  },
+  {
+    "question": "Under which benefits category can I find information about time off?",
+    "answer": "Time Off"
+  },
+  {
+    "question": "What type of time off is discussed under the Holidays section?",
+    "answer": "Holidays"
+  },
+  {
+    "question": "Can I learn about this year's holidays in the Holidays section?",
+    "answer": "Yes"
+  },
+  {
+    "question": "Where can I find information about vacation time and policies?",
+    "answer": "Vacation"
+  },
+  {
+    "question": "What section discusses sick time and the related policies?",
+    "answer": "Sick Time"
+  },
+  {
+    "question": "Where can I find information about funeral/bereavement leave?",
+    "answer": "Funeral/Bereavement Leave"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is CE 371: Water and Wastewater Treatment, offering 3 credits."
+  },
+  {
+    "question": "What are the main topics covered in this course?",
+    "answer": "The course covers engineering design of water and wastewater treatment facilities, water quality criteria for potable water, reactor characteristics, reaction rates in water and wastewater treatment, mixing and flocculation sedimentation, rapid sand filtration, chlorination and alternative disinfection, wastewater pretreatment, biological principles for treatment of wastewater, suspended growth bio-systems, attached film bio-systems, nutrient removal processes, and de-watering and treatment processes for sludges."
+  },
+  {
+    "question": "What skills will students learn in this course?",
+    "answer": "Students will learn to use techniques, skills, and state-of-the-art engineering tools to prepare them for water and wastewater treatment engineering practice."
+  },
+  {
+    "question": "Which prerequisites are enforced at enrollment for this course?",
+    "answer": "The enforced prerequisites at enrollment are CE 360 and CE 370."
+  },
+  {
+    "question": "What is the emphasis of this course in terms of problem-solving?",
+    "answer": "This course emphasizes quantitative problem solving."
+  },
+  {
+    "question": "Does this course include examples related to contemporary water and wastewater treatment facility designs?",
+    "answer": "Yes, numerous examples pertain to contemporary water and wastewater treatment facility designs."
+  },
+  {
+    "question": "What are some specific topics related to water treatment in this course?",
+    "answer": "Specific topics related to water treatment include water quality criteria for potable water, reactor characteristics, reaction rates in water and wastewater treatment, mixing and flocculation sedimentation, rapid sand filtration, chlorination, and alternative disinfection."
+  },
+  {
+    "question": "What are some specific topics related to wastewater treatment in this course?",
+    "answer": "Specific topics related to wastewater treatment include wastewater pretreatment, biological principles for treatment of wastewater, suspended growth bio-systems, attached film bio-systems, nutrient removal processes, and de-watering and treatment processes for sludges."
+  },
+  {
+    "question": "What kind of facilities will students learn to design in this course?",
+    "answer": "Students will learn to design water and wastewater treatment facilities."
+  }
+]

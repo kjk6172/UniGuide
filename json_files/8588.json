@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What kind of information do some materials store about themselves?",
+    "answer": "Some materials store information about past deformations, much like wrinkles on a crumpled piece of paper."
+  },
+  {
+    "question": "What is return-point memory and how does it work?",
+    "answer": "Return-point memory operates like a single dial combination lock, where alternating between positive and negative deformations can leave a memory of the sequence that researchers can read or erase."
+  },
+  {
+    "question": "What is the significance of the research on return-point memory?",
+    "answer": "The research could inspire new ways to store information in mechanical systems, from combination locks to computing."
+  },
+  {
+    "question": "What are hysterons and how do they relate to return-point memory?",
+    "answer": "Hysterons are elements of a system that may not immediately respond to external conditions, and can stay in a past state. They reflect the previous positions of the dial in a combination lock and have two possible states."
+  },
+  {
+    "question": "What is the role of frustrated hysterons in forming and recovering a sequence in a system with asymmetric driving?",
+    "answer": "A single pair of frustrated hysterons can produce an encoded sequence with asymmetric driving, so long as other conditions are met."
+  },
+  {
+    "question": "What is a good example of frustration in a bendy straw?",
+    "answer": "In a bendy straw, one bellows popping open means that the others do not. The change in one relieves the stress in the system."
+  },
+  {
+    "question": "What are some potential applications of this memory mechanism?",
+    "answer": "This memory mechanism could be used to verify a specific history or recover diagnostic or forensic information about the past, and there is increasing interest in mechanical systems that sense their environments, perform computations, and respond or adapt without electricity."
+  },
+  {
+    "question": "Who were the key members of the research team?",
+    "answer": "The research team included Nathan Keim, Travis Jalowiec, Chloe Lindeman, and was funded by the U.S. Department of Energy, Penn State Schreyer Honors College, and Penn State Student Engagement Network."
+  },
+  {
+    "question": "When was the paper describing this research published?",
+    "answer": "The paper was published on January 29, 2025 in the journal Science Advances."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who developed a predictive model to detect extremist behaviors on social media platforms?",
+    "answer": "Researchers from the Penn State College of Information Sciences and Technology"
+  },
+  {
+    "question": "Which group was the focus of the research conducted by the Penn State researchers?",
+    "answer": "The militant Islamic State group, or ISIS"
+  },
+  {
+    "question": "What journal did the researchers' work appear in?",
+    "answer": "Social Media Analysis and Mining"
+  },
+  {
+    "question": "Which social media platform was primarily analyzed by the researchers for their study?",
+    "answer": "X (formerly known as Twitter)"
+  },
+  {
+    "question": "What did the researchers aim to understand about ISIS's online strategies?",
+    "answer": "Their behavioral patterns and strategies, and monitoring their online presence"
+  },
+  {
+    "question": "What was the purpose of the predictive model developed by the researchers?",
+    "answer": "To detect users and content related to Islamic State extremists"
+  },
+  {
+    "question": "What did the researchers do to identify potential propaganda messages and their characteristics?",
+    "answer": "They analyzed a large dataset of activity on X and developed an image classifier to find the most frequent categories of images attached to tweets about ISIS"
+  },
+  {
+    "question": "What did the researchers collect a dataset of to investigate recent activities of potential ISIS supporters?",
+    "answer": "Tweets from potential ISIS supporters"
+  },
+  {
+    "question": "Why is the longitudinal perspective of the dataset important according to Younes Karimi?",
+    "answer": "It includes data from before and after 2015, when a major crackdown by Twitter removed user accounts and content involving the Islamic State group"
+  },
+  {
+    "question": "What did the researchers do to differentiate the types of users sharing the extremist group's content?",
+    "answer": "They used machine learning and natural language processing techniques"
+  }
+]

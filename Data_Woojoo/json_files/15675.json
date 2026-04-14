@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is FIN 100: Introduction to Finance"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the scope of the course?",
+    "answer": "The scope of the course covers the nature, scope, and interdependence of the institutional and individual participants in the financial system."
+  },
+  {
+    "question": "Can this course be used to satisfy Penn State Business baccalaureate degree requirements?",
+    "answer": "No, this course may not be used to satisfy Penn State Business baccalaureate degree requirements."
+  },
+  {
+    "question": "Who are the students not allowed to take this course?",
+    "answer": "Students who have taken B A 301 or FIN 301 are not allowed to take this course."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for this course?",
+    "answer": "The enforced prerequisite at enrollment for this course is third-semester standing."
+  },
+  {
+    "question": "Is there any specific subject that this course focuses on?",
+    "answer": "This course focuses on the nature, scope, and interdependence of the institutional and individual participants in the financial system."
+  },
+  {
+    "question": "What is the maximum number of students who can enroll in this course?",
+    "answer": "The text does not provide information about the maximum number of students who can enroll in this course."
+  },
+  {
+    "question": "Is there a specific textbook required for this course?",
+    "answer": "The text does not provide information about any specific textbook required for this course."
+  },
+  {
+    "question": "Can students with second-semester standing enroll in this course?",
+    "answer": "Based on the provided information, only students with third-semester standing or higher can enroll in this course."
+  }
+]

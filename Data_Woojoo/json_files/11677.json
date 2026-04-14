@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the LISTSERV web interface?",
+    "answer": "The LISTSERV web interface is a service provided and maintained by Information Technology at Penn State, which allows users to subscribe or unsubscribe, search archives, and access other features."
+  },
+  {
+    "question": "How can I log in to the LISTSERV web interface?",
+    "answer": "To log in, you need to go to the LISTS.PSU.EDU home page, enter your email address and password, and click 'Log In'."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the LISTS.PSU.EDU home page under the 'LISTSERV Archives' section."
+  },
+  {
+    "question": "What is required to register for the LISTSERV web interface?",
+    "answer": "To register, you need to provide an email address and a password. You can find the registration form on the LISTS.PSU.EDU home page."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV web interface?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option on the registration form where you can recover it."
+  },
+  {
+    "question": "When are systems tested by Penn State IT?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV web interface?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright information for the LISTSERV web interface?",
+    "answer": "The copyright for the LISTSERV web interface belongs to The Pennsylvania State University in 2020."
+  },
+  {
+    "question": "Is there an accessibility statement for the LISTSERV web interface?",
+    "answer": "Yes, there is a PSU Accessibility statement available on the LISTS.PSU.EDU home page."
+  },
+  {
+    "question": "Where can I find more information about the privacy and legal statements for the LISTSERV web interface?",
+    "answer": "More information about the privacy and legal statements can be found on the LISTS.PSU.EDU home page under the 'Privacy and Legal Statements' section."
+  }
+]

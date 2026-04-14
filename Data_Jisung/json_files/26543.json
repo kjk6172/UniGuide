@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the Department Head and Professor of Statistics at the Imaging Science department?",
+    "answer": "Nicole Lazar"
+  },
+  {
+    "question": "What is the email address for Nicole Lazar at Penn State University?",
+    "answer": "nfl5182@psu.edu"
+  },
+  {
+    "question": "Who is a professor of Statistics and Computer Science at the Imaging Science department?",
+    "answer": "Jia Li"
+  },
+  {
+    "question": "What is the email address for Jia Li at Penn State University?",
+    "answer": "jol2@psu.edu"
+  },
+  {
+    "question": "What are some areas of interest for Professor Jia Li in the Imaging Science department?",
+    "answer": "Machine Learning, Artificial Intelligence, Image Analysis, Probabilistic Graph Models"
+  },
+  {
+    "question": "Which field does Dr. Nicole Lazar focus on in her research at the Imaging Science department?",
+    "answer": "Statistical analysis of brain images"
+  },
+  {
+    "question": "What are some topics that Dr. Jia Li has worked on in the Imaging Science department?",
+    "answer": "Image processing, image retrieval, image annotation, aesthetics assessment, computational approaches to art history studies"
+  },
+  {
+    "question": "What challenges have motivated Dr. Nicole Lazar to develop new statistical techniques in imaging science?",
+    "answer": "Challenges in imaging science have motivated them to develop new statistical techniques: methods for multiple testing, large-scale spatiotemporal models, probabilistic graph models, and new algorithms for supervised and unsupervised learning which are applicable to more general data."
+  },
+  {
+    "question": "What is the phone number for Jia Li at Penn State University?",
+    "answer": "(814) 863-3074"
+  },
+  {
+    "question": "Which academic fields can imaging science impact significantly according to the department's description?",
+    "answer": "biology, medicine, meteorology, material science, and art history, to name a few."
+  }
+]

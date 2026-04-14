@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is EE 500 at Penn State?",
+    "answer": "EE 500 is a colloquium course that consists of a series of individual lectures by faculty, students, or outside speakers."
+  },
+  {
+    "question": "What are the prerequisites for EE 510 at Penn State?",
+    "answer": "The prerequisites for EE 510 are E E  410 and E E  441."
+  },
+  {
+    "question": "What does EE 518 at Penn State cover?",
+    "answer": "EE 518 delves into developments in the field of brain-inspired neuromorphic computing, offering an interdisciplinary perspective across the computing stack."
+  },
+  {
+    "question": "What are the prerequisites for EE 519 at Penn State?",
+    "answer": "The prerequisites for EE 519 are EE  416 or CMPEN  416. Basic knowledge of digital logic is recommended."
+  },
+  {
+    "question": "What topics does EE 520 at Penn State cover?",
+    "answer": "EE 520 covers synthetic aperture radar, spatial light modulators, optical interconnection, optical computing, neural networks, and medical optics imaging."
+  },
+  {
+    "question": "What is the prerequisite for EE 521 at Penn State?",
+    "answer": "The prerequisite for EE 521 is E E  421."
+  },
+  {
+    "question": "What does EE 522 at Penn State focus on?",
+    "answer": "EE 522 focuses on basic concepts and fundamentals of light diffraction, optical signal processing, and holography."
+  },
+  {
+    "question": "What are the topics covered in EE 524 at Penn State?",
+    "answer": "EE 524 studies several advanced nonlinear optical phenomena, laser propagation, optical and optoelectronic devices, principles, and applications."
+  },
+  {
+    "question": "What is the focus of EE 525 at Penn State?",
+    "answer": "EE 525 offers an in-depth exploration of the fundamental concepts of photonics and nanotechnology, with a specific focus on the interaction between light and semiconductors, metals, or composites at the nanoscale."
+  },
+  {
+    "question": "What practical applications does EE 525 at Penn State cover?",
+    "answer": "EE 525 covers a broad range of topics including plasmonics, photonic crystals, metamaterials, metasurfaces, photonics integrated circuits, and their practical applications."
+  }
+]

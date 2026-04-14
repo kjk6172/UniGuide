@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done through a process that encrypts the email address, making it unreadable to automated programs."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted and can only be decoded by a script running on your browser."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including caching content to speed up load times, blocking malicious traffic, and protecting against DDoS attacks."
+  },
+  {
+    "question": "What is the Cloudflare Ray ID mentioned on the website?",
+    "answer": "The Cloudflare Ray ID is a unique identifier for a specific request that passes through Cloudflare's network. It helps in troubleshooting and identifying issues with the service."
+  },
+  {
+    "question": "What is my IP address as shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141, but it's important to note that this is a temporary and anonymous IP address provided by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting has performance and security features enabled by Cloudflare, which helps to improve its speed and protect it from various threats."
+  },
+  {
+    "question": "What happens if I try to access an email address without enabling JavaScript?",
+    "answer": "If you try to access an email address on a website protected by Cloudflare without enabling JavaScript, the email address will appear as hidden or unreadable."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' button for my IP address?",
+    "answer": "The 'Click to reveal' button allows you to view your temporary and anonymous IP address provided by Cloudflare. Clicking on it will display the IP address."
+  }
+]

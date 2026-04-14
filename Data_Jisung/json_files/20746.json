@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the Penn State team working on automating transfer credit approval using AI technology?",
+    "answer": "The Nittany Watson Challenge Transfer Credit Team"
+  },
+  {
+    "question": "Which IBM initiative did the Penn State team join to address the transfer credit challenge?",
+    "answer": "Penn State EdTech Network"
+  },
+  {
+    "question": "How many teams were selected as finalists after two rounds in the Nittany Watson Challenge?",
+    "answer": "Five teams"
+  },
+  {
+    "question": "Who are the members of the Penn State team tackling the transfer credit challenge?",
+    "answer": "Admissions and financial aid directors, transfer credit specialists, web strategists, and doctoral candidates from Penn State's Eberly College of Science and College of Engineering"
+  },
+  {
+    "question": "What is the goal of automating the transfer credit approval process using AI according to Daren Coudriet?",
+    "answer": "To provide students with the information they need to make an informed decision about their degree cost"
+  },
+  {
+    "question": "Why did Laura Anderson, project team lead, believe IBM Watson could help shorten the length of time for transfer credit approval?",
+    "answer": "By using IBM Watson, the team hopes to automate much of the labor-intensive process, freeing up more time for higher-level issues related to academic success"
+  },
+  {
+    "question": "What programming languages and Watson services are teams accessing through the IBM Bluemix cloud platform?",
+    "answer": "Various programming languages with Watson services as well as an integrated capability to build, run, deploy, and manage applications on the cloud"
+  },
+  {
+    "question": "What are some of the AI tools being utilized by the teams participating in the Nittany Watson Challenge?",
+    "answer": "Natural Language Understanding, Tone (sentiment) Analysis, Tradeoff Analytics, Speech-to-text/Text-to-speech Conversion, Conversation Agent, and Document Conversion"
+  },
+  {
+    "question": "What is the proposed solution of the Penn State team serving for the University according to Laura Anderson?",
+    "answer": "The proposed solution serves a core need for the University and if they are able to create a solution — even in a portion of the transfer credit review process — it can help work towards a more sustainable model"
+  },
+  {
+    "question": "What are some other projects that finalist teams in the Nittany Watson Challenge are working on?",
+    "answer": "Creating a virtual adviser, a program to help connect Penn State students on campus, and a model for compiling notes taken by students in class"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Neyman-Pearson Lemma?",
+    "answer": "The Neyman-Pearson Lemma is an important result in statistics that ensures each of the tests we learned are the most powerful tests for a given significance level under the assumed probability distribution."
+  },
+  {
+    "question": "What is the role of the ratio of likelihoods in the Neyman-Pearson Lemma?",
+    "answer": "The ratio of the likelihoods under the null and alternative hypotheses must be less than some constant k for the test to be the most powerful."
+  },
+  {
+    "question": "What is a Type I Error in statistics?",
+    "answer": "A Type I Error occurs when we reject the null hypothesis when it is actually true."
+  },
+  {
+    "question": "How do we find the rejection region for the most powerful test using the Neyman-Pearson Lemma?",
+    "answer": "We simplify the inequality obtained from the ratio of likelihoods, take the natural logarithm of both sides, collect like terms, and multiply through by a constant to obtain the rejection region."
+  },
+  {
+    "question": "What is the significance level for Example 26-4?",
+    "answer": "The significance level for Example 26-4 is 0.05."
+  },
+  {
+    "question": "What is the probability density function in Example 26-4?",
+    "answer": "In Example 26-4, the probability density function is given by f(x) = θx^(θ-1), for 0 < x < 1."
+  },
+  {
+    "question": "What are the null and alternative hypotheses in Example 26-5?",
+    "answer": "In Example 26-5, the null hypothesis is H0: μ = 10 and the alternative hypothesis is HA: μ = 15."
+  },
+  {
+    "question": "What is the variance of the population in Example 26-5?",
+    "answer": "In Example 26-5, the variance of the population is 16."
+  },
+  {
+    "question": "What is the sample size in Example 26-5?",
+    "answer": "In Example 26-5, the sample size is n = 16."
+  },
+  {
+    "question": "What does the Neyman-Pearson Lemma tell us about the most powerful test for Example 26-5?",
+    "answer": "The Neyman-Pearson Lemma tells us that the rejection region for the most powerful test for testing H0: μ = 10 against HA: μ = 15, under the normal probability model, is of the form: bar(x) >= k^*, where k^* is selected so that the size of the critical region is α = 0.05."
+  }
+]

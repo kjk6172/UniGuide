@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MATH 232: Integral Vector Calculus."
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 2 credits."
+  },
+  {
+    "question": "What department does this course belong to?",
+    "answer": "This course belongs to the MATH department."
+  },
+  {
+    "question": "What is the title of the course?",
+    "answer": "The title of the course is Integral Vector Calculus."
+  },
+  {
+    "question": "Is there a prerequisite for this course? If so, what is it?",
+    "answer": "Yes, there is an enforced prerequisite at enrollment. The prerequisite is either MATH 231 or MATH 231H."
+  },
+  {
+    "question": "Who are not eligible to schedule this course for credit?",
+    "answer": "Students who have passed MATH 230 may not schedule this course for credit."
+  },
+  {
+    "question": "What is the degree associated with this course?",
+    "answer": "This course is part of the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Topics covered in this course include multidimensional analytic geometry, double and triple integrals; potential fields; flux; Green's, divergence and Stokes' theorems."
+  },
+  {
+    "question": "Can students who have passed MATH 230 take this course for credit?",
+    "answer": "No, students who have passed MATH 230 may not schedule this course for credit."
+  },
+  {
+    "question": "What is the prerequisite for MATH 231 and MATH 231H?",
+    "answer": "There is no explicit prerequisite listed for MATH 231 and MATH 231H."
+  }
+]

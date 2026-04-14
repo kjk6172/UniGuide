@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the policy that describes academic progress at Penn State University?",
+    "answer": "Academic Progress is described in Faculty Senate Policy 54-00."
+  },
+  {
+    "question": "What grade point average (GPA) must a degree candidate have to graduate from Penn State University?",
+    "answer": "A degree candidate must earn at least a C (2.00) cumulative grade point average for all courses taken at Penn State."
+  },
+  {
+    "question": "What is the status of a student with a cumulative GPA above 2.00?",
+    "answer": "A student with a cumulative GPA above 2.00 is in Good Academic Standing and may declare a major and graduate from the University."
+  },
+  {
+    "question": "What happens to a student with a cumulative GPA below 2.00?",
+    "answer": "A student with a cumulative GPA below 2.00 is in Academic Warning and may continue to enroll in classes so long as their semester GPA remains above 2.00 and they meet with an Academic Recovery Adviser."
+  },
+  {
+    "question": "What happens if a student on Academic Warning earns a semester GPA below 2.00?",
+    "answer": "A student who earns a semester GPA below 2.00 while on Academic Warning is in Academic Suspension and may not schedule courses at the University for at least two consecutive semesters."
+  },
+  {
+    "question": "What happens to a student who has been placed on academic suspension one time and fails to achieve a semester GPA above 2.00?",
+    "answer": "A student placed on Academic Dismissal will no longer be permitted to take courses at the University for a minimum of four calendar years."
+  },
+  {
+    "question": "What happens if a student elects 8 or more Z and/or V credits in a given semester?",
+    "answer": "An academic progress registration hold will be placed on these students until they meet with an academic recovery adviser."
+  },
+  {
+    "question": "Where can one navigate to learn about Academic Warning, Academic Suspension, Academic Dismissal, and Alternative Grading & Academic Success?",
+    "answer": "Navigate to: Academic Progress – HOME, Academic Warning, Academic Suspension, Academic Dismissal, Alternative Grading & Academic Success."
+  },
+  {
+    "question": "What is the minimum duration for which a student placed on Academic Dismissal will not be permitted to take courses at the University?",
+    "answer": "A student placed on Academic Dismissal will no longer be permitted to take courses at the University for a minimum of four calendar years."
+  }
+]

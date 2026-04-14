@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the temperature range and magnetic field for the Dynacool 14 T PPMS?",
+    "answer": "The Dynacool 14 T PPMS operates within a temperature range of 1.9-400 K and a magnetic field of ±14 T."
+  },
+  {
+    "question": "What measurement modules does the Dynacool 14 T PPMS offer for AC Transport?",
+    "answer": "The Dynacool 14 T PPMS offers AC Resistivity, 4 or 5-wire AC Hall Effect or I-V Curve measurements, along with a high-resolution computer-controlled horizontal sample rotator (−10° to 370°)."
+  },
+  {
+    "question": "What cooling capabilities does the He-3 insert of Dynacool 14 T PPMS provide?",
+    "answer": "The He-3 insert of Dynacool 14 T PPMS offers a continuous 0.5 K base and a one-shot mode of 0.4 K, with cooling power of 6μW @ 0.5K and 80μW @ 1K."
+  },
+  {
+    "question": "What features does the laser ablation tool in Dynacool 14 T PPMS offer?",
+    "answer": "The laser ablation tool in Dynacool 14 T PPMS includes a high-temperature manipulator, in situ target exchange, RF oxygen plasma, RHEED, and UHV construction. It is designed for flexible multi-user use."
+  },
+  {
+    "question": "Who can access the Dynacool 14 T PPMS?",
+    "answer": "The Dynacool 14 T PPMS is open to users with and beyond the MRSEC IRGs."
+  },
+  {
+    "question": "When will the Sputtering system of Dynacool 14 T PPMS be available?",
+    "answer": "The Sputtering system of Dynacool 14 T PPMS is expected to come online in summer 2024."
+  },
+  {
+    "question": "What plasma drives does the Sputtering system of Dynacool 14 T PPMS offer?",
+    "answer": "The Sputtering system of Dynacool 14 T PPMS offers RF, pulsed-DC, and HiPIMS plasma drives."
+  },
+  {
+    "question": "What additional features does the Sputtering system of Dynacool 14 T PPMS offer for data acquisition?",
+    "answer": "The Sputtering system of Dynacool 14 T PPMS is designed for automated data acquisition and accommodates combinatorial synthesis."
+  },
+  {
+    "question": "What machine learning capabilities will the Sputtering system of Dynacool 14 T PPMS offer?",
+    "answer": "The Sputtering system of Dynacool 14 T PPMS will enable machine learning assisted synthesis."
+  },
+  {
+    "question": "What additional compositional flexibility does the Sputtering system of Dynacool 14 T PPMS offer?",
+    "answer": "The Sputtering system of Dynacool 14 T PPMS offers additional compositional flexibility."
+  }
+]

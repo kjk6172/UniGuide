@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare offer for website performance and security?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including email protection, to help protect against malicious bots and spammers."
+  },
+  {
+    "question": "How can I access the IP address shown on the page?",
+    "answer": "The IP address shown on the page is clickable and reveals your current IP address when clicked."
+  },
+  {
+    "question": "What does 'Ray ID' represent in the context of Cloudflare?",
+    "answer": "Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network, providing information about the specific request and its handling."
+  },
+  {
+    "question": "What service does 'Performance & security by Cloudflare' refer to?",
+    "answer": "It refers to Cloudflare's overall service offering for website performance and security improvements."
+  },
+  {
+    "question": "Why are email addresses hidden on the worldcampus.psu.edu website?",
+    "answer": "Email addresses are hidden on the worldcampus.psu.edu website to protect them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's unique identifier 'Ray ID'?",
+    "answer": "The Ray ID serves as a unique identifier for each request that passes through Cloudflare's network, providing information about the specific request and its handling."
+  }
+]

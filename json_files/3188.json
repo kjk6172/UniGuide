@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through the Cloudflare network."
+  },
+  {
+    "question": "What is my IP as shown by the website?",
+    "answer": "Your IP is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security is provided by Cloudflare."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the email address on the website."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare protects websites by hiding email addresses and providing performance and security."
+  },
+  {
+    "question": "How can I access hidden email addresses on a website protected by Cloudflare?",
+    "answer": "You cannot directly access the email addresses as they are hidden to prevent spamming."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser when visiting a website protected by Cloudflare?",
+    "answer": "Without enabling JavaScript, you will not be able to decode the email addresses on the website."
+  },
+  {
+    "question": "Why does the website show my IP address?",
+    "answer": "The website shows your IP address as part of the information provided by Cloudflare."
+  }
+]

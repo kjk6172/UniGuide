@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "DS 220: Data Management for Data Sciences"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the main focus of DS 220?",
+    "answer": "The course introduces students to the fundamentals of data models and organizing, managing, and using different types of data in real-world applications."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Topics include relational databases, key-value stores, column-oriented databases, vector-space databases, graph databases, and distributed file systems."
+  },
+  {
+    "question": "What skills will students acquire upon completion of the course?",
+    "answer": "Upon completion of the course, the students will be able to choose an appropriate data model and database solution for a given application, and use the chosen database to organize, manage, and use data in the context of specific applications."
+  },
+  {
+    "question": "What are the enforced prerequisites at enrollment for this course?",
+    "answer": "C or better in CMPSC 121 or CMPSC 131"
+  },
+  {
+    "question": "What is the enforced concurrent course at enrollment for this course?",
+    "answer": "CMPSC 122 or CMPSC 132"
+  },
+  {
+    "question": "What real-world big data management problems are addressed in this course?",
+    "answer": "The course addresses various real-world big data management problems."
+  },
+  {
+    "question": "What is the emphasis of the course when discussing database solutions?",
+    "answer": "The strengths and limitations of different database solutions in the context of real-world applications are emphasized."
+  }
+]

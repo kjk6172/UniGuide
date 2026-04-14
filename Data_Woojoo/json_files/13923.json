@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MKTG 343: Introduction to Marketing Analytics"
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What department does the course belong to?",
+    "answer": "The course belongs to the Marketing (MKTG) department."
+  },
+  {
+    "question": "What is the purpose of MKTG 343?",
+    "answer": "MKTG 343 aims to enhance students' skills and knowledge for a data-driven marketing decision process."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers analytics for pricing, forecasting, different estimation techniques, calculating lifetime values, market segmentation, the impact of social network marketing, and measuring the effectiveness of advertising."
+  },
+  {
+    "question": "What will be discussed regarding data visualization and communication?",
+    "answer": "Data visualization and communicating data insights will be discussed in the course."
+  },
+  {
+    "question": "What is the focus of strategic marketing decision making processes in this course?",
+    "answer": "The strategic marketing decision-making processes focus on utilizing analytics for effective marketing decisions."
+  },
+  {
+    "question": "Is there an enforced prerequisite at enrollment for MKTG 343?",
+    "answer": "Yes, the enforced prerequisite at enrollment is MKTG 342."
+  },
+  {
+    "question": "What skills and knowledge will students gain from this course?",
+    "answer": "Students will gain skills and knowledge required for data-driven marketing decision processes."
+  },
+  {
+    "question": "How does the course contribute to strategic marketing?",
+    "answer": "The course contributes to strategic marketing by teaching students how to make effective marketing decisions using analytics."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What new 3D-printing method was used by Penn State researchers to produce a complex metal build?",
+    "answer": "The researchers used multi-material laser powder bed fusion."
+  },
+  {
+    "question": "Which two metals were fused together into a single structure using this new 3D-printing method?",
+    "answer": "Low-carbon stainless steel and bronze (90% copper and 10% tin)."
+  },
+  {
+    "question": "What is the name of the advanced additive manufacturing process that enabled this new method at Penn State's CIMP-3D?",
+    "answer": "Selective powder deposition."
+  },
+  {
+    "question": "Which system was used to print and test the metal part for this research?",
+    "answer": "Aerosint selective powder deposition system."
+  },
+  {
+    "question": "What lab at CIMP-3D was the Aerosint system integrated into?",
+    "answer": "Systems for Hybrid-Additive Process Engineering (SHAPE) Lab."
+  },
+  {
+    "question": "What complex shape was used by the researchers to demonstrate the capabilities of the new manufacturing process?",
+    "answer": "A gyroid."
+  },
+  {
+    "question": "Which organization supported this research work financially?",
+    "answer": "The Applied Research Laboratory's Walker Graduate Assistantship and the U.S. National Science Foundation."
+  },
+  {
+    "question": "Who were the co-authors of the paper published in npj Advanced Manufacturing?",
+    "answer": "Jacklyn Griffis, Kazi Shahed, Matthew Lear, Kenneth Meinert, Buket Yilmaz, and Guha Manogharan."
+  },
+  {
+    "question": "Who is the head of the SHAPE Lab and co-director of CIMP-3D?",
+    "answer": "Guha Manogharan."
+  },
+  {
+    "question": "What future studies will the researchers focus on regarding this new 3D-printing method?",
+    "answer": "They plan to use an in-process monitoring system to transform the 3D-printing method into a more robust, production-ready method. They also plan to incorporate other metal alloys into multi-material laser powder bed fusion, such as Inconel and copper."
+  }
+]

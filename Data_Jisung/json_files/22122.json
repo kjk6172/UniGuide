@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP' refer to in the context of this webpage?",
+    "answer": "In this context, 'Your IP' refers to the Internet Protocol (IP) address assigned to the device you are using to access the website."
+  },
+  {
+    "question": "What is the role of Cloudflare in terms of performance and security on a website?",
+    "answer": "Cloudflare provides performance and security enhancements for websites, as indicated by the text 'Performance & security by Cloudflare'."
+  },
+  {
+    "question": "What does the Ray ID represent in the context of this webpage?",
+    "answer": "The Ray ID (983802f46b42aeda) is a unique identifier for a specific request that Cloudflare processes."
+  },
+  {
+    "question": "What does it mean when the website says 'Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots'?",
+    "answer": "The statement means that email addresses displayed on the website are intentionally hidden to prevent them from being accessed by harmful automated programs (malicious bots)."
+  },
+  {
+    "question": "What is the significance of the text 'worldcampus.psu.edu' in this context?",
+    "answer": "The text 'worldcampus.psu.edu' refers to the domain name or website address from which you accessed the page that displays the hidden email address."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the minimum cumulative grade-point average (GPA) required to be in good standing at this University?",
+    "answer": "A student must have a cumulative GPA of 2.00 or higher to be considered in good standing."
+  },
+  {
+    "question": "What happens when a student's semester GPA drops below a 2.00?",
+    "answer": "Students will receive a notification at the end of each semester when their semester grade-point average drops below a 2.00."
+  },
+  {
+    "question": "What is academic warning and what happens to a student placed on academic warning?",
+    "answer": "Academic warning serves as official notification that the student has not earned a 2.00 cumulative grade-point average. A student placed on academic warning will have a hold placed on registration and will be required to meet with an academic adviser for this registration hold to be removed."
+  },
+  {
+    "question": "Can a student in academic warning enroll for classes?",
+    "answer": "A student in academic warning status may continue to enroll for classes as long as the semester grade-point average continues at a 2.00 or higher."
+  },
+  {
+    "question": "What happens if a student does not maintain a semester GPA of 2.00 or higher while on academic warning?",
+    "answer": "A student in academic warning who does not maintain a semester grade-point average of 2.00 or higher will be academically suspended (54-40)."
+  },
+  {
+    "question": "What is academic suspension and how long can a student be academically suspended?",
+    "answer": "Academic suspension is a University-level intervention used when a student has earned a semester grade-point average of less than 2.00 while on academic warning. Suspension will be deferred at the end of the student's second semester at Penn State if they completed seven or fewer credits in at least one of the semesters. A student who has been academically suspended may not enroll at the University or attend classes for two consecutive semesters."
+  },
+  {
+    "question": "Can a student petition to have academic suspension reduced or stayed?",
+    "answer": "Students with 15 or fewer recovery points may petition the Faculty Senate for a reduction in or stay of the suspension. Petitions will not be automatically granted."
+  },
+  {
+    "question": "What happens when a student is academically dismissed?",
+    "answer": "A student who returns from academic suspension and does not achieve at least a 2.00 semester GPA is subject to academic dismissal and is no longer permitted to take courses at the University."
+  },
+  {
+    "question": "How can a student seek re-enrollment after being academically dismissed?",
+    "answer": "After a period of four calendar years, a student who has been academically dismissed from the University may seek re-enrollment to the University by requesting academic renewal (54-90)."
+  }
+]

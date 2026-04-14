@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is formal lack of fit testing in the multiple regression setting?",
+    "answer": "Formal lack of fit testing in multiple regression involves comparing the regression model's fit to the error or residual variance to determine if the model adequately fits the data. However, it can be challenging due to sparse data unless the experiment was designed to include replicates."
+  },
+  {
+    "question": "What are the components of the ANOVA table in multiple regression?",
+    "answer": "The ANOVA table in multiple regression includes degrees of freedom (df), sum of squares (SS), mean square (MS), and F. In addition to these, there are p regression parameters and c unique X vectors."
+  },
+  {
+    "question": "What is considered a replicate in multiple regression?",
+    "answer": "In multiple regression, observations with the same value for at least two predictors are considered replicates. For example, if there are 3 predictors, the observations (40, 10, 12) and (40, 10, 7) would be unique levels, while (10, 5, 13) and (10, 5, 13) would constitute a replicate."
+  },
+  {
+    "question": "What methods can be used for lack of fit testing when there are no replicates?",
+    "answer": "When there are no replicates in multiple regression, data subsetting methods can be employed. These methods involve establishing criteria by introducing indicator variables to artificially create replicates or looking at central regions of the data as a reduced data set."
+  },
+  {
+    "question": "What should be cautious about when using data subsetting methods for lack of fit testing?",
+    "answer": "Data subsetting methods should only be used as exploratory methods and are heavily dependent on what sort of data subsetting method is used."
+  },
+  {
+    "question": "What is the purpose of introducing indicator variables in data subsetting methods?",
+    "answer": "Indicator variables are introduced in data subsetting methods to artificially create replicates, enabling lack of fit testing when there are no replicates in multiple regression."
+  },
+  {
+    "question": "What is the reduced data set approach in data subsetting for lack of fit testing?",
+    "answer": "In the reduced data set approach, central regions of the data are treated as a reduced data set and compared to the full fit. The formulas for a lack of fit test can then be employed."
+  },
+  {
+    "question": "What is the Pure Error in multiple regression?",
+    "answer": "Pure Error in multiple regression refers to the error or residual variance when comparing the reduced data set fit to the full fit."
+  },
+  {
+    "question": "What is Total SS in multiple regression?",
+    "answer": "Total SS in multiple regression is the sum of squares for the total variation in the dependent variable, calculated as SSTO (total sum of squares) = n - 1."
+  },
+  {
+    "question": "What is the difference between SSR and SSE in multiple regression?",
+    "answer": "SSR (sum of squares due to regression) represents the variation explained by the model, while SSE (sum of squared errors) represents the residual or unexplained variation."
+  }
+]

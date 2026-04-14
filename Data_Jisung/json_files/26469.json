@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the official website for Minitab software?",
+    "answer": "https://www.minitab.com/en-us/products/minitab/"
+  },
+  {
+    "question": "What are the technical requirements for running Minitab?",
+    "answer": "Minitab runs on Chrome, Chromium Edge, or Safari. Firefox is not supported. Review the minimum requirements from the Minitab - System Requirements page."
+  },
+  {
+    "question": "Where can Minitab be obtained online through Software at Penn State?",
+    "answer": "/OnTheHub"
+  },
+  {
+    "question": "What is the official website for SAS software?",
+    "answer": "https://www.sas.com"
+  },
+  {
+    "question": "Is SAS a Windows-only product?",
+    "answer": "Yes, at this time."
+  },
+  {
+    "question": "What are the system requirements for SAS?",
+    "answer": "Check the most recent information about the supported operating environments for SAS at: <https://support.sas.com/supportos/list>"
+  },
+  {
+    "question": "What edition of Windows is required to use SAS software from Software @ Penn State?",
+    "answer": "You must have a Pro, Ultimate, Education, or Enterprise edition."
+  },
+  {
+    "question": "Where can R software be downloaded for free?",
+    "answer": "<https://www.r-project.org/>"
+  },
+  {
+    "question": "What is the technical requirement for R software?",
+    "answer": "This is an open source product available for a variety of computing platforms."
+  }
+]

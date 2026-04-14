@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "Geospatial Technology Project Management (GEOG 871)"
+  },
+  {
+    "question": "What is the main focus of GEOG 871?",
+    "answer": "The course focuses on principles of effective project management applied to the design and implementation of geospatial information systems."
+  },
+  {
+    "question": "What will students achieve by the end of this course?",
+    "answer": "By the end of this course, students will have devised a project plan from a scenario built upon a real-life project involving the City of Metropolis geodatabase design and development."
+  },
+  {
+    "question": "What are the objectives of Lesson 1 in GEOG 871?",
+    "answer": "Lesson 1 objectives include understanding what a project is, recognizing factors that contribute to an effective project plan, and describing communication planning."
+  },
+  {
+    "question": "What will students learn about organizational systems in Lesson 2 of GEOG 871?",
+    "answer": "Students will learn about organizational systems, structures, boundaries, and the roles of users, sponsors, and stakeholders within and outside of the organization."
+  },
+  {
+    "question": "What is covered in Lesson 3 of GEOG 871?",
+    "answer": "Lesson 3 covers strategic planning, scope, project charter, human resource issues, and communication planning."
+  },
+  {
+    "question": "What materials are required for this course?",
+    "answer": "The required material is 'The GIS Management Handbook' by P. Croswell (3rd Edition)."
+  },
+  {
+    "question": "What percentage of the total course grade is made up of major assignments in GEOG 871?",
+    "answer": "80% of the total course grade is made up of major assignments."
+  },
+  {
+    "question": "How many discussion forums are there in this course, and what percentage of the total course grade do they account for?",
+    "answer": "There are 6 discussion forums, and they account for 10% of the total course grade."
+  },
+  {
+    "question": "What is the expected time commitment per week for this course?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the page?",
+    "answer": "Software Help 7"
+  },
+  {
+    "question": "What procedures are covered in this lesson?",
+    "answer": "The procedures in this lesson are not explicitly listed, but as it's a part of 'Data Transformations', it can be inferred that data transformations procedures are covered."
+  },
+  {
+    "question": "What software is used for the procedures in this lesson?",
+    "answer": "The text suggests that Minitab is used for the procedures in this lesson."
+  },
+  {
+    "question": "Is there a specific data set used in this lesson?",
+    "answer": "Yes, there is a data set named 'iqsize.txt' mentioned in the context, which is likely used in this lesson."
+  },
+  {
+    "question": "What are the previous and next topics on the page?",
+    "answer": "The previous topic is not specified, but the next topic is 'Minitab Help 7: MLR Estimation, Prediction & Model Assumptions'."
+  },
+  {
+    "question": "What does 'MLR' stand for in the next topic?",
+    "answer": "In the context provided, 'MLR' likely stands for Multiple Linear Regression as it is a common term used in statistical analysis."
+  },
+  {
+    "question": "What are the topics covered in the next page?",
+    "answer": "The next page covers 'MLR Estimation, Prediction & Model Assumptions'."
+  },
+  {
+    "question": "Is there a breadcrumb navigation on the page?",
+    "answer": "Yes, there is a breadcrumb navigation on the page. The user can navigate to Home, Software Help 7, and the previous and next pages."
+  },
+  {
+    "question": "What is the filename of the data set used in this lesson?",
+    "answer": "The data set used in this lesson is named 'iqsize.txt'."
+  },
+  {
+    "question": "Is there a way to access the data set used in this lesson?",
+    "answer": "It is not explicitly stated whether the data set can be accessed or downloaded, but since it's mentioned, it might be available for use within Minitab."
+  }
+]

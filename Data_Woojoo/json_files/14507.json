@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the hidden email address on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including protection against malicious bots and spammers."
+  },
+  {
+    "question": "How can I access my IP address while on the Cloudflare-protected website?",
+    "answer": "Your IP address is displayed when you click to reveal it on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does the 'Ray ID' in the Cloudflare performance & security message represent?",
+    "answer": "The Ray ID is a unique identifier for the request that was handled by Cloudflare's network."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites but not others?",
+    "answer": "Email addresses may be hidden on websites protected by Cloudflare to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser while accessing a Cloudflare-protected website?",
+    "answer": "You may not be able to view or interact with certain elements on the Cloudflare-protected website, such as hidden email addresses."
+  },
+  {
+    "question": "What is the benefit of using Cloudflare for my website's protection against spammers?",
+    "answer": "Using Cloudflare can help protect your website from being accessed by malicious bots and spammers, improving its security and performance."
+  }
+]

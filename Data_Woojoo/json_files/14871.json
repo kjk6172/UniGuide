@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the option for the Biology major that focuses on plant and fungi?",
+    "answer": "General Biology Option (50-55 credits)"
+  },
+  {
+    "question": "Which courses are required in the General Biology Option's Plant and Fungi Group?",
+    "answer": "BIOL 406, BIOL 407, BIOL 414, BIOL 420, BIOL 424, BIOL/PPEM 425, BIOL 431, BIOL 441, BIOL 444, BIOL 446, BIOL 448, BIOL 451, BIOL 482, BIOL 484, BIOL 499A, HORT 407, HORT 445, PPEM 416, PPEM 427"
+  },
+  {
+    "question": "What is the name of the option for the Biology major that focuses on ecology?",
+    "answer": "Ecology Option (50-55 credits)"
+  },
+  {
+    "question": "Which courses are required in the Ecology Option's Ecology Group?",
+    "answer": "BIOL 406, BIOL 412, BIOL 415, BIOL 417, BIOL 418, BIOL/PPEM 425, BIOL 429, BIOL 435, BIOL 436, BIOL 444, BIOL 445, BIOL 446, BIOL 448, BIOL 450W, BIOL 464, BIOL 482, BIOL 483, BIOL 484, BIOL 489, BIOL 499A"
+  },
+  {
+    "question": "What is the name of the option for the Biology major that focuses on evolution?",
+    "answer": "Evolution Option (50-55 credits)"
+  },
+  {
+    "question": "Which courses are required in the Evolution Option's Evolution Group?",
+    "answer": "BIOL 405, BIOL 406, BIOL 414, BIOL 417, BIOL 420, BIOL 421, BIOL 422, BIOL/PPEM 425, BIOL 427, BIOL 428, BIOL 429, BIOL 430, BIOL 432, BIOL 433, BIOL 434, BIOL 436, BIOL 439, BIOL 440, BIOL 442, BIOL 443, BIOL 446, BIOL 451, BIOL 460, BIOL 460H, BIOL 464, BIOL 474, BIOL 478, BIOL 478, BIOL 484"
+  },
+  {
+    "question": "What is the name of the option for the Biology major that focuses on human genetics?",
+    "answer": "Human Genetics Option (50-55 credits)"
+  },
+  {
+    "question": "Which courses are required in the Human Genetics Option's Human Genetics Group?",
+    "answer": "BIOL 460, BIOL 460H"
+  },
+  {
+    "question": "What is the name of the option for the Biology major that focuses on molecular biology and biotechnology?",
+    "answer": "Molecular Biology and Biotechnology Option (50-55 credits)"
+  },
+  {
+    "question": "Which courses are required in the Molecular Biology and Biotechnology Option's Molecular Biology Group?",
+    "answer": "BMB 442"
+  }
+]

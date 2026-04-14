@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for protection against malicious bots and spammers."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare offers performance and security improvements for websites, including caching content closer to users, optimizing images, and blocking malicious traffic."
+  },
+  {
+    "question": "How can I access my IP address while on the Cloudflare-protected website?",
+    "answer": "Your IP address is displayed when you click the 'Click to reveal' link on the Cloudflare-protected website."
+  },
+  {
+    "question": "What does the Ray ID in the URL represent?",
+    "answer": "The Ray ID in the URL is a unique identifier for a specific request that helps with troubleshooting and debugging issues related to Cloudflare's services."
+  },
+  {
+    "question": "What does 'worldcampus.psu.edu' have to do with Cloudflare?",
+    "answer": "Worldcampus.psu.edu is a website that uses Cloudflare for protection and performance optimization, which hides email addresses and encrypts traffic."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer to website owners?",
+    "answer": "Signing up for Cloudflare offers website owners benefits such as improved performance, enhanced security, and protection against malicious bots and spammers."
+  },
+  {
+    "question": "How does Cloudflare protect websites from malicious traffic?",
+    "answer": "Cloudflare protects websites from malicious traffic by blocking known threats, filtering out suspicious requests, and providing a firewall to prevent attacks."
+  }
+]

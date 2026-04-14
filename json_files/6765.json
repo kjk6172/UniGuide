@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What technology could potentially power cell phones and laptops for days with a single charge in the future?",
+    "answer": "Rechargeable solid-state lithium batteries"
+  },
+  {
+    "question": "Why are current recycling methods not environmentally friendly for rechargeable solid-state lithium batteries?",
+    "answer": "Current recycling methods focus on the limited recovery of metals contained within the cathodes, while everything else goes to waste."
+  },
+  {
+    "question": "Who is the leader of the team that reconfigured the design of solid-state lithium batteries for easy recyclability?",
+    "answer": "Enrique Gomez"
+  },
+  {
+    "question": "What journal did the researchers publish their findings in?",
+    "answer": "ACS Energy Letters"
+  },
+  {
+    "question": "What problem does the use of solid electrolytes compound in solid-state batteries during recycling?",
+    "answer": "The use of solid electrolytes compounds this problem as they become intermixed with the black mass."
+  },
+  {
+    "question": "What process was used to combine the recovered electrodes and electrolyte powders in the recycled battery?",
+    "answer": "Cold sintering"
+  },
+  {
+    "question": "Who developed cold sintering in 2016?",
+    "answer": "A team of researchers led by Clive Randall"
+  },
+  {
+    "question": "What percentage of the original discharge capacity did the reconstructed battery achieve after testing its performance?",
+    "answer": "Between 92.5% and 93.8%"
+  },
+  {
+    "question": "What is the long-term goal for this innovation in recyclable solid-state lithium batteries?",
+    "answer": "To apply this innovation to larger batteries that could be used in devices like cell phones and laptops, once all-solid-state technology becomes more prevalent."
+  },
+  {
+    "question": "Who contributed to the paper besides Gomez, Lan, Lai, and Vogt?",
+    "answer": "The U.S. National Science Foundation, the U.S. Department of Defense, the Army Research Laboratory, and the Army Research Office"
+  }
+]

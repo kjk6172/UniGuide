@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the study about that was published in Environmental Research Letters?",
+    "answer": "The study is about how warm, wet weather conditions and changing climate negatively influence the nectar intake and nutritional health of honey bees. The study also explores how maintaining large tracts of grassy natural habitat with flowering plants around apiaries may help mitigate the detrimental effects of climate."
+  },
+  {
+    "question": "What is the importance of pollination provided by bees and other insects?",
+    "answer": "The pollination provided by bees and other insects is critical for crop production and ecosystem health."
+  },
+  {
+    "question": "Why have wild and managed pollinator populations declined significantly around the world?",
+    "answer": "A major driver of these declines is loss of habitat and flowering plants — the food sources for pollinators — likely due to climate change and shifts in land use."
+  },
+  {
+    "question": "What did previous research find about the influence of land cover, weather, and climate on bee health?",
+    "answer": "Previous research found a greater impact from weather and climate on bee health. However, no studies have monitored colonies over sufficient time and space to determine how climate and weather interact with landscape quality to affect honey bees' ability to gather nectar in North America."
+  },
+  {
+    "question": "What method did researchers use to survey honey bee colonies' intake of food resources?",
+    "answer": "Researchers used automated hive scales to provide colony-level measurements of hive performance by monitoring changes in honey bee colony weight within and across days and seasons."
+  },
+  {
+    "question": "What is the significance of colony weight data for estimating landscape-level flowering resources?",
+    "answer": "Changes in colony weight are closely tied to changes in food availability over time. This colony weight data may be a proxy for estimating landscape-level flowering resources."
+  },
+  {
+    "question": "What did the researchers find about the relationship between climate, weather, and land cover on flowering plant resources?",
+    "answer": "The researchers found that colonies gained an average of almost 20 kilograms (nearly 44 pounds) in July and August, and that colonies in wet and warm climates had the lowest weight gain compared to colonies in cool, dry climates. They also found a positive correlation between the proportion of grassy–herbaceous natural land around the colonies and greater colony weight gain."
+  },
+  {
+    "question": "What can long-term monitoring across climactic zones using hive scales offer?",
+    "answer": "Long-term monitoring across climactic zones using hive scales could offer a wealth of information on which climates support the most productive floral communities for bees and how the ranges of these plants may shift as the climate continues to change."
+  },
+  {
+    "question": "What can better models developed using climate and weather data predict for honey bee colonies?",
+    "answer": "Better models could be developed using climate and weather data to predict outcomes for honey bee colonies ahead of the growing season to help support beekeeper decision making."
+  },
+  {
+    "question": "What can land managers do to improve floral resources for managed and wild bees?",
+    "answer": "Land managers could improve floral resources for managed and wild bees by preserving grassy–herbaceous land covers and planting climate-resilient mixes of flowering species across the northcentral United States."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the website?",
+    "answer": "The name of the website is PSU Suppliers"
+  },
+  {
+    "question": "Is login required to access certain parts of the website?",
+    "answer": "Yes, some parts of the website require login"
+  },
+  {
+    "question": "What are the options available on the navigation bar?",
+    "answer": "The options on the navigation bar are Login, Register, Subscribe or Unsubscribe, Search Archives, and three links (Link 1, Link 2, Link 3)"
+  },
+  {
+    "question": "What is the purpose of the 'Login' option?",
+    "answer": "The 'Login' option allows users to access parts of the website that require authentication"
+  },
+  {
+    "question": "What does the 'Register' option do?",
+    "answer": "The 'Register' option allows new users to create an account on the website"
+  },
+  {
+    "question": "What is the purpose of the 'Subscribe or Unsubscribe' option?",
+    "answer": "The 'Subscribe or Unsubscribe' option allows users to manage their subscription status for email notifications from the website"
+  },
+  {
+    "question": "What can users do with the 'Search Archives' option?",
+    "answer": "Users can search through archived content on the website using the 'Search Archives' option"
+  },
+  {
+    "question": "Is there an option to reset a forgotten password?",
+    "answer": "Yes, there is an option called 'Forgot Password?' that allows users to reset their password"
+  },
+  {
+    "question": "What are the three links on the navigation bar?",
+    "answer": "The three links on the navigation bar are not explicitly labeled in the provided context, so their identities remain unknown"
+  }
+]

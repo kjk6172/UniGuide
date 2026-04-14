@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the method used to estimate the difference in the means of two dependent populations?",
+    "answer": "When dealing with pairs of dependent measurements, we should use αδ (the sample mean difference) to estimate αβ (the population mean difference). As long as the differences are normally distributed, we should use the (1-φ)×100% t-interval for the mean, but now treating the differences as the sample data: δδ ± tφ/2,<sub>n-1</sub>(×sδ/×n)"
+  },
+  {
+    "question": "What is the formula for a 95% confidence interval for the difference in the means of two dependent populations?",
+    "answer": "δδ ± t<0.025,14>(×sδ/×n)"
+  },
+  {
+    "question": "What is the calculated 95% confidence interval for the difference in the means of the left hippocampus volumes between unaffected and affected individuals?",
+    "answer": "(0.0668, 0.3306)"
+  },
+  {
+    "question": "What is the sample mean difference (δδ) for the left hippocampus volumes between unaffected and affected individuals?",
+    "answer": "0.1987"
+  },
+  {
+    "question": "What is the standard deviation of the differences (sδ) for the left hippocampus volumes between unaffected and affected individuals?",
+    "answer": "0.2383"
+  },
+  {
+    "question": "What is the degrees of freedom (n-1) for the t-interval calculation for the difference in the means of the left hippocampus volumes between unaffected and affected individuals?",
+    "answer": "14"
+  },
+  {
+    "question": "How many pairs of twins were examined in the study on schizophrenia and brain MRI?",
+    "answer": "15"
+  },
+  {
+    "question": "What is the reason that the t-interval calculation for the difference in the means of the left hippocampus volumes between unaffected and affected individuals cannot use a pooled two-sample t-interval or Welch's t-interval?",
+    "answer": "The X<sub>i</sub> (labeled Unaffect) and Y<sub>i</sub> (labeled Affect) measurements are not independent, since they are measured on the same pair i of twins."
+  },
+  {
+    "question": "What is the name of the statistical test used to compare the means of two dependent populations?",
+    "answer": "Paired t-test"
+  }
+]

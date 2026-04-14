@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who created the new version of the LionVu cancer mapping tool?",
+    "answer": "Nate Geyer, a research support assistant in the Department of Public Health Sciences at Penn State College of Medicine"
+  },
+  {
+    "question": "When was the new version of LionVu created?",
+    "answer": "The new version of LionVu was created in 2021"
+  },
+  {
+    "question": "What is the focus of LionVu?",
+    "answer": "LionVu is a web-based cancer data visualization dashboard for public health professionals, with an emphasis on the PSCI 28-county catchment area in central Pennsylvania"
+  },
+  {
+    "question": "What data sources does LionVu use?",
+    "answer": "LionVu uses data from the U.S. Census Bureau, Pennsylvania Department of Health, and County Health Rankings"
+  },
+  {
+    "question": "Why was an upgrade needed for LionVu by 2020?",
+    "answer": "By 2020, it was time for an upgrade to both the user interface and the technical platform of LionVu"
+  },
+  {
+    "question": "Who approached Nate Geyer about creating a new version of LionVu?",
+    "answer": "Eugene Lengerich, professor of public health sciences and associate director for health disparities and engagement at the Penn State Cancer Institute"
+  },
+  {
+    "question": "What is the purpose of the usability assessment implemented in LionVu 2.0?",
+    "answer": "The usability assessment in LionVu 2.0 aims to provide suggestions on how to improve the mapping tool"
+  },
+  {
+    "question": "Is LionVu 2.0 compliant with HIPAA?",
+    "answer": "Yes, LionVu 2.0 is stored locally on the Penn State Health server and is compliant with the Health Insurance Portability and Accountability Act (HIPAA)"
+  },
+  {
+    "question": "What are some new features in LionVu 2.0?",
+    "answer": "LionVu 2.0 includes the ability to simultaneously visualize data for two different geographic areas, download and print capabilities, and more flexibility in how to use the tool"
+  },
+  {
+    "question": "What is the scope of data available in LionVu?",
+    "answer": "LionVu includes more than 500 data fields, making it cross-sectional and not limited to cancer-related queries"
+  }
+]

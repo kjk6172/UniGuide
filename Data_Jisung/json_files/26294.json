@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the deadline for applying for undergraduate research opportunities in Statistics at Penn State for Summer/Fall 2025?",
+    "answer": "The application deadline for Summer/Fall 2025 is Monday, March 24."
+  },
+  {
+    "question": "How can a student apply for undergraduate research opportunities in the Department of Statistics at Penn State?",
+    "answer": "Students should follow these steps: Step 1 - Review guidelines for arranging a research position. Step 2 - Review the faculty research interests and student selection criteria list. Step 3 - Select a faculty member or a project you would be most interested in working with/on, please indicate your preference on the application. Step 4 - Submit your application by the posted deadline."
+  },
+  {
+    "question": "Who is Dr. Le Bao and what are his research interests?",
+    "answer": "Dr. Le Bao is an associate professor and the chair of the undergraduate research program at the department of statistics. His research focuses on using statistical models to address global health problems such as disease mapping, people at high risk of infectious diseases, and systematic literature review."
+  },
+  {
+    "question": "What projects is Matthew Beckman working on and what are the requirements for undergraduate research assistants?",
+    "answer": "Matthew Beckman seeks to hire approximately four (4) undergraduate research assistants primarily during Summer 2025 as part of a research project related to teaching, learning, and assessment for Statistics Education funded in part by the U.S. National Science Foundation. Successful applicants will work on a team with faculty and graduate students from the departments of Statistics and Computer Science & Engineering, will help create a unique new dataset of student responses to statistics questions collected from partner institutions across the U.S. and New Zealand, and will gain state-of-the-art knowledge on development of formative assessment questions and rubrics. Strong candidates should have a demonstrated interest in STEM Education."
+  },
+  {
+    "question": "What is Marjorie Bond's research focus and what projects is she currently working on?",
+    "answer": "Marjorie Bond's research team, Motivational Attitudes toward Statistics and Data Science Education Research (MASDER) are developing a family of instruments to measure student's attitudes toward statistics and data science (SDS), instructor's attitudes toward teaching SDS, and the salient environment characteristics that the students and instructor interact. Through funding from NSF, DUE-2013392 grant, the set of instruments of the Survey of Motivational Attitudes toward Statistics (SOMAS) or Data Science (SOMADS) will be available on a website for researchers or instructors to administer and receive the resulting data."
+  },
+  {
+    "question": "What is the focus of Samuel Baugh's research and what projects are currently available?",
+    "answer": "Dr. Sam Baugh is interested in developing statistical methods to understand the impacts of climate change, hierarchical Bayesian methods, and applied research in psychometrics and social networks. The following projects currently do not have academic-year funding available, but course credit could be earned in the spring if that is of interest and summer funding may be possible."
+  },
+  {
+    "question": "What is the focus of Ephraim Hanks' research and what project is he offering for undergraduate research?",
+    "answer": "As part of this position, the student will examine an open question in the statistical modeling of animal tracking data. GPS tracking of individual animals is an important approach for understanding individual animal behavior. Missing data is very common in animal tracking data, and the most common approach is to take a two-stage approach and (1) first impute missing data and (2) then fit a statistical model to the imputed data. A more statistically rigorous approach would be to fit a statistical model that jointly estimates model parameters and the missing data locations. In this project, the student will learn Bayesian statistical methods, learn statistical models for animal movement, and use that knowledge to conduct a study that compares two-stage approaches with joint estimation approaches to modeling movement."
+  },
+  {
+    "question": "What is Neil Hatfield's role in the Department of Statistics at Penn State and what project is he offering for undergraduate research?",
+    "answer": "Neil Hatfield is an Assistant Research Professor. As part of this position, the student will work on a project related to statistical modeling of animal tracking data."
+  },
+  {
+    "question": "What is the deadline for applying for undergraduate research opportunities in Statistics at Penn State for Spring 2026?",
+    "answer": "The deadline for Spring 2026 has not been announced yet."
+  }
+]

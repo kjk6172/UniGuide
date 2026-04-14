@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "GEOG 486 - Cartography and Visualization"
+  },
+  {
+    "question": "Who offers this course?",
+    "answer": "Penn State University"
+  },
+  {
+    "question": "What degree program is GEOG 486 a part of?",
+    "answer": "Master of Science in Spatial Data Science degree program"
+  },
+  {
+    "question": "Which contemporary mapping tools are covered in this course?",
+    "answer": "ArcGIS Pro and Tableau"
+  },
+  {
+    "question": "What is the focus of the course when it comes to making design decisions?",
+    "answer": "Making optimal design decisions during tasks such as selecting visual variables, classifying and generalizing data, applying principles of color and contrast, and choosing projections for maps."
+  },
+  {
+    "question": "What future-focused application topics are introduced in this course?",
+    "answer": "Augmented and virtual reality, mapping with multivariate glyphs, the visual depiction of uncertainty, interactive geovisualization and (geo)visual analytics, and decision-making with maps and mapping products."
+  },
+  {
+    "question": "What percentage of the course grade is based on labs?",
+    "answer": "70%"
+  },
+  {
+    "question": "What percentage of the course grade is based on quizzes?",
+    "answer": "16%"
+  },
+  {
+    "question": "What percentage of the course grade is based on map critiques?",
+    "answer": "10%"
+  },
+  {
+    "question": "What software is available for free to Penn State students for this course?",
+    "answer": "ArcGIS Pro 3.x"
+  }
+]

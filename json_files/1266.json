@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What form do you need to complete and return with your Tax Return if you are eligible for the Education Credits?",
+    "answer": "Form 8863"
+  },
+  {
+    "question": "Who should complete Form W-9S?",
+    "answer": "United States citizens or United States resident aliens who have not provided the University their Social Security Number (SSN) or Individual Taxpayer Identification Number (ITIN)"
+  },
+  {
+    "question": "What is the purpose of Form W-9S?",
+    "answer": "Your SSN or ITIN is required by law and will be maintained securely for tax reporting purposes by the Pennsylvania State University"
+  },
+  {
+    "question": "Where should completed Form W-9S be mailed?",
+    "answer": "Office of the Bursar, Attn: Tax Credit Department, Pennsylvania State University, 103 Shields Building, 664 Curtin Road, University Park, PA 16802"
+  },
+  {
+    "question": "What form is filed with the IRS for each student enrolled and for whom a reportable transaction is made?",
+    "answer": "Form 1098-T"
+  },
+  {
+    "question": "What tax benefits for education may be available to you or another student who is a member of your immediate family?",
+    "answer": "Information can be found in Publication 970 by the IRS"
+  },
+  {
+    "question": "Who files Form 1098-T?",
+    "answer": "Eligible educational institutions"
+  },
+  {
+    "question": "What is the purpose of Form 1098-T?",
+    "answer": "It is filed with the IRS to report eligible transactions made for each student enrolled"
+  },
+  {
+    "question": "Where can you find information about Student Account Forms and Loan Servicing Forms?",
+    "answer": "On the 'Student Account Forms' section of the Pennsylvania State University website"
+  },
+  {
+    "question": "Where can you find information about Tax Forms other than Form 1098-T and Form W-9S?",
+    "answer": "On the 'Tax Forms' section of the Pennsylvania State University website"
+  }
+]

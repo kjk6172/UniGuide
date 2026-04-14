@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What program offers basic proficiency in computer science with an emphasis on both theoretical and practical skills?",
+    "answer": "The Computer Science and Mathematical Sciences Program"
+  },
+  {
+    "question": "Which course is the starting point for the minor in computer science?",
+    "answer": "CMPSC 122, a second-level course in computer programming"
+  },
+  {
+    "question": "What is CMPSC 221 about?",
+    "answer": "A course in object-oriented programming with web applications"
+  },
+  {
+    "question": "Which math course is a prerequisite for CMPSC 122?",
+    "answer": "MATH 140"
+  },
+  {
+    "question": "What is the focus of CMPSC 360?",
+    "answer": "A course in discrete math for computer science"
+  },
+  {
+    "question": "Which course focuses on data structures?",
+    "answer": "CMPSC 462"
+  },
+  {
+    "question": "How many credits are required for the initial courses in the minor?",
+    "answer": "12 credits"
+  },
+  {
+    "question": "What level of work in computer science is followed after the initial 12 credits?",
+    "answer": "Additional six credits of 400-level work in computer science (CMPSC)"
+  },
+  {
+    "question": "When should students apply for entrance to the minor?",
+    "answer": "After achieving fifth semester classification"
+  },
+  {
+    "question": "What opportunities does the minor expand for students?",
+    "answer": "Opportunities for students seeking careers in the growing number of fields that require a strong foundation in computer science, and for students seeking to pursue graduate study"
+  }
+]

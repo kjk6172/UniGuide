@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What did the study led by Penn State researchers find about virtual assistants like Siri and Alexa?",
+    "answer": "The study found that users prefer extroverted VAs (voice assistants) that speak louder, faster, and in a lower pitch. They also found that increasing personality similarity between user and VA voice profiles encouraged users to resist persuasive information, such as misinformation about COVID-19 vaccines."
+  },
+  {
+    "question": "What was the effect of personality similarity on users' ratings of the virtual assistant?",
+    "answer": "Users who perceived the voice assistant's personality to be similar to their own rated the VA as more socially and intellectually attractive, and indicated it was more trustworthy."
+  },
+  {
+    "question": "What was the impact of customization on users' interactions with voice assistants?",
+    "answer": "The study results indicate that customization leads to more positive interactions with voice assistants, especially for those who view the customized virtual agents as being similar to them."
+  },
+  {
+    "question": "What was the finding about unvaccinated individuals and their response to misinformation from a VA?",
+    "answer": "A greater number of unvaccinated individuals paired with matching VA personalities changed their mind about vaccination after listening to vaccine misinformation shared by a virtual assistant."
+  },
+  {
+    "question": "What did the researchers find about users' processing of information from a voice assistant that is similar to themselves?",
+    "answer": "Users were likely to process the message more carefully when they heard information from a voice assistant that is similar to themselves, which made them realize the persuasive angle of the messaging and show resistance to it."
+  },
+  {
+    "question": "What was the goal of the study in terms of understanding how voice attributes might impact trust?",
+    "answer": "The study's goal was to understand how voice attributes might impact trust, so they picked a context that potentially has trust concerns, such as COVID-19."
+  },
+  {
+    "question": "What did the researchers find about combining personalization and customization features in creating better user experiences?",
+    "answer": "The study suggests that we can combine personalization and customization features to create better user experiences by offering automatically generated customization options that combines these two aspects and leads to better user satisfaction and a more careful assessment of information."
+  },
+  {
+    "question": "Who were the contributors to the research?",
+    "answer": "The researchers included S. Shyam Sundar, Eugene C. Snyder, Saeed Abdullah, and Sanjana Mendu."
+  },
+  {
+    "question": "Where was the study published?",
+    "answer": "The findings were reported in the current issue of the International Journal of Human-Computer Studies."
+  },
+  {
+    "question": "When did the study take place?",
+    "answer": "The study took place at an unspecified time, but the article was published on November 21, 2023."
+  }
+]

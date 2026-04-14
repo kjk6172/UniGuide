@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the coefficient of determination and how is it denoted?",
+    "answer": "The coefficient of determination, also known as 'R-squared value', is a statistical measure that represents the proportion of the variance for a dependent variable that can be explained by an independent variable. It is denoted as R^2."
+  },
+  {
+    "question": "How is the coefficient of determination calculated?",
+    "answer": "The coefficient of determination (R^2) is calculated by dividing the regression sum of squares (SSR) by the total sum of squares (SSTO). Alternatively, it can be calculated as one minus the ratio of the error sum of squares (SSE) to the total sum of squares (SSTO)."
+  },
+  {
+    "question": "What does a coefficient of determination value of 1 indicate?",
+    "answer": "A coefficient of determination value of 1 indicates that all data points fall perfectly on the regression line, meaning that the predictor accounts for all of the variations in the response."
+  },
+  {
+    "question": "What does a coefficient of determination value of 0 indicate?",
+    "answer": "A coefficient of determination value of 0 indicates that the estimated regression line is perfectly horizontal, meaning that the predictor accounts for none of the variations in the response."
+  },
+  {
+    "question": "How can the coefficient of determination be interpreted when it is between 0 and 1?",
+    "answer": "When the coefficient of determination (R^2) is between 0 and 1, it can be interpreted as either '\n'R^2 ×100 percent of the variation in y is reduced by taking into account predictor x'\nor '\n'R^2 ×100 percent of the variation in y is explained by the variation in predictor x.' Many statisticians prefer the first interpretation."
+  },
+  {
+    "question": "What does a large coefficient of determination value imply?",
+    "answer": "A large coefficient of determination value implies that a significant portion of the variation in the dependent variable can be explained by the independent variable. However, it does not necessarily mean that the independent variable causes the changes in the dependent variable."
+  },
+  {
+    "question": "How is the coefficient of determination used in practice?",
+    "answer": "The coefficient of determination (R^2) is a commonly used statistical measure in regression analysis to evaluate the strength and quality of the relationship between two variables. It can be found in the output of various statistical software packages, such as Minitab."
+  },
+  {
+    "question": "What are the limitations of using the coefficient of determination?",
+    "answer": "The coefficient of determination (R^2) has some limitations. For example, it does not account for the direction or sign of the relationship between variables and it assumes that the errors are normally distributed. Additionally, a high R^2 value does not necessarily imply causation."
+  },
+  {
+    "question": "What is the difference between R-squared and adjusted R-squared?",
+    "answer": "R-squared (R^2) and adjusted R-squared are both measures of the goodness of fit in a regression model. The main difference between them is that adjusted R-squared takes into account the number of predictors in the model, penalizing models with more predictors to prevent overfitting."
+  }
+]

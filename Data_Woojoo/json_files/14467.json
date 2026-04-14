@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is SRA 440W: Security and Risk Analysis Capstone Course."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "Who is the course designed for?",
+    "answer": "The course is designed for IST students enrolled in their last year of study in the SRA major."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to provide realistic analytic dilemmas requiring solutions that incorporate facets of the three SRA Options, and lend themselves to team collaboration and group solutions."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisites for enrolling in this course are (SRA 221 or CYBER 221), SRA 311, and either ENGL 202C or ENGL 202D."
+  },
+  {
+    "question": "What is the Writing Across the Curriculum requirement for this course?",
+    "answer": "The Writing Across the Curriculum requirement for this course is met by either ENGL 202C or ENGL 202D."
+  },
+  {
+    "question": "What are the SRA Options mentioned in the course description?",
+    "answer": "The SRA Options mentioned in the course description are not explicitly stated, but they are implied to be facets that the solutions in the course should incorporate."
+  },
+  {
+    "question": "Does this course involve a semester-long security and risk analysis scenario?",
+    "answer": "Yes, this course involves a semester-long security and risk analysis scenario or problem-solving exercise."
+  },
+  {
+    "question": "Is team collaboration encouraged in this course?",
+    "answer": "Yes, the problems selected for the Capstone should lend themselves to team collaboration and group solutions."
+  },
+  {
+    "question": "What is the intended outcome of the Capstone problems in this course?",
+    "answer": "The intended outcome of the Capstone problems in this course is to provide realistic analytic dilemmas requiring solutions that incorporate facets of the three SRA Options."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "Geog 485 - GIS Programming and Software Development"
+  },
+  {
+    "question": "What does this course teach?",
+    "answer": "This course teaches how to automate GIS tasks using Python scripting language."
+  },
+  {
+    "question": "Why is knowledge of a scripting language important in GIS analysts?",
+    "answer": "Knowledge of a scripting language is highly desired as it can make work easier, faster, and more accurate."
+  },
+  {
+    "question": "What are the objectives of this course?",
+    "answer": "By the end of this course, you should be able to design and implement solutions in Python to automate geoprocessing tasks, demonstrate programming concepts, be aware of advanced concepts, and integrate content from external resources."
+  },
+  {
+    "question": "What is the required textbook for this course?",
+    "answer": "Esri. (2020). Python Scripting for ArcGIS Pro"
+  },
+  {
+    "question": "What software is required for this course?",
+    "answer": "ArcGIS (free to Penn State students)"
+  },
+  {
+    "question": "Are there any complementary materials recommended for programming beginners?",
+    "answer": "Yes, it is recommended to check out the Esri 3-hour introductory class and Codeacademy Learn Python 2 (lessons 1,2,3,8,12,4,5,7 in that order)."
+  },
+  {
+    "question": "What are the expectations for this course?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work and earn grades based on achieving the learning objectives."
+  },
+  {
+    "question": "How many major assignments are there in this course?",
+    "answer": "There are 5 Individual Projects, 4 Lesson Quizzes, and a Review Quiz."
+  },
+  {
+    "question": "What is the schedule for this course?",
+    "answer": "The course schedule includes topics, assignments, and quizzes for each week from orientation to the final project."
+  }
+]

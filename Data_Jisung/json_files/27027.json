@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I calculate the sample correlation coefficient in Minitab?",
+    "answer": "In Minitab, you can calculate the sample correlation coefficient by selecting 'Stat' >> 'Basic statistics' >> 'Correlation', then specifying the variables for which you want the correlation coefficient(s) calculated. Pearson correlation is the default."
+  },
+  {
+    "question": "What is the optional method available for calculating correlation in Minitab?",
+    "answer": "In addition to Pearson correlation, an optional Spearman rho method is also available in Minitab."
+  },
+  {
+    "question": "How can I display p-values when calculating correlation in Minitab?",
+    "answer": "To display p-values when calculating correlation in Minitab, put a checkmark in the box labeled 'Display p-values' by clicking once on the box."
+  },
+  {
+    "question": "What data set is used as an example for calculating the correlation between height and weight in Minitab?",
+    "answer": "The data set htwtmales.txt contains the heights (in cm) and weights (in kg) of a sample of 14 males between the ages of 19 and 26 years."
+  },
+  {
+    "question": "What is the sample correlation coefficient between height and weight in the htwtmales.txt data set?",
+    "answer": "The sample correlation coefficient between height (ht) and weight (wt) in the htwtmales.txt data set is 0.689."
+  },
+  {
+    "question": "Is there sufficient evidence to conclude that the population correlation coefficient between height and weight is significantly different from 0?",
+    "answer": "Yes, based on the p-value of 0.006, there is sufficient evidence to conclude that the population correlation coefficient between height and weight is significantly different from 0."
+  },
+  {
+    "question": "What does the Pearson correlation of wt and ht equal in the example provided?",
+    "answer": "The Pearson correlation of wt and ht equals 0.689 in the example provided."
+  },
+  {
+    "question": "What is the p-value for the correlation between wt and ht in the example provided?",
+    "answer": "The p-value for the correlation between wt and ht in the example provided is 0.006."
+  },
+  {
+    "question": "How can I access video reviews for Minitab procedures?",
+    "answer": "Video reviews for Minitab procedures can be accessed by clicking on the 'Video Review' button, which is located at the bottom of the Minitab dialog box."
+  },
+  {
+    "question": "What are the next and previous options in the Minitab video review?",
+    "answer": "The next and previous options in the Minitab video review can be accessed by clicking on the 'Next' and 'Previous' buttons, which are located at the bottom of the video review window."
+  }
+]

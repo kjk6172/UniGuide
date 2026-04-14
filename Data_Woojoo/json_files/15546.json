@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is MKTG 426: Business Marketing"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What is the subject of the course?",
+    "answer": "The subject of the course is Marketing."
+  },
+  {
+    "question": "What does MKTG 426 focus on?",
+    "answer": "MKTG 426 focuses on developing marketing strategies and programs, with an emphasis on the special nature of business and organizational markets."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisites for this course at enrollment are MKTG 330 and MKTG 342."
+  },
+  {
+    "question": "How many credits are required as prerequisites for MKTG 426?",
+    "answer": "There are 2 prerequisite courses for MKTG 426, each having 3 credits. So, a total of 6 credits is required as prerequisites."
+  },
+  {
+    "question": "What topics might be covered in MKTG 426?",
+    "answer": "Topics that might be covered in MKTG 426 include developing marketing strategies, understanding business and organizational markets, and creating marketing programs."
+  },
+  {
+    "question": "Can a student enroll in MKTG 426 without completing the prerequisites?",
+    "answer": "No, a student cannot enroll in MKTG 426 without completing the enforced prerequisites: MKTG 330 and MKTG 342."
+  },
+  {
+    "question": "What are the names of the prerequisite courses for MKTG 426?",
+    "answer": "The names of the prerequisite courses for MKTG 426 are MKTG 330 and MKTG 342."
+  },
+  {
+    "question": "What is the total number of credits required to complete MKTG 426 and its prerequisites?",
+    "answer": "To complete MKTG 426 and its prerequisites, a student needs to have a total of 9 credits (3 for MKTG 426 + 6 for the prerequisites)."
+  }
+]

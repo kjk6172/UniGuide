@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the research led by Penn State researchers?",
+    "answer": "The research focuses on optimizations to AI systems' language and image processing."
+  },
+  {
+    "question": "Where are the papers authored by the Penn State group available?",
+    "answer": "The papers are currently available online."
+  },
+  {
+    "question": "Who is Rui Zhang in relation to this research?",
+    "answer": "Rui Zhang is an assistant professor of computer science and engineering at Penn State."
+  },
+  {
+    "question": "What are the upcoming conferences where the papers will be published?",
+    "answer": "The papers will be published at the 63rd Annual Meeting of the Association for Computational Linguistics, the 2025 International Conference on Computer Vision, and the 13th International Conference on Learning Representations."
+  },
+  {
+    "question": "What is prompt engineering?",
+    "answer": "Prompt engineering is the process of designing effective inputs that guide AI systems to produce better responses."
+  },
+  {
+    "question": "What are the benefits of automating and optimizing prompt generation?",
+    "answer": "Automating this process means AI can adapt to new tasks with less human input, improving accuracy, saving time, and lowering costs."
+  },
+  {
+    "question": "What is HRScene and why do researchers care about high-resolution image understanding?",
+    "answer": "HRScene is a benchmark developed to evaluate AI systems' ability to understand high-resolution images. Researchers care because many real-world applications depend on subtle, localized details that may be missed by models not equipped to handle large-scale visual input."
+  },
+  {
+    "question": "What are the potential applications of accurate and efficient high-resolution image processing?",
+    "answer": "The potential impact spans many scientific and social domains, including healthcare, agriculture, environmental science, public safety, and astronomy."
+  },
+  {
+    "question": "Who were the co-authors of the papers at Penn State?",
+    "answer": "The co-authors include Wenpeng Yin, assistant professor of computer science; Yusen Zhang, a computer science doctoral candidate; Sarkar Snigdha Sarathi Das, a computer science doctoral candidate; Wenliang Zheng, a third-year computer science undergraduate student; and others."
+  },
+  {
+    "question": "Who contributed to this research from Salesforce?",
+    "answer": "Bo Pang, lead research scientist at Salesforce, and Caiming Xiong, vice president of AI research and applied AI at Salesforce, also contributed to this research."
+  }
+]

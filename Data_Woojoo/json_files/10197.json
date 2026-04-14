@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is the Researcher with the email address epa5015@psu.edu?",
+    "answer": "Elaine Arsenault"
+  },
+  {
+    "question": "What is the email address of Christopher Lehman, who holds the position of Research Technologist?",
+    "answer": "cdl5060@psu.edu"
+  },
+  {
+    "question": "Who can be contacted at the phone number (215) 881-7340?",
+    "answer": "Gillian Russell, who holds the position of Assistant Research Professor"
+  },
+  {
+    "question": "Which individual's email address is gxr5199@psu.edu?",
+    "answer": "Gillian Russell"
+  },
+  {
+    "question": "Who among the listed individuals holds the position of Assistant Research Professor?",
+    "answer": "Gillian Russell"
+  },
+  {
+    "question": "What is the email address for the individual holding the position of Researcher?",
+    "answer": "epa5015@psu.edu (Elaine Arsenault)"
+  },
+  {
+    "question": "Who among the listed individuals holds the position of Research Technologist?",
+    "answer": "Christopher Lehman"
+  },
+  {
+    "question": "Which individual's phone number is not provided in this context?",
+    "answer": "Elaine Arsenault and Christopher Lehman"
+  },
+  {
+    "question": "Who among the listed individuals does not have a specified position?",
+    "answer": "No one, as each individual's position is specified"
+  }
+]

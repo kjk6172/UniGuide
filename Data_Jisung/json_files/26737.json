@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How do you perform a hypothesis test for one variance using Minitab?",
+    "answer": "Under the Stat menu, select Basic Statistics, and then select 1 Variance.... In the pop-up window that appears, select Sample standard deviation (or alternatively Sample variance), type in the size n of the sample, and the sample standard deviation. Click on Perform hypothesis test, and in the box labeled Value, type in the Hypothesized standard deviation (or alternatively the Hypothesized variance). Click on Options... and select either less than, greater than, or not equal depending on the direction of the alternative hypothesis. Then, click on OK to return to the main pop-up window."
+  },
+  {
+    "question": "Where can you find the sample standard deviation in Minitab?",
+    "answer": "In the 1 Variance... pop-up window, select Sample standard deviation (or alternatively Sample variance)."
+  },
+  {
+    "question": "What should you type in the box labeled Data in the 1 Variance... pop-up window?",
+    "answer": "In the box labeled Data, select Sample standard deviation (or alternatively Sample variance)."
+  },
+  {
+    "question": "Where can you find the sample size in Minitab?",
+    "answer": "In the 1 Variance... pop-up window, type in the size n of the sample."
+  },
+  {
+    "question": "What should you do after entering the Hypothesized standard deviation (or variance) in the Value box?",
+    "answer": "Click on Perform hypothesis test."
+  },
+  {
+    "question": "Where can you find the P-Value in Minitab for a hypothesis test for one variance?",
+    "answer": "Upon clicking OK on the main pop-up window, the output should appear in the Session window. The P-Value can be found under Tests > Method > Test Statistic > P-Value."
+  },
+  {
+    "question": "How do you perform a hypothesis test for two variances using Minitab?",
+    "answer": "Under the Stat menu, select Basic Statistics, and then select 2 Variances.... In the pop-up window that appears, select Sample standard deviations (or alternatively Sample variances), type in the size n of the First sample and m of the Second sample. Type in the sample standard deviations for the First and Second samples. Click on Options... and type in the Hypothesized ratio of the standard deviations (or the Hypothesized ratio of the variances). For the box labeled Alternative, select either less than, greater than, or not equal depending on the direction of the alternative hypothesis. Then, click on OK to return to the main pop-up window."
+  },
+  {
+    "question": "What should you type in the box labeled Data in the 2 Variances... pop-up window?",
+    "answer": "In the 2 Variances... pop-up window, select Sample standard deviations (or alternatively Sample variances)."
+  },
+  {
+    "question": "What should you type in the box labeled Standard deviation in the 2 Variances... pop-up window?",
+    "answer": "In the 2 Variances... pop-up window, type in the sample standard deviations for the First and Second samples."
+  },
+  {
+    "question": "What should you do after entering the Hypothesized ratio of the standard deviations (or variances) in the Value box?",
+    "answer": "Click on OK."
+  }
+]

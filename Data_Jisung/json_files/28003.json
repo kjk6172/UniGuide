@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is CHEM 203?",
+    "answer": "CHEM 203 is a one-semester organic chemistry course that has both lecture and laboratory components."
+  },
+  {
+    "question": "What is the title of CHEM 203?",
+    "answer": "The title of CHEM 203 is Fundamentals of Organic Chemistry II."
+  },
+  {
+    "question": "How many credits does CHEM 203 offer?",
+    "answer": "CHEM 203 offers 3 credits."
+  },
+  {
+    "question": "What is the focus of CHEM 203?",
+    "answer": "The course involves an introduction to organic chemistry, with emphasis on the identification of organic compounds by characteristic chemical reactions and spectroscopy."
+  },
+  {
+    "question": "Does CHEM 203 have a laboratory component?",
+    "answer": "Yes, CHEM 203 has a laboratory component where students learn fundamental techniques used by organic chemists."
+  },
+  {
+    "question": "What types of spectroscopy are covered in CHEM 203?",
+    "answer": "Nuclear magnetic resonance spectroscopy, infrared spectroscopy, ultraviolet-visible spectroscopy, and mass spectrometry are some of the types of spectroscopy covered in CHEM 203."
+  },
+  {
+    "question": "What chemical reactions learned in CHEM 202 will be reviewed in CHEM 203?",
+    "answer": "Certain chemical reactions learned in CHEM 202 will be reviewed in CHEM 203."
+  },
+  {
+    "question": "What are some special topics covered in CHEM 203?",
+    "answer": "Special topics such as drug discovery, natural product isolation, and synthesis will be surveyed in CHEM 203."
+  },
+  {
+    "question": "Who is not eligible to receive credit for CHEM 203?",
+    "answer": "Students may not receive credit for both CHEM 203 and CHEM 213 due to duplication of subject matter."
+  },
+  {
+    "question": "What instrumentation do students have access to in the laboratory component of CHEM 203?",
+    "answer": "Students have hands-on access to instrumentation for the characterization of synthetic products or organic unknowns using standard analysis methods such as IR, NMR, UV/Vis spectroscopy, mass spectrometry, polarimetry, HPLC, GC and GC-MS."
+  }
+]

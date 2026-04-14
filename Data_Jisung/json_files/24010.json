@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Does the app come from a known and trusted source?",
+    "answer": "Check if the app is developed by a reputable organization or institution."
+  },
+  {
+    "question": "Does the app identify funding sources and conflicts of interest?",
+    "answer": "Look for transparency about the app's financial backing and potential biases."
+  },
+  {
+    "question": "Does the app contain evidence-informed content?",
+    "answer": "Research if the app's information is based on scientific research and studies."
+  },
+  {
+    "question": "Is there a transparent privacy policy or terms of service that is clear and accessible?",
+    "answer": "Ensure the app has a clear privacy policy explaining how user data will be handled."
+  },
+  {
+    "question": "Does the account require a strong password? Is Two Factor Authentication (2FA) enabled?",
+    "answer": "Check if the app requires a secure password and offers 2FA for added security."
+  },
+  {
+    "question": "Does the app work across different operating systems or platforms such as Apple, Android, and desktop versions?",
+    "answer": "Verify if the app is compatible with your preferred device's operating system."
+  },
+  {
+    "question": "Is the app accessible for those who have disabilities?",
+    "answer": "Look for features like text-to-speech, large font sizes, and screen reader compatibility."
+  },
+  {
+    "question": "Can users download/export or backup their own data?",
+    "answer": "Check if the app allows users to save and transfer their data easily."
+  },
+  {
+    "question": "Does the app state that it is not a replacement for traditional therapy, medical advice, or medical treatment?",
+    "answer": "Ensure the app clearly states that it should not replace professional help."
+  },
+  {
+    "question": "Is the price structure transparent and free of hidden costs?",
+    "answer": "Verify if the app's pricing is clear, with no unexpected charges or fees."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that introduces important methods and approaches to the study of politics?",
+    "answer": "PLSC 501: Methods of Political Analysis"
+  },
+  {
+    "question": "How many credits does PLSC 501: Methods of Political Analysis offer?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the purpose of PLSC 502: Statistical Methods for Political Research?",
+    "answer": "To introduce basic concepts of statistics and their use in political research; data analysis, causal inference, regression analysis, computer applications."
+  },
+  {
+    "question": "What is the objective of PLSC 503: Multivariate Analysis for Political Research?",
+    "answer": "To acquire a theoretical/mathematical understanding of multivariate regression analysis, learn to program in SAS, and gain experience in quantitative research by applying statistical and computing skills to substantive problems in political science."
+  },
+  {
+    "question": "What is the prerequisite for PLSC 503: Multivariate Analysis for Political Research?",
+    "answer": "PL SC501 and PL SC502"
+  },
+  {
+    "question": "What does PLSC 504: Topics in Political Methodology focus on?",
+    "answer": "A range of regression-like models widely used in empirical political science, including binary logit and probit, multinomial logit and probit, ordered logit and probit, and Poisson regression models."
+  },
+  {
+    "question": "What are the prerequisites for PLSC 504: Topics in Political Methodology?",
+    "answer": "PL SC503 or STAT 462 or STAT 501 or STAT 504 or STAT 511"
+  },
+  {
+    "question": "What is the focus of PLSC 505: Time Series Analysis in Political Science?",
+    "answer": "This course provides an introduction to time series analysis and its applications in political science."
+  },
+  {
+    "question": "What are some examples of topics covered in PLSC 505: Time Series Analysis in Political Science?",
+    "answer": "Autoregressive integrated moving average (ARIMA) models, vector autoregression (VAR) models, and panel data analysis."
+  },
+  {
+    "question": "What is the prerequisite for PLSC 505: Time Series Analysis in Political Science?",
+    "answer": "STAT 462 or STAT 501"
+  }
+]

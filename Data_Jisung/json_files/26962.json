@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is extrapolation in the context of regression analysis?",
+    "answer": "Extrapolation, in the context of regression analysis, occurs when an estimated regression equation is used to estimate a mean or predict a new response for x values not in the range of the sample data used to determine the estimated regression equation."
+  },
+  {
+    "question": "Why is it dangerous to extrapolate beyond the scope of the model in regression analysis?",
+    "answer": "It is dangerous to extrapolate beyond the scope of the model because the trend in the data as summarized by the estimated regression equation does not necessarily hold outside the range of the sample data."
+  },
+  {
+    "question": "What happened when researchers attempted to extrapolate in the given example?",
+    "answer": "When the researchers attempted to predict the number of colonies at 11.60 ml/plate using the estimated regression equation, they predicted 34.8 colonies, but when they conducted the experiment at 11.60 ml/plate, they observed that the number of colonies decreased dramatically to about 15.1 ml/plate."
+  },
+  {
+    "question": "What was the scope of the model in the given example?",
+    "answer": "The scope of the model in the given example was 0 to 5.80 ml/plate."
+  },
+  {
+    "question": "Why does the trend in the data not necessarily hold outside the scope of the model?",
+    "answer": "The trend in the data as summarized by the estimated regression equation may not hold outside the scope of the model because it is based on sample data and may not accurately represent the behavior of the data beyond the range of the sample."
+  },
+  {
+    "question": "What is the moral of the story in the given example?",
+    "answer": "The moral of the story is that the trend in the data as summarized by the estimated regression equation does not necessarily hold outside the scope of the model."
+  },
+  {
+    "question": "How was the estimated regression equation determined in the given example?",
+    "answer": "The estimated regression equation was determined by measuring the number of colonies of grown bacteria for various concentrations of urine (ml/plate) and using this data to determine the estimated regression equation."
+  },
+  {
+    "question": "What is the importance of understanding the scope of the model in regression analysis?",
+    "answer": "Understanding the scope of the model is important because it helps researchers understand the range over which the estimated regression equation is likely to be accurate and avoid making predictions outside this range."
+  },
+  {
+    "question": "What are some other pitfalls in regression analysis?",
+    "answer": "Some other pitfalls in regression analysis include ignoring outliers, using the wrong type of regression model, and failing to account for confounding variables."
+  }
+]

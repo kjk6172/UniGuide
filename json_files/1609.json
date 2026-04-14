@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a mutual fund?",
+    "answer": "A mutual fund is a pool of investments owned by many investors. These investors buy shares in the fund, and the fund invests the money, based on its stated objective. Mutual funds include choices in major asset classes such as equities (stocks), fixed-income (bonds) and money market securities. Investors share in the gains or losses of the fund, and returns are not guaranteed."
+  },
+  {
+    "question": "What is an annuity?",
+    "answer": "An annuity is a contract between an individual and an insurance company. Investors in annuities shift the risk of running out of money to the insurance company."
+  },
+  {
+    "question": "What is a guaranteed annuity?",
+    "answer": "A guaranteed annuity guarantees income during retirement. It is a way to save for retirement that preserves the value of your principal, pays a minimum guaranteed interest rate (with the opportunity for additional amounts) and lets you choose lifetime income payments when you retire."
+  },
+  {
+    "question": "What is a variable annuity?",
+    "answer": "The value of a variable annuity fluctuates based on the market performance of its underlying securities, much like a mutual fund. Unlike fixed annuities, there is no guarantee of principal repayment or rate of return."
+  },
+  {
+    "question": "How do I receive retirement income from a mutual fund?",
+    "answer": "When taking income from mutual funds, you generally have two choices. You can take a lump-sum withdrawal (taking your fund balances in a single sum), or create a systematic withdrawal strategy designed to meet your income needs in retirement so that you receive regular payments."
+  },
+  {
+    "question": "Do mutual funds or annuities offer more income options in retirement?",
+    "answer": "Annuities generally offer more options when it comes to obtaining this income."
+  },
+  {
+    "question": "How do I receive retirement income from an annuity?",
+    "answer": "Annuities generally provide you with more income options than those offered through mutual funds. You can take lump-sum or systematic withdrawals, or select from the following income options: Single-life annuity, Joint-life annuity, Fixed-period annuity, Interest-only payments, Partial annuitization."
+  },
+  {
+    "question": "What if I need help?",
+    "answer": "For help in developing an investment strategy, call TIAA at 800 842-2252, Monday through Friday, 8 a.m. to 10 p.m. or Saturday, 9 a.m. to 6 p.m. (ET). A TIAA Financial Consultant will help you create a retirement portfolio that's appropriate for you."
+  },
+  {
+    "question": "What is the annual tax treatment during accumulation for mutual funds and annuities?",
+    "answer": "Any growth on your pretax contributions accumulates tax deferred until you receive money. This applies to both mutual funds and annuity accounts."
+  },
+  {
+    "question": "What is the annual tax treatment on withdrawals for mutual funds and annuities?",
+    "answer": "All withdrawals are subject to ordinary income taxes. You also may be subject to a 10% early withdrawal penalty before age 59½."
+  }
+]

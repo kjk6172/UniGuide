@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the first advantage of including both binary and quantitative predictor variables within one multiple regression model?",
+    "answer": "The first advantage is that confidence intervals for the Gest coefficient will be narrower if calculated using the analysis based on all 32 data points. This results in a more precise estimation."
+  },
+  {
+    "question": "How does the width of the confidence interval for the mean weight of babies born to smoking mothers compare between the analysis based on all 32 data points and the analysis based on only the smoking mothers?",
+    "answer": "The width of the confidence interval for the mean weight of babies born to smoking mothers is narrower for the estimated model based on all 32 data points (126.2 compared to 153.6)."
+  },
+  {
+    "question": "How does the width of the confidence interval for the mean weight of babies born to non-smoking mothers compare between the analysis based on all 32 data points and the analysis based on only the non-smokers?",
+    "answer": "For non-smoking mothers, the width of the confidence interval is not substantially different between the analysis based on all 32 data points (118.2) and the analysis based on only the non-smokers (114.9)."
+  },
+  {
+    "question": "Why is it advantageous to 'pool' and analyze the data all at once rather than breaking it apart and conducting different analyses for each group?",
+    "answer": "It makes sense to use as much data as possible to estimate the quantities that the regression model assumes, such as the slope for the two groups being equal and the variances of the error terms being equal."
+  },
+  {
+    "question": "What is the second advantage of fitting one 'combined' regression function using all of the data?",
+    "answer": "The second advantage is that it allows for an easy and efficient answer to research questions concerning the binary predictor variable, such as whether there is a statistically significant difference in the mean birth weight of smoking and non-smoking mothers."
+  },
+  {
+    "question": "How could you use the results from two separate analyses (one for nonsmokers and one for smokers) to determine if the mean birth weight of babies differs between smoking and non-smoking mothers?",
+    "answer": "It would require much more complicated work than would be necessary if you analyze the data as a whole and fit one combined regression function."
+  },
+  {
+    "question": "What is the null hypothesis when testing for a statistically significant difference in mean birth weight between smoking and non-smoking mothers, after taking into account the length of gestation?",
+    "answer": "The null hypothesis is H0: β2 = 0, where β2 represents the coefficient for the Smoke variable in the multiple regression model."
+  },
+  {
+    "question": "What is the P-value for testing the null hypothesis of no difference in mean birth weight between smoking and non-smoking mothers?",
+    "answer": "The P-value is less than 0.001, indicating sufficient evidence to conclude that there is a statistically significant difference."
+  },
+  {
+    "question": "What is the regression equation for the combined model using all 32 data points?",
+    "answer": "Wgt = -2390 + 143.10 Gest - 244.5 Smoke"
+  }
+]

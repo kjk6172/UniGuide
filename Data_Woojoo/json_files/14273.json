@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the degree program offered at Penn State Berks?",
+    "answer": "Information Technology, B.S."
+  },
+  {
+    "question": "Which campus offers the Information Technology, B.S. (Berks) program?",
+    "answer": "Berks"
+  },
+  {
+    "question": "What is the plan code for the Information Technology, B.S. (Berks) program?",
+    "answer": "ITSBK_BS"
+  },
+  {
+    "question": "What are some of the options available within the Information Technology, B.S. (Berks) program?",
+    "answer": "Application Development Option, Business Applications Option, Cybersecurity Option, Networking Option, Security and Risk Analysis Option, Specialized Technology Option"
+  },
+  {
+    "question": "Which campuses offer the Application Development Option for Information Technology, B.S.?",
+    "answer": "Abington, Altoona, Beaver, Berks, Brandywine, Lehigh Valley, Schuylkill, Scranton, York"
+  },
+  {
+    "question": "Which campuses offer the Business Applications Option for Information Technology, B.S.?",
+    "answer": "Abington, Altoona, Beaver, Berks, Brandywine, DuBois, Greater Allegheny, Hazleton, Lehigh Valley, Mont Alto, New Kensington, Schuylkill, Scranton, Shenango, York"
+  },
+  {
+    "question": "Which campuses offer the Cybersecurity Option for Information Technology, B.S.?",
+    "answer": "Altoona, Beaver, Berks, Brandywine, Lehigh Valley, Mont Alto, New Kensington, Schuylkill, Shenango, York"
+  },
+  {
+    "question": "Which campuses offer the Networking Option for Information Technology, B.S.?",
+    "answer": "Abington, DuBois, Mont Alto, Shenango"
+  },
+  {
+    "question": "Which campuses offer the Security and Risk Analysis Option for Information Technology, B.S.?",
+    "answer": "Altoona, Berks, Brandywine, Lehigh Valley, Schuylkill"
+  },
+  {
+    "question": "What is the purpose of the Information Technology, B.S. (Berks) program?",
+    "answer": "The program prepares students to implement and use information technology to solve problems while also providing a set of applied, real-world experiences. Students will acquire a broad set of skills across many areas of information technology."
+  }
+]

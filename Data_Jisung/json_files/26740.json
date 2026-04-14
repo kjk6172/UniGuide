@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What does the term 'Source' mean in an ANOVA table?",
+    "answer": "The source of the variation in data being analyzed."
+  },
+  {
+    "question": "What is the purpose of breaking down the total sum of squares (SS(TO)) into treatment sum of squares (SS(T)) and error sum of squares (SS(E))?",
+    "answer": "To quantify the variation between treatment groups and random error."
+  },
+  {
+    "question": "What is the formula for calculating the total sum of squares (SS(TO))?",
+    "answer": "σ−1mεi=1^mnj=1nipj-nX..^2"
+  },
+  {
+    "question": "What is the formula for calculating the treatment sum of squares (SS(T))?",
+    "answer": "σ−1mεi=1^mnipi.-nX..^2"
+  },
+  {
+    "question": "What is the formula for calculating the error sum of squares (SS(E))?",
+    "answer": "SS(TO) - SS(T)"
+  },
+  {
+    "question": "What does 'm' represent in the ANOVA notation?",
+    "answer": "The number of treatment groups being compared."
+  },
+  {
+    "question": "What does Xij denote in the ANOVA notation?",
+    "answer": "The jth observation in the ith group."
+  },
+  {
+    "question": "What does εi. denote in the ANOVA notation?",
+    "answer": "The sample mean of the observed data for group i."
+  },
+  {
+    "question": "What does X.. denote in the ANOVA notation?",
+    "answer": "The grand mean of all n data observed data points."
+  },
+  {
+    "question": "Why is it important to break down the total sum of squares into treatment and error components?",
+    "answer": "To understand the variation in the data that can be attributed to the treatment and random error."
+  }
+]

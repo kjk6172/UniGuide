@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I perform a linear regression analysis of PIQ on Brain, Height, and Weight in Minitab?",
+    "answer": "Create a simple matrix of scatter plots, then perform the linear regression analysis by clicking 'Options' in the regression dialog to choose between Sequential (Type I) sums of squares and Adjusted (Type III) sums of squares in the Anova table."
+  },
+  {
+    "question": "How can I create a 3D scatterplot of underground air quality data in Minitab?",
+    "answer": "Create a simple matrix of scatter plots, then select 'Graph > 3D Scatterplot (Simple)' to create the 3D scatterplot."
+  },
+  {
+    "question": "How can I perform a linear regression analysis of suds on soap using matrices in Minitab?",
+    "answer": "Perform the linear regression analysis, then store the design matrix (X), calculate X^T, X^TX, (X^TX)^-1, b = (X^TX)^-1 X^TY, and display the results."
+  },
+  {
+    "question": "How can I obtain a sample correlation of Rating on Moisture and Sweetness in Minitab?",
+    "answer": "Perform a linear regression analysis, then click 'Storage' in the regression dialog and check 'Fits' to store the fitted (predicted) values."
+  },
+  {
+    "question": "How can I create a scatterplot of pastry sweetness data with points marked by Sweetness and two lines representing the fitted regression equation for each group in Minitab?",
+    "answer": "Create a basic scatter plot but select 'With Groups' instead of 'Simple.' Select Rating as the 'Y variable,' Moisture as the 'X variable,' and Sweetness as the 'Categorical variable for grouping.'"
+  },
+  {
+    "question": "How can I perform a linear regression analysis of Height on momheight and dadheight for female stat students in Minitab?",
+    "answer": "Create a simple matrix of scatter plots, then perform the linear regression analysis."
+  },
+  {
+    "question": "How can I create residual plots for hospital infections data in Minitab?",
+    "answer": "Perform a linear regression analysis, then create residual plots and select 'Residuals versus fits' (with regular residuals)."
+  },
+  {
+    "question": "How can I perform a linear regression analysis of BodyFat on Triceps, Thigh, and Midarm using matrices in Minitab?",
+    "answer": "Perform the linear regression analysis, store the design matrix (X), calculate X^T, X^TX, (X^TX)^-1, and display the results."
+  },
+  {
+    "question": "How can I perform a linear regression analysis of Systol on nine predictors in Minitab?",
+    "answer": "Perform the linear regression analysis using Calc > Calculator to calculate FracLife variable."
+  },
+  {
+    "question": "How can I find an F-based P-value for measurements of college students Height on LeftArm, LeftFoot, HeadCirc, and nose in Minitab?",
+    "answer": "Perform a linear regression analysis, create residual plots, and select 'Residuals versus fits' (with regular residuals)."
+  }
+]

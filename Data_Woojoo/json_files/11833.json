@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the LISTSERV web interface?",
+    "answer": "The LISTSERV web interface is an online service that allows users to manage their subscriptions, access archives, and perform other functions related to mailing lists."
+  },
+  {
+    "question": "How can I log in to the LISTSERV web interface?",
+    "answer": "To log in, you need to enter your email address and password on the login page. If you haven't registered yet, you can do so by clicking 'Register'."
+  },
+  {
+    "question": "Where can I find the LISTSERV archives?",
+    "answer": "The LISTSERV archives can be accessed through the 'LISTSERV Archives' link on the web interface."
+  },
+  {
+    "question": "What should I do if I forget my password?",
+    "answer": "If you forget your password, click on the 'Forgot Password?' link on the login page to reset it."
+  },
+  {
+    "question": "Where is LISTS.PSU.EDU used in the context of LISTSERV?",
+    "answer": "LISTS.PSU.EDU is the domain name for the LISTSERV service provided by Penn State IT. It is used as the base URL for the LISTSERV web interface and other related services."
+  },
+  {
+    "question": "What time does Penn State IT perform system tests?",
+    "answer": "Penn State IT performs system tests every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "How can I contact Penn State IT for comments and questions about LISTSERV?",
+    "answer": "You can direct your comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What are the privacy and legal statements related to LISTSERV?",
+    "answer": "The privacy and legal statements for LISTSERV can be found on the web interface under the 'Privacy and Legal Statements' link."
+  },
+  {
+    "question": "Who maintains the LISTSERV service at Penn State?",
+    "answer": "The LISTSERV service at Penn State is maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What is PSU Accessibility in the context of LISTSERV?",
+    "answer": "PSU Accessibility refers to accessibility features and guidelines related to the use of technology at Penn State. It is mentioned on the LISTSERV web interface under the 'PSU Accessibility' link."
+  }
+]

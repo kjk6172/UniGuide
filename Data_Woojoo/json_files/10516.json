@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who received the Rising Research Award?",
+    "answer": "Cecilia Cavero-Sanchez"
+  },
+  {
+    "question": "What is the title of the project funded by the Rising Research Award?",
+    "answer": "Computational Mapping of Alternative Dispute Resolution Institutions"
+  },
+  {
+    "question": "Who is collaborating with Cecilia Cavero-Sanchez on this project?",
+    "answer": "Professor Cyanne Loyle"
+  },
+  {
+    "question": "What is the aim of the project in terms of data collection?",
+    "answer": "They will develop a comprehensive global database of Alternative Dispute Resolution Institutions (ADRIs) spanning 1990-2025"
+  },
+  {
+    "question": "Which advanced computational methodologies are being used in the project?",
+    "answer": "Fine-tuned large language models and named entity recognition"
+  },
+  {
+    "question": "What datasets will be integrated for ADRI data extraction?",
+    "answer": "V-Dem expert surveys, ACLED, and GDELT"
+  },
+  {
+    "question": "What is the purpose of the expert hand-coding in the project?",
+    "answer": "To verify the extracted ADRI references"
+  },
+  {
+    "question": "What are the main goals of the project?",
+    "answer": "To generate robust country-level presence indicators and country-year political salience measures alongside a theoretically informed typology"
+  },
+  {
+    "question": "What kind of insights does the project aim to provide?",
+    "answer": "Novel empirical and theoretical insights to the study of alternative governance institutions"
+  },
+  {
+    "question": "What is the expected outcome of the project?",
+    "answer": "A high-quality standardized dataset for cross-national comparative research"
+  }
+]

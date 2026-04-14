@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for security purposes."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare offers performance and security improvements for websites, including caching content closer to users, optimizing images, and blocking malicious traffic."
+  },
+  {
+    "question": "What is the role of Cloudflare's Ray ID in the website's functionality?",
+    "answer": "Cloudflare's Ray ID (983815d76e60aeda) is a unique identifier for each request that helps with debugging and identifying performance issues."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141, which represents the user's IP address at the time of accessing the page."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website is using Cloudflare for performance and security improvements, such as caching content closer to users, optimizing images, and blocking malicious traffic."
+  },
+  {
+    "question": "What happens if I don't enable cookies on the website?",
+    "answer": "Enabling cookies is necessary to access certain features of the website, including decoding email addresses protected by Cloudflare."
+  }
+]

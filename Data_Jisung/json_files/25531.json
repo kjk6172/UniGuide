@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the leading cause of death in the United States according to the Centers for Disease Control?",
+    "answer": "Cardiovascular disease"
+  },
+  {
+    "question": "Which populations are more likely than non-Hispanic populations to experience common risk factors for cardiovascular disease?",
+    "answer": "Hispanic/Latino populations"
+  },
+  {
+    "question": "What is the focus of a new $2.5 million grant from the National Heart Lung and Blood Institute?",
+    "answer": "Examining the genetic underpinnings of heart attack and stroke in Hispanic populations"
+  },
+  {
+    "question": "Who are the principal researchers involved in this project?",
+    "answer": "Lindsay Fernández-Rhodes (assistant professor of biobehavioral health at Penn State) and Mariaelisa Graff (associate professor of epidemiology at University of North Carolina at Chapel Hill)"
+  },
+  {
+    "question": "What is the purpose of the research project?",
+    "answer": "To discover new genes associated with cardiovascular diseases, which could lead to the development of new prevention programs or treatments"
+  },
+  {
+    "question": "Why is this research important for Hispanic populations?",
+    "answer": "Cardiovascular disease is already the leading cause of death among Hispanics, and the researchers hope to identify genetic markers associated with increased risk of stroke and heart attack that are found in more than 5% of people in most human populations"
+  },
+  {
+    "question": "What is the significance of this research beyond benefiting Hispanic populations?",
+    "answer": "The researchers expect to identify genetic markers associated with increased risk of stroke and heart attack that are relevant for other health conditions, and they will use the gene-expression-data resource to interpret the functional impact of these markers on people's health"
+  },
+  {
+    "question": "Why is it important to study genomic data from Hispanic populations?",
+    "answer": "Genomic data and analyses for Hispanic populations have been very limited, and this project aims to compile and analyze genomic datasets of Hispanic populations from across the Americas"
+  },
+  {
+    "question": "What was the outcome of earlier work by Fernández-Rhodes and Graff?",
+    "answer": "They mapped risk factors for cardiometabolic disease onto specific genetic regions using the largest sample ever assembled of genomic data from Hispanic populations"
+  },
+  {
+    "question": "What is the goal of the new study in terms of gene expression data on Hispanic populations?",
+    "answer": "To build a publicly available database of gene expression data on Hispanic populations for use in future studies"
+  }
+]

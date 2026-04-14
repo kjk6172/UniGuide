@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "AGBM 320: Markets and Prices: Analysis and Forecasting"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What topics are covered in this course?",
+    "answer": "Students learn how prices are determined, analyze and forecast price changes, understand commodity markets, use derivative instruments to manage price risk, improve understanding of economic modeling, and apply statistical functions and regression analysis."
+  },
+  {
+    "question": "What tools are used in this course for market analysis?",
+    "answer": "The class uses various tools to analyze and understand commodity markets, including statistical functions and regression analysis."
+  },
+  {
+    "question": "Does the course provide a balanced representation of market analysis tools?",
+    "answer": "Yes, the class aims to create a balanced representation of the tools used in market analysis by mixing theory with practical knowledge and examples."
+  },
+  {
+    "question": "What is one objective of this course?",
+    "answer": "One objective of this course is to improve the understanding of economic modeling."
+  },
+  {
+    "question": "What prerequisites are enforced for enrollment in this course?",
+    "answer": "The enforced prerequisites for enrollment include AGBM 101 or ECON 102, AGBM 102, AGBM 106, and either SCM 200 or STAT 200."
+  },
+  {
+    "question": "What skills will students learn in this course?",
+    "answer": "Students will learn how to find data, manipulate it, analyze it, apply these skills to test the validity of simple economic models, forecast commodity prices, understand market trends, and use derivative instruments to manage price risk."
+  },
+  {
+    "question": "What is the focus of this course in terms of understanding economic conditions?",
+    "answer": "The course focuses on understanding how underlying conditions affect prices and how market participants can adjust to these changing conditions."
+  },
+  {
+    "question": "How does this course help students understand supply and demand?",
+    "answer": "Through analyzing market fundamentals, the course helps students better understand those forces that affect prices, including supply and demand."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is DataFest?",
+    "answer": "DataFest is a celebration of data where student teams work around the clock to find and share meaning in a large, rich, and complex dataset."
+  },
+  {
+    "question": "Where was DataFest founded?",
+    "answer": "DataFest was founded at UCLA in 2011."
+  },
+  {
+    "question": "Who sponsors DataFest now?",
+    "answer": "DataFest is now sponsored by the American Statistical Association."
+  },
+  {
+    "question": "Where was ASA DataFest hosted at Penn State first held?",
+    "answer": "ASA DataFest was first hosted at Penn State in 2015."
+  },
+  {
+    "question": "Who can participate in ASA DataFest at Penn State University?",
+    "answer": "Undergraduate and Master's Degree students at Penn State University, as well as those from surrounding colleges and universities can participate. Doctoral students may not compete but are encouraged to sign up as a Mentor."
+  },
+  {
+    "question": "Is there any fee to participate in ASA DataFest?",
+    "answer": "No, there is no fee to participate."
+  },
+  {
+    "question": "What happens during the event?",
+    "answer": "Mentors will be available throughout the weekend to help you as you work through the data. Participants do not need to be present the entire weekend but are asked to be there for the event kick-off on Friday and for the presentations and award ceremony on Sunday."
+  },
+  {
+    "question": "What are the rules regarding data handling?",
+    "answer": "Before downloading the dataset, participants must agree to the terms of use and enter their name and email address during registration. At the end of DataFest, all data should be deleted from thumb drives, hard drives, etc."
+  },
+  {
+    "question": "What is the judging criteria for presentations?",
+    "answer": "Presentations are judged based on creativity, insight, visualization, and communication."
+  },
+  {
+    "question": "Who can participants ask for help during DataFest?",
+    "answer": "A friendly consultant will be available at all times between 9:00 am – 6:00 pm. These are faculty or grad students who can help point you in the right direction, but participants are responsible for getting there on their own."
+  }
+]

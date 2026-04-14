@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course CHEM 202?",
+    "answer": "The course CHEM 202 is named 'Fundamentals of Organic Chemistry I'."
+  },
+  {
+    "question": "How many credits does CHEM 202 offer?",
+    "answer": "CHEM 202 offers 3 credits."
+  },
+  {
+    "question": "What is the focus of CHEM 202?",
+    "answer": "The course focuses on the properties of organic compounds of biochemical importance."
+  },
+  {
+    "question": "Can a student receive credit for both CHEM 202 and CHEM 210?",
+    "answer": "No, due to duplication of subject matter, students may not receive credit for both CHEM 202 and CHEM 210."
+  },
+  {
+    "question": "What topics are covered in CHEM 202?",
+    "answer": "CHEM 202 covers alkanes, alkenes (including polymers), alkynes, benzene and aromaticity, alcohols and phenols, ethers, aldehydes, ketones, carboxylic acids and their acyl derivatives, amines, alkyl halides, nomenclature, stereochemistry, conformational analysis, chirality, chemical reactions of functional groups, biological molecules such as carbohydrates, lipids, steroids, peptides/proteins, and nucleic acids."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in CHEM 202?",
+    "answer": "The enforced prerequisite for enrolling in CHEM 202 is either CHEM 101, CHEM 106, CHEM 110, CHEM 110H, or CHEM 130."
+  },
+  {
+    "question": "Is CHEM 202 a one-semester course?",
+    "answer": "Yes, CHEM 202 is a one-semester course."
+  },
+  {
+    "question": "What does CHEM 202 aim to introduce students to?",
+    "answer": "CHEM 202 aims to introduce students to the fundamental principles of organic chemistry, including relationships between the molecular structure of organic compounds and their macroscopic properties."
+  },
+  {
+    "question": "What kind of examples are used in CHEM 202?",
+    "answer": "Examples from nature and everyday life are used to illustrate some of the principles covered in CHEM 202."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements for websites."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden to protect them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding hidden email addresses?",
+    "answer": "JavaScript is required to decode hidden email addresses on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It indicates that the website benefits from performance and security enhancements provided by Cloudflare."
+  },
+  {
+    "question": "Why might a user be unable to access an email address on a website?",
+    "answer": "The user may be unable to access an email address if it has been hidden for protection against malicious bots and spammers."
+  },
+  {
+    "question": "What is the significance of the 'Ray ID' provided by Cloudflare?",
+    "answer": "The Ray ID is a unique identifier for a request that helps with debugging and identifying issues related to performance or security."
+  },
+  {
+    "question": "How can I find my IP address as shown on the website?",
+    "answer": "Your IP address can be found by clicking on the 'Click to reveal' link, as demonstrated on the website."
+  },
+  {
+    "question": "What is the function of Cloudflare's IP provided in this context?",
+    "answer": "The IP provided by Cloudflare is the IP address from which the user accessed the website."
+  }
+]

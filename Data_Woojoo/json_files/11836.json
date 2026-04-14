@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website to access the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can I find the LISTSERV Archives?",
+    "answer": "The LISTSERV Archives can be found on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is required to access the LISTSERV web interface?",
+    "answer": "Access to the LISTSERV web interface requires login."
+  },
+  {
+    "question": "Where can I register for a new account on the LISTSERV website?",
+    "answer": "Registration can be done on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the purpose of the 'Register Password' field during registration?",
+    "answer": "The 'Register Password' field is used to set a password for your new account on the LISTSERV website."
+  },
+  {
+    "question": "Is there an option to reset my password if I forget it?",
+    "answer": "Yes, there is a 'Forgot Password?' option available on the registration page."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV systems?",
+    "answer": "The LISTSERV systems are provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems every day?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV service?",
+    "answer": "Comments and questions should be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Who holds the copyright for the LISTSERV website?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV website."
+  }
+]

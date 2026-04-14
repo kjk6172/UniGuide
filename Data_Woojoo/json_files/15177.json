@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is CE 475 Water Quality Chemistry about?",
+    "answer": "CE 475 Water Quality Chemistry is a course focused on both theoretical aspects of water chemistry and applied aspects of engineering practice. It covers a wide range of fundamental chemical principles, reaction stoichiometry, reaction types, thermodynamics, electrochemistry, redox reactions, acid/base reactions, alkalinity, pH-dependent solubility, engineering applications related to metal solubility, complexation reactions, and analytical chemistry. The course also includes laboratory exercises, an independent research project, and a local water quality research project."
+  },
+  {
+    "question": "What are the prerequisites for enrolling in CE 475 Water Quality Chemistry?",
+    "answer": "The enforced prerequisite for enrolling in CE 475 Water Quality Chemistry is CE 370."
+  },
+  {
+    "question": "What kind of reactions are covered in the course?",
+    "answer": "The course covers kinetic and equilibrium reactions, redox reactions, acid/base reactions, complexation reactions, and pH-dependent solubility of common minerals."
+  },
+  {
+    "question": "What is the focus of the independent research project in CE 475 Water Quality Chemistry?",
+    "answer": "The independent research project in CE 475 Water Quality Chemistry focuses on a local water quality problem of concern."
+  },
+  {
+    "question": "What are some examples of processes covered in the course?",
+    "answer": "Examples of processes covered in the course include corrosion of civil infrastructure, the generation of acid rock drainage, biological wastewater treatment processes, disinfection of drinking water, pH adjustments commonly used to enhance air stripping of pollutants, water softening, coagulation for turbidity removal in water treatment plants, and heavy metal removal in hazardous waste treatment."
+  },
+  {
+    "question": "What is the course's approach to thermodynamics and electrochemistry?",
+    "answer": "The course reviews thermodynamics and electrochemistry and relates them to equilibrium constants and the spontaneity of reactions."
+  },
+  {
+    "question": "What topics are covered in relation to alkalinity and the carbonate system?",
+    "answer": "Topics covered in relation to alkalinity and the carbonate system include acid rain, acidification of the Earth's oceans, limestone buffering of surface waters in Pennsylvania, and the use of computer models to calculate chemical speciation in carbonate-containing systems."
+  },
+  {
+    "question": "What topics are covered in relation to pH-dependent solubility?",
+    "answer": "Topics covered in relation to pH-dependent solubility include the solubility of common minerals, primarily carbonates, hydroxides, and aluminosilicates."
+  },
+  {
+    "question": "What topics are covered in relation to analytical chemistry?",
+    "answer": "Topics covered in relation to analytical chemistry include the most common parameters measured in water and wastewater treatment systems, and the principles of measurement (i.e., gravimetric, spectrometric, volumetric, potentiometric analyses)."
+  }
+]

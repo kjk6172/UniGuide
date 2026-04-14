@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is RNA velocity and how does it describe gene expression?",
+    "answer": "RNA velocity describes the direction and rate of change during transcription, a step of gene expression that involves copying the genetic code. It provides insight into how cells might become more specialized."
+  },
+  {
+    "question": "What are the limitations of previous methods for measuring RNA velocity?",
+    "answer": "Previous methods have limitations in incorporating spatial information and data from cells processed at different times, making it challenging to understand the nuances of gene expression changes."
+  },
+  {
+    "question": "How does spVelo overcome these limitations?",
+    "answer": "spVelo incorporates two types of neural networks: a Variational Autoencoder that models gene expression and a Graph Attention Network that allows the incorporation of spatial and batch information from the sequencing data."
+  },
+  {
+    "question": "What is the significance of RNA velocity for understanding cell function?",
+    "answer": "RNA velocity can tell us important information about a cell's current state and its future, as it essentially provides a snapshot of the genes that are actively being turned on or off in the cell."
+  },
+  {
+    "question": "How does spVelo handle multiple batches in one analysis?",
+    "answer": "spVelo can account for differences across multiple batches, allowing for the integration of a larger amount of data in one analysis."
+  },
+  {
+    "question": "What spatial information does spVelo incorporate?",
+    "answer": "spVelo incorporates spatial information such as where the cell is located within a tissue, which can be provided by newer types of sequencing data."
+  },
+  {
+    "question": "How does spVelo perform compared to other methods?",
+    "answer": "spVelo performed as well as or better on a variety of parameters when benchmarked with previous methods."
+  },
+  {
+    "question": "What are some potential applications of RNA velocity?",
+    "answer": "RNA velocity could be used to explore gene regulatory networks, understand the impact of a particular gene on a cell's fate, and investigate how cells communicate with each other."
+  },
+  {
+    "question": "Who were the key researchers involved in developing spVelo?",
+    "answer": "The research team includes Wenxin Long, Lingzhou Xue, Tianyu Liu, and Hongyu Zhao."
+  },
+  {
+    "question": "What funding supported this research?",
+    "answer": "Funding from the National Institutes of Health supported this research."
+  }
+]

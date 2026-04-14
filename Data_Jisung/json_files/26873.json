@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What was the research question that some researchers aimed to answer regarding the relationship between brain size, body size, and intelligence?",
+    "answer": "The researchers were interested in determining if a person's brain size and body size are predictive of his or her intelligence."
+  },
+  {
+    "question": "What variables did the researchers use to measure intelligence and the potential predictors?",
+    "answer": "The researchers used Performance IQ scores (PIQ) as the investigator's measure of the individual's intelligence. The potential predictors were brain size based on MRI scans, height in inches, and weight in pounds."
+  },
+  {
+    "question": "How did the researchers investigate the relationships among all variables?",
+    "answer": "The researchers used a scatter plot matrix to investigate the relationships among all variables. Each scatterplot in the matrix contains a scatter plot of each pair of variables arranged in an orderly array."
+  },
+  {
+    "question": "What does a scatterplot matrix tell us?",
+    "answer": "A scatterplot matrix illustrates the marginal relationships between each pair of variables without regard to the other variables and can be used for simple data checking. However, it only shows how the response variable relates to each predictor variable individually, not simultaneously."
+  },
+  {
+    "question": "What is the multiple linear regression model that the researchers formulated?",
+    "answer": "\"y_i=(\beta_0+\beta_1x_{i1}+\beta_2x_{i2}+\beta_3x_{i3})+\boldsymbol{\\epsilon}_i\", where y_i is the intelligence (PIQ) of student i, x_{i1} is the brain size (MRI) of student i, x_{i2} is the height of student i, x_{i3} is the weight of student i, and the independent error terms \boldsymbol{\\epsilon}_{i} follow a normal distribution with mean 0 and equal variance \boldsymbol{\\sigma}_{2}."
+  },
+  {
+    "question": "What are some research questions that the researchers might want to answer using this model?",
+    "answer": "The researchers might want to determine which, if any, predictors explain some of the variations in intelligence scores, what is the effect of brain size on PIQ after taking into account height and weight, and what is the PIQ of an individual with given brain size, height, and weight."
+  },
+  {
+    "question": "What does the output from Minitab tell us about the multiple linear regression model?",
+    "answer": "The output tells us that the R^2 value is 29.49%, which indicates that 29.49% of the variation in intelligence, as quantified by PIQ, is reduced by taking into account brain size, height, and weight. The Adjusted R^2 value (R-sq(adj)) is 23.27%. The P-values for the t-tests suggest that the slope parameters for Brain and Height are significantly different from 0, while the slope parameter for Weight is not."
+  },
+  {
+    "question": "What does the F-test P-value tell us about the model containing Brain, Height, and Weight?",
+    "answer": "The P-value for the analysis of variance F-test (P = 0.007) suggests that the model containing Brain, Height, and Weight is more useful in predicting intelligence than not taking into account the three predictors."
+  },
+  {
+    "question": "What does the term 'LINE' conditions refer to in the context of multiple linear regression?",
+    "answer": "The LINE conditions refer to the fact that the linear part comes from the formulated regression function, which means that each beta coefficient multiplies a predictor variable or a transformation of one or more predictor variables."
+  }
+]

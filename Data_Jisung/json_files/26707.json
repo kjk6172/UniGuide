@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of Lesson 9 in the context provided?",
+    "answer": "Lesson 9 focuses on hypothesis tests for population proportions."
+  },
+  {
+    "question": "What specific values of a population proportion are tested in Lesson 9?",
+    "answer": "Lesson 9 derives methods to test whether a single population proportion equals a particular value, and whether the difference in two population proportions equals a particular value (often 0), allowing for testing if two populations' proportions are equal."
+  },
+  {
+    "question": "What are the two different approaches to hypothesis testing mentioned in Lesson 9?",
+    "answer": "The two different approaches to hypothesis testing mentioned in Lesson 9 are the critical value approach and the p-value approach."
+  },
+  {
+    "question": "What is the purpose of learning these two approaches in Lesson 9?",
+    "answer": "Learning these two approaches allows for testing hypotheses about population proportions."
+  },
+  {
+    "question": "What does the critical value approach involve in Lesson 9?",
+    "answer": "In Lesson 9, the critical value approach involves using predetermined values (critical values) to make a decision about the null hypothesis based on the test statistic."
+  },
+  {
+    "question": "What does the p-value approach involve in Lesson 9?",
+    "answer": "In Lesson 9, the p-value approach involves interpreting the probability (p-value) associated with the test statistic to make a decision about the null hypothesis."
+  },
+  {
+    "question": "What is the significance of testing if two populations' proportions are equal in Lesson 9?",
+    "answer": "Testing if two populations' proportions are equal allows for comparisons between different groups or populations."
+  },
+  {
+    "question": "Can you provide an example of a question that could be answered using the methods learned in Lesson 9?",
+    "answer": "Yes, for example: 'Is there a significant difference in the proportion of students who prefer chocolate over vanilla ice cream between two different schools?'"
+  },
+  {
+    "question": "What is the significance of learning these hypothesis testing methods for population proportions?",
+    "answer": "Learning these hypothesis testing methods for population proportions allows for statistical inference and decision-making based on data, which is essential in many fields such as social sciences, business, and healthcare."
+  }
+]

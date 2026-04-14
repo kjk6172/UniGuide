@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the confidence interval formula for the ratio of two population variances?",
+    "answer": "The /(1−β)100% confidence interval for the ratio of two population variances is: \n\nφ^2_X/φ^2_Y ≥ /F_{β/2}(m-1,n-1) φ^2_X/φ^2_Y and \n\nφ^2_X/φ^2_Y ≤ F_{β/2}(m-1,n-1) φ^2_X/φ^2_Y"
+  },
+  {
+    "question": "What are the symbols used in the confidence interval formula for the ratio of two population variances?",
+    "answer": "The symbols used in the confidence interval formula for the ratio of two population variances are: \n\n- β (alpha) representing the significance level\n- n and m representing the sample sizes for the first and second populations respectively\n- φ^2_X and φ^2_Y representing the sample variances of the first and second populations respectively"
+  },
+  {
+    "question": "What is the role of F-distribution in the confidence interval formula for the ratio of two population variances?",
+    "answer": "The F-distribution plays a crucial role in the confidence interval formula for the ratio of two population variances. It is used to find the critical values c and d, which are then used to calculate the confidence interval."
+  },
+  {
+    "question": "What is the significance of the proof given for the confidence interval formula for the ratio of two population variances?",
+    "answer": "The proof given demonstrates that the ratio of the two sample variances follows an F-distribution with (m-1) and (n-1) degrees of freedom. This allows us to calculate the confidence interval using the properties of the F-distribution."
+  },
+  {
+    "question": "What is the role of the F-table in calculating the confidence interval for the ratio of two population variances?",
+    "answer": "The F-table is used to find the critical values c and d, which are then used to calculate the confidence interval. The values are obtained from the F-table based on the degrees of freedom (m-1 and n-1) and the significance level (β)."
+  },
+  {
+    "question": "What is an example given for calculating the confidence interval for the ratio of two population variances?",
+    "answer": "An example was given involving the feeding habits of two species of net-casting spiders, deinopis and menneus. The 95% confidence interval for the ratio of the two population variances was calculated to be between 0.433 and 7.033."
+  },
+  {
+    "question": "Why have confidence intervals for variances lost favor with statisticians?",
+    "answer": "Confidence intervals for variances have generally lost favor with statisticians because they are not very accurate when the data are not normally distributed. They are considered sensitive or not robust to the normality assumption."
+  },
+  {
+    "question": "How can Minitab be used to calculate the confidence interval for two variances?",
+    "answer": "Minitab can be used to calculate the confidence interval for two variances by selecting Basic Statistics, then 2 Variances... from the Stat menu. The sample sizes, standard deviations, and confidence level are then entered."
+  },
+  {
+    "question": "What is the output provided by Minitab when calculating the confidence interval for two variances?",
+    "answer": "Minitab provides the ratio of standard deviations and variances, as well as the 95% confidence intervals for both the ratio of standard deviations and variances. The intervals are given under Normal distribution."
+  }
+]

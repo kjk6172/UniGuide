@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is ENVE 411 Water Supply and Pollution Control, offering 3 credits."
+  },
+  {
+    "question": "What are the two main functions of municipal water systems?",
+    "answer": "The two main functions of municipal water systems are providing safe drinking water to the public and decontamination of wastewater before discharge."
+  },
+  {
+    "question": "What does properly designing and operating municipal water and wastewater systems allow?",
+    "answer": "Properly designing and operating municipal water and wastewater systems allows for safe and sustainable use of this limited resource."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "Topics covered include water and wastewater characteristics and flows, unit processes for drinking water treatments, and unit processes for wastewater treatments."
+  },
+  {
+    "question": "Which unit processes are included in drinking water treatments?",
+    "answer": "Unit processes for drinking water treatments include coagulation, flocculation, sedimentation, water softening, filtration, and disinfection."
+  },
+  {
+    "question": "Which unit processes are included in wastewater treatments?",
+    "answer": "Unit processes for wastewater treatments include preliminary headwork, primary sedimentation, secondary treatment, tertiary nutrient removal, final clarifier, and residual digestion and management."
+  },
+  {
+    "question": "What is the prerequisite for ENVE 411?",
+    "answer": "The prerequisite for ENVE 411 is C E 370 or graduate standing."
+  },
+  {
+    "question": "How does this course benefit students after completion?",
+    "answer": "After completion of this course, students should have the basic knowledge necessary to select and design water and wastewater treatment processes."
+  },
+  {
+    "question": "What are the three categories of concepts presented in the course?",
+    "answer": "Concepts will be categorized into physical, chemical, and biological processes."
+  },
+  {
+    "question": "How are these concepts presented to students?",
+    "answer": "These concepts will be presented through a series of lectures, readings, and problem solving."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the assumption usually made about error terms in regression analysis?",
+    "answer": "The usual assumption is that the error terms are independent. However, this assumption may be violated if there is a known temporal component for how the observations were drawn."
+  },
+  {
+    "question": "How can one assess if there is dependency in the error terms?",
+    "answer": "A scatterplot of the residuals versus the time measurement for that observation can help assess if there is dependency. If a noticeable pattern emerges, particularly a cyclical one, then dependency is likely an issue."
+  },
+  {
+    "question": "What does the Durbin-Watson test check for?",
+    "answer": "The Durbin-Watson test checks if there is first-order autocorrelation in the residuals of a regression model."
+  },
+  {
+    "question": "What happens when the error terms are positively autocorrelated?",
+    "answer": "Positive autocorrelation in the error terms can lead to biased estimates and inefficient standard errors in regression analysis."
+  },
+  {
+    "question": "How does the Cochrane-Orcutt procedure work for correcting positively autocorrelated error terms?",
+    "answer": "The Cochrane-Orcutt procedure works by transforming the response and predictor variables to remove first-order autocorrelation in the residuals, then iteratively refitting the model until convergence."
+  },
+  {
+    "question": "What is the Hildreth-Lu procedure for correcting positively autocorrelated error terms?",
+    "answer": "The Hildreth-Lu procedure estimates the autocorrelation parameter directly, then transforms the response and predictor variables to remove first-order autocorrelation in the residuals."
+  },
+  {
+    "question": "What is the Box-Cox transformation used for?",
+    "answer": "The Box-Cox transformation is a method for transforming the response variable to stabilize the variance and improve normality, which can help in regression analysis."
+  },
+  {
+    "question": "How does positively autocorrelated error terms affect the Box-Cox transformation?",
+    "answer": "Positive autocorrelation in the error terms can lead to biased estimates of the Box-Cox parameters, which can affect the effectiveness of the transformation."
+  },
+  {
+    "question": "What is the purpose of transforming the intercept parameter in the Cochrane-Orcutt and Hildreth-Lu procedures?",
+    "answer": "Transforming the intercept parameter is necessary to obtain the correct standard error for the intercept estimate after the response and predictor variables have been transformed."
+  },
+  {
+    "question": "Why does the Cochrane-Orcutt procedure not always work properly?",
+    "answer": "The Cochrane-Orcutt procedure may not work properly when the errors are positively autocorrelated, as the estimate of the autocorrelation parameter, r, tends to underestimate the true value."
+  }
+]

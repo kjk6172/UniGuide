@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of this section in statistics?",
+    "answer": "The main focus of this section is to learn about hypothesis testing, a statistical method used to answer questions like 'is the value of a parameter such and such?'"
+  },
+  {
+    "question": "Which parameters does this section cover good hypothesis tests for?",
+    "answer": "This section covers good hypothesis tests for parameters including population mean (\\mu), difference in two population means (\\mu_1 - \\mu_2), population variance (\\sigma^2), ratio of two population variances (\\frac{\\sigma^2_1}{\\sigma^2_2}), population proportion (p), difference in two population proportions (p_1 - p_2), three or more means (\\mu_1, \\mu_2, and \\mu_3), slope parameter of a least-squares regression line (\\beta), and the corresponding population correlation coefficient (\\rho)."
+  },
+  {
+    "question": "What is the example question about the mean body temperature of adults given in the context?",
+    "answer": "The example question about the mean body temperature of adults is 'is the mean body temperature of adults really 37 degrees Celsius?'"
+  },
+  {
+    "question": "What statistical method will be used to answer such questions in this section?",
+    "answer": "Hypothesis testing will be used to answer such questions in this section."
+  },
+  {
+    "question": "What is the purpose of hypothesis tests for population means, variances, proportions, and slope parameters?",
+    "answer": "The purpose of hypothesis tests for population means, variances, proportions, and slope parameters is to estimate the value of these parameters with a specified level of confidence."
+  },
+  {
+    "question": "What will be covered in Lesson 9?",
+    "answer": "Lesson 9 covers tests about proportions."
+  },
+  {
+    "question": "What is the focus of the least-squares regression line through a set of (x,y) data points?",
+    "answer": "The focus of the least-squares regression line through a set of (x,y) data points is to find the slope parameter (\\beta) and the corresponding population correlation coefficient (\\rho)."
+  },
+  {
+    "question": "What are three examples of parameters for which good hypothesis tests will be derived in this section?",
+    "answer": "Three examples of parameters for which good hypothesis tests will be derived in this section are population mean (\\mu), difference in two population means (\\mu_1 - \\mu_2), and three or more means (\\mu_1, \\mu_2, and \\mu_3)."
+  },
+  {
+    "question": "What is the purpose of deriving good hypothesis tests for the slope parameter (\\beta) and the corresponding population correlation coefficient (\\rho)?",
+    "answer": "The purpose of deriving good hypothesis tests for the slope parameter (\\beta) and the corresponding population correlation coefficient (\\rho) is to test the relationship between two variables."
+  },
+  {
+    "question": "What is the goal of confidence intervals, as mentioned in the previous section?",
+    "answer": "The goal of confidence intervals, as mentioned in the previous section, is to answer the question 'what is the value of the parameter \\theta?'"
+  }
+]

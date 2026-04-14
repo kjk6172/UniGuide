@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is R?",
+    "answer": "R is a language and environment for statistical computing and graphics."
+  },
+  {
+    "question": "Where can I obtain a copy of the R applications?",
+    "answer": "R is free software that can be downloaded from The R - Project for Statistical Computing website. Users will need to choose a 'CRAN Mirror' which is geographically closest to them."
+  },
+  {
+    "question": "How do I launch R programs?",
+    "answer": "In R, you can enter each line of code at the prompt in a step-by-step approach or save R programs as simple text files to open in a separate window. You may also scroll through previous commands using the Up and Down arrow keys."
+  },
+  {
+    "question": "What are some common file extensions for data files in R?",
+    "answer": "Common file extensions for data files include .dat, .csv, and .txt."
+  },
+  {
+    "question": "How can I read data into my R session?",
+    "answer": "Two popular commands used to read data into R are read.table and scan."
+  },
+  {
+    "question": "What is a development environment in the context of R?",
+    "answer": "A development environment is an application that you will use to open, edit, and execute R programs. One recommended development environment is RStudio."
+  },
+  {
+    "question": "How can I find help understanding a command or its syntax in R?",
+    "answer": "In R, you can type either ?command or help(command) to get help on a specific topic."
+  },
+  {
+    "question": "What online courses does the Department of Statistics offer that focus on using R?",
+    "answer": "The Department of Statistics offers two 1 credit online courses, STAT 484: Topics in R: Statistical Language and STAT 485 - Intermediate Topics in R Statistical Language."
+  },
+  {
+    "question": "What resources can help me learn more about R?",
+    "answer": "Helpful resources include The R Project Homepage, DataCamp's free Introduction to R course, LinkedIn Learning at PSU, R Seek, R Tutorial - web site at Clarkson University Department of Mathematics, and Swirl: Learn R, in R."
+  }
+]

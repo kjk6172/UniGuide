@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the fundamental human right that communication is?",
+    "answer": "Communication is a fundamental human right."
+  },
+  {
+    "question": "Who are the researchers developing and testing a prototype application for interpreting body-based communicative movements into speech output using sensors?",
+    "answer": "The researchers are led by Krista Wilkinson, distinguished professor of communication sciences and disorders at Penn State, and Syed Billah, assistant professor of information sciences and technology at Penn State."
+  },
+  {
+    "question": "What types of AAC can individuals use?",
+    "answer": "Individuals can use aided AAC, which is typically technology assisted — pointing at pictures or selecting symbols in a specialized app on an electronic tablet. The other form of AAC is unaided, or body-based AAC — facial expressions, shrugs or gestures that are specific to the individual."
+  },
+  {
+    "question": "What is the goal of developing the prototype application?",
+    "answer": "The goal of developing the prototype was to begin breaking down the wall between aided and unaided AAC, giving individuals the tools they need to open more of the world and communicate freely with those outside their immediate circles."
+  },
+  {
+    "question": "How does the AI algorithm capture gestures for the prototype application?",
+    "answer": "The AI algorithm captures the gesture by using a sensor worn on Emma's wrist, which detects the kinematics of each movement, allowing it to distinguish between different gestures like an up and down motion versus a side-to-side motion."
+  },
+  {
+    "question": "What is the next step for Wilkinson and her team after initial testing of the prototype application?",
+    "answer": "The next step for Wilkinson and her team is to get this technology in the hands of more people with motor or visual impairment who use AAC for more widespread testing and data collection."
+  },
+  {
+    "question": "What are some potential improvements for the prototype application?",
+    "answer": "Potential improvements include developing a way to capture gestures that require more precision, camera-based algorithms that will work in tandem with the sensor, and refining the algorithm to distinguish between similar gestures that have different communicative meanings."
+  },
+  {
+    "question": "Who are some of the additional authors involved in this research?",
+    "answer": "Additional authors include Syed Billah, assistant professor of information sciences and technology at Penn State; Dawn J. Sowers, assistant professor at Florida State University; Lynn R. Elko, community adviser to the research team; Kevin Williams, community adviser to the research team; Mitchell Case, community adviser to the research team and undergraduate student at Penn State; Sharon Redmon, doctoral candidate at Penn State; and Tanuj Namdeo, software developer."
+  },
+  {
+    "question": "What institutions supported this work?",
+    "answer": "The Center for Biodevices at Penn State and the Penn State Center for Socially Responsible Artificial Intelligence supported this work."
+  },
+  {
+    "question": "Who are the community advisers involved in developing and testing the prototype application?",
+    "answer": "The community advisers are Emma Elko, Mitchell Case, and Kevin Williams."
+  }
+]

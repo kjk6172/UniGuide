@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the basic idea behind the analysis of variance?",
+    "answer": "The basic idea behind the analysis of variance is to divide the overall variability in observed data values so that conclusions can be drawn about the equality, or lack thereof, of the means of the populations from where the data came. The overall (or 'total') variability is divided into two components: the variability 'between' groups and the variability 'within' groups."
+  },
+  {
+    "question": "What is an analysis of variance table?",
+    "answer": "An analysis of variance table, often shortened to ANOVA table, summarizes the division of the variability in observed data values. It provides a breakdown of the total variation into variations between and within groups."
+  },
+  {
+    "question": "What was the researcher's question in Example 13-1?",
+    "answer": "The researcher in Example 13-1 was interested in determining whether or not the distance that it takes to stop a car going 60 miles per hour depends on the brand of the tire."
+  },
+  {
+    "question": "What were the brands of tires used in Example 13-1?",
+    "answer": "In Example 13-1, the researcher arbitrarily labeled the brands of the tires as Brand1, Brand2, Brand3, Brand4, and Brand5."
+  },
+  {
+    "question": "What were the sample means for each brand in Example 13-1?",
+    "answer": "The sample means for each brand in Example 13-1 were: Brand1 - 188.20 feet, Brand2 - 195.20 feet, Brand3 - 187.40 feet, Brand4 - 191.20 feet, and Brand5 - 200.50 feet."
+  },
+  {
+    "question": "What is the null hypothesis in Example 13-1?",
+    "answer": "In Example 13-1, the null hypothesis was that the group population means are all the same (\\{mu_1=mu_2=mu_3=mu_4=mu_5\\})."
+  },
+  {
+    "question": "What is the alternative hypothesis in Example 13-1?",
+    "answer": "In Example 13-1, the alternative hypothesis was that at least one of the \\{mu_i\\} differs from the others (\\{at least one of the mu_i differs from the others\\})."
+  },
+  {
+    "question": "What conclusion can be drawn about the stopping distance for at least one brand of tire in Example 13-1?",
+    "answer": "With a small P-value (0.000), the researcher should reject his null hypothesis, concluding that there is sufficient evidence, at even a 0.01 level, to conclude that the mean stopping distance for at least one brand of tire is different than the mean stopping distances of the others."
+  },
+  {
+    "question": "What is the researcher's question in Example 13-2?",
+    "answer": "In Example 13-2, an education researcher is interested in determining whether a learning method affects students' exam scores."
+  }
+]

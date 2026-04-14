@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What type of dental insurance is available to students at Pennsylvania State University?",
+    "answer": "Individual, voluntary dental insurance is available through Gallagher Student Health & Special Risk."
+  },
+  {
+    "question": "Which network does the Dental Elect Plan offer access to?",
+    "answer": "The Dental Elect Plan offers access to the Ameritas Classic Network."
+  },
+  {
+    "question": "What is the yearly maximum benefit amount for the Dental Elect Plan?",
+    "answer": "The yearly maximum benefit amount is $1,000."
+  },
+  {
+    "question": "Can students choose a provider for vision coverage?",
+    "answer": "Yes, students can choose a provider from the EyeMed network to use vision coverage."
+  },
+  {
+    "question": "Where can students learn more about and enroll in the dental insurance plan?",
+    "answer": "Students can visit www.gallagherstudent.com/dental, choose Pennsylvania State University from the dropdown menu."
+  },
+  {
+    "question": "How are rates for the dental insurance determined?",
+    "answer": "Rates are determined based on zip code so students should use their local campus address when enrolling to ensure enrollment in the correct plan."
+  },
+  {
+    "question": "What percentage does the policy pay for basic services like bitewings X-rays, fillings, and other X-rays?",
+    "answer": "The policy pays 80% for basic services."
+  },
+  {
+    "question": "What is the deductible per person per calendar year for Types 2 and 3 services?",
+    "answer": "The deductible is $75 per person per calendar year for Types 2 and 3 services."
+  },
+  {
+    "question": "What is the difference between MAC and MAB in dental insurance claims?",
+    "answer": "With an in-network provider, your out-of-pocket costs will almost always be less because of contracted fees (MAC). With an out-of-network dentist, you pay the difference between what the plan pays (MAB) and the dentist's actual charge, which may result in higher out-of-pocket costs."
+  },
+  {
+    "question": "Who should students contact if they have questions about their dental insurance?",
+    "answer": "Students can call Ameritas Customer Service at 855-672-3232."
+  }
+]

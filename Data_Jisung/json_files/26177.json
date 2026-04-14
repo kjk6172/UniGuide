@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the easiest way to digitize written or drawn work?",
+    "answer": "Using a scanner is an easy way to get your written or drawn work into a digital format. If you are planning to digitize documents often, having a personal scanner will serve you well."
+  },
+  {
+    "question": "What features should I look for when purchasing a scanner?",
+    "answer": "If you are scanning multiple pages, look for a scanner that has an auto document feeder feature. Most All-in-One printers will allow you to scan directly to a USB memory device. If you want to save a step, look for a Scan-to-E-mail feature."
+  },
+  {
+    "question": "What is the cost of an All-in-One printer with scanning capabilities?",
+    "answer": "All-in-One printers (devices that include print, copy, scan, and sometimes fax capabilities) are relatively affordable at around $100-$150."
+  },
+  {
+    "question": "What should I do if I don't want to purchase a scanner?",
+    "answer": "Scanners are available at many public places, such as libraries, shipping stores (e.g., FedEx Kinkos, UPS Store), post offices, campus affiliated computer labs, etc. These locations may require you to pay for the use of their equipment."
+  },
+  {
+    "question": "How can I digitize hand-drawn work like formulas or illustrations?",
+    "answer": "An easy way to digitize hand drawn work such as formulas, equations, or illustrations is to draw or write on a graphics tablet, like a Wacom Intuos tablet."
+  },
+  {
+    "question": "How does a graphics tablet work?",
+    "answer": "Graphics tablets often come with software that can be installed on your computer. Many times, this software will include an application that will capture your drawings and allow you to save the file as an image or other file format (i.e. Adobe PDF)."
+  },
+  {
+    "question": "What is a simple method for integrating digital illustrations with assignments in Microsoft Word?",
+    "answer": "A simple method for integrating your new illustration with your assignments is to take the drawing file (as an image) and insert it into a Word document."
+  },
+  {
+    "question": "What should I do if I have written out my homework or quiz on a piece of paper and want to scan it using my tablet or phone?",
+    "answer": "There are several apps that are available for your tablet or phone that will allow you to scan your hand-written document. The 'scans' using these hand-held types of devices typically involve taking a picture of the document."
+  },
+  {
+    "question": "What are two items to monitor when scanning documents with a tablet or phone?",
+    "answer": "FILE SIZE: 'Scans' of documents that are simply photos will tend to be very large file sizes. CLARITY: Some cameras are better than others, and light conditions matter. If it can't be read, it can't be graded!"
+  }
+]

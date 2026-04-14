@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the first step in building a regression model according to the strategy outlined?",
+    "answer": "The first step is to establish a research hypothesis, design an appropriate experiment or experiments, identify variables of interest, what variable(s) will be the response, and what levels of the predictor variables you wish to cover in the study."
+  },
+  {
+    "question": "What should be done after collecting data?",
+    "answer": "Variable selection and screening should be performed, and the data should be cleaned for any bugs (e.g., entry errors)."
+  },
+  {
+    "question": "What type of regression model is often implemented?",
+    "answer": "Linear regression is often implemented, but there are numerous regression models and strategies for dealing with different data structures."
+  },
+  {
+    "question": "How can the adequacy of a fitted linear regression model be assessed?",
+    "answer": "The adequacy of a fitted linear regression model can be assessed by checking for normality of residuals, constant variance of residuals, linearity condition using residual plots, and independence of observations."
+  },
+  {
+    "question": "What should be done if outlying or influential data points are found?",
+    "answer": "Care should be taken with how these points are handled as they could be legitimate in how they were measured. Excluding such problematic points should only be done after careful consideration about if such points are recorded in error or are truly not representative of the data collected."
+  },
+  {
+    "question": "What is multicollinearity and why is it important to assess?",
+    "answer": "Multicollinearity refers to linear relationships amongst predictor variables. It can provide incorrect estimates as well as other issues, so it's important to assess."
+  },
+  {
+    "question": "What measures are discussed in this lesson for assessing the predictability and overall goodness-of-fit of a model?",
+    "answer": "Measures for assessing the predictability and overall goodness-of-fit of a model include those discussed in this Lesson."
+  },
+  {
+    "question": "What should be done if modifications to the model are necessary?",
+    "answer": "If modifications to the model are necessary, such as a different functional form or down-weighting certain observations, then return to Step 3."
+  },
+  {
+    "question": "What is discussed further in Lesson 11 and Lesson 12?",
+    "answer": "Lesson 11 discusses outlying or influential data points, while Lesson 12 discusses multicollinearity."
+  }
+]

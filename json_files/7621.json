@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the latest episode of ‘Growing Impact'?",
+    "answer": "The latest episode explores research using fiber optic cables to monitor environmental changes and seismic activity."
+  },
+  {
+    "question": "Who led the research project using fiber optic technology?",
+    "answer": "The research was led by Tieyuan Zhu, associate professor of geosciences at Penn State."
+  },
+  {
+    "question": "Where did the initial success of this research take place?",
+    "answer": "The initial success of this research took place in central Pennsylvania."
+  },
+  {
+    "question": "What kind of disturbances can the fiber optic technology detect?",
+    "answer": "The technology can detect disturbances such as ground strain, thunderstorms, flooding, sinkholes, human movement, earthquakes, and landslides."
+  },
+  {
+    "question": "How does the fiber optic technology work?",
+    "answer": "The technology works by sending continuous laser signals through the cables. When disturbances occur, the cable scatters the laser signal back to a receiving unit."
+  },
+  {
+    "question": "What is unique about the data collected by the fiber optic technology compared to traditional sensors?",
+    "answer": "The data collected by the fiber optic technology provides dense, real-time data collection that provides more data compared to traditional sensors that are sparse and spaced far apart."
+  },
+  {
+    "question": "What environmental change is Zhu and his team using the system to monitor in Alaska?",
+    "answer": "Zhu and his team are using the system to monitor permafrost melting in Alaska."
+  },
+  {
+    "question": "Why is the sensitivity of the laser important for this research?",
+    "answer": "The sensitivity of the laser can detect even the smallest changes, such as permafrost melting, which Zhu and his team are using this system to monitor."
+  },
+  {
+    "question": "Where is ‘Growing Impact' a podcast available?",
+    "answer": "'Growing Impact' is available on YouTube, Apple, Amazon, and Spotify."
+  },
+  {
+    "question": "Who funds the research projects featured in ‘Growing Impact'?",
+    "answer": "The research projects featured in ‘Growing Impact' are funded by a Penn State Institute of Energy and the Environment (IEE) seed grant."
+  }
+]

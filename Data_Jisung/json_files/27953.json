@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is STAT 250: Introduction to Biostatistics, offering 3 credits."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "Topics include statistical analysis, probability, distributions, and statistical inference for one- and two-sample problems."
+  },
+  {
+    "question": "What is the focus of STAT 250?",
+    "answer": "STAT 250 has an emphasis on applications and statistical techniques of particular relevance to the biological sciences."
+  },
+  {
+    "question": "What will students learn after completing this course?",
+    "answer": "Students who have successfully completed this course will understand basic concepts of probability and statistical inference, including common graphical and numerical data summaries; notions of sampling from a population of interest, including the sampling distribution of a statistic; construction and interpretation of confidence intervals, test statistics, and p-values; and connections between probabilistic concepts such as normal distributions and statistical inference."
+  },
+  {
+    "question": "What types of data will students recognize after completing this course?",
+    "answer": "Students will recognize various types of data appropriate for analysis with the methods taught in this course."
+  },
+  {
+    "question": "What software will students use to analyze real data?",
+    "answer": "Students will use statistical software to analyze real data."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in STAT 250?",
+    "answer": "The enforced prerequisite at enrollment is placement into MATH 21 or higher."
+  },
+  {
+    "question": "In which degree program does STAT 250 belong?",
+    "answer": "STAT 250 belongs to the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for STAT 250 in Critical and Analytical Thinking?",
+    "answer": "The GenEd Learning Objective for STAT 250 in Critical and Analytical Thinking has not been specified."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for STAT 250 in Key Literacies?",
+    "answer": "The GenEd Learning Objective for STAT 250 in Key Literacies has not been specified."
+  }
+]

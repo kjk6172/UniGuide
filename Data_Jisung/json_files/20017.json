@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was found in the drinking water on Penn State's University Park campus?",
+    "answer": "Elevated levels of lead were found in some residential buildings."
+  },
+  {
+    "question": "Who is at greatest risk from exposure to lead in drinking water?",
+    "answer": "Infants, young children, and pregnant women are at the greatest risk."
+  },
+  {
+    "question": "How can lead cause health problems?",
+    "answer": "Lead can cause damage to the brain and kidneys, interfere with the production of red blood cells, and lower IQ in children."
+  },
+  {
+    "question": "Where does lead usually come from in tap water?",
+    "answer": "Lead may enter tap water through the corrosion of plumbing materials such as lead pipes, copper pipes, and solder."
+  },
+  {
+    "question": "Does Penn State use lead piping anywhere on campus?",
+    "answer": "No, Penn State does not use lead piping anywhere on campus."
+  },
+  {
+    "question": "What are some steps to reduce exposure to lead in drinking water?",
+    "answer": "Run water for several minutes or until it becomes cold or reaches a steady temperature before using it for drinking or cooking, do not boil water to remove lead, consider purchasing bottled water or a water filter, and test your water for lead."
+  },
+  {
+    "question": "What percentage of samples had elevated levels of lead during the testing?",
+    "answer": "12.6 percent of the 103 tap water samples tested had readings with elevated levels."
+  },
+  {
+    "question": "Which apartment buildings have elevated levels of lead in their drinking water?",
+    "answer": "Nittany Apartments 2401, 4303, and 5708 have elevated levels of lead in their drinking water."
+  },
+  {
+    "question": "What is the EPA's action level for lead in drinking water?",
+    "answer": "The EPA's action level for lead in drinking water is 15 parts per billion (0.015 mg/l)."
+  },
+  {
+    "question": "What is Penn State doing to address the issue of elevated levels of lead in some residential buildings?",
+    "answer": "Penn State is developing a plan to test water in all buildings, instituting a public education program, conducting a corrosion control treatment study, and monitoring the water."
+  }
+]

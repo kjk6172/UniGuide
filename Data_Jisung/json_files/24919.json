@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Cloudflare Ray ID?",
+    "answer": "A Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does the 'Your IP:' section reveal?",
+    "answer": "The 'Your IP:' section reveals your public IP address, which is assigned to your device by your internet service provider."
+  },
+  {
+    "question": "How can I access hidden email addresses on a website protected by Cloudflare?",
+    "answer": "You cannot directly access hidden email addresses on a website protected by Cloudflare. They are intentionally hidden to prevent spam and malicious activity."
+  },
+  {
+    "question": "What does Cloudflare do for website security?",
+    "answer": "Cloudflare provides various security features such as DDoS protection, threat prevention, and encryption to enhance the overall security of a website."
+  }
+]

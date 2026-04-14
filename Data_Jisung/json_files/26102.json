@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the prerequisites for graduate courses in the Master of Applied Statistics program?",
+    "answer": "A foundation of basic statistical concepts is required as a prerequisite for all graduate courses in the Master of Applied Statistics program."
+  },
+  {
+    "question": "What topics are covered in the review materials for basic statistical concepts?",
+    "answer": "The review materials cover populations and parameters, confidence intervals, hypothesis testing procedures (including critical value approach and P-value approach), chi-square analysis, tests of proportion, power analysis, and tests of independence."
+  },
+  {
+    "question": "What is the importance of understanding both approaches in hypothesis testing?",
+    "answer": "It is important to understand both the P-value approach and the critical value approach in hypothesis testing as some students may have learned only one approach."
+  },
+  {
+    "question": "How can a student distinguish between a population and a sample?",
+    "answer": "A student should be able to distinguish between a population and a sample upon completion of this review of basic statistical concepts."
+  },
+  {
+    "question": "What is the general form of most confidence intervals?",
+    "answer": "Upon completion of this review, students should know the general form of most confidence intervals."
+  },
+  {
+    "question": "How can a student calculate a confidence interval for a population mean (µ)?",
+    "answer": "After completing this review, students should be able to calculate a confidence interval for a population mean (µ)."
+  },
+  {
+    "question": "What factors affect the length of the t-interval for the population mean (µ)?",
+    "answer": "Students should understand how different factors affect the length of the t-interval for the population mean (µ) upon completion of this review."
+  },
+  {
+    "question": "How does hypothesis testing relate to criminal trials conducted in the United States?",
+    "answer": "Upon completion of this review, students should understand the basic idea of hypothesis testing and how it is similar to that followed for criminal trials conducted in the United States."
+  },
+  {
+    "question": "What are the two types of errors that can occur whenever a hypothesis test is conducted?",
+    "answer": "Students should be able to distinguish between the two types of errors that can occur whenever a hypothesis test is conducted upon completion of this review."
+  },
+  {
+    "question": "How can power analysis be used in statistical testing?",
+    "answer": "Upon completion of this review, students should be able to determine if a test contains enough power to make a reasonable conclusion using power analysis and use power analysis to calculate the number of samples required to achieve a specified level of power."
+  }
+]

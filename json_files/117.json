@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a clinical research trial or study?",
+    "answer": "Clinical research is a scientific investigation to find out how a potential medication or treatment works in people. Through clinical research, researchers find new ways to prevent, detect, diagnose, control and treat illnesses."
+  },
+  {
+    "question": "Who participates in clinical research? Can I take part if I don't have a disease or condition?",
+    "answer": "Clinical research studies are available for people with specific diseases and for healthy people who want to help advance science. Every study identifies the specific characteristics that the participants must have in order to participate."
+  },
+  {
+    "question": "What are the benefits of participating and what happens if I participate?",
+    "answer": "There are no guaranteed personal benefits from participation in a clinical research study. Your involvement may help future patients and advance science and understanding of disease. Some studies may offer compensation for your time."
+  },
+  {
+    "question": "What does it cost me to participate?",
+    "answer": "Most studies cover the cost of examination and procedures for the study. This can include physical exams, doctor visits, study medications, laboratory tests, EKGs and more."
+  },
+  {
+    "question": "What if I no longer want to participate in a study?",
+    "answer": "Participating in a clinical trial or study is completely voluntary and you can leave the study at any time if you change your mind."
+  },
+  {
+    "question": "What do 'phases' mean in clinical trial listings?",
+    "answer": "Clinical trials for new medications will often list a 'phase' in their description. Phase 1 is an study in a small group of people to evaluate the drug's safety, determine how it works in the human body, and identify side effects. Phase 2 looks at how effective the drug is in a slightly larger group of people, and Phase 3 is done after early evidence suggests the drug is effective, including thousands of people."
+  },
+  {
+    "question": "Are clinical research studies safe? What about medication trials?",
+    "answer": "Being involved in a research study can be a big decision. The U.S. Food and Drug Administration (FDA) has numerous regulations in place to make research as safe as possible. In addition, Penn State College of Medicine has a Clinical Trials Office and a Human Research Protection Program to monitor studies and keep safety a top priority."
+  },
+  {
+    "question": "Are clinical research studies approved somehow? How do I know they're legitimate?",
+    "answer": "An Institutional Review Board (IRB) reviews and approves all studies. The IRB is made up of scientific and non-scientific members, administrators, and members of the public. IRB approval of all research is required by the U.S. Food and Drug Administration (FDA) to ensure protection of the rights and welfare of patients who are enrolled in clinical trials."
+  },
+  {
+    "question": "Do I definitely receive the experimental drug if I'm in the study?",
+    "answer": "In many cases, you may receive the study drug for a length of time, and a placebo for a certain length of time; or you may remain on your normal treatment while testing the new medication."
+  },
+  {
+    "question": "How do I know my personal information will be kept confidential?",
+    "answer": "Federal laws mandate that your personal information be kept confidential and that you be informed of all parties who will view that information. Typically, that could include the principal investigator, a study nurse and/or study coordinator, a representative of the study sponsor (such as a drug company), and occasionally a representative of the FDA."
+  }
+]

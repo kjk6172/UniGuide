@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the tiny, soft, flexible robot that can potentially find disaster victims or deliver medicine inside the body?",
+    "answer": "The name of the robot has not been officially given yet."
+  },
+  {
+    "question": "Who led the international team developing these adaptable robots?",
+    "answer": "An international team led by researchers at Penn State."
+  },
+  {
+    "question": "What is the main challenge in integrating sensors and electronics into flexible systems for soft robotics?",
+    "answer": "The biggest challenge was to make it smart, as most applications of soft robotics have been a one-way communication system that relies on external control."
+  },
+  {
+    "question": "How do these robots move through complex environments?",
+    "answer": "They move using hard magnetic materials embedded in their flexible structure, which allows them to respond predictably to an external magnetic field. By adjusting the field's strength and direction, researchers can control the robots' movements."
+  },
+  {
+    "question": "What is the principle factor in making these robots smarter?",
+    "answer": "The integration of flexible electronics enables their key features."
+  },
+  {
+    "question": "How does the team plan to refine the technology for applications such as medical use?",
+    "answer": "They plan to miniaturize the system to make it suitable for biomedical use, including creating a ‘robot pill'."
+  },
+  {
+    "question": "What are some potential future applications of these robots in vascular treatments?",
+    "answer": "If made smaller, they could be injected into blood vessels to treat cardiovascular diseases or deliver medication directly to affected areas."
+  },
+  {
+    "question": "Who can suggest a name for the robot?",
+    "answer": "Readers are invited to submit naming ideas to Huanyu. Cheng at huanyu.cheng@psu.edu."
+  },
+  {
+    "question": "Which organizations supported this research financially?",
+    "answer": "The National Research Foundation of South Korea and the Korea Institute of Science and Technology."
+  },
+  {
+    "question": "Who are some of the other authors of the study from Penn State?",
+    "answer": "Bowen Li, research assistant in engineering science and mechanics, and Ankan Dutta, doctoral student in mechanical engineering who is also affiliated with the Center for Neural Engineering."
+  }
+]

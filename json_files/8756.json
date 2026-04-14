@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the app?",
+    "answer": "Arts Ticket Center"
+  },
+  {
+    "question": "Which university's arts events tickets can be accessed through this app?",
+    "answer": "Penn State University Park"
+  },
+  {
+    "question": "What venues does the app support purchases from?",
+    "answer": "Penn State's Center for the Performing Arts, Centre Stage, and School of Music"
+  },
+  {
+    "question": "Can this app also be used for tickets from student organizations and community groups?",
+    "answer": "Yes, it supports purchases from University Park student organizations and State College community groups."
+  },
+  {
+    "question": "How can you open your mobile tickets or add them to your mobile wallet?",
+    "answer": "Instantly open your mobile tickets, or add them to your mobile wallet."
+  },
+  {
+    "question": "What can be managed through the app?",
+    "answer": "Purchases can be managed"
+  },
+  {
+    "question": "Can tickets be transferred to friends and family?",
+    "answer": "Yes, tickets can be transferred to friends and family."
+  },
+  {
+    "question": "What is the purpose of the Arts Pass?",
+    "answer": "The Arts Pass can be scanned at select workshops, free performances, and other arts engagements."
+  },
+  {
+    "question": "How can you capture and share your arts experiences using the app?",
+    "answer": "Capture and share the joy of your arts experiences by taking photos with themed overlays using the Arts Cam."
+  },
+  {
+    "question": "What steps are required to connect your Ticketmaster account?",
+    "answer": "Sign up or log in using your Ticketmaster account or associated email."
+  }
+]

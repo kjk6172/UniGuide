@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is named CHEM 210 Organic Chemistry I, and it offers 3 credits."
+  },
+  {
+    "question": "What are the fundamentals of organic chemistry that are taught in CHEM 210?",
+    "answer": "The fundamentals of organic chemistry taught in CHEM 210 include hierarchical bonding models (Lewis dot, valence bond, molecular orbital), Lewis acids and bases, conformational analysis and stereochemistry, functional groups and their reactivity (alkenes, alkynes, alkyl halides, dienes, aromatics, alcohols, and ethers), organic reaction mechanisms focusing on electrophiles and nucleophiles, and aromaticity."
+  },
+  {
+    "question": "What is the purpose of studying organic chemistry?",
+    "answer": "Organic chemistry is essential for many scientific disciplines, particularly those in the life, materials, and chemical sciences, as well as chemical engineering. The study of organic chemistry helps scientists understand the electronic structure and reactivity of simple and complex molecules."
+  },
+  {
+    "question": "What are the enforced prerequisites for CHEM 210?",
+    "answer": "The enforced prerequisite for CHEM 210 is either CHEM 112 or CHEM 112H."
+  },
+  {
+    "question": "Is CHEM 210 part of a two-semester organic chemistry sequence?",
+    "answer": "Yes, CHEM 210 is the first part of a two-semester organic chemistry sequence."
+  },
+  {
+    "question": "What topics are covered in the second semester of the organic chemistry sequence after CHEM 210?",
+    "answer": "The topics covered in the second semester of the organic chemistry sequence after CHEM 210 are not specified in the provided context."
+  },
+  {
+    "question": "What is the role of electrophiles and nucleophiles in organic reaction mechanisms taught in CHEM 210?",
+    "answer": "In CHEM 210, organic reaction mechanisms focus on electrophiles and nucleophiles. Electrophiles are electron-deficient species that accept electrons during a chemical reaction, while nucleophiles are electron-rich species that donate electrons."
+  },
+  {
+    "question": "What is the significance of aromaticity in organic chemistry?",
+    "answer": "Aromaticity is a concept taught in CHEM 210. It refers to certain cyclic molecules that have unique chemical and physical properties due to the delocalization of electrons in their structure."
+  },
+  {
+    "question": "What are some examples of functional groups covered in CHEM 210?",
+    "answer": "Examples of functional groups covered in CHEM 210 include alkenes, alkynes, alkyl halides, dienes, aromatics, alcohols, and ethers."
+  }
+]

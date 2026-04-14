@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the Biostatistics and Bioinformatics research group at Penn State focused on?",
+    "answer": "The Biostatistics and Bioinformatics research group at Penn State develops statistical and computational methods to address complex challenges across the life sciences, public health, and biomedical research. Their work spans bioinformatics, molecular biology, epidemiology, global health, and precision medicine."
+  },
+  {
+    "question": "What are some applications of the statistical methods developed by the group?",
+    "answer": "Applications range from understanding the spread of infectious diseases to analyzing large-scale genomic and population health data. The methods drive impactful discoveries in population health, medicine, and evolution."
+  },
+  {
+    "question": "What funding supports the group's work?",
+    "answer": "Their work is supported by the National Institutes of Health, the National Science Foundation, the Huck Institutes for the Life Sciences, U.S. Centers for Disease Control and Prevention, World Health Organization, Joint United Nations Programme on HIV/AIDS, among others."
+  },
+  {
+    "question": "Who are some of the key faculty members in the group?",
+    "answer": "Key faculty members include Le Bao, Francesca Chiaromonte, Mosuk Chow, Ephraim Hanks, Jung In Kim, Jia Li, Qunhua Li, Dennis Pearl, Justin Silverman, Hyebin Song, Yogasudha Veturi, and Lingzhou Xue."
+  },
+  {
+    "question": "What is the role of non-B DNA in mutation rates according to a recent study?",
+    "answer": "A recent study shows that DNA sequences that can fold into shapes other than the classic double helix (non-B DNA) tend to have higher mutation rates than other regions in the human genome. The elevated mutation rate in these sequences plays a major role in determining regional variation in mutation rates across the genome."
+  },
+  {
+    "question": "Who were the co-first authors of the non-B DNA study?",
+    "answer": "The co-first authors of the paper were Wilfried Guiblet, a graduate student at Penn State at the time of research and now a postdoctoral scholar at the National Cancer Institute, and another author."
+  },
+  {
+    "question": "Where was the non-B DNA study published?",
+    "answer": "The study was published in the journal Nucleic Acids Research."
+  },
+  {
+    "question": "What is the significance of deciphering patterns and causes of regional variation in mutation rates?",
+    "answer": "Deciphering these patterns is important both for understanding evolution and for predicting sites of new mutations that could lead to disease."
+  },
+  {
+    "question": "Who is Wilfried Guiblet currently working for?",
+    "answer": "Wilfried Guiblet is currently a postdoctoral scholar at the National Cancer Institute."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of SAP Concur?",
+    "answer": "SAP Concur is used to reimburse employees and non-employees for Travel and G&S expenses, and it's also used for Purchasing Card maintenance, requesting an increase or decrease in limits, or requesting a new purchasing card."
+  },
+  {
+    "question": "How can I access SAP Concur?",
+    "answer": "You can find instructions to login SAP Concur through the 'Quick Links' section on the website."
+  },
+  {
+    "question": "What are the CONUS and OCONUS Per Diem Rates in SAP Concur?",
+    "answer": "The CONUS (Continental United States) and OCONUS (Outside Continental United States) Per Diem Rates can be found on the SAP Concur website."
+  },
+  {
+    "question": "Where can I find 'How To' documents for tasks in SAP Concur?",
+    "answer": "You can access 'How To' documents providing step-by-step instructions for tasks in SAP Concur through the 'How To Docs' section."
+  },
+  {
+    "question": "What is the purpose of the Frequently Asked Questions (FAQ) section on the SAP Concur website?",
+    "answer": "The FAQ section on the SAP Concur website provides answers to common questions related to the platform."
+  },
+  {
+    "question": "What is the Procurement Search Tool in SAP Concur?",
+    "answer": "The Procurement Search Tool in SAP Concur is a tool that provides guidance on Expense Types."
+  },
+  {
+    "question": "How can I update SAP Concur approvers in Sailpoint IIQ?",
+    "answer": "Resources for updating SAP Concur approvers in Sailpoint IIQ can be found through the 'Update SAP Concur Approvers' button."
+  },
+  {
+    "question": "Does SAP Concur offer instructor-led training?",
+    "answer": "Yes, SAP Concur offers instructor-led training monthly for Travel and G&S, and quarterly for Request."
+  },
+  {
+    "question": "Where can I find How To Videos in SAP Concur?",
+    "answer": "You can view SAP Concur's How to Videos through the 'How To Videos' button. These are short videos based off of specific tasks."
+  },
+  {
+    "question": "What is the Crosswalk feature in SAP Concur?",
+    "answer": "The Crosswalk feature on the SAP Concur website helps map GL Accounts to Concur Expense Types."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the total error of prediction in the checking account example?",
+    "answer": "The total error of prediction in the checking account example is 14742."
+  },
+  {
+    "question": "What is the lack of fit sum of squares for the checking account example?",
+    "answer": "The lack of fit sum of squares for the checking account example is 13594."
+  },
+  {
+    "question": "What is the pure error sum of squares for the checking account example?",
+    "answer": "The pure error sum of squares for the checking account example is 1148."
+  },
+  {
+    "question": "In the checking account example, what percentage of the total error is due to lack of fit and not just random error?",
+    "answer": "Most of the error (SSE = 14742) is attributed to the lack of a linear fit (SSLF = 13594), which accounts for approximately 93.08%."
+  },
+  {
+    "question": "What is the equation of the regression line for the checking account example?",
+    "answer": "\\hat{y} = 50.7 + 0.49x"
+  },
+  {
+    "question": "In a different example where a line fits the data well, what percentage of the total error is due to lack of fit and not just random error?",
+    "answer": "In the example where a line fits the data well, very little of the total error (SSE = 45.1) is due to a lack of a linear fit (SSLF = 6.6). This accounts for approximately 14.89%."
+  },
+  {
+    "question": "What are the degrees of freedom associated with SSE, SSLF, and SSPE in the checking account example?",
+    "answer": "In the checking account example, the degrees of freedom associated with SSE is n - 2 (where n is the total number of data points), SSLF is c - 2 (where c is the number of distinct x-values), and SSPE is n - c."
+  },
+  {
+    "question": "What is the relationship between the degrees of freedom associated with SSE, SSLF, and SSPE in a linear regression model?",
+    "answer": "The degrees of freedom breakdown as: (n-2) = (c-2) + (n-c), where again c denotes the number of distinct x-values."
+  },
+  {
+    "question": "What is the basic idea behind decomposing the total error in a linear regression model?",
+    "answer": "The basic idea behind decomposing the total error is to break down the residual error (SSE) into two components: a component that is due to a lack of model fit (SSLF), and a component that is due to pure random error (SSPE)."
+  }
+]

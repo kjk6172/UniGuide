@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the dataset used in this example?",
+    "answer": "Not specified in the provided text"
+  },
+  {
+    "question": "How many variables are there in the dataset?",
+    "answer": "Four variables are mentioned: LeftArm, LeftFoot, HeadCirc, and nose."
+  },
+  {
+    "question": "Which two variables are used as predictors in the reduced model for Height?",
+    "answer": "LeftArm and LeftFoot"
+  },
+  {
+    "question": "What percentage of variation in Height can be explained by LeftFoot, but not by LeftArm?",
+    "answer": "Not specified in the provided text"
+  },
+  {
+    "question": "Which variables are removed from the model based on the general linear F-test?",
+    "answer": "HeadCirc and nose are removed from the model."
+  },
+  {
+    "question": "What is the test statistic for testing H0: β3 = β4 = 0?",
+    "answer": "F = 0.192"
+  },
+  {
+    "question": "What is the p-value for the test statistic F = 0.192 with df of 2 and 50?",
+    "answer": "p = 0.826"
+  },
+  {
+    "question": "What fraction of variation in Height can be explained by LeftArm, but not by LeftFoot?",
+    "answer": "Not specified in the provided text"
+  },
+  {
+    "question": "Which variables are used as predictors in the full model for Height?",
+    "answer": "LeftArm, LeftFoot, HeadCirc, and nose"
+  },
+  {
+    "question": "What is the SSE(X1, X2) value in this example?",
+    "answer": "SSE(X1, X2) = 240.18"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a run in the context of statistics?",
+    "answer": "In statistics, a run refers to a sequence of identical observations. In the Run Test, a run consists of either all '1's or all '0's."
+  },
+  {
+    "question": "How are runs determined when combining samples with different sizes?",
+    "answer": "Runs can be formed by inserting dividers into the spaces between observations. The number of ways to form a specific number of runs is calculated using combinations."
+  },
+  {
+    "question": "What is the probability of getting an even number of runs when combining samples with different sizes?",
+    "answer": "The probability of getting an even number of runs (2k) is given by: P(R = 2k) = 2 \binom{n_1-1}{k-1} \binom{n_2-1}{k-1} / \binom{n_1+n_2}{n_1}, where k is a positive integer."
+  },
+  {
+    "question": "What is the probability of getting an odd number of runs when combining samples with different sizes?",
+    "answer": "The probability of getting an odd number of runs (2k+1) is given by: P(R = 2k+1) = (\binom{n_1-1}{k} \binom{n_2-1}{k-1} + \binom{n_2-1}{k} \binom{n_1-1}{k-1}) / \binom{n_1+n_2}{n_1}, where k is a positive integer."
+  },
+  {
+    "question": "What is the Run Test used for?",
+    "answer": "The Run Test is used to test whether two samples are independent or not. It is particularly useful when the samples have different sizes."
+  },
+  {
+    "question": "How does the Run Test work?",
+    "answer": "The Run Test works by determining the number of runs in the combined sample and comparing it to a critical value from a table, which depends on the sizes of the original samples and the desired significance level."
+  },
+  {
+    "question": "What is the null hypothesis for the Run Test?",
+    "answer": "The null hypothesis for the Run Test is that the two samples are independent, meaning that their observations are not related in any way."
+  },
+  {
+    "question": "What is the alternative hypothesis for the Run Test?",
+    "answer": "The alternative hypothesis for the Run Test is that the two samples are dependent, meaning that there is a relationship between their observations."
+  },
+  {
+    "question": "How do you calculate the critical value for the Run Test?",
+    "answer": "The critical value for the Run Test can be found in tables or calculated using statistical software. It depends on the sizes of the original samples and the desired significance level."
+  },
+  {
+    "question": "What is the significance level for the Run Test?",
+    "answer": "The significance level for the Run Test is a probability value that represents the likelihood of obtaining the observed result or a more extreme result if the null hypothesis is true. Commonly used values are 0.05 and 0.01."
+  }
+]

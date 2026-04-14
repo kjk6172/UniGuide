@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the class that presents a broad range of tools for evaluating energy projects, technologies, and systems?",
+    "answer": "EME 501: Design Under Uncertainty in Energy and Mineral Systems"
+  },
+  {
+    "question": "How many credits is EME 501 worth?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What topics are covered in EME 504: Foundations in Sustainability Systems?",
+    "answer": "Theoretical background of sustainability issues and studies of sustainability systems."
+  },
+  {
+    "question": "What is the focus of EME 511: Interfacial Physical-Chemical Systems, Processes, and Measurements?",
+    "answer": "The boundary between two phases, referred to as the 'interface', and its properties in various energy, chemical, and mineral engineering processes."
+  },
+  {
+    "question": "What are some examples of interfacial phenomena relevant to energy conversion, mineral extraction, and oil recovery processes covered in EME 511?",
+    "answer": "Examples include liquid-liquid extraction, reaction at the interface (heterogeneous catalysis), or accumulation of a component from one of the bulk phases (e.g., adsorption)."
+  },
+  {
+    "question": "What topics are covered in EME 521: Mathematical Modeling of Energy and Mineral Systems?",
+    "answer": "Methods of modeling used for important physical and chemical phenomena involved in energy and mineral engineering systems, including finite element methods, integral methods, discontinuum methods, and computational fluid dynamics."
+  },
+  {
+    "question": "What is the prerequisite for EME 521?",
+    "answer": "EGEE 510"
+  },
+  {
+    "question": "What topics are covered in EME 522: Computational Methods for Electric Power Systems Analysis?",
+    "answer": "Formulation and solution methods for economic-engineering investment and operations problems for electric power systems, including economic dispatch, unit commitment, optimal power flow, generation capacity expansion, transmission expansion, and modeling of competitive electricity markets."
+  },
+  {
+    "question": "What solution methods are covered in EME 522?",
+    "answer": "Linear programming, mixed integer programming, decomposition methods for stochastic programming (e.g., Lagrangian Relaxation, Benders Decomposition), and mixed complementarity problems."
+  },
+  {
+    "question": "What is recommended for students before taking EME 522?",
+    "answer": "It is recommended that students be familiar with or have taken EME 501, IE 505, or an equivalent graduate-level course in math programming."
+  }
+]

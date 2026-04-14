@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the inverse of a matrix B if A is its inverse?",
+    "answer": "The matrix B is the inverse of matrix A if AB = BA = I. This can be denoted as B = A^-1 or A = B^-1."
+  },
+  {
+    "question": "What is the formula for the product of two matrices A and B when taking their inverse?",
+    "answer": "(AB)^-1 = B^-1 A^-1"
+  },
+  {
+    "question": "What is the formula for the determinant of the inverse of a matrix A?",
+    "answer": "det(A^-1) = 1/det(A) = det(A)^-1"
+  },
+  {
+    "question": "Under what conditions can a matrix have an inverse?",
+    "answer": "For a matrix A to have an inverse, it must be a square matrix and det(A) != 0. These invertible matrices are also called nonsingular matrices."
+  },
+  {
+    "question": "What happens when the determinate of a matrix is zero?",
+    "answer": "When the determinate of a matrix A is zero, the matrix A is not invertible."
+  },
+  {
+    "question": "How can you calculate the inverse of a 2x2 matrix using the given formula?",
+    "answer": "A^-1 = (1/(a\\_1,1 * a\\_2,2 - a\\_1,2*a\\_2,1)) * ((a\\_2,2) - a\\_1,2)   (-a\\_2,1)     (a\\_1,1)"
+  },
+  {
+    "question": "What is the Gauss-Jordan Algorithm and why is it useful for finding matrix inverses?",
+    "answer": "The Gauss-Jordan Algorithm is a method used to find the inverse of a matrix. It can be quite complicated, so usually one relies upon a computer or calculator to find the matrix inverse."
+  },
+  {
+    "question": "What is an example of a 2x2 matrix and its inverse calculated using the given formula?",
+    "answer": "A = [[4, 5], [-2, 1]], A^-1 = [(1/14), (-5/14); (2/14), (4/14)]"
+  },
+  {
+    "question": "What is the condition for a matrix to be invertible based on its determinate?",
+    "answer": "For a matrix A to be invertible, its determinate must be nonzero."
+  }
+]

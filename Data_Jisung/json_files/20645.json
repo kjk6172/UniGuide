@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the 17 Elements of the Process Safety Management (PSM) Program at The Pennsylvania State University?",
+    "answer": "The 17 Elements include: Management System, Process Safety Information, Process Hazard Analysis, Management System to Address Action Items, Process Hazard Analysis Review, Employee Participation, Operating Procedures, Emergency Preparedness, Training and Assessment, Contractor Management, Mechanical Integrity, Maintenance Systems, Pre-Startup Safety Review, Management of Change, Incident Investigation, Compliance Audits, and Trade Secrets."
+  },
+  {
+    "question": "What is the purpose of the Management System in the PSM Program?",
+    "answer": "The Management System serves as the framework to effectively manage and operate highly hazardous operations within The Pennsylvania State University's PSM Program."
+  },
+  {
+    "question": "What is Process Safety Information in the context of the PSM Program?",
+    "answer": "Process Safety Information refers to the collection, maintenance, and use of information to manage the hazards associated with highly hazardous chemicals."
+  },
+  {
+    "question": "What is a Process Hazard Analysis (PHA) in the context of the PSM Program?",
+    "answer": "A Process Hazard Analysis is a systematic review of a process or facility to identify and evaluate potential hazards, and determine appropriate risk management strategies."
+  },
+  {
+    "question": "What is the purpose of the Employee Participation element in the PSM Program?",
+    "answer": "Employee Participation aims to encourage active involvement of employees in the identification, evaluation, and resolution of process safety issues."
+  },
+  {
+    "question": "What are Operating Procedures in the context of the PSM Program?",
+    "answer": "Operating Procedures provide detailed instructions for the safe operation of processes or facilities that handle highly hazardous chemicals."
+  },
+  {
+    "question": "What is the purpose of Emergency Preparedness in the PSM Program?",
+    "answer": "Emergency Preparedness aims to ensure that appropriate plans, procedures, and resources are in place to respond effectively to emergencies involving highly hazardous chemicals."
+  },
+  {
+    "question": "What is the purpose of Training and Assessment in the PSM Program?",
+    "answer": "Training and Assessment aims to ensure that employees are adequately trained and competent to perform their duties related to processes or facilities that handle highly hazardous chemicals."
+  },
+  {
+    "question": "What is Contractor Management in the context of the PSM Program?",
+    "answer": "Contractor Management aims to ensure that contractors working on processes or facilities that handle highly hazardous chemicals are adequately trained and follow appropriate safety procedures."
+  },
+  {
+    "question": "What is Mechanical Integrity in the context of the PSM Program?",
+    "answer": "Mechanical Integrity refers to the ongoing inspection, testing, maintenance, and repair of equipment and systems that handle highly hazardous chemicals to ensure their reliability and safety."
+  }
+]

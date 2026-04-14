@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the lab where the research is conducted?",
+    "answer": "E-Bio-E Lab at Penn State University"
+  },
+  {
+    "question": "Which disciplines does the research span at E-Bio-E Lab?",
+    "answer": "electronics, micro- and nanofabrication, data analytics, electrochemistry, analytical chemistry, materials science, and biology"
+  },
+  {
+    "question": "What are some examples of biomedical applications the lab is working on?",
+    "answer": "innovate new devices and analytical platforms for biomedical applications"
+  },
+  {
+    "question": "What is the title of the research paper about human-robot interaction using strain sensor arrays?",
+    "answer": "Human-Robot Interaction using Skin-Conformal Strain Sensor Arrays"
+  },
+  {
+    "question": "What is the method used for rapid detection of SARS-CoV-2 virions in the research paper?",
+    "answer": "Evaporation-Enhanced Redox Cycling"
+  },
+  {
+    "question": "Which journal's front cover features a research from E-Bio-E Lab about Multi-Electrode Extended Gate Field Effect Transistors?",
+    "answer": "ACS Applied Materials and Interfaces"
+  },
+  {
+    "question": "What is the focus of the research paper titled 'Ultrasensitive Detection of Viral Infections using Laser Induced Graphene'?",
+    "answer": "Detection of viral infections"
+  },
+  {
+    "question": "What is the subject of the research paper titled 'Real Time Study of α-Synuclein Aggregation with Electrochemical Chips'?",
+    "answer": "Studying α-Synuclein aggregation"
+  },
+  {
+    "question": "What is the purpose of the research paper titled 'Multiplexing using a Single Electrode - Beyond Conventional Electrochemical Sensing'?",
+    "answer": "Developing machine learning-powered multimodal sensors"
+  },
+  {
+    "question": "What is the subject of the research paper titled 'Advanced Sensors based on 2D Materials'?",
+    "answer": "Development of advanced sensors based on 2D materials"
+  }
+]

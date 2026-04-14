@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the focus of Dongwon Lee's research in the Penn State Information Knowledge and wEb (PIKE) Lab?",
+    "answer": "The focus of Dongwon Lee's research in the Penn State PIKE Lab is determining the integrity of online information, particularly text, given the increasing use of generative artificial intelligence tools."
+  },
+  {
+    "question": "Why is it important to determine the source of AI-generated content?",
+    "answer": "It's critical to know whether something has been written by a human, by AI, or by some kind of hybrid, especially in situations involving privacy and security, as well as in cases where decisions are based on the information and its truthfulness."
+  },
+  {
+    "question": "How accurately can humans distinguish between AI-generated and human-written text?",
+    "answer": "Humans can only distinguish AI-generated text about 53% of the time, even with training or working as a team. On the other hand, the best AI solution achieves 85% to 95% accuracy."
+  },
+  {
+    "question": "What is the solution developed by Dongwon Lee's lab for detecting AI-generated text?",
+    "answer": "The solution is a binary classifier, a machine learning algorithm that categorizes data into two mutually exclusive groups based on a classification rule. Text is presented, and the software analyzes it to give a yes or no answer as to whether the content was written by a human or made with AI."
+  },
+  {
+    "question": "How does the solution developed by Dongwon Lee's lab work?",
+    "answer": "The solution works by identifying language patterns that differ from what human writers typically use. When the classifier identifies such differences, it deduces that the text is more likely made by AI."
+  },
+  {
+    "question": "How will the solutions address the evolving improvements in AI content generation?",
+    "answer": "The solutions will need to adapt as generative AI tools improve, fine-tuning state-of-the-art neural network models to maintain accuracy. However, there is a challenge in understanding why the AI model operates effectively for mission-critical tasks."
+  },
+  {
+    "question": "What is GPTZero and what is Dongwon Lee's collaboration with them?",
+    "answer": "GPTZero is a startup that focuses on AI text detection. Dongwon Lee recently started a research collaboration with GPTZero, and one of their first joint initiatives will be developing an industry standard longitudinal benchmark for AI detection models."
+  },
+  {
+    "question": "What are the potential harms caused by fake news or misinformation?",
+    "answer": "Potential harms caused by fake news or misinformation include causing harm in health, military, and political sectors, as well as in education where students may use AI as a substitute for learning."
+  },
+  {
+    "question": "What advice does Dongwon Lee give regarding the veracity of content encountered online?",
+    "answer": "Dongwon Lee advises being mindful about the veracity of the content encountered online, asking oneself if what is read makes sense, and checking sources to see if it's true or not."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of data mining and statistical learning methods?",
+    "answer": "The focus of data mining and statistical learning methods is understanding large, complex datasets. In some cases, the goal is to build models that predict a quantitative or qualitative output based on a collection of inputs. In others, the goal is simply to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What does this course take an applied approach to understand?",
+    "answer": "This course takes an applied approach to understanding the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in data mining, statistical learning, and machine learning."
+  },
+  {
+    "question": "What is univariate linear modeling?",
+    "answer": "Univariate linear modeling is a method used in statistics that involves building models with one dependent variable (output) and one or more independent variables (inputs)."
+  },
+  {
+    "question": "What are multivariate methods?",
+    "answer": "Multivariate methods are statistical techniques used to analyze multiple dependent variables simultaneously. These methods can help identify relationships between multiple variables."
+  },
+  {
+    "question": "What is the focus of machine learning in this context?",
+    "answer": "In this context, machine learning refers to computational algorithms that enable computers to learn from and make decisions or predictions based on data. The goal is to create models that can accurately predict outcomes based on input variables."
+  },
+  {
+    "question": "What makes time series data intriguing yet complicated?",
+    "answer": "Time series data are intriguing because they provide information over time, which can reveal trends and patterns. However, they are complicated due to the complexities involved in analyzing such data and making predictions or forecasts."
+  },
+  {
+    "question": "What type of data is commonly found in our daily lives?",
+    "answer": "Time series data, such as financial, medical, or weather-related data, are quite frequently found in much of our daily lives."
+  },
+  {
+    "question": "What will this course provide students with regarding time series methods?",
+    "answer": "This course will provide students with a basic understanding of the nature and basic processes used to analyze time series data. However, it is important to note that this is just a first step in being able to confidently understand trends within a set of data and make predictions or forecasts."
+  },
+  {
+    "question": "What software is used for modeling in this course?",
+    "answer": "The software used for modeling in this course is R."
+  },
+  {
+    "question": "What are time series methods in the context of this course?",
+    "answer": "Time series methods, in the context of this course, refer to statistical and computational techniques used to analyze data that has been collected over time."
+  }
+]

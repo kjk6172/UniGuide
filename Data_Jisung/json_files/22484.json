@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the study about?",
+    "answer": "The study demonstrates that machine learning can be a cost-effective tool for monitoring sequestered carbon dioxide (CO2), overcoming a hurdle for the burgeoning technology aimed at combating climate change."
+  },
+  {
+    "question": "Where was the research conducted?",
+    "answer": "The research was conducted at Penn State."
+  },
+  {
+    "question": "What is carbon sequestration and why is it important?",
+    "answer": "Carbon sequestration is a process of storing greenhouse gases, such as CO2, deep in the earth. It could potentially bridge some areas of transportation and manufacturing that are more difficult to shift to carbon neutral sources because the greenhouse gases can be stored for hundreds of years. However, the technology is costly."
+  },
+  {
+    "question": "What is the significance of this new approach?",
+    "answer": "This new approach shows machine learning can create efficient, cost-effective solutions to better monitor stored CO2 with a small amount of seismic data. These solutions can be processed within seconds, at a fraction of the cost of traditional seismic monitoring methods."
+  },
+  {
+    "question": "How did the researchers overcome the limitation of having only one seismic source?",
+    "answer": "Researcher Zi Xian Leong explored machine learning as a means to overcome the limitation posed by having only a single seismic source. He trained the machine learning algorithm by feeding in training datasets which encompassed the geology of its surrounding area, rock physics and fluid dynamics for liquefied CO2."
+  },
+  {
+    "question": "How does the machine learning approach speed up the process for detection?",
+    "answer": "The machine learning approach can reliably predict how the CO2 behaved across the site with only the data from the single source, making it faster to detect changes in movement of the CO2."
+  },
+  {
+    "question": "Can this method be used for storing other gases?",
+    "answer": "Yes, the method could potentially be used for storing other gases, such as hydrogen, or also spotting inefficiencies in geothermal power generation."
+  },
+  {
+    "question": "Who funded this research?",
+    "answer": "This research was funded by the U.S. Department of Energy (DOE)."
+  },
+  {
+    "question": "Who contributed to this research apart from Penn State researchers?",
+    "answer": "Alexander Sun, of the University of Texas at Austin, also contributed to this research."
+  },
+  {
+    "question": "When was the research published?",
+    "answer": "The research was detailed in the International Journal of Greenhouse Gas Control."
+  }
+]

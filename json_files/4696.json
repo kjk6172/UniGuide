@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Enrollment Information section about on the academic website?",
+    "answer": "It provides information related to enrollment, including registration, adding and dropping courses, auditing courses, affirming identity, dual credit, LionPath login, non-degree summer and fall/spring enrollment, searching for classes, veterans, leaving the university, re-enrollment, academic calendar, change of campus, commencement, credit by exam, diploma, transcript and graduation information, faculty senate petition, final examination schedule, prior learning assessment (PLA), student forms, procedures, and resources, and undergraduate bulletin."
+  },
+  {
+    "question": "Where can I find information about the Fall and Spring Academic Calendar on the academic website?",
+    "answer": "Under the Academic Information section."
+  },
+  {
+    "question": "What is the purpose of the Undergraduate Bulletin in the academic website?",
+    "answer": "It provides information about undergraduate programs, policies, and procedures."
+  },
+  {
+    "question": "Where can I find information about adding or dropping courses on the academic website?",
+    "answer": "Under the Registration section, specifically Adding, Dropping, and Auditing Courses."
+  },
+  {
+    "question": "What is the process for a Prior Learning Assessment (PLA) on the academic website?",
+    "answer": "Information can be found under Student Forms, Procedures, and Resources."
+  },
+  {
+    "question": "Where can I find information about searching for classes on the academic website?",
+    "answer": "Under Search for Classes."
+  },
+  {
+    "question": "What is the process for a Faculty Senate Petition on the academic website?",
+    "answer": "Information can be found under Student Forms, Procedures, and Resources."
+  },
+  {
+    "question": "Where can I find information about Dual Credit on the academic website?",
+    "answer": "Under Enrollment Information."
+  },
+  {
+    "question": "What is the process for changing my campus on the academic website?",
+    "answer": "Information can be found under Change of Campus."
+  },
+  {
+    "question": "Where can I find information about graduation, diplomas, and transcripts on the academic website?",
+    "answer": "Under Diploma, Transcript and Graduation Information."
+  }
+]

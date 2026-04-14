@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is PHYS 251 Introductory Physics II, offering 4 credits."
+  },
+  {
+    "question": "Which topics are covered in this course?",
+    "answer": "Topics covered include classical electricity and magnetism, optics, modern physics, electric charge and fields, electrical potential and energy, electric currents and resistance, direct current (DC) circuits, magnetism, electromagnetic induction, applications to devices, electromagnetic waves, light and geometrical optics, wave nature of light, basic optical instruments, basics of quantum mechanics, applications of quantum theory to atoms, molecules, and solids, nuclear physics and radioactivity, applications of nuclear energy and radiation."
+  },
+  {
+    "question": "What are the Bachelor of Arts degree requirements for this course?",
+    "answer": "The course meets the Bachelor of Arts degree requirements. The mathematical prerequisites for this course (and the prerequisite PHYS 250) are mathematics at the level of algebra and trigonometry."
+  },
+  {
+    "question": "What is the purpose of taking this course?",
+    "answer": "The course aims to provide students with a working knowledge of the elementary physics principles, enhance their conceptual understanding of physical laws, increase their problem-solving abilities, and apply these skills to physical systems, especially as applied to everyday phenomena and to the life sciences."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisite at enrollment is PHYS 250 or PHYS 211."
+  },
+  {
+    "question": "What GenEd learning objectives does this course fulfill?",
+    "answer": "This course fulfills the GenEd learning objectives of Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What is the format of the course at different campuses?",
+    "answer": "The exact model of instruction varies at different campuses due to different resources and class sizes. Students attend several class meetings including at least one lab or activity period per week."
+  },
+  {
+    "question": "What activities are students expected to perform in this course?",
+    "answer": "Students perform laboratory experiments, discuss their results, and write up their conclusions in weekly lab reports."
+  },
+  {
+    "question": "Is PHYS 251 a continuation of another course?",
+    "answer": "Yes, PHYS 251 is a continuation of the first-semester course PHYS 250."
+  },
+  {
+    "question": "What mathematical proficiency level is required for this course?",
+    "answer": "The mathematical prerequisites for this course (and the prerequisite PHYS 250) are mathematics at the level of algebra and trigonometry."
+  }
+]

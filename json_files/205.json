@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the law school?",
+    "answer": "Penn State Dickinson Law"
+  },
+  {
+    "question": "How can I receive more information about the J.D. program?",
+    "answer": "By completing this form."
+  },
+  {
+    "question": "What information is required to complete the form?",
+    "answer": "First Name, Last Name, and Primary Email."
+  },
+  {
+    "question": "Is it necessary to provide a cell phone number?",
+    "answer": "No, but it can be provided."
+  },
+  {
+    "question": "What action should I take after submitting the form?",
+    "answer": "Wait for more information about the J.D. program."
+  },
+  {
+    "question": "Is registration required to proceed with the J.D. program?",
+    "answer": "No, but registration is required to attend a session."
+  },
+  {
+    "question": "How can I register for a session?",
+    "answer": "By checking the box for a single session or selecting a date for a recurring session."
+  },
+  {
+    "question": "What happens after registering for a session?",
+    "answer": "You will receive information about the session."
+  },
+  {
+    "question": "Is it possible to provide a preferred name?",
+    "answer": "Yes, you can provide a preferred name."
+  },
+  {
+    "question": "What is the purpose of the 'Please Register for a Session' message?",
+    "answer": "It informs that registration for at least one session is required to proceed."
+  }
+]

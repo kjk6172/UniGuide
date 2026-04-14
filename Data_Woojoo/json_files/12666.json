@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What information is required for the Alumni Notes submission form under 'Name'?",
+    "answer": "The name of the alumnus/a"
+  },
+  {
+    "question": "What information is required for the Alumni Notes submission form under 'Graduation Year'?",
+    "answer": "The graduation year of the alumnus/a"
+  },
+  {
+    "question": "What is the purpose of the 'Contact Email' field in the Alumni Notes submission form?",
+    "answer": "To provide a contact email for the alumnus/a"
+  },
+  {
+    "question": "What are some examples of majors listed on the Alumni Notes submission form?",
+    "answer": "Advertising/Public Relations, Broadcast/Cable, Broadcast Journalism, Film Production, Film-Video, Mass Communication, Media Studies, Journalism, Print Journalism, Photojournalism, Telecommunications, Telecommunications and Media Industries"
+  },
+  {
+    "question": "What is the purpose of the 'Category' field in the Alumni Notes submission form?",
+    "answer": "To categorize the note as either 'Personal' or 'Work'"
+  },
+  {
+    "question": "What kind of information can be included in the 'Note' section of the Alumni Notes submission form?",
+    "answer": "Details about personal or work-related achievements, updates, or milestones"
+  },
+  {
+    "question": "Is a photo required for the Alumni Notes submission form?",
+    "answer": "A photo can be included but is not required"
+  },
+  {
+    "question": "Where is the 'Photo' field located in the Alumni Notes submission form?",
+    "answer": "The 'Photo' field is provided for uploading a photo, if desired"
+  },
+  {
+    "question": "What is the purpose of the Alumni Notes submission form?",
+    "answer": "To allow alumni to share updates and achievements with their alma mater"
+  },
+  {
+    "question": "Who can submit notes through the Alumni Notes submission form?",
+    "answer": "Alumni of the institution"
+  }
+]

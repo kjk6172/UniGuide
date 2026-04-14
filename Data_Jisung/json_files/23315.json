@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities of the website."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some parts or all of x.com may not function properly, and users might encounter error messages asking them to enable JavaScript or switch to a supported browser."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The Help Center on x.com lists the supported browsers, but specific details were not provided in the context given."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may potentially cause issues on x.com, leading to problems with accessing or using certain features of the website."
+  },
+  {
+    "question": "How can users resolve issues caused by privacy-related extensions on x.com?",
+    "answer": "Users can try disabling their privacy-related extensions and then reattempt to use x.com. If the issue persists, they may need to consider using a different browser or extension."
+  },
+  {
+    "question": "What is the copyright information for x.com?",
+    "answer": "The copyright information for x.com states that it belongs to X Corp., as indicated by © 2025 X Corp."
+  },
+  {
+    "question": "What does 'Something went wrong' mean on x.com?",
+    "answer": "When users encounter the message 'Something went wrong' on x.com, it indicates that there was an issue or error during their interaction with the website."
+  },
+  {
+    "question": "What is the purpose of the 'Try again' button on x.com?",
+    "answer": "The 'Try again' button on x.com allows users to attempt accessing or using the website again after encountering an error or issue."
+  },
+  {
+    "question": "What information can be found in the Help Center on x.com?",
+    "answer": "The Help Center on x.com provides various resources and information, such as guidelines for using the website, troubleshooting tips, and a list of supported browsers."
+  },
+  {
+    "question": "What is the purpose of the 'Imprint' link on x.com?",
+    "answer": "The 'Imprint' link likely leads to information about X Corp., such as its legal address, contact details, and other relevant company information."
+  }
+]

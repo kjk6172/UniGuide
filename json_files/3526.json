@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Why is it important to participate in an election?",
+    "answer": "Participating in any election is important because it is one of our most fundamental rights as citizens and an opportunity to influence governance. This election is particularly important as we are choosing a president for the next four years."
+  },
+  {
+    "question": "Why is Pennsylvania important in the 2024 presidential election?",
+    "answer": "Pennsylvania is important because the Electoral College math suggests that it will be hard for either candidate to win the White House if they lose Pennsylvania. The elections in 2016 and 2020 were decided by close margins, and the win this year seems likely to be very close again."
+  },
+  {
+    "question": "Why is voting considered such a privilege?",
+    "answer": "Voting is our most fundamental right and responsibility as citizens. Historically, when a citizen loses their right to vote, it is referred to as ‘civil death.' Engaging in the electoral process is key to having a say in decisions that affect us all."
+  },
+  {
+    "question": "What is the Electoral College?",
+    "answer": "The Electoral College is the method by which we choose the president and vice president of the United States. Each state receives electoral votes based on their total members of the U.S. House and Senate, with a minimum of 3 votes for the District of Columbia."
+  },
+  {
+    "question": "How many electoral votes does Pennsylvania have in the 2024 election?",
+    "answer": "Pennsylvania has 19 electoral votes in the 2024 election."
+  },
+  {
+    "question": "What is required to be elected president through the Electoral College?",
+    "answer": "A candidate needs to receive at least 270 electoral votes — more than half the total 538 — to be elected president."
+  },
+  {
+    "question": "How does the election certification process work?",
+    "answer": "States each have their own processes by which the votes cast in county polling locations are counted, first by the counties, then transmitted to and certified by the state. Once the state certifies the final vote tallies, the slate of electors representing the winning candidate are appointed and cast their official electoral votes that are then transmitted to Congress for counting."
+  },
+  {
+    "question": "What happens if no one receives 270 electoral votes?",
+    "answer": "If no one receives 270 votes, then the U.S. House of Representatives decides the president. However, this has never happened."
+  },
+  {
+    "question": "Who chooses the vice president in the Electoral College process?",
+    "answer": "The vice presidential choice is tied to the choice for president."
+  }
+]

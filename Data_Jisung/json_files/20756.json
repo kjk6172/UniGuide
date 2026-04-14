@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the main purpose of Penn State's digital building automation systems?",
+    "answer": "The main purpose of Penn State's digital building automation systems is to keep campus buildings operating at peak performance, maintain safe and comfortable room environments, protect critical resources such as research, servers, animals, and ice cream, and help save energy."
+  },
+  {
+    "question": "How many buildings on the University Park campus are connected to and controlled by a building automation system?",
+    "answer": "More than 350 buildings on the University Park campus are connected to and controlled by a building automation system."
+  },
+  {
+    "question": "Which Penn State campuses, apart from University Park, also use digital automation systems for managing building settings?",
+    "answer": "Penn State campuses across the state, including Harrisburg, Altoona, Erie, and The Behrend College, also use digital automation systems for managing building settings."
+  },
+  {
+    "question": "What is the role of the automated systems' graphic computer interfaces?",
+    "answer": "The automated systems' graphic computer interfaces make it easy to visualize real-time building data and make decisions about energy use."
+  },
+  {
+    "question": "How has Penn State reduced its electricity consumption and greenhouse gas emissions with the help of building automation systems?",
+    "answer": "Penn State has reduced its electricity consumption by 20 percent and greenhouse gas emissions by 18 percent, lowering them to below 2005 levels, despite a 2 million square foot increase in building space."
+  },
+  {
+    "question": "What is the role of intelligent chip technology in today's building automation systems?",
+    "answer": "Intelligent chip technology allows for controlling one thermostat or dimming one light in one room, which helps reduce energy use significantly."
+  },
+  {
+    "question": "How do the smart systems know when something is wrong?",
+    "answer": "The smart systems trigger a virtual alarm if a temperature in a room is too warm or a water pump isn't working based on established set points, run time schedules, and program sequences."
+  },
+  {
+    "question": "What is the role of operators at the central control station?",
+    "answer": "Operators at the central control station monitor and troubleshoot issues remotely, sift through thousands of alarms daily, and send analysts or technicians to fix software or hardware problems."
+  },
+  {
+    "question": "What is the environmental impact of the building automation systems for Penn State's future?",
+    "answer": "The environmental impact of the building automation systems is considered crucial for Penn State's future, as they are integral to achieving energy reduction and conservation goals."
+  }
+]

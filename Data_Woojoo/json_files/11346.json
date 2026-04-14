@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the listserv?",
+    "answer": "The name of the listserv is AU-L."
+  },
+  {
+    "question": "Who created this listserv?",
+    "answer": "This listserv was created by whv on 6/1/2000."
+  },
+  {
+    "question": "What is the purpose of the AU-L listserv?",
+    "answer": "The purpose of the AU-L listserv is to facilitate communication between active and alumni members of Parmi Nous, the oldest senior honor society at The Pennsylvania State University."
+  },
+  {
+    "question": "Where can I find the email address for the owners of the AU-L listserv?",
+    "answer": "The email addresses for the owners of the AU-L listserv can be found by following the style provided in the context, with one owner per line, beginning with the Owner keyword, their email address, a space, and their name in parenthesis."
+  },
+  {
+    "question": "Where is the LISTSERV home page located?",
+    "answer": "The LISTSERV home page is located at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains this service?",
+    "answer": "This service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems daily?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What should I do if I have comments or questions about this service?",
+    "answer": "Direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Where can I find the privacy and legal statements for this service?",
+    "answer": "The privacy and legal statements can be found on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who holds the copyright for this service?",
+    "answer": "The Pennsylvania State University holds the copyright for this service."
+  }
+]

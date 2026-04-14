@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course-numbering system at Penn State?",
+    "answer": "Courses are numbered from 1 to 399 for undergraduate general courses, 400 to 499 for advanced undergraduate courses, 500 to 699 and 800 to 899 for graduate courses, 700-799 for medical courses, 900-999 for law courses, and common course numbers have been set up for first-year seminar, research project, internship, independent studies, special topics, foreign studies, graduate common courses, thesis research, Ph.D. dissertation, supervised experience in college teaching, foreign academic experience, colloquium, capstone experience, internship, individual studies, special topics, foreign studies with professional orientation, and course attributes and suffixes."
+  },
+  {
+    "question": "What are the undergraduate courses at Penn State?",
+    "answer": "Undergraduate courses (1 to 399) are general courses accepted in fulfillment of requirements for the bachelor's degrees. These courses are described in the Undergraduate Courses section."
+  },
+  {
+    "question": "What are advanced undergraduate courses at Penn State?",
+    "answer": "Advanced undergraduate courses (400 to 499) are courses open to graduate students and to juniors and seniors, and with the special written permission of the head of the department or the chair of the program sponsoring the course, to qualified students in earlier semesters. These courses are described in the Undergraduate Courses section."
+  },
+  {
+    "question": "What are graduate courses at Penn State?",
+    "answer": "Graduate courses (500 to 699; 800 to 899) are courses restricted to students registered in the J. Jeffrey and Ann Marie Fox Graduate School, seniors with an average of at least 3.50 (500- and 800-level only; excludes 600-level), and other students who have been granted permission to enroll by the dean of the Fox Graduate School. These courses are described in the Graduate Courses section."
+  },
+  {
+    "question": "What are medical courses at Penn State?",
+    "answer": "Medical courses (700-799) are courses restricted to students registered in the College of Medicine. These courses are described in the College of Medicine Courses section."
+  },
+  {
+    "question": "What are law courses at Penn State?",
+    "answer": "Law courses (900-999) are courses restricted to students registered in Penn State Law and Dickinson Law. These courses are described in the Penn State Law Courses section and Dickinson Law Courses section."
+  },
+  {
+    "question": "What are common course numbers at Penn State?",
+    "answer": "Common course numbers for which students may register have been set up for first-year seminar, research project, internship, independent studies, special topics, foreign studies, graduate common courses, thesis research, Ph.D. dissertation, supervised experience in college teaching, foreign academic experience, colloquium, capstone experience, internship, individual studies, special topics with professional orientation, foreign studies with professional orientation, and course attributes and suffixes."
+  },
+  {
+    "question": "What are the course attributes and suffixes at Penn State?",
+    "answer": "Attributes and attribute values are course designations that are used to define specific characteristics for courses. Suffixes are letters that follow a course number and allow for easier identification of a course's characteristics. Not all attributes and characteristics are captured in available suffixes, and suffixes are not the feature used to determine if a course satisfies a requirement."
+  },
+  {
+    "question": "What is the purpose of the General Education Requirements at Penn State?",
+    "answer": "The General Education Requirements aim to provide students with a broad foundation in arts, humanities, natural science, world cultures, quantification, and social and behavioral sciences."
+  },
+  {
+    "question": "What are the Arts Courses at Penn State?",
+    "answer": "Arts courses are approved to satisfy General Education Requirements. The list of arts courses is updated periodically throughout the academic year."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of Lesson 23 in this academic context?",
+    "answer": "Lesson 23 focuses on introducing Bayesian statistics, providing a brief overview and dabbling in its methods."
+  },
+  {
+    "question": "How much time would it take to fully study Bayesian statistics according to the text?",
+    "answer": "The text suggests that at least an entire semester, and perhaps more, would be needed to fully study Bayesian statistics."
+  },
+  {
+    "question": "What does the course aim to achieve with regards to Bayesian statistics?",
+    "answer": "The course aims to dabble a bit in Bayesian statistics and take a tiny peak at the world through the eyes of a Bayesian."
+  },
+  {
+    "question": "How does a Bayesian assign a probability to an event according to the text?",
+    "answer": "A Bayesian assigns a (subjective) probability to an event based on the information they have available, as illustrated in an example provided in the lesson."
+  },
+  {
+    "question": "What is the first topic covered under Bayesian Methods in this lesson?",
+    "answer": "The first topic covered under Bayesian Methods is Subjective Probability."
+  },
+  {
+    "question": "How does a Bayesian estimate a parameter according to the text?",
+    "answer": "Information about how a Bayesian estimates a parameter was not provided in the context, but it's mentioned that we will investigate this topic later in the lesson."
+  },
+  {
+    "question": "What is the last topic covered under Bayesian Methods in this lesson?",
+    "answer": "The last topic covered under Bayesian Methods is not explicitly stated in the context, but it's implied that it involves updating prior information about the value of a parameter."
+  },
+  {
+    "question": "What does the text imply about the depth of understanding of Bayesian statistics that can be achieved in this course?",
+    "answer": "The text implies that the course will only provide a brief overview and a tiny peak at the world through the eyes of a Bayesian, not a comprehensive understanding."
+  },
+  {
+    "question": "What is the next section after Section 4: Bayesian Methods in this lesson?",
+    "answer": "The next section after Section 4: Bayesian Methods is 23.1 - Subjective Probability."
+  },
+  {
+    "question": "What is the previous section before Section 4: Bayesian Methods in this lesson?",
+    "answer": "The previous section before Section 4: Bayesian Methods is not explicitly stated in the context."
+  }
+]

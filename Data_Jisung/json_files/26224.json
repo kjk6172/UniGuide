@@ -1,0 +1,42 @@
+[
+  {
+    "question": "In Scenario 1, which American Statistical Association Ethical Guidelines come into question?",
+    "answer": "The guidelines related to data integrity, transparency, and responsible conduct come into question in Scenario 1."
+  },
+  {
+    "question": "How do the guidelines help in Scenario 1 considering the action you might take?",
+    "answer": "The guidelines encourage the researcher to prioritize data integrity, transparency, and ethical conduct. In this case, the researcher should consider the safety issues and potential consequences before implementing the new transportation technique."
+  },
+  {
+    "question": "In Scenario 2, is this an act of academic integrity?",
+    "answer": "Yes, changing one's answer after noticing a mistake on an exam is considered an act of academic dishonesty and a violation of academic integrity."
+  },
+  {
+    "question": "What did the student do wrong in Scenario 2?",
+    "answer": "The student violated academic integrity by changing their answer after noticing a mistake on an exam."
+  },
+  {
+    "question": "How could this have been avoided in Scenario 2?",
+    "answer": "This situation could have been avoided if the student had reported their mistake to the instructor and requested permission to correct it."
+  },
+  {
+    "question": "In Scenario 3, is this plagiarism?",
+    "answer": "Yes, copying several paragraphs from a journal article without proper citation and attribution constitutes plagiarism."
+  },
+  {
+    "question": "Is this student responsible for a violation of academic integrity, or is this merely a case of 'bad study habits' in Scenario 3?",
+    "answer": "The student is responsible for a violation of academic integrity due to plagiarism, as sloppy note-taking does not excuse the act."
+  },
+  {
+    "question": "In Scenario 4, what are the two questions at the heart of the disagreement?",
+    "answer": "The two questions at the heart of the disagreement in Scenario 4 are whether it is legitimate to combine data the way Josefson does and when it is appropriate to communicate, particularly regarding how certain one should be before going public."
+  },
+  {
+    "question": "What should this statistical consultant do in Scenario 4?",
+    "answer": "The statistical consultant should review the methods used by Alf Josefson for combining data and ensure that they are appropriate and transparent. They may also need to consider the context, potential consequences, and ethical implications of publishing the results."
+  },
+  {
+    "question": "What actions should they take, if any, in Scenario 4?",
+    "answer": "In Scenario 4, the statistical consultant should review the data combination methods, address concerns about transparency and ethical implications, and potentially collaborate with other researchers to reach a consensus on the findings."
+  }
+]

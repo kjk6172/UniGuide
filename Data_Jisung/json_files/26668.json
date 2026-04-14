@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of Lesson 1 in Point Estimation?",
+    "answer": "Lesson 1 in Point Estimation is about estimating unknown population parameters, such as a population mean or proportion, using random samples and deriving formulas for 'good' point estimates through maximum likelihood and method of moments."
+  },
+  {
+    "question": "What are the two methods discussed in Lesson 1 for deriving formulas for 'good' point estimates?",
+    "answer": "The two methods discussed in Lesson 1 for deriving formulas for 'good' point estimates are the method of maximum likelihood and the method of moments."
+  },
+  {
+    "question": "What is the objective of finding a maximum likelihood estimator of a population parameter?",
+    "answer": "The objective of finding a maximum likelihood estimator of a population parameter is to learn how to find an estimate that maximizes the likelihood function, which represents the probability of observing the given sample data, assuming the parameter value."
+  },
+  {
+    "question": "What is the objective of finding a method of moments estimator of a population parameter?",
+    "answer": "The objective of finding a method of moments estimator of a population parameter is to learn how to find an estimate that satisfies certain moment equations, which are derived from the sample data."
+  },
+  {
+    "question": "What does it mean for an estimator to be unbiased?",
+    "answer": "An estimator is unbiased if its expected value equals the true population parameter value over repeated sampling."
+  },
+  {
+    "question": "How can we check if an estimator is unbiased for a particular parameter?",
+    "answer": "We can check if an estimator is unbiased for a particular parameter by showing that its expected value equals the true population parameter value over repeated sampling."
+  },
+  {
+    "question": "What is the purpose of understanding the steps involved in each proof in Lesson 1?",
+    "answer": "Understanding the steps involved in each proof in Lesson 1 helps to gain a deeper understanding of how the methods of maximum likelihood and method of moments work, and how unbiasedness is defined and checked."
+  },
+  {
+    "question": "What skills can you expect to acquire after completing Lesson 1?",
+    "answer": "After completing Lesson 1, you should be able to find a maximum likelihood estimator of a population parameter, find a method of moments estimator of a population parameter, check to see if an estimator is unbiased for a particular parameter, understand the steps involved in each proof, and apply the methods learned in the lesson to new problems."
+  },
+  {
+    "question": "What are some examples of unknown population parameters that can be estimated using the methods discussed in Lesson 1?",
+    "answer": "Examples of unknown population parameters that can be estimated using the methods discussed in Lesson 1 include the proportion of American college students, 18-24, who have a smart phone and the mean number of days it takes Alzheimer's patients to achieve certain milestones."
+  },
+  {
+    "question": "What is the purpose of Section 1.1 in Lesson 1?",
+    "answer": "Section 1.1 in Lesson 1 provides definitions and introduces key concepts related to estimation, such as population parameters, random sampling, point estimates, maximum likelihood estimators, method of moments estimators, unbiasedness, and expected value."
+  }
+]

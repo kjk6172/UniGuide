@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is MATH 230H?",
+    "answer": "MATH 230H is an honors course in three-dimensional analytic geometry, vectors in space, partial differentiation, double and triple integrals, integral vector calculus."
+  },
+  {
+    "question": "Who is MATH 230H designed for?",
+    "answer": "MATH 230H is designed for students in engineering, science, and related fields."
+  },
+  {
+    "question": "What are the topics covered in MATH 230H?",
+    "answer": "Topics include vectors in space, dot products, cross products; vector-valued functions, modeling motion, arc length, curvature; functions of several variables, limits, continuity, partial derivatives, directional derivatives, gradient vectors, Lagrange multipliers; double integrals, triple integrals; line integrals, Green's Theorem, Stokes' Theorem, the Divergence Theorem."
+  },
+  {
+    "question": "What is the typical delivery format for MATH 230H?",
+    "answer": "The typical delivery format for MATH 230H is four 50-minute lectures per week."
+  },
+  {
+    "question": "What are the typical assessment tools for MATH 230H?",
+    "answer": "Typical assessment tools include examinations, quizzes, homework, and writing assignments."
+  },
+  {
+    "question": "How does MATH 230H differ from the non-honors version of this course?",
+    "answer": "The honors version is typically more theoretical and will often include more sophisticated problems. Certain topics are often discussed in more depth and are sometimes expanded to include applications which are not visited in the non-honors version of the course."
+  },
+  {
+    "question": "What are the prerequisites for enrolling in MATH 230H?",
+    "answer": "The prerequisite for enrolling in MATH 230H is MATH 141 or MATH 141B or MATH 141E or MATH 141G or MATH 141H."
+  },
+  {
+    "question": "Who may not schedule MATH 230H or MATH 230H for credit?",
+    "answer": "Students who have passed either MATH 231 or MATH 232 may not schedule MATH 230H or MATH 230H for credit."
+  },
+  {
+    "question": "What is the Bachelor of Arts: Quantification Honors?",
+    "answer": "The Bachelor of Arts: Quantification Honors is a degree program, and MATH 141 or its variants are prerequisites for certain courses within this program."
+  }
+]

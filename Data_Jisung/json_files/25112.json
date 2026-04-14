@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access the World Campus Online Faculty Development Catalog?",
+    "answer": "You can access it by clicking on the 'Take a Course' button at the top of the website, or by clicking on 'Upcoming Courses' for a list of courses in chronological order."
+  },
+  {
+    "question": "What happens if I am not logged in to WebAccess when trying to access the Catalog?",
+    "answer": "You will be prompted to log in with your Penn State account. You may also see a page prompting you to log in to see the course listings."
+  },
+  {
+    "question": "How can I enroll for courses using the new registration system?",
+    "answer": "You can enroll for courses one at a time or add them to a cart where you can enroll for multiple courses at once. Clicking on an Enroll button will register you for that course."
+  },
+  {
+    "question": "What types of courses are available in the Catalog?",
+    "answer": "Courses are either Instructor-Led, which have specific start and end dates, or Self-Guided, which have open enrollment. You can begin working on Self-Guided courses immediately."
+  },
+  {
+    "question": "What is the 30-day limit for completing Self-Guided courses?",
+    "answer": "You have a 30-day limit in which to complete them."
+  },
+  {
+    "question": "Where can I find information about the course schedule and course formats?",
+    "answer": "Please see 'New Course Schedule, Certificate Structure, and Custom Pathways'."
+  },
+  {
+    "question": "How can I track my progress and completions in the Catalog?",
+    "answer": "After enrollment, you will receive an email confirmation with a link to the Dashboard, where you can view courses that are in progress, completed, and not completed."
+  },
+  {
+    "question": "Where can I find my certificate for completed courses?",
+    "answer": "In your Completed courses tab on the Dashboard, you will see an option to download your certificate for each course you have completed."
+  },
+  {
+    "question": "What is the PDF transcript and how does it differ from Penn State transcripts linked to LionPATH?",
+    "answer": "It is a record only of your course completions and progress for World Campus Online Faculty Development non-credit courses that are available for enrollment through Canvas Catalog. It is not related to Penn State transcripts linked to LionPATH."
+  },
+  {
+    "question": "Who should I contact if I have questions about the new registration system and process?",
+    "answer": "Direct your inquiries to Cathy Schreckengast, program coordinator, at cas75@psu.edu."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the course 'PNG 301 - Introduction to Petroleum and Natural Gas Engineering' about?",
+    "answer": "The course provides an introduction to the design and implementation of systems used in the extraction of oil and gas, covering topics such as drilling engineering, geology, production, reservoir, and facilities engineering."
+  },
+  {
+    "question": "What are the objectives of this course?",
+    "answer": "The objectives include identifying the geological origins of petroleum reservoirs and reservoir fluids, describing the history of the oil and gas industry, explaining the structure of the modern oil and gas industry, listing the various disciplines that make up the petroleum engineering profession, illustrating the differences between conventional and unconventional reservoirs, analyzing rudimentary engineering methods, interpreting semi-log and log-log plots, applying linear interpolation and regression, analyzing statistical descriptions of reservoir data, identifying and solving problems requiring simple iteration, and discussing the role of environmental stewardship in the petroleum engineering profession."
+  },
+  {
+    "question": "What are the major assignments for this course?",
+    "answer": "The course will rely on a variety of methods to assess and evaluate student learning, including 8 Problem Solving Sets and Quizzes (20% of total course grade), 2 Midterm Exams (50% of total course grade), and 1 Final Exam (30% of total course grade)."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "Prerequisites: PHYS 211; OR PHYS 250. Concurrent Course: GEOSC 1."
+  },
+  {
+    "question": "What topics will be covered in the first part of the course?",
+    "answer": "The first part of the course will introduce the student to the design and implementation of the systems used in the extraction of oil and gas, including terminology and basic calculations in drilling engineering, geology, production, reservoir, and facilities engineering. The course will give an initial overview of the history of the oil industry and the origins of petroleum and natural gas reservoirs, followed by a description of the conventional and unconventional reservoir types."
+  },
+  {
+    "question": "What disciplines will be discussed in the remainder of the course?",
+    "answer": "The remainder of the course will present the various key disciplines in petroleum and natural gas engineering in the chronological order of how the disciplines interact. Key problems in each of these disciplines will be reviewed and solved, using Excel and introductory statistics/computer programming (using Matlab). The disciplines to be discussed are drilling engineering, reservoir engineering, life cycle of a reservoir and its efficient and environmental friendly management, production engineering, facility engineering, and differences between unconventional and conventional extractions and systems."
+  },
+  {
+    "question": "What will be the focus of the course in terms of environmental considerations?",
+    "answer": "Environmental considerations will be discussed, particularly focusing on the environmental impacts of petroleum engineering, including enhanced oil recovery methods, such as carbon dioxide injection and surfactant flooding, transport of oil or gas from tight rock matrixes by diffusion through the fracture network, and the differences between unconventional and conventional extractions and systems in terms of environmental impacts."
+  },
+  {
+    "question": "What is expected from students in terms of effort and communication?",
+    "answer": "Students are expected to keep up with the class schedule and take advantage of opportunities to communicate with the instructors and fellow students. They can expect to spend an average of 8 - 10 hours per week on course work."
+  },
+  {
+    "question": "Are there any required materials for this course?",
+    "answer": "Typically, there are no required materials for this course. If this changes, students will find a definitive list in the course syllabus, in Canvas, when the course begins."
+  }
+]

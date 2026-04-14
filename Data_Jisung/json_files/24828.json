@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who won the $15,000 prize in the MVP Phase of the 2023 Nittany AI Challenge?",
+    "answer": "OfferPilot"
+  },
+  {
+    "question": "What does OfferPilot offer for students?",
+    "answer": "OfferPilot is an app that helps students craft distinct résumés, provides personalized advice on areas of growth, and matches students with fitting internship positions."
+  },
+  {
+    "question": "Who are the team members of OfferPilot?",
+    "answer": "Yajat Dewan, Omer Kandenir, Stephen Leshko, Omar Rady"
+  },
+  {
+    "question": "What won the $5,000 prize in the MVP Phase of the 2023 Nittany AI Challenge?",
+    "answer": "Oris and TutorAI (each received $5,000)"
+  },
+  {
+    "question": "What does Oris do for dental care?",
+    "answer": "Oris allows users to perform dental imaging through a mobile phone and an attachable device, aiming to identify early signs of dental cavities and gum diseases."
+  },
+  {
+    "question": "Who are the team members of Oris?",
+    "answer": "Rida Hamid, Kenny Hermus, Sahil Kuwadia, Maxwell Palamarchuk, Loc Phan (2x), Saadya Rao, Samarth Tehri, Mabel Tong"
+  },
+  {
+    "question": "What does TutorAI do for students?",
+    "answer": "TutorAI processes course materials into a learning machine tool called vector embeddings, allowing students to find information in hours of course materials in seconds."
+  },
+  {
+    "question": "Who are the team members of TutorAI?",
+    "answer": "Ryan Jai Hokimi, Cole Johnson, Stephen Lesko, Panav Sheth, Zachary Walnock"
+  },
+  {
+    "question": "How many teams were awarded $1,500 in the Prototype Phase of the 2023 Nittany AI Challenge?",
+    "answer": "Ten teams"
+  }
+]

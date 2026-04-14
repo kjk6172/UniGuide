@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is GEOG 883 - Remote Sensing Image Analysis and Applications."
+  },
+  {
+    "question": "What level is this course offered at?",
+    "answer": "This course is a graduate-level course."
+  },
+  {
+    "question": "What is the focus of GEOG 883?",
+    "answer": "GEOG 883 focuses on remotely sensed data for geospatial applications."
+  },
+  {
+    "question": "Who are the target students for this course?",
+    "answer": "Students who have prior knowledge of the basics of remote sensing, mapping, and GIS, and have experience with geospatial software, particularly ArcGIS."
+  },
+  {
+    "question": "What skills will students develop in GEOG 883?",
+    "answer": "Students will develop a strong understanding of the tools and techniques used to display, process, and analyze remotely sensed data. They will also learn to derive products and extract information from remotely sensed data for various applications."
+  },
+  {
+    "question": "What is the culmination of GEOG 883?",
+    "answer": "The culmination of this course is an independent final project in which students will demonstrate their ability to apply new skills to a real-world situation of personal or professional interest."
+  },
+  {
+    "question": "What are the objectives of GEOG 883?",
+    "answer": "Students who excel in this course are able to process remotely sensed data, perform image enhancement, extract information, critically assess remote sensing instruments and platforms, develop multi-step workflows, apply knowledge, communicate findings, and more."
+  },
+  {
+    "question": "What materials are required for GEOG 883?",
+    "answer": "Required materials include textbooks, software (ArcGIS Pro, Esri ArcGIS Online, eCognition, Trimble, Google Earth Engine, 7-Zip, Screen Capture Utility), and prerequisite courses or equivalent professional experience."
+  },
+  {
+    "question": "What is the expected workload for GEOG 883?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  }
+]

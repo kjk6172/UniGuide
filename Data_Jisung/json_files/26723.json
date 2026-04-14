@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the null hypothesis when comparing two population proportions?",
+    "answer": "The null hypothesis is H0 : p1 = p2, where p1 and p2 are the proportions of the first and second populations respectively."
+  },
+  {
+    "question": "What is the alternative hypothesis when comparing two population proportions?",
+    "answer": "The alternative hypothesis is Ha : p1 ≠ p2, which means that the two populations have different proportions."
+  },
+  {
+    "question": "How do we derive the test statistic for testing the difference in two population proportions?",
+    "answer": "The test statistic Z is derived as: Z = (hat(p1) - hat(p2)) / sqrt[hat(p)(1 - hat(p)) * (1/n1 + 1/n2)], where hat(p) is the proportion of 'successes' in the two samples combined."
+  },
+  {
+    "question": "What is the formula for the overall sample proportion?",
+    "answer": "The overall sample proportion is: hat(p) = (Y1 + Y2) / (n1 + n2), where Y1 and Y2 are the number of 'successes' in the first and second samples respectively, and n1 and n2 are the sizes of the first and second samples respectively."
+  },
+  {
+    "question": "What is the rejection region approach for testing H0 : p1 = p2?",
+    "answer": "The rejection region approach involves rejecting the null hypothesis if the calculated Z-value falls outside the range [-1.96, 1.96]. If the Z-value is greater than 1.96 or less than -1.96, then we reject H0."
+  },
+  {
+    "question": "What is the P-value approach for testing H0 : p1 = p2?",
+    "answer": "The P-value approach involves calculating the probability of observing a Z-value as extreme or more extreme than the calculated Z-value. If the P-value is less than the significance level (alpha), then we reject H0."
+  },
+  {
+    "question": "What is the advantage of using a different test statistic for testing H0 : p1 = p2?",
+    "answer": "The advantage of using a different test statistic is that the interpretation of the confidence interval — does it contain 0? — is always consistent with the hypothesis test decision."
+  },
+  {
+    "question": "What was the result of the Time magazine poll on federal tax on cigarettes for health care reform?",
+    "answer": "The poll found that 58% of non-smokers and 21% of smokers supported raising the federal tax on cigarettes to pay for health care reform."
+  },
+  {
+    "question": "Was there sufficient evidence at the 0.05 level to conclude that the two populations (smokers and non-smokers) differed significantly with respect to their opinions?",
+    "answer": "Yes, there was sufficient evidence at the 0.05 level to conclude that the two populations differed significantly with respect to their opinions."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who won the $30,000 prize in the third phase of the 2018 Nittany AI Challenge?",
+    "answer": "LionPlanner"
+  },
+  {
+    "question": "Who are the team members of LionPlanner?",
+    "answer": "Christina Warren, Matthew Mancini, Dylan Shoemaker, Quinn Verbeke, Benjamin Proto, Michael Roos (team lead), Thanh Tran, and Dr. Wang-Chien Lee"
+  },
+  {
+    "question": "What does LionPlanner do?",
+    "answer": "LionPlanner is a web application that simplifies academic planning by providing students with full, modifiable plans for all their semesters and consolidating all the resources and requirements they need for the process."
+  },
+  {
+    "question": "Who won the $10,000 prize in the third phase of the 2018 Nittany AI Challenge along with LionPlanner?",
+    "answer": "ProFound – A Professor Search Engine"
+  },
+  {
+    "question": "Who are the team members of ProFound – A Professor Search Engine?",
+    "answer": "Shaurya Rohatgi (team lead), Mukund Srinath, Neisarg Dave, and Dr. C Lee Giles"
+  },
+  {
+    "question": "What does ProFound – A Professor Search Engine do?",
+    "answer": "ProFound is a solution that retrieves all of the information publicly available about a professor and intelligently categorizes and populates it into a portal that students can access to search for a professor by name and/or research area."
+  },
+  {
+    "question": "Who won the $10,000 prize in the third phase of the 2018 Nittany AI Challenge besides LionPlanner and ProFound?",
+    "answer": "Aspire"
+  },
+  {
+    "question": "What does Aspire do?",
+    "answer": "An application to help students map out their college careers by providing recommendations on experiences and skills needed to achieve their dream jobs post-graduation."
+  },
+  {
+    "question": "Which project received $5,000 for further development of a minimum viable product in phase two?",
+    "answer": "Aspire"
+  },
+  {
+    "question": "What is the name of the tool that integrates human and algorithmic (AI) grading capabilities to provide instant student feedback and reduce grader workload with an emphasis on evaluating digital badges in phase two?",
+    "answer": "From Micro to Macro: Applying Machine Learning to Scale up Competency Based Learning at PSU"
+  }
+]

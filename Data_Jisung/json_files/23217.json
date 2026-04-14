@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I record a Zoom session on my local computer?",
+    "answer": "To record a Zoom session locally, select the carrot icon next to the record button in the Zoom toolbar and choose 'Local Recording'. If the option is not available, check your settings by signing in to the Zoom portal at https://psu.zoom.us/ using your PSU access account. In the 'Meeting Settings', navigate to the 'Recording' tab, verify that the 'Local Recording' option is enabled, and if it's disabled, enable it."
+  },
+  {
+    "question": "What happens when I choose to record a Zoom session locally?",
+    "answer": "Choosing local recording will store the recording on your computer for editing and higher resolution video. It can be easily shared if needed."
+  },
+  {
+    "question": "Where can I find the settings to enable local recording in Zoom?",
+    "answer": "Sign in to the Zoom portal at https://psu.zoom.us/ using your PSU access account, click 'Meeting Settings', and navigate to the 'Recording' tab."
+  },
+  {
+    "question": "What should I do if the local recording option is grayed out and cannot be toggled on?",
+    "answer": "If the local recording option is grayed out, it has been locked at either the group or account level. Contact the PSU helpdesk (helpdesk@psu.edu or 814-865-HELP (4357)) to turn it on."
+  },
+  {
+    "question": "What are some other topics related to Zoom that can be found in academic articles?",
+    "answer": "Topics related to Zoom in academic articles may include communication, technology, and remote work, among others. You can find more specific topics by exploring the tag cloud on the website."
+  },
+  {
+    "question": "What is the purpose of the tag cloud on the academic website?",
+    "answer": "The tag cloud on the academic website allows quick searching of news articles by topic using keywords or tags. Clicking on a term displays a list of related articles."
+  },
+  {
+    "question": "Can I record Zoom sessions for higher resolution video and easy sharing?",
+    "answer": "Yes, choosing local recording in Zoom allows you to store the recording on your computer for editing and higher resolution video, and it can be easily shared if needed."
+  },
+  {
+    "question": "What should I do if I cannot find the local recording option in my Zoom settings?",
+    "answer": "Check that local recording is turned on by signing in to the Zoom portal at https://psu.zoom.us/ using your PSU access account, clicking 'Meeting Settings', and navigating to the 'Recording' tab."
+  },
+  {
+    "question": "What are some other topics related to technology that can be found in academic articles?",
+    "answer": "Topics related to technology in academic articles may include artificial intelligence, analytics, communication, energy, and sustainability policy, among others. You can find more specific topics by exploring the tag cloud on the website."
+  },
+  {
+    "question": "What is the importance of checking my Zoom settings?",
+    "answer": "Checking your Zoom settings ensures that local recording is turned on, allowing you to record sessions on your computer for editing and higher resolution video."
+  }
+]

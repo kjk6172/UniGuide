@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How do I perform a Z-test for a single mean in Minitab using summarized data?",
+    "answer": "Under the Stat menu, select Basic Statistics, and then 1-Sample Z.... In the pop-up window that appears, click on the radio button labeled Summarized data. Type in the sample size n, the sample mean, and the known (or assumed!) population standard deviation. Click on the box labeled Perform hypothesis test, and type in the value of the mean assumed in the null hypothesis. Select the alternative depending on the direction of the alternative hypothesis. Click OK to return to the main pop-up window."
+  },
+  {
+    "question": "What should I do if the population variance is unknown for a single mean t-test in Minitab?",
+    "answer": "Under the Stat menu, select Basic Statistics, and then 1-Sample t.... In the pop-up window that appears, click on the radio button labeled Summarized data. Type in the sample size n, the sample mean, and the sample standard deviation. Click on the box labeled Perform hypothesis test, and type in the value of the mean assumed in the null hypothesis. Select the alternative depending on the direction of the alternative hypothesis. Click OK to return to the main pop-up window."
+  },
+  {
+    "question": "How can I perform a paired t-test in Minitab for raw measurements from two dependent samples?",
+    "answer": "Use Minitab's calculator (under the Calc menu, select Calculator) to calculate the differences. Upon clicking OK, the differences (Diff) should appear in your worksheet. When performing the t-test, tell Minitab (in the Samples in columns box) that the differences are contained in the Diff column."
+  },
+  {
+    "question": "What is the output for a paired t-test in Minitab?",
+    "answer": "The output would include variables such as N, Mean, StDev, SE Mean, 95% CI, and T. The P value would also be provided."
+  },
+  {
+    "question": "How do I perform a Z-test for a single mean in Minitab when the alternative hypothesis is not equal?",
+    "answer": "In the box labeled Alternative, select not equal depending on the direction of the alternative hypothesis."
+  },
+  {
+    "question": "What information should I provide in the Hypothesized mean box for a single mean t-test in Minitab?",
+    "answer": "Type in the value of the mean assumed in the null hypothesis."
+  },
+  {
+    "question": "Where can I find the Session window in Minitab after performing a statistical test?",
+    "answer": "The output should appear in the Session window upon clicking OK on the main pop-up window."
+  },
+  {
+    "question": "What is the purpose of the Options... button when performing a statistical test in Minitab?",
+    "answer": "Clicking on the Options... button allows you to select the alternative hypothesis and other options for your statistical test."
+  },
+  {
+    "question": "How do I calculate the differences between two dependent samples in Minitab?",
+    "answer": "Use Minitab's calculator (under the Calc menu, select Calculator) to calculate the differences. Upon clicking OK, the differences (Diff) should appear in your worksheet."
+  }
+]

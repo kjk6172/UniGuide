@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is ERM 411: Legal Aspects of Resource Management, offering 3 credits."
+  },
+  {
+    "question": "What are the topics covered in this course?",
+    "answer": "The course covers legal systems and lawmaking processes, property rights in land, water, and wildlife resources, jurisdictional problems in planning resource use, environmental protection, natural resource management, water, air, and land regulations."
+  },
+  {
+    "question": "Who is this course designed for?",
+    "answer": "This course is designed for students interested in environmental resource management and related careers."
+  },
+  {
+    "question": "What will the course provide students with?",
+    "answer": "The course provides a basic grounding in core principles of environmental law and regulation, instruction, discussion, and practical application of theories of environmental law."
+  },
+  {
+    "question": "Which legal regimes will be explored through topical case studies?",
+    "answer": "Core federal legal regimes and statutes related to water, air, and land will be explored through topical case studies such as Chesapeake Bay restoration, Marcellus Shale natural gas extraction, and climate change."
+  },
+  {
+    "question": "What happens during the latter half of the course?",
+    "answer": "During the latter half of the course, practical application of environmental legal issues will be demonstrated in a hands-on manner where students will represent private, nonprofit, or government sectors in a hypothetical land development proposal."
+  },
+  {
+    "question": "What tasks are students expected to perform during their environmental careers?",
+    "answer": "Students are expected to prepare permit applications, public comment documents, write permit conditions, and challenge and defend final agency decisions."
+  },
+  {
+    "question": "Which prerequisite is enforced at enrollment for this course?",
+    "answer": "ECON 102 or AGBM 101 is an enforced prerequisite at enrollment for this course."
+  },
+  {
+    "question": "What are the enforced concurrent courses at enrollment for this course?",
+    "answer": "ERM 151, CED 152, or EBF 200 are enforced concurrent courses at enrollment for this course."
+  },
+  {
+    "question": "In which state will these legal regimes be explored in practical application?",
+    "answer": "These legal regimes will be explored through practical application in Pennsylvania."
+  }
+]

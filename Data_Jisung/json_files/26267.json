@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the provided example, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (983a693c0b998284 in this case) is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was Javascript required to decode the email address?",
+    "answer": "Javascript was required to decode the email address because the email addresses on the protected website are hidden and can only be decoded with Javascript."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare protects websites from various threats, optimizes performance, and improves security by hiding email addresses and filtering malicious traffic."
+  },
+  {
+    "question": "How can I hide my email address on my website like Cloudflare does?",
+    "answer": "To hide your email address on your website like Cloudflare does, you need to sign up for Cloudflare and configure it to protect your website."
+  },
+  {
+    "question": "What is the purpose of hiding email addresses on websites?",
+    "answer": "The purpose of hiding email addresses on websites is to prevent them from being accessed by malicious bots, thus protecting them from spammers and other cyber threats."
+  }
+]

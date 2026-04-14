@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is PHYS 250: Introductory Physics I, offering 4 credits."
+  },
+  {
+    "question": "What topics are covered in PHYS 250?",
+    "answer": "Topics covered in PHYS 250 include one- and two-dimensional motion, vectors, relative and circular motion, force and dynamics, Newton's laws of motion, work and kinetic energy, potential energy and energy conservation, momentum, rotational motion and angular velocity, static equilibrium and properties of materials, static and moving fluids, vibrations, simple harmonic motion, general properties of waves, sound and human hearing, temperature and kinetic theory, heat and calorimetry, and the basic laws of thermodynamics."
+  },
+  {
+    "question": "What are the course objectives for PHYS 250?",
+    "answer": "The objectives of PHYS 250 are to provide students with a working knowledge of elementary physics principles, enhance their conceptual understanding of physical laws, and increase their problem-solving abilities especially as applied to physical systems."
+  },
+  {
+    "question": "What are the mathematical prerequisites for PHYS 250?",
+    "answer": "The mathematical prerequisites for PHYS 250 (and PHYS 251) are mathematics at the level of algebra and trigonometry, demonstrated by suitable coursework or satisfactory performance on the mathematical proficiency exam."
+  },
+  {
+    "question": "What activities are included in PHYS 250?",
+    "answer": "Activities in PHYS 250 include attending class meetings, performing laboratory experiments, discussing results, and writing up conclusions in weekly lab reports."
+  },
+  {
+    "question": "Is PHYS 251 a prerequisite for PHYS 250?",
+    "answer": "No, PHYS 251 is the second semester continuation of PHYS 250."
+  },
+  {
+    "question": "What enforced prerequisites are required for enrollment in PHYS 250?",
+    "answer": "Enforced prerequisites for enrollment in PHYS 250 include MATH 22 and MATH 26, or other specified mathematics courses, or satisfactory performance on the mathematics proficiency examination."
+  },
+  {
+    "question": "What degree requirements does PHYS 250 meet?",
+    "answer": "PHYS 250 meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What GenEd learning objectives are addressed in PHYS 250?",
+    "answer": "GEN Ed learning objectives addressed in PHYS 250 include Effective Communication, Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "What is the GenEd classification for PHYS 250?",
+    "answer": "The GenEd classification for PHYS 250 is Natural Sciences (GN)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided by Penn State IT?",
+    "answer": "The service provided by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "How can one access the LISTSERV Archives?",
+    "answer": "To access the LISTSERV Archives, you need to log in. The login page can be found on LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is L-AGSCINEWS?",
+    "answer": "L-AGSCINEWS is a Penn State Ag Sciences Newswire, which is a part of the LISTSERV service."
+  },
+  {
+    "question": "How can one subscribe or unsubscribe from L-AGSCINEWS?",
+    "answer": "To subscribe or unsubscribe from L-AGSCINEWS, you need to log in and use the Subscribe or Unsubscribe option."
+  },
+  {
+    "question": "What is the email address for L-AGSCINEWS?",
+    "answer": "The email address for L-AGSCINEWS is L-AGSCINEWS@LISTS.PSU.EDU."
+  },
+  {
+    "question": "Where can one find the archives of Penn State Ag Sciences Newswire (L-AGSCINEWS)?",
+    "answer": "The archives for Penn State Ag Sciences Newswire (L-AGSCINEWS) can be found in the LISTSERV Archives."
+  },
+  {
+    "question": "Is registration required to use LISTSERV services?",
+    "answer": "Yes, registration is required to use some of the LISTSERV services."
+  },
+  {
+    "question": "What is the email address for comments and questions about LISTSERV?",
+    "answer": "The email address for comments and questions about LISTSERV is lsvmaint@psu.edu."
+  },
+  {
+    "question": "When do Penn State IT test systems?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who maintains the LISTSERV service at Penn State?",
+    "answer": "The LISTSERV service at Penn State is maintained by Information Technology at Penn State."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What does Office 365 empower users to do?",
+    "answer": "Office 365 empowers users to create, collaborate, and innovate through a host of email, calendaring, and premier applications that can be accessed from anywhere, at any time, on any device."
+  },
+  {
+    "question": "How can users log in to Office 365?",
+    "answer": "Users can log in to Office 365 through the provided login interface."
+  },
+  {
+    "question": "What information is available on the Service Status page?",
+    "answer": "The Service Status page provides information on outages, disruptions, degradations, and planned maintenance for Office 365 services."
+  },
+  {
+    "question": "What happened to Microsoft Project for the web as of August 2025?",
+    "answer": "Microsoft has retired Microsoft Project for the web and folded its functionality into Microsoft Planner. Project in Teams and Roadmap in Teams were affected similarly."
+  },
+  {
+    "question": "What changes have been made to the Grammarly application as of August 2025?",
+    "answer": "The Grammarly Add-In for Word has been deployed to only Mac users, and Grammarly has released a new standalone application."
+  },
+  {
+    "question": "What is AI Notes in Microsoft Teams?",
+    "answer": "AI Notes is a feature in Microsoft Teams that generates real-time summaries of meetings and conversations as they are being had, automatically updating to reflect key decisions."
+  },
+  {
+    "question": "How can users contact the IT Service Desk for help or questions?",
+    "answer": "Users can contact the IT Service Desk by submitting an online help request."
+  },
+  {
+    "question": "What is the purpose of subscribing to IT Alerts?",
+    "answer": "Subscribing to IT Alerts allows users to receive notifications about updates and issues related to Office 365 services."
+  },
+  {
+    "question": "Where can users find more news about Office 365?",
+    "answer": "Users can find more news about Office 365 by visiting the 'View More News' section on the website."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is named CYBER 262: Cyber-Defense Studio, offering 3 credits."
+  },
+  {
+    "question": "What are the four basic hands-on cyber-defense skills taught in this course?",
+    "answer": "The course teaches configuring a firewall, implementing a host-based intrusion detection software tool, using the Metasploit tool for penetration testing, and implementing a network intrusion detection tool."
+  },
+  {
+    "question": "What is the first cyber-defense skill taught in this course?",
+    "answer": "The first cyber-defense skill taught is configuring an ACL (Access Control List) firewall."
+  },
+  {
+    "question": "What does the practical exercise for the first cyber-defense skill aim to achieve?",
+    "answer": "The practical exercise aims to help students properly configure the ACL of a firewall and verify the correctness of their firewall configurations, while also learning firewall oriented network security policies."
+  },
+  {
+    "question": "What is the second cyber-defense skill taught in this course?",
+    "answer": "The second cyber-defense skill is implementing a host-based intrusion detection software tool."
+  },
+  {
+    "question": "What does the practical exercise for the second cyber-defense skill aim to achieve?",
+    "answer": "The practical exercise aims to help students apply their programming skills to solve anomaly detection problems."
+  },
+  {
+    "question": "What is the third cyber-defense skill taught in this course?",
+    "answer": "The third cyber-defense skill is using the Metasploit tool for penetration testing."
+  },
+  {
+    "question": "What does the practical exercise for the third cyber-defense skill aim to achieve?",
+    "answer": "The practical exercise aims to help students apply their programming skills to do penetration testing."
+  },
+  {
+    "question": "What is the fourth cyber-defense skill taught in this course?",
+    "answer": "The fourth cyber-defense skill is implementing a network intrusion detection software tool."
+  },
+  {
+    "question": "What does the practical exercise for the fourth cyber-defense skill aim to achieve?",
+    "answer": "The practical exercise aims to help students apply their programming skills to solve signature-based intrusion detection problems."
+  }
+]

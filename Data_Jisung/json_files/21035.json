@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The department is named Department of Materials Science and Engineering."
+  },
+  {
+    "question": "What are some degree programs offered by the department for undergraduate students?",
+    "answer": "Undergraduate degree programs offered include Bachelor of Science (B.S.), and various minors. The department also offers an Accelerated M.S. in MatSE."
+  },
+  {
+    "question": "What are some research focus areas within the department?",
+    "answer": "Research focus areas within the department include, but are not limited to, Additive Manufacturing and Design, Computational Materials, and Polymer Physics."
+  },
+  {
+    "question": "What is the Materials Visualization Competition (MVC)?",
+    "answer": "The Materials Visualization Competition (MVC) is an event hosted by the department, where students showcase their visualizations of materials research."
+  },
+  {
+    "question": "Who can find information about faculty members in the department?",
+    "answer": "Information about faculty members can be found under 'About Our Faculty' section on the Research menu."
+  },
+  {
+    "question": "What resources are available for prospective graduate students?",
+    "answer": "Resources for prospective graduate students include information about how to apply, admission requirements, research groups, and degree programs offered."
+  },
+  {
+    "question": "What is the purpose of the External Advisory Board in the department?",
+    "answer": "The External Advisory Board provides advice and guidance to the department on strategic planning, industry trends, and other matters."
+  },
+  {
+    "question": "What are some events hosted by the department for news and events?",
+    "answer": "Events hosted by the department include Lectures in Materials, DEI Events and Programs, MatSE Spring Awards Banquet, and Polymer Physics Seminar."
+  },
+  {
+    "question": "What is the purpose of the Ombudsperson in the department?",
+    "answer": "The Ombudsperson serves as a neutral, confidential resource for students, staff, and faculty to discuss concerns or issues they may have."
+  },
+  {
+    "question": "What publications are available from the department's news section?",
+    "answer": "Publications available include 'Imagine', which is published several times a year. Archived issues are also accessible."
+  }
+]

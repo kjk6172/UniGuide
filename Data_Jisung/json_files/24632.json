@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature hides email addresses on websites to keep them from being accessed by malicious bots and protect them from spam."
+  },
+  {
+    "question": "What is the role of JavaScript in accessing decoded email addresses?",
+    "answer": "JavaScript must be enabled in your browser to decode the email address on websites protected by Cloudflare."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites protected by Cloudflare to prevent them from being accessed by malicious bots and protect them from spam."
+  },
+  {
+    "question": "What service does Cloudflare provide for website performance and security?",
+    "answer": "Cloudflare provides a service for website performance and security, as stated on the website: 'Performance & security by Cloudflare'."
+  },
+  {
+    "question": "Why might a user be unable to access an email address on a certain website?",
+    "answer": "A user may be unable to access an email address on a certain website because it is protected by Cloudflare and hidden to prevent access by malicious bots."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal on the Cloudflare-protected page?",
+    "answer": "The 'Your IP' section reveals the user's IP address, as shown: '8.46.37.141'."
+  },
+  {
+    "question": "What does the 'Cloudflare Ray ID' represent on the Cloudflare-protected page?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a specific request to Cloudflare, as shown: '983972812bfb38ac'."
+  },
+  {
+    "question": "What does the term 'malicious bot' refer to in this context?",
+    "answer": "In this context, a 'malicious bot' refers to automated software that attempts to access email addresses for spamming or other malicious purposes."
+  }
+]

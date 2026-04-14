@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of the research funded by the NSF grant?",
+    "answer": "The research focuses on studying the nature-based solution of engineered log jams to quantitively describe the flow and sediment dynamics around these systems."
+  },
+  {
+    "question": "Why are communities turning to nature for river restoration projects?",
+    "answer": "Communities are turning to nature for inspiration because river restoration projects utilizing nature-based solutions, like the Big Spring Creek restoration project in Cumberland County, Pennsylvania, revitalize their ecosystems by reintroducing natural materials like wood and debris into their design."
+  },
+  {
+    "question": "What are some ecological benefits of nature-based river restoration structures?",
+    "answer": "These structures often amass into complex, porous structures that offer many ecological benefits such as providing habitats and shelters for fish."
+  },
+  {
+    "question": "Why is there a lack of scientific understanding of engineered log jams?",
+    "answer": "There's not too much of a scientific understanding of what really is going on in engineered log jams because they are expensive projects and the water movement around these structures is complex."
+  },
+  {
+    "question": "What unique flow patterns does water create in nature-mimicking structures?",
+    "answer": "Water can go through and around the pores in the nature-mimicking structure, creating unique turbulent flow patterns."
+  },
+  {
+    "question": "Why is the porosity of engineered log jams important for their functionality and longevity?",
+    "answer": "The porosity creates more complexity and richness in the flow features. This complex flow field is important for the functionality and longevity of the structure."
+  },
+  {
+    "question": "What are the current challenges in predicting scour hole size and depth around engineered log jams?",
+    "answer": "Formulas that currently exist to predict scour hole size and depth do not account for porosity, which means relying on educated guesses."
+  },
+  {
+    "question": "What is Xiaofeng Liu's approach to resolving the geometric details found in an engineered log jam?",
+    "answer": "Liu will rely on Penn State's high-performance research cloud, ICS-ACI, to run simulations and develop a high-fidelity 3D model to simulate the flow and sediment dynamics in a river containing an engineered log jam."
+  },
+  {
+    "question": "What is the final goal of Liu's research?",
+    "answer": "The final goal is to establish a fundamental understanding of the physical processes occurring around these structures, which should give scientists a better idea of how well these solutions are achieving their sustainability goals."
+  },
+  {
+    "question": "What does Liu hope will happen with the introduction of nature-based solutions?",
+    "answer": "Liu hopes that with the introduction of nature-based solutions, nature can start to re-establish itself. When nature is working, you don't need too much human intervention."
+  }
+]

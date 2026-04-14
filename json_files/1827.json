@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where is the IT Helpdesk located?",
+    "answer": "IT Helpdesk is in Dawson 117."
+  },
+  {
+    "question": "What is the phone number for IT Support Services?",
+    "answer": "570-963-2551"
+  },
+  {
+    "question": "How can I contact IT Support Services via email?",
+    "answer": "You can email them at snitsupport@psu.edu."
+  },
+  {
+    "question": "What services does IT Support Services offer?",
+    "answer": "They assist faculty, staff, and students with tech needs, troubleshooting issues, and navigating campus systems."
+  },
+  {
+    "question": "How can I book an appointment for instructional design help?",
+    "answer": "Book an appointment to get help with Canvas."
+  },
+  {
+    "question": "How can I book an appointment for my student ID?",
+    "answer": "Book an appointment for your student ID."
+  },
+  {
+    "question": "Where can I work on a video if I need studio assistance?",
+    "answer": "Working on a video? Book time in the One Button Studio."
+  },
+  {
+    "question": "What other services are offered by IT Support Services?",
+    "answer": "They also offer services like troubleshooting issues and navigating campus systems."
+  },
+  {
+    "question": "Is there an on-site IT Helpdesk?",
+    "answer": "Yes, the IT Helpdesk is located in Dawson 117."
+  },
+  {
+    "question": "How can I get help with campus systems?",
+    "answer": "IT Support Services is committed to helping faculty, staff, and students navigate campus systems."
+  }
+]

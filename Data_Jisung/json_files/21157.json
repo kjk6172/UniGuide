@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Purchasing Card Support Form used for?",
+    "answer": "The Purchasing Card Support Form is an optional form that allows purchasing cardholders to support purchasing card receipts and facilitate the processing/reconciliation of purchasing card transactions."
+  },
+  {
+    "question": "What is the purpose of the Checklist for ERS Travel - CONUS?",
+    "answer": "The Checklist for ERS Travel - CONUS is completed by an employee to compile their expenses and then given to their travel delegate to create an ERS report, which is used to reimburse employees or grad students with an appointment for CONUS travel-related expenses."
+  },
+  {
+    "question": "What is the purpose of the Checklist for ERS Travel – OCONUS?",
+    "answer": "The Checklist for ERS Travel – OCONUS serves the same purpose as the Checklist for ERS Travel - CONUS, but it is used to reimburse employees or grad students with an appointment for OCONUS travel-related expenses."
+  },
+  {
+    "question": "What is the Non-Employee Travel Reimbursement Form used for?",
+    "answer": "The Non-Employee Travel Reimbursement Form is required and completed by non-employees, and then signed and attached to the ERS report as part of the receipts/supporting documentation. It is used to reimburse non-employees and visitors to Penn State for travel-related expenses."
+  },
+  {
+    "question": "What is the purpose of the Non-Employee Information Form?",
+    "answer": "The Non-Employee Information Form, also known as the Visitor's Form, is completed prior to committing to the expense and to verify the visitor's entry status. It allows for reimbursement and should be included with all Non-Employee Travel Reimbursement Forms."
+  },
+  {
+    "question": "What is the Group Meal/Group Meeting Support Form used for?",
+    "answer": "The Group Meal/Group Meeting Support Form is used to reimburse group meal or group meeting expenses when food has been consumed during a meeting discussing University business. It requires a valid business purpose on the form."
+  },
+  {
+    "question": "What is the Wage Payroll Hire form used for?",
+    "answer": "The Wage Payroll Hire form is used if you'd like to employ a wage payroll employee. It sends the prospective employee an email notification asking them to apply online and notifies the departmental staff that you have an intent to hire someone."
+  },
+  {
+    "question": "What are the purposes of the EME Student Travel Support Information form?",
+    "answer": "The EME Student Travel Support Information form is used to help support educational student travel experiences undertaken by students, such as attending or presenting research at a professional society conference or taking part in an organized research program when funding is available."
+  },
+  {
+    "question": "What are the purposes of the Student Scholarship Form?",
+    "answer": "The Student Scholarship Form offers a wide variety of scholarship opportunities to undergraduate students pursuing degrees within the John and Willie Leone Family Department of Energy and Mineral Engineering. Many scholarships are funded by donations from individual alumni and friends while others are the result of corporate gifts."
+  },
+  {
+    "question": "What is the purpose of the Graduate Student Marketing Request Form?",
+    "answer": "The Graduate Student Marketing Request Form is used to share graduate student achievement and research stories. It allows sharing our students' positive impact on the world."
+  }
+]

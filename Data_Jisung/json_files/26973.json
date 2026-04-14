@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I perform a linear regression analysis to fit an ordinary least squares (OLS) simple linear regression model in Minitab?",
+    "answer": "In Minitab, you can perform a linear regression analysis to fit an OLS model by selecting Stat > Regression > Linear Regression and entering the variables for Progeny and Parent. Click 'Storage' in the regression dialog to store fitted values."
+  },
+  {
+    "question": "How do I calculate weights variable = 1/SD^2 in Minitab?",
+    "answer": "In Minitab, you can calculate the weights variable = 1/SD^2 by selecting Calc > Calculator and entering the formula as '1/(SD^2)'."
+  },
+  {
+    "question": "How can I perform a linear regression analysis to fit a weighted least squares (WLS) model in Minitab?",
+    "answer": "In Minitab, you can perform a linear regression analysis to fit a WLS model by selecting Stat > Regression > Linear Regression, setting the weights variable, and clicking 'Storage' to store fitted values."
+  },
+  {
+    "question": "How do I create a basic scatterplot in Minitab?",
+    "answer": "In Minitab, you can create a basic scatterplot by selecting Graph > Scatter and select the variables for which you want to create the plot."
+  },
+  {
+    "question": "How can I calculate absolute residuals in Minitab?",
+    "answer": "In Minitab, you can calculate the absolute residuals by selecting Calc > Calculator and entering the formula as 'abs(residuals)'. Replace 'residuals' with the name of your residual variable."
+  },
+  {
+    "question": "How do I perform a linear regression analysis of absolute residuals vs num.responses in Minitab?",
+    "answer": "In Minitab, you can perform a linear regression analysis of absolute residuals vs num.responses by selecting Stat > Regression > Linear Regression and entering the variables for absolute residuals and num.responses."
+  },
+  {
+    "question": "How do I calculate weights variable = 1/(fitted values)^2 in Minitab?",
+    "answer": "In Minitab, you can calculate the weights variable = 1/(fitted values)^2 by selecting Calc > Calculator and entering the formula as '1/(fitted_values^2)'. Replace 'fitted_values' with the name of your fitted values variable."
+  },
+  {
+    "question": "How can I create a scatterplot of REMISS vs LI in Minitab using logistic regression?",
+    "answer": "In Minitab, you can create a scatterplot of REMISS vs LI using logistic regression by selecting Stat > Regression > Binary Logistic Regression, making sure 'Response in binary response/frequency format' is selected, putting REMISS in the 'Response' box, and putting LI in the 'Continuous predictors' box."
+  },
+  {
+    "question": "How can I create a scatterplot of observed probabilities vs Dose using logistic regression in Minitab?",
+    "answer": "In Minitab, you can create a scatterplot of observed probabilities vs Dose using logistic regression by selecting Stat > Regression > Binary Logistic Regression, selecting 'Response in event/trial format', putting Deaths in the 'Number of events' box, putting SampSize in the 'Number of trials' box, and putting 'Dose' in the 'Continuous predictors' box. Calculate observed probabilities as Deaths/SampSize using Calc > Calculator."
+  }
+]

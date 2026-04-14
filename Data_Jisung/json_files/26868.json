@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the interpretation of Example 4-1's residual plot?",
+    "answer": "This plot looks good in that the variance is roughly the same all the way across and there are no worrisome patterns. There seem to be no difficulties with the model or data."
+  },
+  {
+    "question": "What are the two difficulties shown in Example 4-2's residual plot?",
+    "answer": "First, the pattern is curved which indicates that the wrong type of equation was used. Second, the variance (vertical spread) increases as the fitted values (predicted values) increase."
+  },
+  {
+    "question": "What does Example 4-3's residual plot show about the assumption of constant variance?",
+    "answer": "This plot of residuals versus fits shows that the residual variance (vertical spread) increases as the fitted values (predicted values of the sale price) increase. This violates the assumption of constant error variance."
+  },
+  {
+    "question": "What do the graphs in Example 4-4 indicate about the assumption of normal distribution for errors?",
+    "answer": "The histogram is roughly bell-shaped so it is an indication that it is reasonable to assume that the errors have a normal distribution. The pattern of the normal probability plot is straight, so this plot also provides evidence that it is reasonable to assume that the errors have a normal distribution."
+  },
+  {
+    "question": "What does Example 4-5's normal probability plot indicate about the assumption of normal distribution for errors?",
+    "answer": "The plot shows some deviation from the straight-line pattern indicating a distribution with heavier tails than a normal distribution."
+  },
+  {
+    "question": "What is the remedy for nonconstant variance problems in Example 4-6's stopping distance data?",
+    "answer": "One possible remedy is to transform y. With some trial and error, they found that there is an approximately linear relationship between sqrt(y) and x with no suggestion of nonconstant variance."
+  },
+  {
+    "question": "What do the predicted values in Example 4-6 coincide with?",
+    "answer": "The predicted values coincide more or less with the average pattern in the scatterplot of speed and stopping distance above."
+  },
+  {
+    "question": "What do the prediction intervals for stopping distance become increasingly widespread as speed increases in Example 4-6?",
+    "answer": "This reflects the nonconstant variance in the original data."
+  },
+  {
+    "question": "Where is the transformation of y covered in more detail?",
+    "answer": "The transformations like this are covered in Lesson 9."
+  }
+]

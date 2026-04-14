@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is polynomial regression in the context of multiple linear regression?",
+    "answer": "Polynomial regression is a method used to account for nonlinear relationships between the response variable (Y) and a predictor variable (X), within the framework of multiple linear regression. It involves fitting a polynomial equation of degree h, where h is called the degree of the polynomial, to the data. The basic equation is Y = β0 + β1X + β2X^2 + ... + βhX^h + ε."
+  },
+  {
+    "question": "What are some specific names for lower degrees in polynomial regression?",
+    "answer": "For lower degrees, the relationship has a specific name. For example, h = 2 is called quadratic, h = 3 is called cubic, h = 4 is called quartic, and so on."
+  },
+  {
+    "question": "What are the matrices used in polynomial regression?",
+    "answer": "The matrices used in polynomial regression include Y (response variable), X (predictor variable and its powers up to degree h), β (regression coefficients), and ε (error terms)."
+  },
+  {
+    "question": "What is the hierarchy principle in polynomial regression?",
+    "answer": "The hierarchy principle in polynomial regression states that if your model includes X^h and X^h is shown to be a statistically significant predictor of Y, then your model should also include each X^j for all j<h, whether or not the coefficients for these lower-order terms are significant."
+  },
+  {
+    "question": "What are some guidelines to keep in mind when estimating a polynomial regression model?",
+    "answer": "Some general guidelines to keep in mind when estimating a polynomial regression model include using larger sample sizes, not extrapolating beyond the limits of observed values, considering the size of the predictor(s) when incorporating higher degree terms, and not strictly relying on low p-values to incorporate a higher degree term."
+  },
+  {
+    "question": "What is the significance of residual plots in polynomial regression?",
+    "answer": "Residual plots are important in polynomial regression as they help determine if the model being used is reasonable and if a higher-order model may be needed. They show the distribution of errors and can indicate nonlinearity, skewness, or other issues with the model."
+  },
+  {
+    "question": "What is the difference between statistical significance and practical significance in polynomial regression?",
+    "answer": "In polynomial regression, statistical significance refers to the p-value of a coefficient, while practical significance refers to whether the inclusion of a higher degree term improves the model's fit or provides meaningful results beyond just meeting a statistical threshold."
+  },
+  {
+    "question": "What is the relationship between polynomial regression and multiple linear regression?",
+    "answer": "Polynomial regression is a type of multiple linear regression that allows for nonlinear relationships between the response variable (Y) and one or more predictor variables (X). It is still considered linear regression since it is linear in the regression coefficients."
+  },
+  {
+    "question": "What are some common issues that can arise when fitting a polynomial regression model?",
+    "answer": "Some common issues that can arise when fitting a polynomial regression model include overfitting, numerical overflow due to large predictor values, and extrapolation beyond the limits of observed data."
+  }
+]

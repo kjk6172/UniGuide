@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should you do if you want to change your degree type within the same major?",
+    "answer": "You must submit an application."
+  },
+  {
+    "question": "What should you do if you want to change your major to another major/degree?",
+    "answer": "You must submit an application."
+  },
+  {
+    "question": "What should you do if you want to change from non-degree status to degree or certificate status, or PDE certification?",
+    "answer": "You must submit a new application."
+  },
+  {
+    "question": "What should you do if you want to change from degree status to non-degree or certificate status?",
+    "answer": "You must submit a new application."
+  },
+  {
+    "question": "What should you do if you want to change from a certificate to a new certificate, non-degree status, degree status, or PDE certification?",
+    "answer": "You must submit a new application."
+  },
+  {
+    "question": "What should you do if you want to change from PDE certification to degree, non-degree, certificate or different PDE certification?",
+    "answer": "You must submit a new application."
+  },
+  {
+    "question": "Are there any application fees associated with Change of Major or Degree applications?",
+    "answer": "No, there are no application fees for Change of Major or Degree applications."
+  },
+  {
+    "question": "What should you do if you want to add a certificate program?",
+    "answer": "You must submit an application."
+  },
+  {
+    "question": "Are there any application fees associated with adding a certificate program?",
+    "answer": "Yes, application fees are required for each certificate application unless otherwise indicated on the graduate certificate website."
+  },
+  {
+    "question": "What should you do if you have been absent for one or more semesters and want to resume study in the same degree/major or certificate program?",
+    "answer": "You must submit an application."
+  }
+]

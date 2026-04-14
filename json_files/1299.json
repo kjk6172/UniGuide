@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the semester classification for an undergraduate degree candidate with 14 or fewer credits earned?",
+    "answer": "The student is classified as a First-Year Student."
+  },
+  {
+    "question": "What is the semester classification for an undergraduate degree candidate with 29.1 to 44 credits earned?",
+    "answer": "The student is still classified as a First-Year Student."
+  },
+  {
+    "question": "What is the semester classification for an undergraduate degree candidate with 59.1 to 74 credits earned?",
+    "answer": "The student is classified as a Sophomore."
+  },
+  {
+    "question": "What is the semester classification for an undergraduate degree candidate with 89.1 to 104 credits earned?",
+    "answer": "The student is still classified as a Junior."
+  },
+  {
+    "question": "What is the semester classification for an undergraduate degree candidate with 134.1 to 149 credits earned?",
+    "answer": "The student is classified as a Senior."
+  },
+  {
+    "question": "What factors determine a student's semester classification at Penn State?",
+    "answer": "The semester classification is based on the total credits earned and is used for establishing registration eligibility, class assignment with prerequisites, change of campus assignment, tuition calculation, eligibility for parking on campus, and other purposes."
+  },
+  {
+    "question": "Where can I find the table of semester classification and status based on total credits earned at Penn State?",
+    "answer": "The table is provided in the context under 'Academic Classification by Semester'."
+  },
+  {
+    "question": "What building houses The Office of the University Registrar at Penn State?",
+    "answer": "The Shields Building Lobby, located at 664 Curtin Road, University Park, PA 16802."
+  },
+  {
+    "question": "How can I contact The Office of the University Registrar at Penn State?",
+    "answer": "You can reach them via email at esc@psu.edu or by phone at 814-863-0000."
+  },
+  {
+    "question": "What is the purpose of The Office of the University Registrar at Penn State?",
+    "answer": "The office is committed to making its websites accessible to all users and handles matters related to academic calendars, enrollment verifications, exams, grades, graduation, registration, transcripts, and more."
+  }
+]

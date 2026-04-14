@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What should I do if I am experiencing a technical issue with one of the websites?",
+    "answer": "Contact our Website Administrator for assistance using this form."
+  },
+  {
+    "question": "Who should I contact for program or research support?",
+    "answer": "Contact our Technical Assistance team."
+  },
+  {
+    "question": "What information is required to report a website issue?",
+    "answer": "Name, Email, Website Issue, Website Name, and Website Address are required. An optional field for describing the issue is also available."
+  },
+  {
+    "question": "Where can I find the form to contact the Website Administrator?",
+    "answer": "Use this form provided on the website."
+  },
+  {
+    "question": "What happens if I don't provide a description of the issue?",
+    "answer": "Although it is optional, providing a detailed description of the issue can help the Website Administrator better understand and resolve the problem."
+  },
+  {
+    "question": "Is there a specific email address for contacting the Technical Assistance team?",
+    "answer": "The information provided does not specify a direct email address for the Technical Assistance team, but it is recommended to use the form on the website."
+  },
+  {
+    "question": "Can I contact the Website Administrator or Technical Assistance team by phone?",
+    "answer": "No information about contacting them via phone is provided."
+  },
+  {
+    "question": "What should I do if I need help with a website that is not listed on the form?",
+    "answer": "It is assumed that the form is for websites managed by the same entity. If the website is not listed, it may be best to contact the respective management or support team."
+  },
+  {
+    "question": "Is there a time limit for reporting a website issue?",
+    "answer": "No information about a time limit for reporting issues is provided."
+  }
+]

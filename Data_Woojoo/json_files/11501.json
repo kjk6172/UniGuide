@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website for accessing the LISTSERV web interface?",
+    "answer": "The website for accessing the LISTSERV web interface is LISTS.PSU.EDU."
+  },
+  {
+    "question": "Is a login required to access the LISTSERV web interface?",
+    "answer": "Yes, a login is required to access the LISTSERV web interface."
+  },
+  {
+    "question": "What should be entered in the 'Email Address' field during registration?",
+    "answer": "The user's email address should be entered in the 'Email Address' field during registration."
+  },
+  {
+    "question": "Where can users find the password recovery option on the LISTSERV website?",
+    "answer": "Users can find the password recovery option by clicking 'Forgot Password?' on the login page."
+  },
+  {
+    "question": "What is the purpose of the 'Register' button on the LISTSERV website?",
+    "answer": "The 'Register' button on the LISTSERV website allows users to subscribe or unsubscribe to various lists."
+  },
+  {
+    "question": "What services might not be available during Penn State IT's daily system tests?",
+    "answer": "One or more services may not be available during Penn State IT's daily system tests between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who maintains the LISTSERV service at Penn State?",
+    "answer": "The LISTSERV service at Penn State is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "Where can users direct comments and questions about the LISTSERV service?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the LISTSERV website at Penn State?",
+    "answer": "The Pennsylvania State University (PSU) is the copyright owner of the LISTSERV website at Penn State."
+  },
+  {
+    "question": "Is there any specific accessibility statement for the LISTSERV website at Penn State?",
+    "answer": "Yes, there is a PSU Accessibility statement on the LISTSERV website at Penn State."
+  }
+]

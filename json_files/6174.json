@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is AI's energy consumption a growing concern?",
+    "answer": "AI, particularly large language models, requires enormous computational resources and high electricity consumption due to the need for high-performance computing infrastructure."
+  },
+  {
+    "question": "What makes AI model training so resource-intensive?",
+    "answer": "AI model training involves adjusting billions of parameters through repeated computations that require immense processing power, leading to high electricity consumption and the need for high-performance computing infrastructure."
+  },
+  {
+    "question": "What are the key environmental consequences of AI development?",
+    "answer": "The environmental impact of AI extends beyond high electricity usage, including greenhouse gas emissions, excessive water consumption, electronic waste, depletion of natural resources, and contamination."
+  },
+  {
+    "question": "How can AI development become more sustainable?",
+    "answer": "Several strategies can reduce AI's environmental footprint while maintaining technological advancements, such as optimizing AI models, advancing hardware, transitioning to renewable energy sources, and distributing computations across different time zones."
+  },
+  {
+    "question": "What role can research institutions play in AI sustainability?",
+    "answer": "Research institutions can conduct carbon footprint assessments, encourage sustainability through research strategic plans and policy recommendations, foster interdisciplinary collaborations, and create initiatives to raise awareness about AI sustainability."
+  },
+  {
+    "question": "Why did data centers consume 4% of U.S. electricity in 2023?",
+    "answer": "Data centers consumed 4% of U.S. electricity in 2023 due to the high energy demands of AI and other digital technologies."
+  },
+  {
+    "question": "What is the potential impact of AI on global electricity use by 2030-35?",
+    "answer": "Data centers could account for 20% of global electricity use by 2030-35, putting an immense strain on power grids."
+  },
+  {
+    "question": "What is the environmental impact of AI model retraining?",
+    "answer": "AI models often require frequent retraining to remain relevant, further increasing energy usage and contributing to the environmental burden."
+  },
+  {
+    "question": "What are some examples of AI-specific accelerators beyond GPUs?",
+    "answer": "Examples of AI-specific accelerators beyond GPUs include neuromorphic chips and optical processors, which offer the potential for significant energy savings."
+  },
+  {
+    "question": "How can universities create initiatives to raise awareness about AI sustainability?",
+    "answer": "Universities can create initiatives such as educational programs, workshops, and public discussions to raise awareness about AI sustainability and encourage the adoption of energy-efficient practices within the AI research community."
+  }
+]

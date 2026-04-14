@@ -1,0 +1,42 @@
+[
+  {
+    "question": "When does the facility close for summer?",
+    "answer": "The facility closes for summer on June 13."
+  },
+  {
+    "question": "How can I schedule my exam?",
+    "answer": "You can schedule your exam in advance using the online form."
+  },
+  {
+    "question": "What identification is required to enter the facility and take a test?",
+    "answer": "A valid Penn State student ID card is required to enter the facility and take a test."
+  },
+  {
+    "question": "What actions violate academic integrity during an examination?",
+    "answer": "Copying from another person's work, allowing someone to copy from you, using unauthorized materials, taking an examination for another, attempting to enter the testing facility using another student's credentials, obtaining or providing un-administered tests or answers, removing, copying, or attempting to remove or copy a test, its answers, or any portion thereof from the Testing Center."
+  },
+  {
+    "question": "What happens if academic integrity is violated?",
+    "answer": "Individuals found engaging in these behaviors will be reported to the instructor and may be reported to the Office of Judicial Affairs. Video evidence may be presented if caught cheating."
+  },
+  {
+    "question": "What items are permitted during testing?",
+    "answer": "Items allowed during testing depend on your instructor's instructions, as listed on your ticket. Unauthorized items will be confiscated and your instructor will be notified of this Testing Center policy violation."
+  },
+  {
+    "question": "What types of calculators are allowed if my instructor allows the use of a calculator?",
+    "answer": "Please check with your instructor to find out what types of calculators are allowed."
+  },
+  {
+    "question": "Are hats and sunglasses allowed during testing?",
+    "answer": "Any hat with a brim must be removed during testing, or turned with the brim toward the back of your head. Sunglasses may not be worn in the Testing Center."
+  },
+  {
+    "question": "What should I do if I have a technical problem while taking my exam?",
+    "answer": "If you have a technical problem while taking your exam, please notify the proctor of your exam immediately."
+  },
+  {
+    "question": "How can students with disabilities receive accommodations for classroom tests?",
+    "answer": "If you have a disability that prevents you from taking a classroom test, please contact the Student Disability Resources Office. In order to receive any accommodation, you must have an accommodation letter for each semester."
+  }
+]

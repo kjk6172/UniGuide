@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What types of deferments are available through this application?",
+    "answer": "The application is used for student, internship/residency, rehabilitation training, and graduate fellowship deferments."
+  },
+  {
+    "question": "Can I pay on my student loans during a period of student deferment?",
+    "answer": "Payments are not required during a period of student deferment, but you may do so interest-free."
+  },
+  {
+    "question": "What is the eligibility for a student deferment?",
+    "answer": "Your loan must be paid to the start of the deferment period and you must be registered for at least half-time credits."
+  },
+  {
+    "question": "How long is the grace period for a student deferment?",
+    "answer": "You will receive an additional six or nine months of grace period, depending on the loan."
+  },
+  {
+    "question": "What are the requirements for an internship/residency deferment?",
+    "answer": "The program must be required by a state licensing agency or part of a post-graduate training program, and the loan must be a Hershey Medical School University funded student loan."
+  },
+  {
+    "question": "What is the grace period for an internship/residency deferment?",
+    "answer": "You will receive an additional six-month grace period."
+  },
+  {
+    "question": "What are the eligibility requirements for a rehabilitation training deferment?",
+    "answer": "The borrower must be enrolled in a U.S. Department of Education approved rehabilitation training program for disabled individuals and provide certification from the educational agency."
+  },
+  {
+    "question": "What is the grace period for a rehabilitation training deferment?",
+    "answer": "You will receive an additional six-month grace period."
+  },
+  {
+    "question": "What are the eligibility requirements for a graduate fellowship deferment?",
+    "answer": "The borrower must be accepted for or engaged in full-time study in an institution's graduate fellowship program, and the Federal Perkins loan must be paid to the start of the deferment period."
+  },
+  {
+    "question": "What is the grace period for a graduate fellowship deferment?",
+    "answer": "You will receive an additional six-month grace period."
+  }
+]

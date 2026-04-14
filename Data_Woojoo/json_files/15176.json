@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is CE 461: Water-resource Engineering"
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What is the subject of the course?",
+    "answer": "The course is about Water-resource Engineering."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "Topics covered include a qualitative and quantitative description of the hydrologic cycle, flood and drought frequency analysis, climate and land use change impacts, risk analysis and uncertainty, water resource management at regional, national, and global scale."
+  },
+  {
+    "question": "What is the enforced prerequisite for enrollment in this course?",
+    "answer": "The enforced prerequisite for enrollment in this course is CE 360."
+  },
+  {
+    "question": "How many credits does the prerequisite course have?",
+    "answer": "The prerequisite course, CE 360, has not been specified with regards to credit count."
+  },
+  {
+    "question": "What subject is the prerequisite course about?",
+    "answer": "The subject of the prerequisite course is not specified."
+  },
+  {
+    "question": "Is there a specific topic that the prerequisite course focuses on?",
+    "answer": "The specific topics covered in the prerequisite course are not specified."
+  },
+  {
+    "question": "What is the total number of credits for both courses combined?",
+    "answer": "The total number of credits for both courses combined is 3 (CE 461) + undefined (CE 360 prerequisite)."
+  },
+  {
+    "question": "Are there any other requirements or conditions to enroll in CE 461?",
+    "answer": "Besides the prerequisite, CE 360, there are no other specified requirements or conditions to enroll in CE 461."
+  }
+]

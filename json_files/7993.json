@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is MRI's stance on safety?",
+    "answer": "MRI treats safety as a value, not a priority."
+  },
+  {
+    "question": "Who are the people at MRI?",
+    "answer": "A diverse group of over 1,500 researchers."
+  },
+  {
+    "question": "What is the purpose of the MRI Safety Committee?",
+    "answer": "To promote safety culture in the institute with a goal of having zero work-related injuries and illnesses."
+  },
+  {
+    "question": "What happens during a Class I Violation at MRI?",
+    "answer": "A warning is issued, and a consequence analysis worksheet must be completed for the first time violation. Repeat violations result in further actions."
+  },
+  {
+    "question": "What constitutes a Class II Violation at MRI?",
+    "answer": "Someone is working in such a way that he/she puts the safety of other users at risk or there have been 3 repeat Class I Violations."
+  },
+  {
+    "question": "Who is notified during a Class II Violation at MRI?",
+    "answer": "An email detailing the issues will be sent to the user and their PI (Principal Investigator)."
+  },
+  {
+    "question": "What actions are taken during a Class II Violation at MRI?",
+    "answer": "A meeting is scheduled with the PI/supervisor and user, lab access is revoked until certain conditions are met, and EHS safety training is repeated."
+  },
+  {
+    "question": "What is the goal of MRI's safety culture?",
+    "answer": "To operate safely and communicate effectively with a focus on continuous improvement."
+  },
+  {
+    "question": "Who can researchers ask for safety-related questions and assistance at MRI?",
+    "answer": "Researchers can ask the MRI safety officers, MRI Safety Committee, or their lab manager/PI."
+  },
+  {
+    "question": "What is the role of the MRI Safety Committee in empowering researchers?",
+    "answer": "The MRI Safety Committee helps and finds ways to empower research in a safe manner."
+  }
+]

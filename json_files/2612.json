@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare."
+  },
+  {
+    "question": "What does 'Your IP' refer to on this page?",
+    "answer": "The displayed IP address is the user's Internet Protocol (IP) address, which identifies their device on a network."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance and security are provided by Cloudflare."
+  },
+  {
+    "question": "What is the purpose of the 'Cloudflare Ray ID' displayed on this page?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What does it mean if a website is protected by Cloudflare?",
+    "answer": "A website protected by Cloudflare benefits from improved performance, security, and email protection features."
+  },
+  {
+    "question": "Why might a user be unable to access an email address on a website?",
+    "answer": "The user may be unable to access the email address if it is hidden for protection against malicious bots or spammers."
+  }
+]

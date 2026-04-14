@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the project funded by the National Science Foundation?",
+    "answer": "The Pennsylvania Science DMZ supporting under-resourced colleges and universities"
+  },
+  {
+    "question": "Who is the director of the Penn State Institute for Computational and Data Sciences (ICDS)?",
+    "answer": "Jenni Evans"
+  },
+  {
+    "question": "What is the role of ICDS in the project?",
+    "answer": "ICDS will lead efforts to bring cyberinfrastructure-based resources and services to under-resourced institutions of higher education in Pennsylvania."
+  },
+  {
+    "question": "Who are the other collaborators on the project?",
+    "answer": "Faculty from Swarthmore College, Lafayette College, Indiana University of Pennsylvania, and the Penn State University Digital Foundry at New Kensington (DFNK)."
+  },
+  {
+    "question": "What is a DMZ in computer networks?",
+    "answer": "A DMZ, or demilitarized zone, is a network that separates one network from other untrusted networks such as the internet."
+  },
+  {
+    "question": "Who is KeystoneREN and what role does it play in the project?",
+    "answer": "KeystoneREN is a wholly owned subsidiary of KINBER that provides broadband connectivity, fosters collaboration, and advances research and education networks. It will provide the network backbone for the PA Science DMZ."
+  },
+  {
+    "question": "What are the goals of the PA Science DMZ project?",
+    "answer": "The project aims to address challenges identified in a planning grant, implement a sustainable, expandable statewide high-performance science and research network, reduce barriers for under-resourced schools to collaborate, and facilitate broader collaboration among institutions."
+  },
+  {
+    "question": "What will be the impact of the PA Science DMZ on participating institutions?",
+    "answer": "The project will facilitate an initial set of research collaborations, help benefit a rapidly expanding pool of researchers, enable further scientific and educational advances in the future, and serve as a foundation for downstream activities."
+  },
+  {
+    "question": "Who is another co-PI on this project?",
+    "answer": "Frederick Adkins, faculty in the Mathematics and Computer Sciences Department at Indiana University of Pennsylvania and IUP STEAMSHOP Director."
+  }
+]

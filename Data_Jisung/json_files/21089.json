@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the program being discussed?",
+    "answer": "Meteorology and Atmospheric Science, B.S."
+  },
+  {
+    "question": "At which Penn State campus can students study this program?",
+    "answer": "Any Penn State Campus (Begin Campus) to University Park (End Campus)"
+  },
+  {
+    "question": "What is the purpose of the Meteorology and Atmospheric Science program?",
+    "answer": "The program aims to increase understanding of the atmosphere, develop methods for applying that knowledge to practical problems, and prepare students for professional employment or further study."
+  },
+  {
+    "question": "What are the options within the Meteorology and Atmospheric Science major?",
+    "answer": "The options include Atmospheric Science Option, Environmental Meteorology Option, General Option, Weather Forecasting and Communications Option, and Weather Risk Management Option."
+  },
+  {
+    "question": "What is the entrance-to-major requirement for Meteorology?",
+    "answer": "MATH 140 (Calculus With Analytic Geometry I)"
+  },
+  {
+    "question": "How many credits are required for the Bachelor of Science degree in Meteorology?",
+    "answer": "A minimum of 121 credits is required."
+  },
+  {
+    "question": "What are some prescribed courses for the Meteorology program?",
+    "answer": "Chemical Principles I, Earth and Mineral Sciences First-Year Seminar, Ordinary and Partial Differential Equations, General Physics: Mechanics, General Physics: Electricity and Magnetism, Calculus with Analytic Geometry I & II, Fundamentals of Atmospheric Science, Synoptic Meteorology Laboratory, Atmospheric Dynamics, Atmospheric Thermodynamics, Principles of Atmospheric Measurements, Climate Dynamics."
+  },
+  {
+    "question": "What are some additional courses required for the Meteorology program?",
+    "answer": "Effective Speech or Effective Writing: Technical Writing, Rhetoric and Composition, Introduction to Programming, Programming for Engineers with MATLAB or C++, or Introduction to Programming Techniques for Meteorology."
+  },
+  {
+    "question": "What is the purpose of the Weather Forecasting and Communications Option?",
+    "answer": "This option prepares students for careers in which their skills as weather forecasters are effectively used in a variety of ways, from science reporting and television broadcasting to web design and computer-based weather graphics production."
+  }
+]

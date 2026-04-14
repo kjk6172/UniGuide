@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is CSE 505 about?",
+    "answer": "CSE 505 is a course on Writing in Computer Science and Engineering, where students learn principles of good writing, including how to control information flow and emphasis, structure long sentences, write concisely, cohesively, and coherently, and create a narrative about their research."
+  },
+  {
+    "question": "What are the topics covered in CSE 505?",
+    "answer": "Topics covered in CSE 505 include writing an abstract and a title, writing a methods section, writing mathematical sections, writing a README for a software, writing a referee report, and writing text for slides for a presentation."
+  },
+  {
+    "question": "What is the prerequisite for CSE 505?",
+    "answer": "The prerequisite for CSE 505 is a high proficiency of English spelling and grammar."
+  },
+  {
+    "question": "What is CSE 511 about?",
+    "answer": "CSE 511 is a course on Operating Systems Design, where students learn concurrent programming, design of I/O subsystem, memory management, and user interface, kernel design, deadlocks, protection and security, and case studies."
+  },
+  {
+    "question": "What is the prerequisite for CSE 511?",
+    "answer": "The prerequisite for CSE 511 is CMPSC473."
+  },
+  {
+    "question": "What is CSE 513 about?",
+    "answer": "CSE 513 is a course on Distributed Systems, where students learn protocol hierarchies, routing and flow control algorithms, distributed operating systems, communication and synchronization mechanisms, and resource allocation problems."
+  },
+  {
+    "question": "What is the prerequisite for CSE 513?",
+    "answer": "The prerequisite for CSE 513 is CSE 411."
+  },
+  {
+    "question": "What is CSE 514 about?",
+    "answer": "CSE 514 is a course on Computer Networks, where students learn network subsystems, ARPANET, SNA, DECNET, network protocols, routing and congestion control, network optimization, and Internet standards such as TCP/IP."
+  },
+  {
+    "question": "What is the prerequisite for CSE 514?",
+    "answer": "The prerequisites for CSE 514 are CMPEN362 or EE 350 and EE 353."
+  },
+  {
+    "question": "What is the focus of CSE 516?",
+    "answer": "CSE 516 focuses on the fundamental concepts, algorithms, and engineering processes of analyzing mobile telecommunication voice and data networks and provides simple analytical tools for designing and evaluating these networks."
+  }
+]

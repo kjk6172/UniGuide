@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The name of the course is CED 429: Natural Resource Economics"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "Which college or department offers this course?",
+    "answer": "The course is offered by the CED (College of Environmental Design)."
+  },
+  {
+    "question": "What is the main focus of this course?",
+    "answer": "The main focus of this course is on the optimal management of resources, roles of markets and other institutions, resources and economic development, and public policy."
+  },
+  {
+    "question": "What are the enforced prerequisites for this course at enrollment?",
+    "answer": "The enforced prerequisites for this course at enrollment are ECON 302 and either MATH 110 or MATH 140."
+  },
+  {
+    "question": "What is the name of the prerequisite course ECON 302?",
+    "answer": "The name of the prerequisite course ECON 302 is not specified in the provided context, but it's likely a course in Economics."
+  },
+  {
+    "question": "What are the two possible math prerequisites for this course?",
+    "answer": "The two possible math prerequisites for this course are MATH 110 and MATH 140."
+  },
+  {
+    "question": "Are there any other prerequisites for this course besides ECON 302 and the specified math courses?",
+    "answer": "No, according to the provided context, there are no other enforced prerequisites for this course."
+  },
+  {
+    "question": "What is the purpose of the optimal management of resources in this course?",
+    "answer": "The purpose of the optimal management of resources in this course is not explicitly stated in the provided context, but it can be inferred that it involves efficient use and conservation of natural resources."
+  },
+  {
+    "question": "What role do markets play in this course's study of resource management?",
+    "answer": "In this course, markets are studied as a role in the optimal management of resources. The specific role is not explicitly stated in the provided context."
+  }
+]

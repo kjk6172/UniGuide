@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the typical coursework requirements for a SoDA student outside their home department?",
+    "answer": "A typical SoDA student will need to take four 3-credit courses outside of their home department: two core SoDA seminars and two electives that satisfy requirements not satisfied in their home department."
+  },
+  {
+    "question": "Do SoDA students have to alter their committee for the program?",
+    "answer": "No, participating dual-title programs have multiple members of the SoDA Graduate Faculty who can serve in dual roles as both SoDA and home program faculty."
+  },
+  {
+    "question": "What are the requirements for a Dual-Title Ph.D. in Social Data Analytics?",
+    "answer": "The full detailed requirements of the dual-title Ph.D. in Social Data Analytics include completing 18 credits of prescribed coursework, passing a comprehensive exam, successfully defending a dissertation with substantial content in Social Data Analytics, and having a member of the SoDA Graduate Faculty serve as chair or co-chair of the dissertation committee."
+  },
+  {
+    "question": "What are the requirements for a graduate minor in Social Data Analytics?",
+    "answer": "The full detailed requirements of the graduate minor in Social Data Analytics include completing 15 or more credits of prescribed coursework, passing a comprehensive exam, and having a member of the SoDA Graduate Faculty serve on the dissertation committee."
+  },
+  {
+    "question": "What are the Social Data Analytics Core Seminars?",
+    "answer": "SoDA dual-title Ph.D. and graduate minor students must complete 6 credits in two core seminars: SoDA 501 – Approaches and Issues in Big Social Data (3 credits) and SoDA 502 – Approaches and Issues in Social Data Analytics (3 credits)."
+  },
+  {
+    "question": "What are the distribution requirements for Social Data Analytics Electives?",
+    "answer": "The distribution requirements for Social Data Analytics Electives include thematic distributions (Analytics, Quantification, Computational / informational, and Social) and cross-departmental distributions (Departmental Cluster 1 and Departmental Cluster 2)."
+  },
+  {
+    "question": "What are some examples of electives carrying the analytics distribution (A) designation?",
+    "answer": "Examples of electives carrying the analytics distribution (A) designation include APLNG 578, HDFS 597 – Bayesian Methods for Human Development & Family Studies (Oravecz), PLSC 597 – Big Data and the Law (Zorn), and SOC 597 – Methods of Social Network Analysis (Felmlee)."
+  },
+  {
+    "question": "What are some examples of electives carrying the quantification distribution (Q) designation?",
+    "answer": "Examples of electives carrying the quantification distribution (Q) designation include CAS 563, HDFS 530, and SOC 572 – Foundations of Causal Analysis in the Social Sciences."
+  },
+  {
+    "question": "What are some examples of electives carrying the computational/informational distribution (C) designation?",
+    "answer": "Examples of electives carrying the computational/informational distribution (C) designation include CSE 597 – Data Privacy, Learning, and Security (Kifer), GEOG 586 – Geographic Information Analysis, and IST 597 – Big Data Fundamentals."
+  },
+  {
+    "question": "What are some examples of electives carrying the social distribution (S) designation?",
+    "answer": "Examples of electives carrying the social distribution (S) designation include HDFS 597 – Intro to Data Mining for HDFS, PLSC 597 – Causal Inference, and SOC 572 – Foundations of Causal Analysis in the Social Sciences."
+  }
+]

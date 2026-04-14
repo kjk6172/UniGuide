@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who administers, bills, and collects the health care premiums from retirees with Penn State medical benefit?",
+    "answer": "Lifetime Benefit Solutions"
+  },
+  {
+    "question": "How can I contact Lifetime Benefit Solutions for assistance regarding my retiree bill?",
+    "answer": "1 (855) 798-0683"
+  },
+  {
+    "question": "What happens after a new retiree's retirement has been processed electronically in Workday?",
+    "answer": "Their retiree medical billing information will be automatically sent to Lifetime Benefit Solutions."
+  },
+  {
+    "question": "When should the first Retiree Bill come after a retiree's coverage begins?",
+    "answer": "Approximately two to three weeks AFTER the retiree medical coverage begins"
+  },
+  {
+    "question": "What is the payment due date for the first Retiree Bill?",
+    "answer": "Within 60 days of receipt of the first Retiree Bill"
+  },
+  {
+    "question": "What are the options to pay retiree billing premiums?",
+    "answer": "Mail a check or money order, phone payment, online payment (with a $20.00 per payment fee), monthly automatic withdrawal (ACH), or quarterly billing"
+  },
+  {
+    "question": "Is there a fee for phone payments through Lifetime Benefit Solutions?",
+    "answer": "No, phone payments are fee free"
+  },
+  {
+    "question": "What is the fee for online payments through the retiree billing portal?",
+    "answer": "$20.00 per payment (charged by the vendor)"
+  },
+  {
+    "question": "When are premium payments due on a quarterly basis if not set up for automatic payment?",
+    "answer": "On the 1st day of each calendar quarter and you will have a 60 day grace period. Premium due dates are: January 1, April 1, July 1 and October 1"
+  },
+  {
+    "question": "What is the significance of the COBRA Notification for retirees with Penn State Retiree Medical?",
+    "answer": "It extends coverage for medical, dental, and vision; however, if you are eligible for retiree medical coverage, you should decline the offer for extended medical coverage"
+  }
+]

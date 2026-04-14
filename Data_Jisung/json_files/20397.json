@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of Environmental Site Assessments (ESAs) at Penn State?",
+    "answer": "ESAs are performed to determine if there are potential environmental contaminants on a property. They help in making decisions for the purchase or lease of a property, and may require clean-ups or impact the property's price."
+  },
+  {
+    "question": "What is included in a Phase I ESA?",
+    "answer": "A Phase I ESA includes a Transaction Screen Questionnaire, site reconnaissance, environmental lien search, federal and state database searches, interviews with site-related and regulatory officials, published soil and geology data review, and occasionally water or soil sample collection."
+  },
+  {
+    "question": "What are 'recognized environmental conditions' in a Phase I ESA?",
+    "answer": "Recognized environmental conditions are the presence or likely presence of any hazardous substances or petroleum products on the property under conditions that indicate an existing release, past release, or material threat of a release into the ground, ground water, or surface water."
+  },
+  {
+    "question": "What is the goal of a Phase I ESA?",
+    "answer": "The goal of a Phase I ESA is to determine if there are recognized environmental conditions at the site."
+  },
+  {
+    "question": "What happens after a Phase I ESA?",
+    "answer": "Based on the findings, a Phase II ESA may be recommended to further investigate any recognized environmental conditions."
+  },
+  {
+    "question": "What is a Phase II ESA?",
+    "answer": "A Phase II ESA is performed to further investigate any recognized environmental conditions found during the Phase I ESA. It includes further sampling of the site, generally by soil borings or monitoring well construction for ground water sampling."
+  },
+  {
+    "question": "What is the purpose of a Phase II ESA?",
+    "answer": "The purpose of a Phase II ESA is to confirm the presence or absence of impacts from the recognized environmental conditions, and if present, to define the extent of the impact."
+  },
+  {
+    "question": "Who oversees Environmental Site Assessments (ESAs) at Penn State?",
+    "answer": "ESAs are overseen by EHS (Environmental Health and Safety) at Penn State."
+  },
+  {
+    "question": "How can one contact EHS for further information about ESAs?",
+    "answer": "Contact EHS via email at [email protected] or call 814-865-6391."
+  }
+]

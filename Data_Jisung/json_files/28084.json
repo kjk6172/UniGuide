@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thus shielding them from potential spamming."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the role of JavaScript on websites protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the email addresses hidden on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Email Protection' mean in this context?",
+    "answer": "Email Protection refers to the feature provided by Cloudflare that hides email addresses on a website, protecting them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the purpose of hiding email addresses on websites?",
+    "answer": "Hiding email addresses on websites prevents them from being harvested by spambots, thereby reducing the amount of unwanted emails received."
+  },
+  {
+    "question": "Why was I unable to access the email address psu.edu?",
+    "answer": "The email address psu.edu is hidden on a website protected by Cloudflare, and cannot be accessed directly due to this protection measure."
+  },
+  {
+    "question": "What does 'Cloudflare Ray ID' represent in the given context?",
+    "answer": "Ray ID is a unique identifier assigned by Cloudflare to each request that passes through its network. It can be used for troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What is the IP address shown in the given context?",
+    "answer": "The IP address shown, 8.46.37.141, represents the user's IP address as it was detected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It is a statement indicating that the website in question benefits from both performance and security enhancements provided by Cloudflare."
+  }
+]

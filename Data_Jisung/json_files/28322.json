@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named EME 210: Data Analytics for Energy Systems."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What is the main focus of EME 210?",
+    "answer": "EME 210 focuses on merging introductory statistics with coding through simulation-based inference, using datasets related to the energy industry or grand challenges related to energy and sustainability."
+  },
+  {
+    "question": "What topics are covered in the initial part of EME 210?",
+    "answer": "In the initial part of EME 210, students learn about different types of data, basic coding skills to manipulate datasets, and extract summary statistics."
+  },
+  {
+    "question": "What comes next in the course after discussing data and basic coding?",
+    "answer": "After discussing data and basic coding, the course moves into data visualization, simulation-based inference, hypothesis testing through randomization distributions, chi-square tests, ANOVA, regression, prediction, Neural Networks, and Random Forests."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for EME 210?",
+    "answer": "The enforced prerequisite at enrollment for EME 210 is MATH 22 or higher."
+  },
+  {
+    "question": "What is the General Education category that EME 210 falls under?",
+    "answer": "EME 210 falls under the General Education: Quantification (GQ) category."
+  },
+  {
+    "question": "What are the GenEd Learning Objectives for EME 210?",
+    "answer": "The GenEd Learning Objectives for EME 210 include Effective Communication and Critical and Analytical Thinking."
+  },
+  {
+    "question": "Are there any topics in basic probability covered in EME 210?",
+    "answer": "Yes, some topics in basic probability are covered towards the end of the course that weren't covered earlier in the semester."
+  },
+  {
+    "question": "What kind of data is used in this course?",
+    "answer": "The course uses mostly datasets pertaining to the energy industry or grand challenges related to energy and sustainability, although some data are generated through fun in-class exercises."
+  }
+]

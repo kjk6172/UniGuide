@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should retirees do six months to one year before their planned retirement date?",
+    "answer": "Attend a Preparing for Retirement presentation."
+  },
+  {
+    "question": "Who should retirees consult with regarding their upcoming plans to retire?",
+    "answer": "Retiree's retirement plan vendor, TIAA or SERS."
+  },
+  {
+    "question": "How can retirees confirm their eligibility to retire?",
+    "answer": "Call HR Services or submit an Inquiry through the WorkLion portal."
+  },
+  {
+    "question": "Who should be notified of a retiree's intent to retire?",
+    "answer": "The retiree's supervisor and/or local HR unit."
+  },
+  {
+    "question": "What is the purpose of the Preparing to Retire Checklist?",
+    "answer": "To ensure that a retiree's personal information is updated in Workday and they have reviewed their current benefits that will be available into retirement."
+  },
+  {
+    "question": "Who can Medicare-eligible retirees refer to for more information about Medicare?",
+    "answer": "The Centers for Medicare and Medicaid Service (CMS) Medicare and You Handbook."
+  },
+  {
+    "question": "What is the Retiree Healthcare Savings Account, and who is eligible for it?",
+    "answer": "For any full-time employee hired January 1, 2010, or later, the university will contribute $144 monthly into a Retiree Savings Account to help pay for qualified medical expenses in retirement."
+  },
+  {
+    "question": "What are some advantages of the Retirement Healthcare Savings Plan?",
+    "answer": "Money is set aside for healthcare expenses at retirement, money accumulated can be used for a variety of healthcare expenses, tax-free growth on any earnings, and tax-free reimbursement of qualified healthcare expenses."
+  },
+  {
+    "question": "What happens to an employee's life insurance upon retirement?",
+    "answer": "Protection in the Basic Life, Optional Employee Life, Optional Spousal Life, and Optional Child Life plans stops 31 days after the end of the pay period in which the termination becomes effective. The employee's University policy can be converted to an individual policy without a medical examination if the application is made within these 31 days."
+  },
+  {
+    "question": "What should Technical Service employees do regarding their life insurance upon retirement?",
+    "answer": "Technical Service employees, per the Collective Bargaining Agreement, are eligible to continue the $5,000 life insurance policy into retirement. Please update Beneficiaries in Workday."
+  }
+]

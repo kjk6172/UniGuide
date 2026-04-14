@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What did the Penn State-led research team explore in their study?",
+    "answer": "The link between fossil fuel reduction and air quality by exploring almost 30,000 simulated future scenarios."
+  },
+  {
+    "question": "What did the researchers find in some climate mitigation efforts?",
+    "answer": "That they could lead to harmful health impacts in certain geographic areas."
+  },
+  {
+    "question": "Where were worsening air quality and increased respiratory and cardiovascular diseases found in the study?",
+    "answer": "In Russia and Canada, where deforestation occurred on a grander scale for certain areas due to fossil fuel reduction requiring significant land use change."
+  },
+  {
+    "question": "What publication did the researchers' results appear in?",
+    "answer": "Nature Sustainability."
+  },
+  {
+    "question": "Who is the corresponding author of the study?",
+    "answer": "Wei Peng, assistant professor of international affairs and of civil and environmental engineering at Penn State."
+  },
+  {
+    "question": "What approach did the researchers use to obtain an understanding of the breadth of potential future scenarios?",
+    "answer": "An exploratory ensemble approach, which samples several variables at different levels to understand the breadth of potential future scenarios."
+  },
+  {
+    "question": "Which model was used by the researchers to model the energy and land system changes for 32 geopolitical regions?",
+    "answer": "The Global Change Analysis Model, an open-source integrated assessment model."
+  },
+  {
+    "question": "What are some levers for mitigating harmful impacts of climate mitigation according to Peng?",
+    "answer": "Different approaches to any necessary deforestation, such as clear cutting instead of burning, which lessens the impact on air quality."
+  },
+  {
+    "question": "What is the next step for the researchers in their assessment?",
+    "answer": "Assessing the impacts at an even finer geographic resolution, including working on a new scenario ensemble at the state and county level for the United States."
+  },
+  {
+    "question": "Who are the other authors on the paper besides Wei Peng?",
+    "answer": "Vivek Srikrishnan of the Department of Biological and Environmental Engineering at Cornell University, Jonathan Lamontagne of the Department of Civil and Environmental Engineering at Tufts University, and Klaus Keller of the Thayer School of Engineering at Dartmouth College."
+  }
+]

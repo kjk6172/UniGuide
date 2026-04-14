@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that introduces students to the basics of programming techniques?",
+    "answer": "CMPSC 121: Introduction to Programming Techniques"
+  },
+  {
+    "question": "Which course provides an overview of information security?",
+    "answer": "SRA 221: Overview of Information Security"
+  },
+  {
+    "question": "What is the name of the course that introduces students to the organization of data?",
+    "answer": "IST 210: Organization of Data"
+  },
+  {
+    "question": "Which course focuses on human-centered design in IT?",
+    "answer": "IST 331: Human-Centered Design"
+  },
+  {
+    "question": "What is the name of the course that introduces students to the basics of application development?",
+    "answer": "IST 140: Introduction to Application Development"
+  },
+  {
+    "question": "Which course provides an introduction to networking and telecommunications?",
+    "answer": "IST 220: Networking and Telecommunications"
+  },
+  {
+    "question": "What is the name of the course that introduces students to language, logic, and discrete mathematics?",
+    "answer": "IST 230: Language, Logic, and Discrete Mathematics"
+  },
+  {
+    "question": "Which course provides an introduction to object-oriented application development?",
+    "answer": "IST 242: Introduction to Object Oriented Application Development"
+  },
+  {
+    "question": "What is the name of the course that introduces students to programming for the web?",
+    "answer": "IST 256: Programming for the Web"
+  },
+  {
+    "question": "Which course provides an introduction to building computer/video games?",
+    "answer": "IST 446: An Introduction to Building Computer/Video Games"
+  }
+]

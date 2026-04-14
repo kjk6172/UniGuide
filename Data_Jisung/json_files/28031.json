@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is CMPSC 446?",
+    "answer": "CMPSC 446 is a course named Data Mining, worth 3 credits."
+  },
+  {
+    "question": "What does Data Mining involve?",
+    "answer": "Data Mining involves discovering patterns, correlations, and trends in large data sets. It includes topics like data management, pattern discovery, cluster analysis, and more."
+  },
+  {
+    "question": "What are the emphasis areas of CMPSC 446?",
+    "answer": "The course emphasizes data management, pattern discovery, and cluster analysis."
+  },
+  {
+    "question": "What is covered under pattern mining concepts in CMPSC 446?",
+    "answer": "Pattern mining concepts covered include pattern discovery concepts, efficient pattern mining algorithms, and graph pattern mining."
+  },
+  {
+    "question": "What are the decision tree algorithms discussed in CMPSC 446?",
+    "answer": "The classification problem is illustrated through decision tree algorithms in CMPSC 446."
+  },
+  {
+    "question": "What are the typical clustering algorithms covered in CMPSC 446?",
+    "answer": "Typical clustering algorithms covered include partitioning methods, hierarchical clustering, and graph clustering."
+  },
+  {
+    "question": "What applications of cluster analysis are covered in CMPSC 446?",
+    "answer": "Applications of cluster analysis are also covered in CMPSC 446."
+  },
+  {
+    "question": "What is the context of data mining in graphs in CMPSC 446?",
+    "answer": "Data mining in the context of graphs used to model a wide range of networks from social networks to biological networks to web pages on the Internet is studied in CMPSC 446."
+  },
+  {
+    "question": "What are the enforced prerequisites at enrollment for CMPSC 446?",
+    "answer": "The enforced prerequisites at enrollment for CMPSC 446 include MATH 220, and either DS 220 or CMPSC 430 or CMPSC 431W, and either MATH 318 or STAT 318 or MATH 414 or STAT 414."
+  }
+]

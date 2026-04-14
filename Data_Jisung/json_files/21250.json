@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the primary focus of Petroleum Engineering?",
+    "answer": "Petroleum Engineering primarily focuses on the exploration, drilling, and production of oil and gas from reservoirs deep within the Earth."
+  },
+  {
+    "question": "What is Reservoir Engineering in the context of Petroleum Engineering?",
+    "answer": "Reservoir Engineering involves understanding the physical properties of oil and gas reservoirs to optimize their recovery and production."
+  },
+  {
+    "question": "What is Well Completion Engineering in Petroleum Engineering?",
+    "answer": "Well Completion Engineering refers to the processes involved in preparing a well for production after it has been drilled, including installing casing, liners, and perforations."
+  },
+  {
+    "question": "What is Fluid Flow in Porous Media in the context of Petroleum Engineering?",
+    "answer": "Fluid Flow in Porous Media studies the movement of fluids (like oil and gas) through porous rocks, which is crucial for understanding reservoir behavior."
+  },
+  {
+    "question": "What is Geologic Carbon Sequestration?",
+    "answer": "Geologic Carbon Sequestration refers to the long-term storage of carbon dioxide in geological formations, such as deep saline formations or depleted oil and gas reservoirs."
+  },
+  {
+    "question": "What is Geothermal Energy Systems?",
+    "answer": "Geothermal Energy Systems utilize the Earth's internal heat to generate electricity. This energy can be harnessed through various methods, such as hot dry rock systems and enhanced geothermal systems."
+  },
+  {
+    "question": "What is Energy Geo-Storage?",
+    "answer": "Energy Geo-Storage refers to the use of geological formations for storing energy, often in the form of compressed air or molten salts. This can help balance supply and demand in power grids."
+  },
+  {
+    "question": "What are Geomechanics and Geochemistry Applications?",
+    "answer": "Geomechanics and Geochemistry Applications involve studying the mechanical behavior of rocks and the chemical processes occurring within them. These studies are crucial for understanding subsurface phenomena, such as rock failure and contaminant migration."
+  },
+  {
+    "question": "What are Geo-Energy AI and Machine Learning Applications?",
+    "answer": "Geo-Energy AI and Machine Learning Applications involve using artificial intelligence and machine learning techniques to analyze large datasets, predict subsurface conditions, optimize energy production, and improve the efficiency of geo-energy systems."
+  },
+  {
+    "question": "What is the role of AI in Geo-Energy Systems?",
+    "answer": "AI plays a significant role in Geo-Energy Systems by analyzing large datasets to predict subsurface conditions, optimize energy production, and improve the efficiency of geothermal, carbon capture, storage, and energy storage systems."
+  }
+]

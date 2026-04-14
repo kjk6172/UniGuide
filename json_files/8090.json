@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What new 3D-printing method was used by Penn State researchers to produce a complex metal build?",
+    "answer": "The researchers used multi-material laser powder bed fusion."
+  },
+  {
+    "question": "Which metals were fused together into a single structure using this new 3D-printing method?",
+    "answer": "Low-carbon stainless steel and bronze (90% copper and 10% tin)."
+  },
+  {
+    "question": "What is the name of the system used for multi-material laser powder bed fusion at Penn State's CIMP-3D?",
+    "answer": "Aerosint selective powder deposition system."
+  },
+  {
+    "question": "Which lab was the Aerosint system integrated into?",
+    "answer": "Systems for Hybrid-Additive Process Engineering (SHAPE) Lab at CIMP-3D."
+  },
+  {
+    "question": "What complex shape did the researchers print using this new manufacturing process?",
+    "answer": "A gyroid, which is used in applications such as heat exchangers and biomedical implants."
+  },
+  {
+    "question": "Who was the first author of the paper detailing this research?",
+    "answer": "Jacklyn Griffis, a doctoral candidate in mechanical engineering."
+  },
+  {
+    "question": "Who is the corresponding author of the paper?",
+    "answer": "Guha Manogharan, associate professor of mechanical engineering and head of the SHAPE Lab."
+  },
+  {
+    "question": "Which organization supported this research work?",
+    "answer": "The Applied Research Laboratory's Walker Graduate Assistantship and the U.S. National Science Foundation."
+  },
+  {
+    "question": "What future studies do the researchers plan to conduct related to this 3D-printing method?",
+    "answer": "They plan to use an in-process monitoring system to transform the 3D-printing method into a more robust, production-ready method and incorporate other metal alloys into multi-material laser powder bed fusion."
+  },
+  {
+    "question": "Who are some of the co-authors of the paper detailing this research?",
+    "answer": "Kazi Shahed (a Penn State graduate student in industrial and manufacturing engineering), Matthew Lear (associate research professor of engineering science and mechanics and affiliate of the Applied Research Laboratory), Kenneth Meinert (a retired assistant research professor and affiliate of the Applied Research Laboratory), and Buket Yilmaz (an alumnus of the Penn State mechanical engineering graduate program)."
+  }
+]

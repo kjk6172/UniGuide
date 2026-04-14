@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does the Ray ID represent in the context of Cloudflare?",
+    "answer": "The Ray ID is a unique identifier for a request that Cloudflare assigns and logs to help with troubleshooting and debugging issues."
+  },
+  {
+    "question": "What is my IP as shown by the website protected by Cloudflare?",
+    "answer": "Your IP, as shown on the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website protected by Cloudflare?",
+    "answer": "Performance and security for the website protected by Cloudflare are provided by Cloudflare."
+  },
+  {
+    "question": "What does the website mean when it says 'Email addresses on that page have been hidden'?",
+    "answer": "The website means that email addresses on the page are not visible to users due to protection by Cloudflare, which hides them to prevent access by malicious bots."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' message next to my IP?",
+    "answer": "The 'Click to reveal' message indicates that you can click on it to view your IP address, which is typically hidden for privacy reasons."
+  }
+]

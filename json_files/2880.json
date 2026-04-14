@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research article?",
+    "answer": "How a genetic tug-of-war decides the fate of a honey bee"
+  },
+  {
+    "question": "Who led the interdisciplinary team that conducted this study?",
+    "answer": "Researchers at Penn State"
+  },
+  {
+    "question": "What is the critical developmental window during which a honey bee larva becomes either a queen or a worker?",
+    "answer": "192 hours after the egg is laid"
+  },
+  {
+    "question": "How did the researchers distinguish between patrigenes and matrigenes in their study?",
+    "answer": "Using instrumental insemination to create specific genetic crosses, analyzing the larvae's RNA, sequencing the parents' genomes, and using genetic markers"
+  },
+  {
+    "question": "What was found about parent-of-origin gene expression in honey bees?",
+    "answer": "Patrigenes were expressed at higher levels in queen-destined larvae, and matrigenes were expressed at higher levels in worker-destined larvae"
+  },
+  {
+    "question": "What was the initial hypothesis about the molecular mechanism underlying differential gene expression patterns?",
+    "answer": "DNA methylation"
+  },
+  {
+    "question": "What was found to be the actual molecular mechanism regulating parent-of-origin expression in honey bees?",
+    "answer": "Histone modifications"
+  },
+  {
+    "question": "Who is Sean Bresnahan, the lead author of the study?",
+    "answer": "He conducted the study as a doctoral candidate in the Interdisciplinary Graduate Degree Program in Molecular, Cellular, and Integrative Biosciences at Penn State. He graduated in 2024 and is now a data scientist at the University of Texas MD Anderson Cancer Center."
+  },
+  {
+    "question": "What is the potential impact of this research on honey bee colonies?",
+    "answer": "It could potentially help selectively breed for honey bees with different behaviors and traits, which could help produce more productive and resilient bee colonies"
+  },
+  {
+    "question": "What is the focus of Sean Bresnahan's current work?",
+    "answer": "He continues to explore how genetic conflicts shape complex traits and social systems, but he's now focused on how the placenta mediates traits for maternal-child health in humans"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who are the faculty members in the first row, from left to right, in the Humanities Department?",
+    "answer": "Michael J Green, MD, L. J. VanScoy, MD, Claire de Boer, Carly Smith, PhD, Kimberly Myers, PhD, Cheryl Dellasega, PhD"
+  },
+  {
+    "question": "Who are the faculty members in the back row, from left to right, in the Humanities Department?",
+    "answer": "Benjamin Levi, MD, PhD, Bernice Hausman, PhD, Rebecca Volpe, PhD, Peter Lewis, MD, Danny George, PhD, Dan Wolpaw, MD"
+  },
+  {
+    "question": "What does the Humanities Department do in the College of Medicine and Penn State Health?",
+    "answer": "They advance humanism and humanistic healthcare through teaching, research, clinical care, community outreach, arts and healing, and ethics."
+  },
+  {
+    "question": "Where can one find more information about the faculty members and their projects in the Humanities Department?",
+    "answer": "By visiting their faculty pages."
+  },
+  {
+    "question": "What is the mission of the Humanities Department?",
+    "answer": "Their mission is to advance humanism in medicine and society."
+  },
+  {
+    "question": "Who is the first faculty member on the left in the front row of the Humanities Department?",
+    "answer": "Michael J Green, MD"
+  },
+  {
+    "question": "Who is the last faculty member on the right in the back row of the Humanities Department?",
+    "answer": "Dan Wolpaw, MD"
+  },
+  {
+    "question": "What are some activities that the Humanities Department engages in?",
+    "answer": "Teaching, research, clinical care, community outreach, arts and healing, and ethics."
+  },
+  {
+    "question": "Who is the only faculty member with a PhD but no MD degree in the front row of the Humanities Department?",
+    "answer": "Carly Smith, PhD"
+  },
+  {
+    "question": "Who is the only faculty member with an MD and PhD in the back row of the Humanities Department?",
+    "answer": "Benjamin Levi, MD, PhD"
+  }
+]

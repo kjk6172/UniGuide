@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the minimum number of courses (in credits) that students need to select from the provided list for the Development Policy concentration in the Master of International Affairs program?",
+    "answer": "Students need to select a minimum of four courses (12 credits total)"
+  },
+  {
+    "question": "How many INTAF courses should be included in the selected courses for the Development Policy concentration?",
+    "answer": "Students should include a minimum of two INTAF courses"
+  },
+  {
+    "question": "What is INTAF 502 about?",
+    "answer": "INTAF 502 is Science, Technology and International Policy, a 3-credit course"
+  },
+  {
+    "question": "Which Penn State Law Elective Course requires instructor and SIA faculty director approval prior to enrolling?",
+    "answer": "SEM 941 – The United Nations and International Law Seminar (2 credits)"
+  },
+  {
+    "question": "What is ECON 570 about?",
+    "answer": "ECON 570 is Development Economics, a 3-6 credit course"
+  },
+  {
+    "question": "Which courses are part of the Humanitarian Engineering and Social Entrepreneurship (HESE) program?",
+    "answer": "EDSGN 452*, EDSGN 453*, EDSGN 454*, ENGR 451* and ENGR 455*"
+  },
+  {
+    "question": "What is the maximum number of Penn State 400-Level Elective Courses that can be selected for the Development Policy concentration?",
+    "answer": "Students should not select more than three courses from the provided list"
+  },
+  {
+    "question": "Can EDSGN 452 and EDSGN 453 be used together to fulfill the M.I.A. elective requirements?",
+    "answer": "Yes, EDSGN 452 and EDSGN 453 taken concurrently can be used toward the M.I.A. elective requirements"
+  },
+  {
+    "question": "What is the optional travel component for EDSGN 454?",
+    "answer": "EDSGN 454 is an optional international experience during the Maymester after successful completion of the two courses for .5 credits"
+  },
+  {
+    "question": "Do all World Campus courses require enrollment permission from the SIA faculty director prior to registering?",
+    "answer": "Yes, all World Campus courses, including any that appear as elective class options on this list, require enrollment permission from the SIA faculty director prior to registering"
+  }
+]

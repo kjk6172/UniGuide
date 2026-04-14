@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is CHEM 112: Chemical Principles II, offering 3 credits."
+  },
+  {
+    "question": "What topics are covered in CHEM 112?",
+    "answer": "CHEM 112 covers reaction rates and chemical kinetics, nuclear applications, catalysis, gas phase and aqueous equilibrium, chemical thermodynamics, entropy, free energy, acid-base equilibria, the pH scale, the common-ion effect, buffers, acid-base titrations, factors that affect aqueous solubility, electrochemistry, oxidation-reduction reactions, oxidation states, voltaic cells, batteries, corrosion, electrolysis, transition metals, crystal field theory, molecular orbital theory, bonding in solids, and properties of modern materials."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in CHEM 112?",
+    "answer": "The enforced prerequisite for enrolling in CHEM 112 is either CHEM 110, CHEM 110H, or CHEM 106."
+  },
+  {
+    "question": "What degree program does CHEM 112 belong to?",
+    "answer": "CHEM 112 belongs to the Bachelor of Arts: Natural Sciences."
+  },
+  {
+    "question": "Which GenEd learning objectives are associated with CHEM 112?",
+    "answer": "The GenEd learning objectives associated with CHEM 112 are Effective Communication, Critical and Analytical Thinking, Integrative Thinking, and Key Literacies."
+  },
+  {
+    "question": "What is the purpose of CHEM 112 in relation to CHEM 110?",
+    "answer": "CHEM 112 builds upon the subject matter of CHEM 110."
+  },
+  {
+    "question": "What are some specific topics covered under 'electrochemistry' in CHEM 112?",
+    "answer": "Some specific topics covered under 'electrochemistry' in CHEM 112 include voltaic cells, batteries, corrosion, electrolysis."
+  },
+  {
+    "question": "What is the significance of transition metals in CHEM 112?",
+    "answer": "Transition metals are a significant topic in CHEM 112, with coverage on crystal field theory, molecular orbital theory, bonding in solids, and properties of modern materials."
+  },
+  {
+    "question": "What is the role of 'acid-base equilibria' in CHEM 112?",
+    "answer": "Acid-base equilibria is a topic covered in CHEM 112, with discussions on acid-base titrations, the pH scale, the common-ion effect, buffers, and acid-base reactions."
+  },
+  {
+    "question": "What are some topics related to 'thermodynamics' in CHEM 112?",
+    "answer": "Topics related to thermodynamics in CHEM 112 include reaction rates, chemical kinetics, entropy, free energy, and aqueous equilibrium."
+  }
+]

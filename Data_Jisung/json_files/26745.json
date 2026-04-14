@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the topic of Lesson 15 in the course?",
+    "answer": "Lesson 15 is about Tests Concerning Regression and Correlation."
+  },
+  {
+    "question": "What did we learn in lessons 35 and 36 about simple linear regression?",
+    "answer": "In lessons 35 and 36, we learned how to calculate point and interval estimates of the intercept and slope parameters, \\\\alpha\\ and \\beta, of a simple linear regression model."
+  },
+  {
+    "question": "What is the formula for the simple linear regression model?",
+    "answer": "The formula for the simple linear regression model is: \\(Y_i=\\alpha+\\beta(x_i-\\bar{x})+\\epsilon_i\\), where the random errors \\(\\epsilon_i\\) follow a normal distribution with mean 0 and variance \\(\\sigma^2\\)."
+  },
+  {
+    "question": "What is the null hypothesis being tested in this lesson regarding the slope parameter?",
+    "answer": "The null hypothesis being tested in this lesson is \\(H_0:\\beta=\\beta_0\\)."
+  },
+  {
+    "question": "Why are predictors denoted using a lowercase letter and responses using a capital letter in the simple linear regression setting?",
+    "answer": "Predictors are denoted using a lowercase letter because they are viewed as fixed values, whereas responses are viewed as random variables whose possible values depend on the population \\(x\\) from which they came."
+  },
+  {
+    "question": "What is the null hypothesis being tested when the correlation coefficient is 0?",
+    "answer": "When the correlation coefficient is 0, we test the null hypothesis \\(H_0:\\rho=0\\), because we know that if the correlation coefficient is 0, then \\(X\\) and \\(Y\\) are independent random variables."
+  },
+  {
+    "question": "How many possible hypothesis tests for testing the null hypothesis that the correlation coefficient is 0 will be learned in this lesson?",
+    "answer": "Three possible hypothesis tests for testing the null hypothesis that the correlation coefficient is 0 will be learned in this lesson."
+  },
+  {
+    "question": "Why do we need to derive an approximate confidence interval for \\(\\rho\\)?",
+    "answer": "We need to derive an approximate confidence interval for \\(\\rho\\) because we haven't yet derived an interval estimate for the correlation coefficient."
+  },
+  {
+    "question": "What is the next section in Lesson 15?",
+    "answer": "The next section in Lesson 15 is 15.1 - A Test for the Slope."
+  }
+]

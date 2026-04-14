@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the LISTSERV web interface login requirement?",
+    "answer": "The LISTSERV web interface requires users to log in to access its services."
+  },
+  {
+    "question": "Where can I find the LISTSERV archives?",
+    "answer": "The LISTSERV archives can be found on the LISTSERV Archives section of the website."
+  },
+  {
+    "question": "How do I register for the LISTSERV service?",
+    "answer": "Registration for the LISTSERV service can be done by filling out the required fields: Email Address and Password on the Register page."
+  },
+  {
+    "question": "What should I do if I forget my password for the LISTSERV service?",
+    "answer": "If you forget your password, there is a 'Forgot Password?' option available on the Register page."
+  },
+  {
+    "question": "Where can I find the LISTSERV home page?",
+    "answer": "The LISTSERV home page can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "Who provides and maintains the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What time does Penn State IT test systems daily?",
+    "answer": "Penn State IT tests systems every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What happens during the testing period for LISTSERV services?",
+    "answer": "During the testing period, one or more services may not be available."
+  },
+  {
+    "question": "Where can I direct comments and questions about the LISTSERV service?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Who owns the copyright for the LISTSERV service?",
+    "answer": "The Pennsylvania State University holds the copyright for the LISTSERV service."
+  }
+]

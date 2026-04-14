@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address on a website protected by Cloudflare?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted and can only be decoded with JavaScript."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, including hiding email addresses to prevent spamming and protecting the website from malicious bots."
+  },
+  {
+    "question": "Why are email addresses hidden on a Cloudflare-protected website?",
+    "answer": "Email addresses are hidden on a Cloudflare-protected website to keep them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (98370895dbc5f828) is a unique identifier for a specific request that helps with troubleshooting and debugging issues related to Cloudflare's services."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal in the context provided?",
+    "answer": "The 'Your IP' section reveals the user's IP address, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' statement mean?",
+    "answer": "The statement means that the website provides performance and security services through Cloudflare."
+  }
+]

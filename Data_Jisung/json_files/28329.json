@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is STAT 240: Introduction to Biometry, offering 3 credits."
+  },
+  {
+    "question": "What are the subjects covered in this course?",
+    "answer": "The course covers statistical analysis, sampling, experimentation, data collection, descriptive statistics, statistical inference, regression, one factor AOV, and probability."
+  },
+  {
+    "question": "Which degree requirements does STAT 240 meet?",
+    "answer": "STAT 240 meets the Bachelor of Arts degree requirements."
+  },
+  {
+    "question": "What is the objective of this course?",
+    "answer": "The objective of the course is to provide students with a good basis for understanding uncertainty and its effects on understanding observational studies and experiments."
+  },
+  {
+    "question": "What methods are used in teaching this course?",
+    "answer": "Teaching methods include lectures, individual and group problem solving, computer-based activities, and case study discussions."
+  },
+  {
+    "question": "Why is regular access to computer labs necessary for this course?",
+    "answer": "Regular access to computer labs is necessary because real-life use of statistics relies upon computers."
+  },
+  {
+    "question": "What prerequisite is enforced at enrollment for STAT 240?",
+    "answer": "The enforced prerequisite at enrollment for STAT 240 is placement into MATH 21 or higher."
+  },
+  {
+    "question": "Which GenEd learning objectives does STAT 240 address?",
+    "answer": "STAT 240 addresses the GenEd learning objectives of Critical and Analytical Thinking, and Key Literacies."
+  },
+  {
+    "question": "Can students take more than one course from a specific list for credit?",
+    "answer": "Students may take only one course from STAT 200, 220, 240, or 250 for credit."
+  },
+  {
+    "question": "What is the statistical background gained by students in this course useful for?",
+    "answer": "The statistical background gained by students will provide them with a base for future use of statistics in both their course work and careers."
+  }
+]

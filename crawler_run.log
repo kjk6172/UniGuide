@@ -1,0 +1,1638 @@
+SKIP https://www.psu.edu/#main-content status=network_error
+SKIP https://secure.ddar.psu.edu/s/1218/02-hershey/index-navfrm.aspx?sid=1218&gid=1&pgid=928 status=blocked
+SKIP https://www.psu.edu/admission status=network_error
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/admissions/how-to-apply
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/costs-aid/types-of-aid/scholarships
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/costs-aid/managing-aid/why-aid-is-on-hold
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/athletics
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment
+SKIP https://pure.psu.edu/ status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/azindex/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu
+WARN no_main_text https://www.lionpath.psu.edu/
+SKIP https://lmstools.ais.psu.edu/login/ldapfps.html status=blocked
+SKIP https://policy.psu.edu/policies/ad85 status=network_error
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/research/story/dont-sweat-it-new-device-detects-sweat-biomarker-minimal-perspiration-rate
+SKIP https://www.alumni.psu.edu/ status=forbidden_403
+WARN no_main_text https://psualert.psu.edu/
+SKIP https://secure.ddar.psu.edu/s/1218/02-hershey/index.aspx?sid=1218&gid=1&pgid=928 status=blocked
+SKIP https://dickinsonlaw.psu.edu/gift status=blocked
+WARN parse_fail_first
+WARN empty_qa https://dickinsonlaw.psu.edu/about/aba-required-disclosures
+WARN no_main_text https://dickinsonlaw.psu.edu/student-life/intranet
+WARN parse_fail_first
+WARN empty_qa https://dickinsonlaw.psu.edu/faculty/faculty-directory
+WARN parse_fail_first
+WARN empty_qa https://dickinsonlaw.psu.edu/alumni/alumni-society-board-of-directors
+WARN parse_fail_first
+WARN empty_qa https://dickinsonlaw.psu.edu/libraries/about
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/about/events
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=2568.59.2599.749&bledit=1&appealcode=AD6D6 status=blocked
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/admissions/why-penn-state
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/admissions/frequently-asked-questions
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/student-support/student-support-faqs
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/student-support/well-being
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/portal/home
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/faculty-staff/gpms
+WARN no_main_text https://gradschool.psu.edu/reused-links/grads
+WARN no_main_text https://gradschool.psu.edu/reused-links/grats
+WARN no_main_text https://gradschool.psu.edu/reused-links/grms
+WARN no_main_text https://gradschool.psu.edu/reused-links/ecrm
+SKIP https://www.psu.edu/web-privacy-statement/ status=http_502
+SKIP https://www.psu.edu/accessibilitystatement/ status=http_502
+SKIP https://secure.gradsch.psu.edu/app/status/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/about/events/yoga-and-meditation
+WARN no_main_text https://www.map.psu.edu?id=1134#!ct/59509,33177,25403,26748,26749,26750,27255?m/272199?mc/40.79749011046536,-77.86839923135113?z/17.44475634537464?lvl/0?share
+WARN parse_fail_first
+WARN empty_qa https://global.psu.edu/landing/general-guidelines-international-partnership-agreements
+WARN no_main_text https://gsn.psu.edu
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=17614&bledit=1&appealcode=AE5F8 status=blocked
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=3826&bledit=1&appealcode=AE5F9 status=blocked
+WARN parse_fail_first
+WARN empty_qa https://alumni.worldcampus.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/about-us/success-stories/9961
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/undergraduate/colleges/engineering/information-sciences-technology-aerospace-engineering-minor/
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=A-I%20410
+WARN parse_fail_first
+WARN empty_qa https://bulletins.psu.edu/search/?P=CMPSC%20445
+WARN parse_fail_first
+WARN empty_qa http://insr.psu.edu/
+SKIP http://aop.ee.psu.edu/ status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://sites.psu.edu/rchu/
+SKIP http://www.cse.psu.edu/hpcl/ status=network_error
+SKIP http://www.cse.psu.edu/~mzm616/lab/ status=network_error
+WARN no_main_text http://www.mipl.ee.psu.edu/
+SKIP https://www.research.psu.edu/education/sari/CITI status=http_404
+SKIP http://canvas.psu.edu/ status=blocked
+SKIP http://launch.lionpath.psu.edu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://career.engr.psu.edu/events/index.aspx
+SKIP https://www.alumni.psu.edu/s/1218/16/interior.aspx?gid=4&pgid=3346 status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa http://www.eecs.psu.edu/departments/faculty-staff-list.aspx
+WARN parse_fail_first
+WARN empty_qa https://www.eecs.psu.edu/departments/faculty-staff-list.aspx
+SKIP https://www.psu.edu/hotlines status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/state-authorization
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/state-authorization/complaint-resolution
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/consumer-information-and-disclosures/state-authorization
+WARN parse_fail_first
+WARN empty_qa https://www.worldcampus.psu.edu/consumer-information-and-disclosures/complaint-resolution
+SKIP http://www.iee.psu.edu/node/12605 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://news.engr.psu.edu/index.aspx
+SKIP https://www.research.psu.edu/osp/overview-pages/intellectual-property-negotiation-principles%20 status=http_404
+SKIP https://directory.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=4201 status=forbidden_403
+SKIP https://secure.ddar.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=4329&utm_source=GeneralMarketing&utm_medium=ShortLink&utm_campaign=MarketingURLS&utm_content=update_info status=blocked
+SKIP https://directory.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=3331&URL=career status=forbidden_403
+SKIP https://www.engr.psu.edu/index-video status=http_404
+WARN no_main_text https://orgcentral.psu.edu/organizations
+SKIP https://mypennstate.psu.edu/index.cfm/login/index status=blocked
+SKIP https://gradschool.psu.edu/diversity/ status=http_404
+SKIP https://engagementapp.psu.edu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/housing
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/psu-votes
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/health-wellness/mental-health-services-support
+WARN no_main_text https://tsn.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/victim-survivor-support-advocacy
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/victim-survivor-support-advocacy/immediate-assistance
+SKIP https://studentaffairs.psu.edu/career/resources/help status=network_error
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/facilities-spaces/hub-robeson-center-offices-spaces/poster-banner-reservations
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/hub-robeson-center-offices-spaces/hub-robeson-center-policies-forms
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/additional-facilities-managed-student-affairs/schwab-auditorium
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/campusrec/facilities
+WARN no_main_text https://discover.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/department-directory
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/student-affairs-staff
+WARN parse_fail_first
+WARN empty_qa https://sites.psu.edu/kienlecenter/in-the-key-of-d/
+WARN parse_fail_first
+WARN empty_qa https://sites.psu.edu/humanities/humanities-writing-programs
+WARN parse_fail_first
+WARN empty_qa https://montalto.psu.edu/studentlife/residence-life/living-on-campus
+WARN parse_fail_first
+WARN empty_qa https://liveon.psu.edu/university-park/living-learning-communities
+WARN parse_fail_first
+WARN empty_qa https://viralimaginations.psu.edu/visual-art/
+WARN parse_fail_first
+WARN empty_qa https://viralimaginations.psu.edu/creative-writing/
+WARN parse_fail_first
+WARN empty_qa https://viralimaginations.psu.edu/gallery-search/
+WARN parse_fail_first
+WARN empty_qa http://it.la.psu.edu/
+SKIP https://pure.psu.edu/en/organisations/department-of-public-health-sciences/publications status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa http://cashe.psu.edu/
+SKIP https://pennstateeats.psu.edu/ status=network_error
+WARN no_main_text https://www.absecom.psu.edu/DIETARY_REQUESTS/USER_PAGES/custom-food-order-win.cfm
+SKIP https://liveon.prod.fbweb.psu.edu/moLogin status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.nittanylioncareers.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://nittanylioncareers.psu.edu
+SKIP https://pure.psu.edu/en/organisations/department-of-neuroscience-and-experimental-therapeutics/publications/ status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/julio-fernandez-mendoza
+WARN parse_fail_first
+WARN empty_qa https://it.la.psu.edu/approved-purchase-list/
+WARN parse_fail_first
+WARN empty_qa https://it.la.psu.edu/news/web-team-joins-strat-comm/
+WARN no_main_text https://it.la.psu.edu/wp-admin
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/department-directory/counseling-psychological-services/clinical-services
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/counseling/research
+SKIP http://www.GiveTo.psu.edu/CAPS status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/counseling/sharing-confidential-info
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/counseling/about-counseling-psychological-services/caps-contact-form
+SKIP https://pure.psu.edu/en/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ status=forbidden_403
+SKIP https://pure.psu.edu/en/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/organisations/ status=forbidden_403
+SKIP https://pure.psu.edu/en/equipments/ status=forbidden_403
+SKIP https://pure.psu.edu/en/projects/ status=forbidden_403
+SKIP https://pure.psu.edu/en/prizes/ status=forbidden_403
+SKIP https://pure.psu.edu/en/activities/ status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-psychiatry-and-behavioral-health
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/division-of-sleep
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-public-health-sciences
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-neuroscience-and-experimental-therapeutics
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/penn-state-neuroscience-institute
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/projects/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/prizes/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/projects/?status=RUNNING status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/projects/?status=FINISHED status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fsystematicreview status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Feditorial status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fchapter status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fcomment status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fpeerreviewedchapter status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fletter status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fconference status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/julio-fernandez-mendoza/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fentry status=forbidden_403
+WARN no_main_text https://pure.psu.edu/admin/workspace.xhtml
+WARN parse_fail_first
+WARN empty_qa https://student.worldcampus.psu.edu/course-work-and-success/academic-advising
+SKIP https://student.worldcampus.psu.edu/course-work-and-success/student-accountability-and-academic-misconduct status=blocked
+WARN parse_fail_first
+WARN empty_qa https://student.worldcampus.psu.edu/finances/tuition-and-costs/tuition-adjustment
+WARN parse_fail_first
+WARN empty_qa https://student.worldcampus.psu.edu/course-work-and-success/math-writing-and-subject-support/math/aleks-math-and-statistics-assessment
+WARN parse_fail_first
+WARN empty_qa https://student.worldcampus.psu.edu/involvement-and-opportunities/student-leadership-opportunities/student-leadership-and-success-summit
+SKIP https://student.worldcampus.psu.edu/saml_login?ReturnTo=https://student.worldcampus.psu.edu/inclusion-and-wellness/disabilities-and-accommodations/disability-services-registration-form status=blocked
+SKIP https://student.worldcampus.psu.edu/saml_login?ReturnTo=https%3A//student.worldcampus.psu.edu/inclusion-and-wellness/disabilities-and-accommodations/disability-services-registration-form%3Fautostart_chat%3Dtrue status=blocked
+SKIP https://pure.psu.edu/en/organisations/department-of-humanities/publications/ status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://sites.psu.edu/kienlecenter/
+WARN parse_fail_first
+WARN empty_qa https://www.bursar.psu.edu/international-students
+SKIP https://www.bursar.psu.edu/student-account-statement status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.bursar.psu.edu/international-taxes
+WARN parse_fail_first
+WARN empty_qa https://www.bursar.psu.edu/make-payment
+WARN parse_fail_first
+WARN empty_qa https://www.bursar.psu.edu/debt-resolution
+WARN parse_fail_first
+WARN empty_qa https://www.bursar.psu.edu/what-form-do-you-need
+WARN parse_fail_first
+WARN empty_qa https://www.bursar.psu.edu/what-form-do-you-need#w9
+SKIP https://www.bursar.psu.edu/student-account-forms status=blocked
+WARN no_main_text http://lionpath.psu.edu
+SKIP https://www.bursar.psu.edu/login status=blocked
+SKIP http://www.giveto.psu.edu/CareerServices status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/department-directory/career-services/career-services-colleges
+WARN parse_fail_first
+WARN empty_qa https://www.registrar.psu.edu/registration/department-contacts-course-controls.cfm
+WARN parse_fail_first
+WARN empty_qa https://www.registrar.psu.edu/degree-planning/major-minor-certificate-codes/index.cfm
+WARN parse_fail_first
+WARN empty_qa https://www.registrar.psu.edu/transcripts/official-transcripts.cfm
+WARN no_main_text https://www.registrar.psu.edu/faculty-staff/service-center/ferpa-incident-reporting/index.cfm
+WARN parse_fail_first
+WARN empty_qa https://www.registrar.psu.edu/confidentiality/ferpa-frequently-asked-questions.cfm
+SKIP https://www.registrar.psu.edu/grades/grade-forgiveness.cfm status=blocked
+WARN no_main_text https://www.registrar.psu.edu/intranet/
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu/offices/student-disability-resources/documentation/overview
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/offices/student-disability-resources/news
+WARN no_main_text https://docs.equity.psu.edu/sdr/documentation
+SKIP https://equity.psu.edu/offices/student-disability-resources/verification-form.pdf/download status=http_404
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/offices/student-disability-resources/staff
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/eeab
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/sponsored-events/martin-luther-king-jr-commemoration
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/equity-at-penn-state/penn-state-resources/ethics-and-compliance-hotline
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/equity-at-penn-state/penn-state-resources/deib-dashboard
+SKIP https://equity.psu.edu/equity-at-penn-state/penn-state-resources/penn-state-principles status=http_404
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/equity-at-penn-state/diversity-courses-international-culture
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/equity-at-penn-state/diversity-courses-us-culture
+SKIP https://equity.psu.edu/login status=blocked
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact?form-widgets-referer=https://equity.psu.edu
+SKIP https://equity.psu.edu/@@login-help status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.shc.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/contact-info
+WARN parse_fail_first
+WARN empty_qa https://budgetandfinance.psu.edu/contact-us
+SKIP https://budgetandfinance.psu.edu/accounting-operations status=blocked
+WARN parse_fail_first
+WARN empty_qa https://budgetandfinance.psu.edu/cost-analysis
+SKIP https://researchsupport.psu.edu/research-accounting/ status=blocked
+SKIP http://ais.its.psu.edu/ status=network_error
+WARN no_main_text http://www.ebuy.psu.edu/
+WARN no_main_text https://sites.psu.edu/documentmanagement/
+SKIP https://s8-dmsfb-p01.ad.psu.edu:9009/docfinity/login.jsp status=blocked
+WARN parse_fail_first
+WARN empty_qa https://budgetandfinance.psu.edu/docfinity-image-system-support-request
+WARN parse_fail_first
+WARN empty_qa https://budgetandfinance.psu.edu/search
+SKIP https://budgetandfinance.psu.edu/admin/structure/menu/manage/main?destination=/node/8046 status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://budgetandfinance.psu.edu/faq-0
+SKIP https://budgetandfinance.psu.edu/login status=blocked
+SKIP https://student.worldcampus.psu.edu/student-accountability-and-academic-misconduct status=blocked
+SKIP https://student.worldcampus.psu.edu/saml_login?ReturnTo=https://student.worldcampus.psu.edu/support-help/care-concern/academic-concern-request status=blocked
+WARN parse_fail_first
+WARN empty_qa https://student.worldcampus.psu.edu/help-and-support/technical-support/website-feedback-0
+SKIP https://student.worldcampus.psu.edu/saml_login?ReturnTo=https%3A//student.worldcampus.psu.edu/support-help/care-concern/academic-concern-request%3Fcheck_logged_in%3D1%26autostart_chat%3Dtrue status=blocked
+SKIP https://itwo.psu.edu/analytics/saw.dll?bieehome&startPage=1 status=network_error
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/hr-strategic-partner-and-consultant-directory
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/current-employee/benefits/insurance/long-term-disability
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/current-employee/benefits/afford-care-act
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/current-employee/health-wellbeing
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/other-paid-time
+SKIP https://hr.psu.edu/current-employee/benefits/tuition-discount/loan-forgive status=blocked
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/workforce-planning-tools
+SKIP https://hr.psu.edu/retiree/programs-resources/penn-state-accounts status=blocked
+SKIP https://hr.psu.edu/current-employee/benefits/eligibility/dependent-verification status=forbidden_403
+SKIP https://maps.psu.edu status=network_error
+SKIP https://hr.psu.edu/login status=blocked
+SKIP https://student.worldcampus.psu.edu/saml_login?ReturnTo=https://student.worldcampus.psu.edu/support-help/general-support-form status=blocked
+SKIP https://student.worldcampus.psu.edu/saml_login?ReturnTo=https%3A//student.worldcampus.psu.edu/support-help/general-support-form%3Fautostart_chat%3Dtrue status=blocked
+WARN parse_fail_first
+WARN empty_qa https://policy.psu.edu/policies/AD53
+SKIP https://psu.edu/undergraduate/explore/campuses status=http_404
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/counseling/up-locations
+SKIP https://student.worldcampus.psu.edu/saml_login?ReturnTo=https%3A//student.worldcampus.psu.edu/help-and-support/crisis-and-emergency-help%3Fautostart_chat%3Dtrue status=blocked
+SKIP https://apply.psu.edu/register/?id=9e226253-053c-4664-ae3f-87deb579cbb7 status=http_410
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/student-life/student-activities/clubs-and-organizations
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flaborfiles.delaware.gov%2Fmain%2Fpfl%2FPFML_Overview_FAQ.pdf&data=05%7C02%7Cmak42%40psu.edu%7Cbf61719921e24a2b70f308dc65668fbf%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638496738365657669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=S5MCLIqwdyAb%2FE0H7Vqow8Lt79%2BSqypDPWq3dUXs6ro%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FAccrued%2520Sick%2520And%2520Safe%2520Leave%2520Act%2520Of%25202008.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985228962440%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=SDkQFC6rFNXd2WsguyddVx5wliHA5lZJ9%2BflLh1DVx0%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FDC%2520FMLA.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=%2B6oNznjqwwfIYcUkLH8SXBFgMQck9ECHgHNSiaMyDkI%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FDC%2520Minimum%2520Wage.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=v4BaE6DpuKUiilmUk5FEIoMl%2FzSe7DNTYDjlG%2FyxKck%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FDC%2520Parental%2520Leave%2520Act.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=KivkjwTWQhzw2EbJB3vB6GE3wj0BvLDsODiC7LWlD0o%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FDC%2520Unemployment%2520Compensation.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=MyoLAP7FwTGDAVl82hb9NXsbHxaAzQ3N6MnktNvhF2o%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FHuman%2520Trafficking%2520Hotline.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=SLCNntXeAnjDDRkDpp5AouiJZaDdaALPdlHreuQdPM0%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.dcboe.org%2Fdcboe%2Fmedia%2FPDFFiles%2FTime-Off-to-Vote-EMPLOYEES.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=1dvq74E7Oft4HTvITl0cAVezUNuiaJkH%2BFwTAQaWyPw%3D&reserved=0 status=http_404
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FNon-Discrimination%2520In%2520Public%2520Accommodations.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=X0ZFAMOSH6Xs4WCUK96o8jH1KBlaG5F03lg0SWhCHSw%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FProtecting%2520Pregnant%2520Workers%2520Fairness%2520Act.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=T05g0eV%2B23iZjFLUM1cmBYhcoCS%2FukuynozWLUNRymo%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FThe%2520Right%2520To%2520Breastfeed%2520Poster%2520And%2520Employers%2520Breastfeeding%2520Policy.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=r4YRVo%2B8Gy%2BQwuinJJaQwDv%2Bj%2FGOLOP8JOgat2Tqj6Q%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FTipped%2520Wage%2520Workers%2520Act.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=BPaIYiw6pFyXBkmYoQ6%2BXJi8z7q0No7UR5TdJgWScQc%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FUniversal%2520Paid%2520Leave%2520Act%2520%2528DC%2520Paid%2520Family%2520Leave%2529.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229118669%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=dpKPCDGkF45xMkwdDK%2FdN3VI85GAYrmOfL81vPx6elI%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Flittleredge.s3.amazonaws.com%2FDistrict%2520Of%2520Columbia%2FPdf%2FPoster%2520And%2520Notice%2520Requirements%2FWorkers%2520Compensation%2520Notice%2520Of%2520Compliance.pdf&data=05%7C01%7Cmak42%40psu.edu%7Cbcf969b5f089420b7fe908db938828c6%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638265985229274920%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=mjOz3xZGnkkXeVB9MTGEAswIc%2FMsjKy84Jc7MTQCR58%3D&reserved=0 status=not_html
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fminimumwage.minneapolismn.gov%2Fuploads%2F9%2F6%2F3%2F1%2F96313024%2Fmpls_required_employee_notice_poster.pdf&data=05%7C01%7Chgh5013%40psu.edu%7Cba8ac3d11c574737aa1208db9f68d9c0%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638279044910068285%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=dEIoIWOTv5EwWp2hynBMnf0XXA%2BVapwkZphY%2FzpoNGo%3D&reserved=0 status=not_html
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/academics/degrees/2-plus-2-degree-plan
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/tuition-and-financial-aid
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/current-students
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/parents-families
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/faculty-staff
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/admission/become-penn-stater
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/feature/students-get-involved-clubs-penn-state-scranton
+WARN no_main_text https://discovereast.psu.edu/organizations?branches=409678
+SKIP http://controller.psu.edu/risk-management/vendors status=http_404
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/career-services
+WARN parse_fail_first
+WARN empty_qa https://universityethics.psu.edu/our-expertise/athletics-integrity
+WARN parse_fail_first
+WARN empty_qa https://universityethics.psu.edu/our-expertise/reporting-data
+WARN parse_fail_first
+WARN empty_qa https://universityethics.psu.edu/our-expertise/youth-programs/reporting-child-abuse
+WARN no_main_text https://universityethics.psu.edu/our-expertise/title-ix/book-a-virtual-drop-in
+WARN parse_fail_first
+WARN empty_qa https://universityethics.psu.edu/our-expertise/title-ix/about-title-ix/t9-faq
+SKIP https://accounts.psu.edu status=blocked
+WARN no_main_text https://www.lionpath.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/2-2-degree-plan
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/registrar
+SKIP http://schedule.psu.edu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/academics/campuses
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/admission/undergraduate/explore/clubs-organizations
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/costs-aid/types-of-aid/scholarships
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/costs-aid/managing-aid/why-aid-is-on-hold
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/news/campus-life
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/news/athletics
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/news/arts-and-entertainment
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/faculty-and-staff
+WARN parse_fail_first
+WARN empty_qa https://worklion.psu.edu/
+SKIP https://canvas.psu.edu/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://security.psu.edu/services/penn-state-accts/
+WARN no_main_text http://wireless.psu.edu/wireless.html
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/campusrec/membership-access
+WARN parse_fail_first
+WARN empty_qa https://arboretum.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://bjc.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/outreach/penn-state-centre-stage/
+SKIP https://www.psu.edu/news/campus-life/story/penn-state-faces-against-big-ten-rivals-abbotts-we-give-blood-drive status=blocked
+SKIP https://intranet.osa.psu.edu/node/138 status=network_error
+WARN parse_fail_first
+WARN empty_qa https://nittanylioncareers.psu.edu/
+SKIP https://bursar.psu.edu/residency-policy status=forbidden_403
+SKIP https://bursar.psu.edu/residency-appeals status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://equity.psu.edu/offices/veterans-programs/qualifying-for-in-state-tuition
+WARN no_main_text https://universityethics.psu.edu/our-expertise/title-ix/prevention/its-on-us-overview
+WARN no_main_text https://universityethics.psu.edu/our-expertise/title-ix/prevention/its-on-us-en
+WARN no_main_text https://universityethics.psu.edu/our-expertise/title-ix/prevention/dear-katie
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu:443/university-risk-statement
+WARN parse_fail_first
+WARN empty_qa https://dus.psu.edu/start-your-journey
+WARN parse_fail_first
+WARN empty_qa https://dus.psu.edu/appointments
+WARN parse_fail_first
+WARN empty_qa https://dus.psu.edu/calendar
+SKIP https://canvas.psu.edu status=blocked
+WARN no_main_text https://lionpath.psu.edu/
+WARN parse_fail_first
+WARN empty_qa http://undergraduate.bulletins.psu.edu/undergraduate/colleges/arts-architecture/#majorsminorsandcertificatestext
+WARN parse_fail_first
+WARN empty_qa https://dus.psu.edu/node/1790
+WARN parse_fail_first
+WARN empty_qa https://dus.psu.edu/support-division-undergraduate-studies
+WARN no_main_text https://map.psu.edu/?id=1134#!m/302525?ce/0,27258,30540
+SKIP https://dus.psu.edu/intranet/dus-intranet status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/career-services-points-remember
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/person/justina-malinak
+WARN parse_fail_first
+WARN empty_qa https://policy.psu.edu/policies/ad53
+WARN parse_fail_first
+WARN empty_qa https://security.psu.edu/
+SKIP https://universityethics.psu.edu/individual status=http_404
+SKIP https://universityethics.psu.edu/aimee-wheeler status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/person/mukul-talaty
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/athletics/campus-sports
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/visitors-and-neighbors
+SKIP https://universityethics.psu.edu/kelly-r.-weaber,-edd. status=http_404
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#fe9f889dc8cbcecdbe8e8d8bd09b9a8b
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#4d2f262f787875790d3d3e3863282938
+SKIP https://www.psu.edu/news/rss/office-vice-president-commonwealth-campuses/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/wilkes-barre/story/penn-state-wilkes-barre-chancellor-retire
+SKIP https://www.psu.edu/news/arts-and-architecture/story/penn-state-alum-gives-back-support-design-research-and-campus-libraries status=blocked
+SKIP https://www.psu.edu/news/rss/abington/division-science-and-engineering/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/visitors-and-neighbors/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/things-do-penn-state-sept-18-25
+SKIP https://www.psu.edu/news/harrisburg/story/harrisburg-alumnus-pledges-439-million-estate-gift-business-scholarship status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-architecture/story/school-visual-arts-continue-anderson-lecture-series-sept-16-and-23
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-architecture/story/second-year-architecture-graduate-student-wins-2025-corbelletti-design
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/eberly-college-science/story/heard-campus-celebrating-penn-states-milestones-physics
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/things-do-penn-state-sept-11-18
+SKIP https://www.psu.edu/news/rss/students/rss.xml status=not_html
+SKIP https://www.psu.edu/news/campus-life/story/lets-give-we-are-these-penn-staters-sept-16 status=blocked
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#d7a7bda7e497a7a4a2f9b2b3a2
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/person/debra-smarkusky
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#88fcfaffb9b9bdc8f8fbfda6edecfd
+SKIP https://www.psu.edu/news/rss/athletics/campus-sports/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/dubois/story/crunch-time-coming-penn-state-dubois-baseball-and-softball-teams
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/dubois/story/penn-state-dubois-baseball-and-softball-pass-midpoint-their-seasons
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#9ffdf4fdaaaaa7abdfefeceab1fafbea
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#620810165354221211174c0706175d111700080701165f24100d0f475052150700110b1607
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/literary-arts
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/things-do-penn-state
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/altoona
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/athletics/field
+SKIP https://www.psu.edu/news/rss/alumni/rss.xml status=not_html
+SKIP https://www.psu.edu/news/earth-and-mineral-sciences/story/fuel-science-leader-and-ems-alum-gives-back-help-students status=blocked
+SKIP https://www.psu.edu/news/agricultural-sciences/story/women-scientists-love-nature-inspire-donors-gift-ag-sciences status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-campus-events-celebrate-honor-2025-national-hispanic-heritage-month
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-architecture/story/vanderbilt-university-arts-administrator-named-director-palmer-museum
+SKIP https://www.psu.edu/news/rss/faculty-and-staff/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#7a0a171b4b4b493a0a090f541f1e0f
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#cbb8b9a6f9ff8bbbb8bee5aeafbe
+WARN parse_fail_first
+WARN empty_qa https://scranton.psu.edu/cdn-cgi/l/email-protection#a5c8d0d69094e5d5d6d08bc0c1d0
+SKIP https://www.psu.edu/news/rss/great-valley/rss.xml status=not_html
+SKIP https://www.psu.edu/news/great-valley/story/eigen-x-principal-give-great-valley-2025-commencement-address status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-campuses-celebrate-commemorate-black-history-month-2025
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/great-valley/story/great-valley-arts-and-culture-fundraising-campaign-exceeds-goal
+SKIP https://www.psu.edu/news/great-valley/events/finance-accounting-grad-programs-webinar-sept-24 status=blocked
+SKIP https://www.psu.edu/news/rss/things-do-penn-state/rss.xml status=not_html
+SKIP https://www.psu.edu/news/university-libraries/story/graphic-novel-author-receive-lynd-ward-prize-give-author-talk-oct-24 status=blocked
+SKIP https://www.psu.edu/news/rss/arts-and-entertainment/literary-arts/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/story/theatrical-dance-program-celebrates-abolitionists-legacy-penn-state
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/altoona/story/penn-state-altoona-professors-horror-joy-podcast-welcomes-author-paul-tremblay
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/things-do-penn-state-april-24-may-15
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/things-do-penn-state-march-27-april-3
+SKIP https://www.psu.edu/news/rss/harrisburg/rss.xml status=not_html
+SKIP https://www.psu.edu/news/campus-life/story/lets-give-we-are-these-penn-staters-july-17 status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/harrisburg/story/harrisburg-faculty-member-reaches-children-through-speech-and-literacy-program
+SKIP https://www.psu.edu/news/research/story/world-campus-student-accounting-professor-team-research-project status=blocked
+SKIP https://www.psu.edu/news/campus-life/story/lets-give-we-are-these-penn-staters-may-19 status=blocked
+SKIP https://www.psu.edu/news/rss/administration/road-map-penn-states-future/commonwealth-campuses-future/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/research/earth-and-environment/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/agricultural-sciences/story/explore-organic-crops-slash-walls-and-more-ag-progress-days-tours
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/earth-and-mineral-sciences/story/ems-faculty-members-earn-national-academies-us-african-frontiers
+SKIP https://www.psu.edu/news/rss/altoona/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/altoona/story/penn-state-altoona-announces-spring-2025-deans-list
+SKIP https://www.psu.edu/news/rss/brandywine/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/brandywine/story/ctdi-chairman-speak-brandywine-commencement-may-10
+SKIP https://www.psu.edu/news/rss/administration/road-map-penn-states-future/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/president-bendapudi-senior-leaders-share-update-penn-states-state-change
+SKIP https://www.psu.edu/news/research/story/researchers-can-now-access-their-financial-accounts-updated-portal status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/qa-academic-portfolio-review-penn-states-road-map-future
+WARN parse_fail_first
+WARN empty_qa https://provost.psu.edu/appr/
+SKIP https://www.psu.edu/news/rss/athletics/field/rss.xml status=not_html
+SKIP https://www.psu.edu/news/intercollegiate-athletics/story/schuylers-designate-5m-gift-beaver-stadium-revitalization-project status=blocked
+SKIP https://www.psu.edu/news/administration/story/marzanos-commit-5m-gift-beaver-stadium-revitalization-project status=blocked
+SKIP https://www.psu.edu/news/intercollegiate-athletics/story/penn-state-athletics-announces-third-beaver-stadium-founders-gift status=blocked
+SKIP https://www.psu.edu/news/athletics/story/penn-state-athletics-announces-10m-founders-gift-beaver-stadium-revitalization status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/story/58701/2025/07/30/annual-lear-awards-highlight-abington-artists-excellence
+WARN parse_fail_first
+WARN empty_qa https://sites.psu.edu/abingtonartgallery/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/art
+WARN parse_fail_first
+WARN empty_qa http://www.gradschool.psu.edu/index.cfm/apply/
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/tuition-and-financial-aid
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/professional-development
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/alumni-and-friends
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/events-calendar
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/academics/graduate-certificates/engineering-graduate-certificates
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/event/engineering-and-tech-grad-programs-webinar-sept-23
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/career-services
+WARN no_main_text https://psualert.psu.edu/psualert/
+SKIP https://greatvalley.psu.edu/academics/masters-degrees/accounting status=blocked
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/directory/instructional-services
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/cdn-cgi/l/email-protection#d6b3aeb5e4e6e196a6a5a3f8b3b2a3
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/cdn-cgi/l/email-protection#44202e2071043437316a212031
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/cdn-cgi/l/email-protection#bbdac3d98e8a828ffbcbc8ce95dedfce
+WARN parse_fail_first
+WARN empty_qa https://greatvalley.psu.edu/cdn-cgi/l/email-protection#1167647922516162643f747564
+SKIP https://arts.psu.edu/events/concert-and-symphonic-bands status=http_404
+SKIP https://pullocenter.york.psu.edu/dirty-dancing-in-concert/ status=http_404
+SKIP https://arts.psu.edu/events/new-music-festival-concert-i status=http_404
+SKIP https://arts.psu.edu/events/guest-artist-masterclass-meghan-bennett-flute status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/dance
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/movies-and-tv
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/music
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/theater
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/activities-and-traditions
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/story/52146/2025/04/23/penn-state-harrisburg-hold-spring-2025-commencement-may-10
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/dubois
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/alumni-association
+SKIP https://www.psu.edu/news/rss/university-park/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/abington/division-arts-and-humanities/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/medicine/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/social-science-research-institute/story/conference-focus-improving-child-welfare
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/hershey/story/penn-state-health-offers-first-minimally-invasive-leaky-valve-fix-region
+SKIP https://www.psu.edu/news/hershey/story/flag-raising-hershey-medical-center-honors-lifesaving-gift-organ-donation status=blocked
+SKIP https://www.psu.edu/news/hershey/story/fostering-lions-program-strengthened-gift-dedicated-alumni-couple status=blocked
+SKIP https://www.psu.edu/news/rss/penn-college/rss.xml status=not_html
+SKIP https://www.psu.edu/news/penn-college/story/future-nurses-educate-community-gift-organ-donation status=blocked
+SKIP https://www.psu.edu/news/penn-college/story/bergeys-truck-center-donates-mack-truck-penn-college status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/penn-college/story/student-awards-presented-penn-colleges-spring-2025-graduates
+SKIP https://www.psu.edu/news/penn-college/story/dyco-inc-donates-conveyor-system-penn-college status=blocked
+SKIP https://www.psu.edu/news/rss/campus-life/activities-and-traditions/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/forum-speaker-series-hosts-caroline-fitzgerald-oct-13-penn-stater
+SKIP https://www.psu.edu/news/rss/harrisburg/school-humanities/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/harrisburg/story/center-holocaust-and-jewish-studies-welcome-rachel-einwohner
+SKIP https://www.psu.edu/news/rss/harrisburg/school-public-affairs/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/harrisburg/story/my-road-commencement-gurleen-grewal
+SKIP https://www.psu.edu/news/harrisburg/story/couples-gift-establishes-graduate-scholarship-public-administration status=blocked
+SKIP https://www.psu.edu/news/rss/harrisburg/school-science-engineering-and-technology/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/fox-graduate-school/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/agricultural-sciences/department-entomology/rss.xml status=not_html
+SKIP https://www.psu.edu/news/agricultural-sciences/story/analyzing-genetic-signatures-may-give-insight-what-stresses-wild-bees status=blocked
+SKIP https://www.psu.edu/news/rss/business-and-industry/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/invent-penn-state/rss.xml status=not_html
+SKIP https://www.psu.edu/news/invent-penn-state/story/medtronic-chairman-ceo-geoff-martha-give-keynote-venture-and-ip-conference status=blocked
+SKIP https://www.psu.edu/news/rss/penn-state-united-way-campaign/rss.xml status=not_html
+SKIP https://www.psu.edu/news/impact/story/watch-greatest-gift status=blocked
+SKIP https://www.psu.edu/news/impact/story/why-we-give-two-lifelong-penn-staters-why-they-support-united-way status=blocked
+SKIP https://www.psu.edu/news/rss/alumni-association/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/alumni-association/story/faculty-scholar-medal-recipient-present-research-during-virtual-speaker
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/alumni-association/story/last-call-alumni-plaza-orders-fall-2025-installation
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/alumni/story/roar-where-you-are-april-22-nittany-lions-birthday
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/alumni-association/story/alumni-association-offering-discounted-memberships-during-membership
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/alumni-association/story/thon-2025-how-penn-state-alumni-can-get-involved
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/campus-directory/Friederike-Baer
+SKIP https://www.abington.psu.edu/academics/academic-divisions-penn-state-abington status=http_404
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/health-policy-and-administration
+SKIP https://pure.psu.edu/en/persons/jessica-thompson/projects/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jessica-thompson/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jessica-thompson/projects/?status=FINISHED status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jessica-thompson/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jessica-thompson/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fsystematicreview status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-neurosurgery
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-radiology
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-neurology
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/prizes/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fchapter status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fletter status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fsystematicreview status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fpeerreviewedchapter status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/ephraim-w-church/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fcomment status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/publications/safety-and-efficacy-of-tiny-3-mm-unruptured-middle-cerebral-arter
+SKIP https://pure.psu.edu/en/organisations/department-of-neurosurgery/publications/ status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://med.psu.edu/departments-faculty/division-of-trauma-acute-care-and-critical-care-surgery
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/arthur-berg
+SKIP http://cs.hbg.psu.edu/robotics/index.html status=network_error
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/parents-and-families
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/iec
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/science-engineering-technology/research
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/directory/school-science-engineering-and-technology
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/science-engineering-technology/mechatronics-technology-minor
+WARN parse_fail_first
+WARN empty_qa https://harrisburg.psu.edu/financial-aid/veteran-services
+SKIP http://www.smeal.psu.edu status=network_error
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/smeal-college-business/smeal-marketing
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/development-and-alumni-relations/philanthropy
+SKIP https://www.psu.edu/news/administration/story/penn-state-committed-advancing-deib-through-accountable-metrics/ status=blocked
+WARN parse_fail_first
+WARN empty_qa http://opair.psu.edu/deib-dashboard
+WARN parse_fail_first
+WARN empty_qa https://invent.psu.edu/programs/pa-innovation-hubs/
+WARN parse_fail_first
+WARN empty_qa https://med.psu.edu/departments-faculty/directory/joong-mo-ahn
+SKIP https://pure.psu.edu/en/persons/pamela-brian/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/pamela-brian/prizes/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/pamela-brian/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/pamela-brian/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fsystematicreview status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/publications/learning-head-and-neck-anatomy-through-a-radiological-imaging-pla
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/rezhan-hussein
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/daniela-zarnescu
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/tonya-crook
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/lauren-van-scoy
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/s-rameeza-allie
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/kirsteen-browning
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/loren-evey
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/patricia-mclaughlin
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/natasha-romanoski
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/persons/casey-pinto
+SKIP https://directory.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=4204 status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-family-and-community-medicine
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-orthopaedics-and-rehabilitation
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-medicine
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/penn-state-cancer-institute
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/cancer-institute-next-generation-therapies
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/department-of-surgery
+SKIP https://pure.psu.edu/en/persons/jonathan-tomasko/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jonathan-tomasko/prizes/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jonathan-tomasko/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jonathan-tomasko/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fcomment status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/jonathan-tomasko/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fletter status=forbidden_403
+SKIP https://www.psu.edu/news/rss/new-kensington/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/penn-state-heart-and-vascular-institute
+SKIP https://pure.psu.edu/en/persons/michael-f-reed/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/michael-f-reed/prizes/ status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/michael-f-reed/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/michael-f-reed/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fsystematicreview status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/michael-f-reed/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fcomment status=forbidden_403
+SKIP https://pure.psu.edu/en/persons/michael-f-reed/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fchapter status=forbidden_403
+SKIP https://www.psu.edu/news/rss/diversity/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://pure.psu.edu/en/organisations/penn-state-college-of-medicine
+SKIP https://pure.psu.edu/en/organisations/division-of-hip-and-knee-joint-arthroplasty/persons/ status=forbidden_403
+SKIP https://pure.psu.edu/en/organisations/division-of-hip-and-knee-joint-arthroplasty/publications/ status=forbidden_403
+SKIP https://pure.psu.edu/en/organisations/division-of-hip-and-knee-joint-arthroplasty/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle status=forbidden_403
+SKIP https://pure.psu.edu/en/organisations/division-of-hip-and-knee-joint-arthroplasty/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fsystematicreview status=forbidden_403
+SKIP https://pure.psu.edu/en/organisations/division-of-hip-and-knee-joint-arthroplasty/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontobookanthology%2Fchapter status=forbidden_403
+SKIP https://pure.psu.edu/en/organisations/division-of-hip-and-knee-joint-arthroplasty/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Feditorial status=forbidden_403
+SKIP https://pure.psu.edu/en/organisations/division-of-hip-and-knee-joint-arthroplasty/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Fcomment status=forbidden_403
+SKIP https://www.psu.edu/news/rss/health-and-human-development/recreation-park-and-tourism-management/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-saved-my-life
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/health-and-human-development/story/college-health-and-human-development-names-2022-program-marshals
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/impact/story/internships-pave-way-careers-conservation-social-work-and-education
+SKIP https://www.psu.edu/news/administration/story/class-1983-alumna-gives-back-help-students-honor-family-tradition status=blocked
+SKIP https://www.psu.edu/news/rss/health-and-human-development/hhd-alumni-and-development/rss.xml status=not_html
+SKIP https://www.psu.edu/news/outreach/story/course-gives-students-hands-experience-alumnis-street-medicine-program status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/academics/story/pandemic-emphasizes-value-global-health-minor-students-alumni
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/award-established-benefit-doctoral-students-studying-nutritional-sciences
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/academics/story/penn-state-undergraduate-intern-works-keep-residents-juniper-village-safe
+SKIP https://www.psu.edu/news/rss/development-and-alumni-relations/philanthropy/rss.xml status=not_html
+SKIP https://www.psu.edu/news/arts-and-architecture/story/gift-alumnus-supports-glee-clubs-european-tour-and-performances status=blocked
+SKIP https://www.psu.edu/news/development-and-alumni-relations/story/gift-smeal-graduate-supports-students-lions-pantry-ross status=blocked
+SKIP https://www.psu.edu/news/agricultural-sciences/story/seven-figure-estate-gift-bolsters-existing-scholarship-ag-sciences status=blocked
+SKIP https://www.psu.edu/news/administration/story/two-gifts-support-penn-state-cocoziello-institute-real-estate-innovation status=blocked
+SKIP https://www.psu.edu/news/intercollegiate-athletics/story/werzyn-family-west-shore-home-make-significant-field-naming-gift status=blocked
+SKIP https://www.psu.edu/news/engineering/story/engineering-receives-19m-gift-facilities-research-scholarships-and-more status=blocked
+SKIP https://www.psu.edu/news/development-and-alumni-relations/story/gift-late-philanthropist-skip-smith-names-fountain-garden status=blocked
+SKIP https://www.psu.edu/news/impact/story/penn-state-cocoziello-institute-celebrates-trustees-philanthropic-gift status=blocked
+SKIP https://www.psu.edu/news/intercollegiate-athletics/story/penn-state-athletics-announces-1-million-gift-beaver-stadium status=blocked
+SKIP https://www.psu.edu/news/fox-graduate-school/story/alumna-makes-200000-gift-provide-graduate-assistantship-support status=blocked
+SKIP https://www.psu.edu/news/development-and-alumni-relations/story/fuller-family-offers-233-million-gift-stewardship-historic status=blocked
+SKIP https://www.psu.edu/news/development-and-alumni-relations/story/2-million-gift-james-jimirro-launch-groundbreaking-dialogue status=blocked
+SKIP https://www.psu.edu/news/development-and-alumni-relations/story/estate-gift-benefit-students-connected-university-libraries status=blocked
+SKIP https://www.psu.edu/news/world-campus/story/gift-creates-emergency-assistance-fund-world-campus-military-students status=blocked
+SKIP https://www.psu.edu/news/behrend/story/5-million-gift-endows-directorship-behrends-school-engineering status=blocked
+SKIP https://www.psu.edu/news/liberal-arts/story/david-and-joanne-kleppinger-endow-internship-program-280000-gift status=blocked
+SKIP https://www.psu.edu/news/bellisario-college-communications/story/gift-alumnus-supports-deans-excellence-fund-bellisario status=blocked
+SKIP https://www.psu.edu/news/liberal-arts/story/liberal-arts-alumna-makes-impactful-gifts-world-conversation status=blocked
+SKIP https://www.psu.edu/news/rss/development-and-alumni-relations/rss.xml status=not_html
+SKIP https://www.psu.edu/news/smeal-college-business/story/deloitte-foundation-funds-penn-state-smeal-accounting-scholarships status=blocked
+SKIP https://www.psu.edu/news/rss/smeal-college-business/smeal-real-estate/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/penn-state-strategic-plan/rss.xml status=not_html
+SKIP https://www.psu.edu/news/administration/story/penn-state-holocaust-education-initiative-receives-lead-gift-matching-funds status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/employee-wellness-top-priority-penn-state-health-st-joseph-medical-center
+SKIP https://www.psu.edu/news/rss/agricultural-sciences/penn-state-extension/rss.xml status=not_html
+SKIP https://www.psu.edu/news/campus-life/story/lets-give-we-are-these-penn-staters-may-6 status=blocked
+SKIP https://www.psu.edu/news/rss/administration/budget/rss.xml status=not_html
+SKIP https://www.psu.edu/news/administration/story/president-bendapudi-pledges-accountability-urges-lawmakers-approve-funding status=blocked
+SKIP https://www.psu.edu/news/research/story/wastewater-sampling-may-give-advanced-warning-potential-covid-19-outbreaks/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/schuylkill
+WARN no_main_text https://www.psu.edu/news/coronavirus
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/apply-now
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=32.436.17451.753.2751.3279.17278.6044.5706.17681&bledit=1&appealcode=AD56Q status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/academics/global-programs
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/academics/undergraduate-research
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/campus-life
+WARN no_main_text https://discovereast.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/this-is-penn-state/points-distinction/diversity-abington
+WARN parse_fail_first
+WARN empty_qa https://www.abington.psu.edu/parents-and-families
+WARN no_main_text https://research.med.psu.edu/pure/
+SKIP http://news.psu.edu/WeAre status=http_404
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=66.646.643.3230&bledit=1&AppealCode=AD6AX status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/we-are
+SKIP http://strategicplan.psu.edu/events/ status=http_404
+SKIP http://strategicplan.psu.edu/events/greater-allegheny-012317/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.smeal.psu.edu/events
+SKIP https://dba.smeal.psu.edu status=network_error
+WARN parse_fail_first
+WARN empty_qa http://psep.smeal.psu.edu/
+SKIP https://www.smeal.psu.edu/https://www.smeal.psu.edudepartments status=http_404
+SKIP https://www.smeal.psu.edu/accounting status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.smeal.psu.edu/bires/research
+SKIP https://www.smeal.psu.edu/sitemap status=http_500
+WARN parse_fail_first
+WARN empty_qa https://app.smeal.psu.edu/integrity/honorcode/sign
+WARN no_main_text https://app.smeal.psu.edu/integrity/honorcode/sign/secure
+WARN no_main_text https://ai.la.psu.edu/Educator/GettingStarted
+SKIP https://studentaffairs.psu.edu/student-accountability/code-procedures/student-code-conduct status=blocked
+WARN parse_fail_first
+WARN empty_qa https://purchasing.psu.edu/suppliers
+SKIP https://www.research.psu.edu/orp status=http_404
+SKIP https://www.research.psu.edu/researchmisconduct status=http_404
+WARN no_main_text https://ai.la.psu.edu/Educator/GettingStarted/
+SKIP https://integrity.psu.edu/academic-integrity status=network_error
+SKIP https://integrity.psu.edu/ status=network_error
+SKIP https://integrity.psu.edu/videos-for-university-community status=network_error
+SKIP https://integrity.psu.edu/videos-for-educators status=network_error
+SKIP https://integrity.psu.edu/course-start status=network_error
+WARN no_main_text https://ai.la.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://guides.libraries.psu.edu/c.php?g=1338692&p=9866353
+WARN no_main_text https://ai.la.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://commonwealthteaching.psu.edu/toolkit/gen-ai-teaching/
+SKIP https://integrity.psu.edu/assessment-options-instructors status=network_error
+SKIP https://integrity.psu.edu/node/3 status=network_error
+SKIP https://keepteaching.psu.edu/teaching-and-testing/academic-integrity-and-assessments/assessment-options/ status=network_error
+SKIP https://integrity.psu.edu/node/15/printable/print status=network_error
+SKIP https://integrity.psu.edu/node/15/printable/pdf status=network_error
+SKIP https://www.psu.edu/news/rss/development-and-alumni-relations/scholarships/rss.xml status=not_html
+SKIP https://www.psu.edu/news/altoona/story/penn-state-altoona-chancellor-and-dean-legacy-honored-13-million-gifts status=blocked
+SKIP https://www.psu.edu/news/administration/story/faculty-member-and-alumnus-increases-estate-gift-35-million status=blocked
+SKIP https://www.psu.edu/news/arts-and-entertainment/story/korners-give-back-through-establishment-scholarships-program-funds status=blocked
+SKIP https://www.psu.edu/news/administration/story/1958-forestry-class-donates-over-100k-open-doors-scholarship status=blocked
+SKIP https://www.psu.edu/news/administration/story/alumnus-makes-largest-single-gift-penn-state-worthington-scranton status=blocked
+SKIP https://www.psu.edu/news/impact/story/penn-state-board-chair-endows-500000-open-doors-scholarship-gift-abington status=blocked
+SKIP https://www.psu.edu/news/rss/student-stories/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/story/internship-broadcast-journalism-majors-big-personality
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/liberal-arts/story/we-are-all-we-got-student-leaves-lasting-impact-multicultural-community
+SKIP https://www.psu.edu/news/rss/we-are-stories/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/impact/story/alumnus-used-skills-learned-world-campus-thank-covid-19-nurses
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/impact/story/penn-state-student-delivers-protective-masks-through-entrepreneurship
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/impact/story/single-patient-stethoscopes-show-heartbeat-penn-states-covid-19-response
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/academics/story/college-education-community-meets-challenges-presented-pandemic
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/recent-philosophy-grad-establishes-protective-equipment-donation-project
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/nursing/story/penn-state-commonwealth-nurses-unite-meet-universitys-health-care-needs
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/research/story/industrial-engineering-department-pivots-address-covid-19
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/impact/story/faculty-grad-students-come-together-help-centre-county-residents-need
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/story/quarantine-brings-online-performing-arts-meetup-group-closer-together
+SKIP https://www.psu.edu/news/impact/story/penn-state-donates-10k-pieces-personal-protective-equipment status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/industrial-engineering-department-unites-virtually-night-togetherness
+SKIP https://www.psu.edu/news/impact/story/shanghai-beijing-alumni-chapters-give-back-penn-state status=blocked
+SKIP https://www.psu.edu/news/rss/pollinators/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/agricultural-sciences/story/mining-knowledge-scientists-identify-bee-can-aid-black-cherry-recovery
+SKIP https://www.psu.edu/news/campus-life/story/senior-class-chooses-pollinators-garden-entry-gate-2019-class-gift status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/research/story/altoona-professor-leads-group-maintaining-right-way-right-way
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/story/penn-state-news-june-2016
+SKIP https://www.psu.edu/news/rss/nese-college-nursing/rss.xml status=not_html
+SKIP https://www.psu.edu/news/nese-college-nursing/story/nursing-grad-student-earns-nih-grant-study-wellbeing-caregivers status=blocked
+SKIP https://www.psu.edu/news/rss/we-are/rss.xml status=not_html
+SKIP https://www.psu.edu/news/campus-life/story/lets-give-we-are-these-penn-staters-march-18 status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/sending-we-are-these-penn-staters-april-20
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/palmer-museum-art/story/palmer-museum-concludes-50th-year-celebration-past-and-future
+SKIP https://studentaffairs.psu.edu/student-accountability/code-procedures status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/resources status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/online-module-payments status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/enrollment-conduct-review status=blocked
+SKIP https://studentaffairs.psu.edu/department-directory/student-accountability-and-conflict-response/drop-services status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/resources-and-faqs/information-students-student-records status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/contact#UPStaff status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/contact#CWCStaff status=blocked
+SKIP https://www.psu.edu/news/rss/student-affairs/residence-life/rss.xml status=not_html
+SKIP https://studentaffairs.psu.edu/student-accountability status=blocked
+SKIP https://behrend.psu.edu/student-life/student-affairs/office-student-accountability-and-conflict-response status=blocked
+SKIP http://brandywine.psu.edu/student-policies status=forbidden_403
+SKIP http://fayette.psu.edu/university-policies status=http_404
+SKIP http://greaterallegheny.psu.edu/student-policies status=http_404
+SKIP https://students.med.psu.edu/academics/honor-code/ status=http_404
+WARN parse_fail_first
+WARN empty_qa http://montalto.psu.edu/student-life/conduct
+SKIP http://shenango.psu.edu/student-policies status=http_404
+SKIP https://gradschool.psu.edu/graduate-program-resources/graduate-school-documents-and-forms/administrative/nomination-for-membership-in-the-graduate-faculty-category-p/ status=http_404
+SKIP https://gradschool.creativeservices.psu.edu/graduate-education-policies/gcac/gcac-600-research-degree-policies/gcac-602-ph-d-committee-formation-composition-and-review-research-doctorate status=forbidden_401
+WARN parse_fail_first
+WARN empty_qa https://gradschool.psu.edu/graduate-program-resources/graduate-school-documents-and-forms/administrative/recommendation-for-approval-to-teach-500-or-800-level-courses/
+SKIP https://gradschool.psu.edu/gradcouncil/bylaws/ status=http_404
+SKIP https://www.psu.edu/news/rss/student-affairs/career-services/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/ana-maria-archila-rachel-cargle-others-speak-during-womens-history-month
+SKIP https://studentaffairs.psu.edu/student-accountability/resources/students status=blocked
+SKIP https://www.psu.edu/news/rss/campus-life/housing-and-food/rss.xml status=not_html
+SKIP https://www.psu.edu/news/campus-life/story/feeding-community-how-one-student-turning-food-waste-donated-meals status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/brandywine/story/brandywine-welcomes-new-housing-and-food-services-manager
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/upgraded-hub-robeson-center-starbucks-among-several-campus-dining-renovations
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/story/berks-hospitality-management-and-food-services-partner-enhance-learning
+SKIP https://www.psu.edu/news/campus-life/story/penn-state-students-donate-more-34000-swipe-out-hunger status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/student-life
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/academics/baccalaureate
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/current-students
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/parents-families
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/alumni
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/community
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/student-life/services
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/student-life/services/international-students
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/student-life/services/personal-counseling/show-you-care
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/student-life/services/personal-counseling/sexual-misconduct-resources
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/student-life/staff
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/student-life/services/veterans
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/community/youth
+SKIP https://studentaffairs.psu.edu/student-accountability/resources/faq status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/resources/students#maxient status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/resources/family-support#notification status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/no-contact status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/code-procedures#holds status=blocked
+SKIP https://studentaffairs.psu.edu/student-accountability/resources/students#withdrawl status=blocked
+SKIP https://www.psu.edu/news/rss/finance-and-business/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/information-technology/story/psubuy-replaces-shop-onlion
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/story/parker-mccollums-what-kinda-man-tour-coming-bryce-jordan-center-jan-25
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#156778782325202d556566603b707160
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#0962656b3a3b3f49797a7c276c6d7c
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#e18c8483d4d9a1919294cf848594
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#8fe3f7edbebfbbcffffcfaa1eaebfa
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#24495746111d171c645457510a414051
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#7415041746340407015a111001
+SKIP http://giveto.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=386 status=forbidden_403
+SKIP http://www.giveto.psu.edu/ status=forbidden_403
+SKIP http://giveto.psu.edu/s/1218/2014/start.aspx status=forbidden_403
+SKIP https://news.psu.edu/WeAre status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#741f191342474d47340407015a111001
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#25464a47141310655556500b404150
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#5336383d66132320267d363726
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#f5969a97c4c3c0b5858680db909180
+WARN parse_fail_first
+WARN empty_qa https://news.engr.psu.edu/
+SKIP https://www.facebook.com/sharer.php?u=http://news.engr.psu.edu/2020/guan-weihua-covid-19-testing.aspx status=http_400
+WARN parse_fail_first
+WARN empty_qa https://www.linkedin.com/shareArticle?mini=true&url=http://news.engr.psu.edu/2020/guan-weihua-covid-19-testing.aspx&Title=$StoryTitle
+WARN parse_fail_first
+WARN empty_qa https://twitter.com/home?status=http://news.engr.psu.edu/2020/guan-weihua-covid-19-testing.aspx
+SKIP https://news.engr.psu.edu/index-OLD status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.york.psu.edu/cdn-cgi/l/email-protection#28464c4b1a1968585b5d064d4c5d
+WARN parse_fail_first
+WARN empty_qa https://wpsu.psu.edu/eventapalooza/
+SKIP https://nam10.safelinks.protection.outlook.com/?url=http%3A%2F%2Fenchantedarchives.com%2F&data=05%7C01%7Cbgb56%40psu.edu%7Cc758909acfe94a37a6f108da3353d951%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C637878732466411160%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=lUVPnvoZJWP7WM5OJ9HnAo%2FS3SMxtb1PSYR0LYqWIY8%3D&reserved=0 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/research/publications
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/outreach
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/news
+SKIP https://ento.psu.edu/news/20250909-women-scientists-love-of-nature-inspire-donors-gift-to-the-ag-sciences status=blocked
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/news/front
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/dickinson-law
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/center-performing-arts
+SKIP https://www.psu.edu/news/school-international-affairs status=http_500
+SKIP https://agsci.psu.edu/alumni/membership status=network_error
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/visitors-and-public/places-to-visit
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/academics/departments
+WARN parse_fail_first
+WARN empty_qa https://extension.psu.edu/email-preferences
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/news
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/directory
+SKIP https://ento.psu.edu/directory/cmg25/@@download/cv_file status=not_html
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/faculty
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/visiting-scholars
+SKIP https://wpsu.psu.edu/donate/pledge status=blocked
+WARN parse_fail_first
+WARN empty_qa https://wpsu.psu.edu/tv/programs/
+WARN parse_fail_first
+WARN empty_qa https://wpsu.psu.edu/events/
+SKIP https://wpsu.psu.edu/donate/volunteer/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://wpsu.psu.edu/learningathome/
+WARN parse_fail_first
+WARN empty_qa https://wpsu.psu.edu/about/board/
+WARN parse_fail_first
+WARN empty_qa https://wpsu.psu.edu/about/awards/
+SKIP https://wpsu.psu.edu/donate/ status=blocked
+SKIP https://wpsu.psu.edu/donate/pledge/ status=blocked
+SKIP https://wpsu.psu.edu/donate/majorgiving/ status=blocked
+SKIP https://wpsu.psu.edu/donate/keystone/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://wpsu.psu.edu/current-volunteers/
+SKIP https://wpsu.psu.edu/employee-resources/ status=forbidden_401
+SKIP https://wpsu.psu.edu/boardportal/ status=forbidden_401
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/kza5470
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/wao5041
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/mmb6465
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/ngd5121
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/aje5500
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/ske5263
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/cmh7440
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/ach5908
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/npk5401
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/jmm9413
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/mfp5765
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/obp5030
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/gmp5495
+WARN parse_fail_first
+WARN empty_qa https://ento.psu.edu/directory/rpw5414
+SKIP http://studentaffairs.psu.edu/career/fairs/Fall/student/default.shtml status=http_404
+WARN no_main_text https://lionspacefis.psu.edu/invision/
+SKIP https://www.psu.edu/news/rss/student-affairs/student-organizations/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/events-continue-october-celebrating-2024-national-hispanic-heritage-month
+SKIP https://www.psu.edu/news/student-affairs/story/tiokasin-ghosthorse-give-public-talk-indigenous-knowledge-and-language status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/student-affairs/story/movin-music-festival-announces-lineup-2023-event
+SKIP https://www.psu.edu/news/rss/intercollegiate-athletics/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/smeal-college-business/story/enduring-impact-visionary-business-leader-mike-farrell
+SKIP https://www.psu.edu/news/rss/bellisario-college-communications/department-advertising-public-relations/rss.xml status=not_html
+SKIP https://www.psu.edu/news/bellisario-college-communications/story/alumnus-childrens-book-america-gives-thanks-praises-power status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/story/bellisario-college-scholars-share-research-international
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/story/driven-hard-working-bellisario-college-student-selected
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/story/bellisario-college-graduate-pursues-lifelong-dream-post
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/story/commagency-earns-recognition-work-matson-museum
+SKIP https://www.psu.edu/news/rss/bellisario-college-communications/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/engineering/mechanical-engineering/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/institute-computational-and-data-sciences/story/research-team-aims-better-understand-traumatic
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/behrend/story/44-million-investment-will-expand-metals-based-outreach-programs-penn-state
+SKIP https://www.psu.edu/news/rss/impact/national/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/arts-and-architecture/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-architecture/story/college-arts-and-architecture-honor-alumni-award-winners-sept-18
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-entertainment/story/center-performing-arts-announces-2025-26-season
+SKIP https://www.psu.edu/news/rss/global-programs/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/global-programs/story/fox-graduate-school-names-recipients-fall-2024-international-travel-grants
+SKIP https://www.psu.edu/news/rss/student-affairs/student-care-and-advocacy/rss.xml status=not_html
+SKIP https://www.psu.edu/news/student-affairs/story/penn-state-students-donate-2400-food-insecurity-during-swipe-out-hunger status=blocked
+SKIP https://www.psu.edu/news/campus-life/story/professor-donates-graduation-gowns-alleviate-financial-burden-students status=blocked
+SKIP https://www.psu.edu/news/rss/campus-life/facilities-and-landscape/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/commonwealth-campuses-promote-wellness-education-through-gardens
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/palmer-museum-art/story/new-palmer-museum-art-now-open-arboretum-penn-state
+SKIP https://www.psu.edu/news/rss/university-police-and-public-safety/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/trustees-reappoint-penn-state-health-directors-ok-renewal-project-hershey
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/university-police-and-public-safety/story/if-you-see-something-say-something-police-offer-reminders
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/penn-state-reminds-community-resources-light-texas-tragedy
+WARN parse_fail_first
+WARN empty_qa https://homecoming.psu.edu/
+SKIP https://vote.psu.edu/candidates/ status=http_404
+SKIP https://nam10.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.peacepaperproject.org%2Fpantypulping%2Fpantypulpingportfolio.html&data=05%7C01%7Cbeccageigerwallen%40psu.edu%7Cf78ee6703b934e9cf37408db270b189f%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638146700832283919%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=6mklx3IZi8dTcv2whPdKz5ng%2FEXFOKVdj7vThgl86a4%3D&reserved=0 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://theatre.psu.edu/centrestage
+SKIP https://studentaffairs.psu.edu/involvement-student-life/greek-life-penn-state/about-community/chapters-councils/multicultural/lambda-theta-alpha status=forbidden_403
+WARN no_main_text https://orgcentral.psu.edu/organization/hope-here-hope-now
+SKIP https://www.alumni.psu.edu/s/1218/16/interior.aspx?sid=1218&gid=4&pgid=5694&URL=gameday status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/department-telecommunications
+SKIP https://www.psu.edu/news/energy status=http_500
+SKIP https://professionallearning.psu.edu/support status=http_404
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/trauma-informed-practices
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/teaching-difficult-issues
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/using-media-to-facilitate-difficult-discussions/section-2-why-should-educators-integrate-media-into-k-12-classrooms
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/using-media-to-facilitate-difficult-discussions/section-4-plan-for-effective-integration-of-media-in-the-classroom
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/using-media-to-facilitate-difficult-discussions/conclusion-media
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/using-media-to-facilitate-difficult-discussions/authors
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/using-media-to-facilitate-difficult-discussions/appendix-of-resources
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/courses/using-media-to-facilitate-difficult-discussions/media-glossary
+SKIP https://professionallearning.psu.edu/login?course=using-media-to-facilitate-difficult-discussions status=blocked
+WARN parse_fail_first
+WARN empty_qa https://professionallearning.psu.edu/register?course=using-media-to-facilitate-difficult-discussions
+SKIP https://www.psu.edu/impact/story/designing-sustainable-homes-mars-earth/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://plantpath.psu.edu/directory/mxj22
+SKIP https://professionallearning.psu.edu/course/login/sso?course=using-media-to-facilitate-difficult-discussions status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/student-affairs/hub-robeson-galleries
+WARN parse_fail_first
+WARN empty_qa https://aplng.la.psu.edu/people/asc16/
+WARN no_main_text https://map.psu.edu/?id=1134#!s/HUB-Robeson%20Center
+SKIP https://sc-cms.psu.edu/harrisburg/story/harrisburg-accounting-faculty-member-selected-fulbright-scholar status=blocked
+WARN no_main_text https://psualert.psu.edu/psualert
+SKIP https://www.psu.edu/news/rss/homecoming/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/100-years-penn-state-homecoming-remembrance-reflection-and-revelry
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/academics/story/homecoming-parade-provides-hands-learning-opportunity-penn-state-students
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-homecoming-promote-inclusivity-gender-neutral-court
+SKIP http://www.raise.psu.edu/StudentEmergencyFund status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/studentcare/policies
+SKIP https://www.psu.edu/news/rss/student-affairs/student-engagement-programs/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/scranton/story/student-lunch-and-learn-event-promotes-student-involvement-scranton
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/involvement-student-life/living-campus
+SKIP https://livingoffcampus.psu.edu/ status=network_error
+SKIP https://livingoffcampus.psu.edu/roommate/search status=network_error
+SKIP https://www.psu.edu/news/rss/student-affairs/r-voice/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/national-womens-history-month-celebrated-campus-events-throughout-march
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-community-celebrates-campus-pride-month-april-0
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/university-park/story/gender-equity-center-kicks-womens-history-month-unladylike-media
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/university-park/story/gender-equity-center-announces-spring-programming
+SKIP https://www.psu.edu/news/campus-life/story/student-programming-association-presents-kenyette-barnes-and-robin-givens status=blocked
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/counseling/wellness-services/life-hacks
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/event/mind-gym-effective-self-talk
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/events
+WARN no_main_text https://discover.psu.edu/events
+SKIP https://www.psu.edu/news/rss/student-affairs/fraternity-and-sorority-life/rss.xml status=not_html
+SKIP https://www.psu.edu/news/student-affairs/story/piazza-center-receive-gift-phi-gamma-delta-fraternity-and-foundation status=blocked
+SKIP https://www.psu.edu/news/rss/bellisario-college-communications/department-telecommunications/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/story/award-winning-bellisario-doctoral-student-credits-zombies
+SKIP https://www.psu.edu/news/rss/bellisario-college-communications/department-media-studies/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/bellisario-college-communications/story/dissertation-journalists-news-literacy-earns-annual-davis
+SKIP https://www.psu.edu/news/rss/renewable-energy/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/engineering/story/qa-more-stable-and-sustainable-power-grids
+SKIP https://www.psu.edu/news/rss/military-appreciation/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/penn-college/story/penn-college-earns-military-friendly-designation-0
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/altoona/story/penn-state-altoona-history-students-honor-world-war-ii-altoona-railroader
+SKIP https://www.psu.edu/news/rss/engineering/school-engineering-design-and-innovation/rss.xml status=not_html
+SKIP https://www.psu.edu/news/engineering/story/500000-gift-supports-creation-engineering-entrepreneurship-hub status=blocked
+SKIP https://www.psu.edu/news/rss/student-affairs/hub-robeson-galleries/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/student-affairs/story/access-excess-amy-boone-mccreesh-view-hub-gallery-until-march-2024
+SKIP https://www.psu.edu/news/rss/impact/global/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/fulbright-awards-program/rss.xml status=not_html
+SKIP https://www.psu.edu/news/harrisburg/story/harrisburg-accounting-faculty-member-selected-fulbright-scholar status=blocked
+SKIP https://www.psu.edu/news/rss/education/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/education/story/college-education-news-april-30-2025
+SKIP https://www.psu.edu/news/education/story/jhan-d-doughty-give-keynote-address-college-education-commencement status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/social-science-research-institute/story/ssri-announces-2025-26-faculty-fellows
+SKIP https://www.psu.edu/news/rss/dickinson-law/dickinson-law-carlisle/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/dickinson-law/story/second-year-students-win-penn-state-dickinson-law-moot-court
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/reunification-update-law-schools-submit-aba-applications-acquiescence
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/office-undergraduate-education/story/constitution-day-events-be-held-across-penn-state
+SKIP https://www.psu.edu/news/development-and-alumni-relations/story/3-million-estate-gift-promote-research-belonging-and status=blocked
+SKIP https://www.psu.edu/news/administration/story/kelly-rimmer-now-senior-director-development-office-principal-gifts status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/impact/story/two-penn-state-dickinson-law-alumnae-be-recognized-womens-law-caucus
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/penn-state-campuses-celebrate-commemorate-black-history-month
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/martin-luther-king-jrs-life-and-legacy-honored-events-penn-state
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/resources-support-and-ways-help-turkey-syria-following-earthquake
+SKIP https://studentaffairs.psu.edu/support-safety-conduct/student-conduct/students-and-organizations/all-about-alcohol status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa http://ohr.psu.edu/content/hr-strategic-partner-and-consultant-directory
+SKIP https://reportbias.psu.edu/ status=network_error
+WARN parse_fail_first
+WARN empty_qa https://ehs.psu.edu/anonymous-report-contact-form
+SKIP http://live.psu.edu/stilllife/1857 status=http_404
+SKIP http://live.psu.edu/stilllife/1856 status=http_404
+SKIP http://live.psu.edu/stilllife/1854 status=http_404
+SKIP http://live.psu.edu/stilllife/1853 status=http_404
+SKIP http://live.psu.edu/stilllife/1850 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/athletics/mens-sports
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/student-affairs/hub-robeson-center
+SKIP https://www.psu.edu/news/rss/penn-state-history/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/dear-old-state-pink-and-black-blue-and-white
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/history-penn-state-homecoming-remembrance-reflection-and-revelry
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/campus-life/story/post-world-war-ii-and-eager-penn-state-education
+SKIP https://www.psu.edu/news/research/story/talk-book-signing-april-24-highlight-history-penn-states-first-president status=blocked
+SKIP http://studentaffairs.psu.edu/hub/greeks/reporthazing/ status=http_404
+WARN parse_fail_first
+WARN empty_qa https://newsliteracy.psu.edu/podcasts
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/outreach/wpsu
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/department-directory/office-fraternity-sorority-life/fraternity-sorority-educational-programs
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/involvement-student-life/fraternity-sorority-life/information-parents-families
+SKIP http://www.Giveto.psu.edu/GreekLife status=forbidden_403
+WARN parse_fail_first
+WARN empty_qa https://studentaffairs.psu.edu/piazzacenter
+SKIP https://global.psu.edu/article/faculty-fulbright-program status=http_404
+SKIP https://pennstatelaw.psu.edu/faculty/romero status=http_404
+SKIP https://pennstatelaw.psu.edu/faculty/houck status=http_404
+SKIP https://www.psu.edu/news/rss/human-resources/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/administration/story/managers-manager-recruiting-support-reminded-sign-rhei-training
+SKIP https://www.psu.edu/news/human-resources/story/tiaa-limit-account-usage-march-during-routine-maintenance status=blocked
+SKIP https://www.psu.edu/news/administration/story/penn-state-unveil-new-employee-resource-group-caregivers status=blocked
+SKIP https://www.psu.edu/news/rss/arts-and-architecture/blue-band/rss.xml status=not_html
+SKIP https://www.psu.edu/news/arts-and-architecture/story/philanthropists-gifts-support-penn-state-school-theatre-and-blue-band status=blocked
+SKIP https://www.psu.edu/news/development-and-alumni-relations/story/alumni-couple-make-wide-ranging-estate-gift status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/impact/story/penn-state-alumni-create-iconic-stronger-hate-t-shirts
+SKIP https://www.psu.edu/news/arts-and-entertainment/story/north-texas-alumni-association-chapter-pep-band-gives-jaw-dropping status=blocked
+SKIP https://www.psu.edu/news/rss/athletics/mens-sports/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/alumni-association/story/penn-state-alumni-association-help-create-best-environment-college
+SKIP https://www.psu.edu/news/intercollegiate-athletics/story/misitano-family-pam-health-commit-founders-gift-beaver-stadium status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/athletics/story/2023-chick-fil-peach-bowl
+SKIP https://studentaffairs.psu.edu/involvement-student-life/student-awards-recognition/student-organization-awards-recognition-0 status=forbidden_403
+SKIP https://www.psu.edu/news/rss/academics/featured-courses/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/students/story/two-students-eight-degrees-penn-state-graduates-complete-quadruple-majors
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/students/story/students-teaching-students-enters-fifth-year
+SKIP https://www.psu.edu/news/rss/university-libraries/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/university-libraries/story/university-libraries-associate-dean-selected-2025-arl-leadership-fellow
+SKIP https://www.psu.edu/news/rss/outreach/wpsu/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rock-ethics-institute/story/bestselling-author-heather-mcghee-give-free-ethics-lecture-penn-state status=blocked
+SKIP https://www.psu.edu/news/rss/outreach/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/engineering/agricultural-and-biological-engineering/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/engineering/chemical-engineering/rss.xml status=not_html
+SKIP https://www.psu.edu/news/engineering/story/5m-gift-names-robert-v-waltemeyer-department-chemical-engineering status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/engineering/story/faculty-member-invited-national-academy-engineering-symposium
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/engineering/story/membrane-research-moves-forward-additional-five-years-nsf-funding
+SKIP https://www.psu.edu/news/rss/student-affairs/office-student-conduct/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/institute-energy-and-environment/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/materials-research-institute/story/new-smart-sensor-takes-pain-out-wound-monitoring
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/research/story/microplastics-increasing-freshwater-directly-related-plastic-production
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/institute-energy-and-environment/story/atmospheric-climate-researcher-named-iee-person-year
+SKIP https://www.psu.edu/news/rss/liberal-arts/department-anthropology/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/liberal-arts/story/college-liberal-arts-announces-spring-2025-student-marshals
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/liberal-arts/story/college-liberal-arts-announces-spring-2023-student-marshals
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/research/story/worlds-collide-art-history-and-materials-science-yucatan
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/liberal-arts/story/nih-grant-allows-grad-student-study-cuban-cuban-american-health-disparities
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/current-employee/learn-perform
+WARN parse_fail_first
+WARN empty_qa https://hr.psu.edu/talent-mgmnt/performance-mgmnt
+SKIP https://www.psu.edu/news/rss/student-affairs/office-student-activities/rss.xml status=not_html
+WARN no_main_text https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fpsuportal.neocaseonline.com%2FDefault.aspx%3FPageId%3D1218%26ArtId%3D2355%26CatId%3D1237&data=05%7C01%7Cmak42%40psu.edu%7C624933d08e2c45a387cc08db9dd34d38%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638277303078471719%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=e1r%2FAzmEy1YqEGVb8NzWBbTMlcdQbB8Dv91dcUQN5GA%3D&reserved=0
+WARN no_main_text https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fpsu.csod.com%2Fsamldefault.aspx%3Freturnurl%3D%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253d44df4f92-64cc-465d-ab0c-d83f7ef3f27d&data=05%7C01%7Cmak42%40psu.edu%7C624933d08e2c45a387cc08db9dd34d38%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638277303078471719%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=eUcMt2o%2FlYE6PAON7Iw8IksXRswlTFkM3l7Ko6jd78U%3D&reserved=0
+WARN no_main_text https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fpsu.csod.com%2Fsamldefault.aspx%3Freturnurl%3D%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253d4bf7ff44-a1d3-4046-8743-233008d0fb22&data=05%7C01%7Cmak42%40psu.edu%7C624933d08e2c45a387cc08db9dd34d38%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C638277303078471719%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=QrhJ1FNtuDffZo1rkaIIQZ56fVuSfwMK3zMFHAVXIhw%3D&reserved=0
+WARN parse_fail_first
+WARN empty_qa https://sites.psu.edu/environmentalcommunityproject/
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/berks-academics
+SKIP https://libraries.psu.edu/about/diversity-equity-inclusion-accessibility-and-belonging/diversity-community-advocacy-committee status=network_error
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=2760.345.54.3213.3829.4001.766&bledit=1&appealcode=AE09F status=blocked
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/alumni-and-friends
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/penn-state/about-us/strategic-plan
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/penn-state/visitors-guide
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/campus-life
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/campus-life/student-activities
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/component/office-student-affairs-0
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/continuing-education/cultural-events
+WARN parse_fail_first
+WARN empty_qa https://schuylkill.psu.edu/campus-calendar
+WARN no_main_text https://lionpath.psu.edu
+SKIP https://schuylkill.psu.edu/content/ce-course-offerings-pdf status=not_html
+SKIP http://keeplearning.psu.edu/ status=network_error
+SKIP http://keepteaching.psu.edu/ status=http_404
+WARN parse_fail_first
+WARN empty_qa http://pwmf.psu.edu/?utm_source=Student+Digest+Spring+2022%E2%80%94Undergrad&utm_campaign=cb5ee0e4f0-EMAIL_CAMPAIGN_2019_08_23_06_20_COPY_01&utm_medium=email&utm_term=0_c2d85d5531-cb5ee0e4f0-
+SKIP https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fam.ticketmaster.com%2Fpsuarts%2Fpromotional-page%3FfilterType%3DMTYz%26utm_source%3DStudent%2BDigest%2BSpring%2B2022%25E2%2580%2594Undergrad%26utm_campaign%3Dcb5ee0e4f0-EMAIL_CAMPAIGN_2019_08_23_06_20_COPY_01%26utm_medium%3Demail%26utm_term%3D0_c2d85d5531-cb5ee0e4f0-&data=05%7C01%7Clsp1%40psu.edu%7C0b36e9f6f72a415bb4b808da5491b260%7C7cf48d453ddb4389a9c1c115526eb52e%7C0%7C0%7C637915281981087957%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=JmlosPbBJnvEfk8nziz02HYqdeQOhvbGys4kcThyxKc%3D&reserved=0 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-architecture/school-music
+WARN parse_fail_first
+WARN empty_qa http://abe.psu.edu/directory/jmc102
+SKIP http://studentaffairs.psu.edu/legalservices/publications/BoroughMarijuanaOrdinanceFAQ.shtml status=http_404
+WARN parse_fail_first
+WARN empty_qa https://readinessinstitute.psu.edu/contact/
+WARN parse_fail_first
+WARN empty_qa https://readinessinstitute.psu.edu/programs/discovery/summer-discovery/alumni-network/
+SKIP https://readinessinstitute.psu.edu/about/employment/ status=http_404
+SKIP https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fprograms%2Fdiscovery%2Fsummer-discovery%2F&linkname=Summer%20Discovery%20-%20Readiness%20Institute%20at%20Penn%20State status=http_400
+WARN parse_fail_first
+WARN empty_qa https://www.addtoany.com/add_to/twitter?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fprograms%2Fdiscovery%2Fsummer-discovery%2F&linkname=Summer%20Discovery%20-%20Readiness%20Institute%20at%20Penn%20State
+SKIP https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fprograms%2Fdiscovery%2Fsummer-discovery%2F&linkname=Summer%20Discovery%20-%20Readiness%20Institute%20at%20Penn%20State status=network_error
+SKIP https://www.outreach.psu.edu/give-to-outreach/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.outreach.psu.edu/about/deib/
+SKIP https://www.outreach.psu.edu/?page_id=494 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/undergraduate
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/research/publications
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/news
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/visiting-scholars
+WARN parse_fail_first
+WARN empty_qa https://www.mri.psu.edu/mri/staff-advisory-committee
+WARN parse_fail_first
+WARN empty_qa https://www.mri.psu.edu/access-facilities/requirements-non-penn-state-users
+WARN parse_fail_first
+WARN empty_qa https://www.mri.psu.edu/events/2025-millennium-microscopy-lectures
+WARN parse_fail_first
+WARN empty_qa https://www.mri.psu.edu/events/2026-IWATMD
+WARN parse_fail_first
+WARN empty_qa https://www.mri.psu.edu/mri/facilities-and-centers/limc2
+WARN parse_fail_first
+WARN empty_qa https://www.mri.psu.edu/staff-advisory-committee
+WARN parse_fail_first
+WARN empty_qa https://iee.psu.edu/events
+WARN parse_fail_first
+WARN empty_qa https://iee.psu.edu/events/calendar
+WARN no_main_text https://www.map.psu.edu/?id=1134#!m/271613
+SKIP https://iee.psu.edu/user/login status=blocked
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu
+SKIP https://researchsupport.psu.edu/osp/negotiate-agreements/gifts-and-charitable-contributions/ status=blocked
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu/osp/negotiate-agreements/general-issues/penn-states-position-on-intellectual-property/
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu/orp/scidive/
+WARN parse_fail_first
+WARN empty_qa https://postdoc.psu.edu
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu/oras/
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu/orp/
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu/saco/
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu/events/
+WARN parse_fail_first
+WARN empty_qa https://researchsupport.psu.edu/announcements/
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=39.5570.2590.2592.2594.2591.2593.2085.17505.4811.4699.48.5465.3479.3484.4969.4970.4853.17520.17522&bledit=1&appealcode=AE3GF status=blocked
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/fma5491
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/voa5079
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/jdb6581-1
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/czc5681
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/pkd5271
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/kbp5449
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/aeu5061
+WARN parse_fail_first
+WARN empty_qa https://abe.psu.edu/directory/cfv5178
+WARN parse_fail_first
+WARN empty_qa https://sia.psu.edu/why-penn-state-sia/education-abroad
+WARN parse_fail_first
+WARN empty_qa https://sia.psu.edu/academics/education-abroad
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=1829.2597.17558&bledit=1&appealcode=AD52Z status=blocked
+SKIP https://intranet.sia.psu.edu/ status=network_error
+SKIP https://ched.la.psu.edu/?post_type=projects&p=36 status=http_404
+SKIP https://ched.la.psu.edu/?post_type=projects&p=34 status=http_404
+SKIP https://ched.la.psu.edu/?post_type=projects&p=32 status=http_404
+SKIP https://ched.la.psu.edu/?post_type=projects&p=30 status=http_404
+WARN parse_fail_first
+WARN empty_qa https://ched.la.psu.edu/news/
+WARN no_main_text https://ched.la.psu.edu/wp-admin
+SKIP https://www.psu.edu/news/rss/campus-life/parking-and-traffic/rss.xml status=not_html
+SKIP https://secure.ddar.psu.edu/s/1218/2014/index.aspx?sid=1218&gid=1&pgid=658&cid=2321&dids=3044&bledit=1&appealcode=AE14E status=blocked
+WARN parse_fail_first
+WARN empty_qa https://anth.la.psu.edu/people/
+WARN parse_fail_first
+WARN empty_qa https://anth.la.psu.edu/graduate/graduate-alumni/
+WARN parse_fail_first
+WARN empty_qa https://anth.la.psu.edu/graduate/program-requirements/
+WARN parse_fail_first
+WARN empty_qa https://anth.la.psu.edu/undergraduate/prospective-students/
+WARN parse_fail_first
+WARN empty_qa https://anth.la.psu.edu/diversity/diversity-related-research/
+WARN parse_fail_first
+WARN empty_qa https://anth.la.psu.edu/diversity/antiracism-resources/
+WARN no_main_text https://anth.la.psu.edu/wp-admin
+SKIP http://sites.psu.edu/alternativebreaks/ status=http_404
+SKIP http://studentaffairs.psu.edu/hub/leadership/leadershape.shtml status=http_404
+SKIP https://www.psu.edu/news/rss/berks/berks-academics/rss.xml status=not_html
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/story/penn-state-berks-recognizes-more-700-students-spring-2025-deans-list
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/story/penn-state-berks-senior-spotlight-christian-clarke
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/story/penn-state-berks-recognizes-more-700-students-fall-2024-deans-list
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/story/penn-state-berks-recognizes-more-710-students-spring-2024-deans-list
+SKIP https://www.psu.edu/news/berks/story/penn-state-berks-offer-new-bachelors-masters-degree-program-accounting status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/story/penn-state-berks-recognizes-over-720-students-fall-2023-deans-list-0
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/berks/story/penn-state-berks-pop-restaurant-hosts-fifth-annual-dinner-nov-3
+SKIP https://www.psu.edu/news/rss/arts-and-architecture/school-music/rss.xml status=not_html
+SKIP https://www.psu.edu/news/arts-and-architecture/story/pianist-christopher-guzman-returns-give-free-recital-penn-state status=blocked
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-architecture/story/elizabeth-mansfield-and-charles-youmans-named-penn-state-distinguished
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/arts-and-architecture/story/vr-app-aims-improve-interpersonal-communication-within-helping
+SKIP https://www.psu.edu/news/arts-and-architecture/story/alumna-makes-1-million-estate-gift-support-students-school-music status=blocked
+SKIP https://www.psu.edu/news/rss/outreach/readiness-institute/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/materials-research-institute/rss.xml status=not_html
+SKIP https://www.psu.edu/news/rss/student-affairs/student-legal-services/rss.xml status=not_html
+WARN no_main_text https://map.psu.edu/?id=1134#!sbc/?ct/26663,25403,0,27255,26750,26749,26748
+WARN parse_fail_first
+WARN empty_qa https://www.psu.edu/news/palmer-museum-art/story/palmer-museum-art-open-new-building-june-1-2024/
+SKIP https://transportation.psu.edu/ride-pass-eligibility status=http_404
+WARN parse_fail_first
+WARN empty_qa https://greaterpennstate.psu.edu/
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/degree-programs
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/academics/stuckeman-school
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/exhibitions-performances/penn-state-centre-stage
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/directory
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/directory/faculty
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/directory/staff
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/resources/students
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/giving
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/events?category%5Borganizations%5D=up-dept-aa-music&category%5Bevent-types%5D=&search=#channel-listing-279301
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/academics/school-of-music/music-areas-of-study
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/academics/school-of-music/music-ensembles
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/degrees/master-of-arts-in-music
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/degrees/piano-performance-dma
+WARN parse_fail_first
+WARN empty_qa https://arts.psu.edu/academics/school-of-music/music-ensembles/ensemble-auditions
+WARN parse_fail_first
+WARN empty_qa https://cpa.psu.edu/support
+WARN parse_fail_first
+WARN empty_qa https://cpa.psu.edu/features/b9-soloists-feature
+SKIP https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2F%3Futm_source%3DPANTHEON_STRIPPED%26utm_medium%3DPANTHEON_STRIPPED%26utm_campaign%3DPANTHEON_STRIPPED&linkname=Readiness%20Institute%20at%20Penn%20State status=http_400
+WARN parse_fail_first
+WARN empty_qa https://www.addtoany.com/add_to/twitter?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2F%3Futm_source%3DPANTHEON_STRIPPED%26utm_medium%3DPANTHEON_STRIPPED%26utm_campaign%3DPANTHEON_STRIPPED&linkname=Readiness%20Institute%20at%20Penn%20State
+SKIP https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2F%3Futm_source%3DPANTHEON_STRIPPED%26utm_medium%3DPANTHEON_STRIPPED%26utm_campaign%3DPANTHEON_STRIPPED&linkname=Readiness%20Institute%20at%20Penn%20State status=network_error
+WARN no_main_text https://science.psu.edu/physics/people/ke-huang
+SKIP https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fnews%2F&linkname=Media%20Mentions%20-%20Readiness%20Institute%20at%20Penn%20State status=http_400
+SKIP https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fnews%2F&linkname=Media%20Mentions%20-%20Readiness%20Institute%20at%20Penn%20State status=network_error
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/entrepreneur
+SKIP https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fnews%2Fpage%2F4%2F&linkname=Media%20Mentions%20-%20Page%204%20of%204%20-%20Readiness%20Institute%20at%20Penn%20State status=http_400
+WARN parse_fail_first
+WARN empty_qa https://www.addtoany.com/add_to/twitter?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fnews%2Fpage%2F4%2F&linkname=Media%20Mentions%20-%20Page%204%20of%204%20-%20Readiness%20Institute%20at%20Penn%20State
+SKIP https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Freadinessinstitute.psu.edu%2Fnews%2Fpage%2F4%2F&linkname=Media%20Mentions%20-%20Page%204%20of%204%20-%20Readiness%20Institute%20at%20Penn%20State status=network_error
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/entrepreneur/business
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/entrepreneur/research-commercialization
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/entrepreneur/research-commercialization/industry-licensing
+WARN parse_fail_first
+WARN empty_qa https://agsci.psu.edu/entrepreneur/events

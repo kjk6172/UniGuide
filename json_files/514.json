@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the student aid and scholarships policy at Penn State?",
+    "answer": "As a public university, Penn State receives limited support from the state. Student aid funds are awarded based on each applicant's relative financial need until all funds are exhausted."
+  },
+  {
+    "question": "What determines eligibility for federal and state grant, loan, and work-study programs at Penn State?",
+    "answer": "Eligibility is determined based on information on the Free Application for Federal Student Aid (FAFSA)."
+  },
+  {
+    "question": "What is the cost of attending Penn State?",
+    "answer": "To view the most current costs for attending Penn State, including tuition and associated expenses, visit the Office of Student Aid website."
+  },
+  {
+    "question": "How is residency classification for tuition purposes determined at Penn State?",
+    "answer": "A student shall be classified as a Pennsylvania resident for tuition purposes if that student has a Pennsylvania domicile and that student's presence in Pennsylvania is not primarily for educational purposes. Domicile is a person's existing and intended fixed, permanent, and principal place of residence."
+  },
+  {
+    "question": "What factors may be considered by the University in determining whether an undergraduate student under the age of 24 is domiciled in Pennsylvania for tuition purposes?",
+    "answer": "An undergraduate student under the age of 24 is presumed to have the domicile of their parent(s) or legal guardian(s). An undergraduate student may rebut this presumption with clear and convincing evidence that they are financially emancipated from their parent(s) or legal guardian(s). If the parent(s) of an undergraduate student under the age of 24 are domiciled in Pennsylvania, the student is presumed to be domiciled in Pennsylvania."
+  },
+  {
+    "question": "What factors may be considered by the University in determining whether a student who has continuously resided in Pennsylvania for purposes other than education for at least 12 consecutive months immediately preceding their initial enrollment at the University or another institution of higher education is domiciled in Pennsylvania for tuition purposes?",
+    "answer": "A student who has continuously resided in Pennsylvania for at least 12 consecutive months immediately preceding their initial enrollment at the University or another institution of higher education is presumed to have a Pennsylvania domicile. A student who has not continuously resided in Pennsylvania for at least 12 consecutive months immediately preceding their initial enrollment at the University or another institution of higher education is presumed not to be a resident of Pennsylvania for tuition but may rebut this presumption by clear and convincing evidence."
+  },
+  {
+    "question": "What factors may be considered by the University in determining whether military personnel and their dependents who are assigned to an active duty station in Pennsylvania and who reside in Pennsylvania shall be deemed Pennsylvania residents for purposes of tuition?",
+    "answer": "Military personnel and their dependents who are assigned to an active duty station in Pennsylvania and who reside in Pennsylvania shall be deemed Pennsylvania residents for purposes of tuition."
+  },
+  {
+    "question": "What factors may be considered by the University in determining whether veterans and their dependents may be eligible for in-state tuition regardless of residency status?",
+    "answer": "Veterans and their dependents may be eligible for in-state tuition regardless of residency status. The Office of Veterans Programs should be contacted regarding eligibility."
+  },
+  {
+    "question": "What is the process for requesting a review of residency classification at Penn State?",
+    "answer": "Students may request a review of their residency classification by submitting a written request, including all necessary documentation to support classification as a Pennsylvania resident for purposes of tuition. Each case will be decided on the basis of an evaluation of all relevant facts and documentation submitted."
+  }
+]

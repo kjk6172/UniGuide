@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the link for AIS?",
+    "answer": "AIS"
+  },
+  {
+    "question": "Where can I find the eBuy link?",
+    "answer": "eBuy"
+  },
+  {
+    "question": "Can you provide the link for eDDS?",
+    "answer": "eDDS"
+  },
+  {
+    "question": "What is the SAP Concur link?",
+    "answer": "SAP Concur"
+  },
+  {
+    "question": "Where can I find links related to Finance & Business?",
+    "answer": "Finance & Business"
+  },
+  {
+    "question": "Is there a link for FB IT Support?",
+    "answer": "FB IT Support (implied from the context)"
+  },
+  {
+    "question": "What is GURU? Is it a link?",
+    "answer": "GURU (implied to be a link from the context)"
+  },
+  {
+    "question": "Are there any links for Awards & Recognition?",
+    "answer": "Not explicitly listed in the provided content"
+  },
+  {
+    "question": "What is the Diversity & Inclusion Team's link?",
+    "answer": "Not explicitly listed in the provided content"
+  },
+  {
+    "question": "Can you provide a link for Decision Tools?",
+    "answer": "Not explicitly listed in the provided content"
+  }
+]

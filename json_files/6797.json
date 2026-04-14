@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What does the wind farm model help predict?",
+    "answer": "The model helps choose the best location for a wind farm and predicts its output for 24 hours in the future."
+  },
+  {
+    "question": "Who developed the wind farm model?",
+    "answer": "A team of Penn State researchers, including Guido Cervone and Mehdi Shahriar."
+  },
+  {
+    "question": "What tool was used to analyze errors in wind-farm electrical-production predictions?",
+    "answer": "The Analog Ensemble, developed by the National Center for Atmospheric Research."
+  },
+  {
+    "question": "Why are locations with higher average wind speed associated with larger degrees of forecast uncertainty?",
+    "answer": "Because these locations are more difficult to predict wind speed at due to their higher average wind speed."
+  },
+  {
+    "question": "What does the model provide for companies making decisions about wind farms?",
+    "answer": "The model produces a probability curve for wind production, allowing companies to make informed decisions while understanding the risks."
+  },
+  {
+    "question": "What is the advantage of choosing locations with lower average wind speeds but more consistent and predictable winds?",
+    "answer": "These locations can provide more reliable predictions, which is important for electricity suppliers who need to plan their purchases."
+  },
+  {
+    "question": "What does the model not supply?",
+    "answer": "The model does not supply a simple yes-or-no answer to whether there will be wind. Instead, it provides a probability curve for wind production."
+  },
+  {
+    "question": "How is the model computationally efficient?",
+    "answer": "Given the current forecast, it searches for a historic forecast that matches and provides the actual wind speeds and durations."
+  },
+  {
+    "question": "Who funded the project?",
+    "answer": "The National Science Foundation."
+  },
+  {
+    "question": "Who can be contacted for more information about the project?",
+    "answer": "Contact aem1@psu.edu or sdl13@psu.edu for more information."
+  }
+]

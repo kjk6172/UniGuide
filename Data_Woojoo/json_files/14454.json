@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named 'MATH 22: College Algebra With Analytic Geometry and Applications II'."
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers functions and their representations, types of functions, average rate of change, factoring polynomials, solving polynomial inequalities, rational equations, radical equations, modeling with polynomial and rational functions, inverse functions, exponential and logarithmic equations, and modeling with exponential and logarithmic functions."
+  },
+  {
+    "question": "What is the prerequisite for enrolling in this course?",
+    "answer": "The prerequisite for enrolling in this course is either MATH 21 or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "Which degree program does this course belong to?",
+    "answer": "This course belongs to the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for Effective Communication in this course?",
+    "answer": "The GenEd Learning Objective for Effective Communication in this course has not been specified."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for Critical and Analytical Thinking in this course?",
+    "answer": "The GenEd Learning Objective for Critical and Analytical Thinking in this course has not been specified."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for Integrative Thinking in this course?",
+    "answer": "The GenEd Learning Objective for Integrative Thinking in this course has not been specified."
+  },
+  {
+    "question": "What is the GenEd Learning Objective for Key Literacies in this course?",
+    "answer": "The GenEd Learning Objective for Key Literacies in this course has not been specified."
+  },
+  {
+    "question": "What GenEd Learning Objectives does this course focus on?",
+    "answer": "This course focuses on the GenEd Learning Objectives: Effective Communication, Critical and Analytical Thinking, Integrative Thinking, and Key Literacies."
+  }
+]

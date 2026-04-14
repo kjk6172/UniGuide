@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the inverse of a matrix B if A is its inverse?",
+    "answer": "Matrix B is the inverse of matrix A if AB = BA = I. This is often denoted as B = A^-1 or A = B^-1."
+  },
+  {
+    "question": "What is the formula for the product of two matrices A and B?",
+    "answer": "(AB) represents the product of two matrices A and B."
+  },
+  {
+    "question": "What is the inverse of the product of two matrices A and B?",
+    "answer": "(AB)^-1 = B^-1 A^-1"
+  },
+  {
+    "question": "What is the formula for the determinant of the inverse of a matrix A?",
+    "answer": "det(A^-1) = 1/det(A) = det(A)^-1"
+  },
+  {
+    "question": "What are the conditions for a matrix to have an inverse?",
+    "answer": "For a matrix A to have an inverse, it must be a square matrix and det(A) != 0. Such matrices are called nonsingular or invertible matrices."
+  },
+  {
+    "question": "What happens if the determinant of a matrix is zero?",
+    "answer": "If the determinant of a matrix A is zero, then A is not invertible."
+  },
+  {
+    "question": "How to calculate the inverse of a 2x2 matrix using the given formula?",
+    "answer": "A^-1 = (1/(a\\_11 * a\\_22 - a\\_12*a\\_21)) * ((a\\_22, -a\\_12), (-a\\_21, a\\_11))"
+  },
+  {
+    "question": "What is the Gauss-Jordan Algorithm and why is it used for finding matrix inverses?",
+    "answer": "The Gauss-Jordan Algorithm is a method for solving systems of linear equations. It can be used to find the inverse of a matrix, but it's usually computationally intensive, so computers or calculators are often used instead."
+  },
+  {
+    "question": "What is the formula for the determinant of a 3x3 matrix C given in the example?",
+    "answer": "det(C) = -2 * (5*6-2*6) + 3 * (1*6-(-1)*6) - 0 * (1*2-(-1)*5)"
+  }
+]

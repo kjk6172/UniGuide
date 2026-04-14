@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the issue with the browser?",
+    "answer": "JavaScript is disabled in this browser."
+  },
+  {
+    "question": "How to continue using x.com?",
+    "answer": "Enable JavaScript or switch to a supported browser."
+  },
+  {
+    "question": "Which browsers are supported on x.com?",
+    "answer": "Information about supported browsers can be found in the Help Center."
+  },
+  {
+    "question": "Where is the list of supported browsers located?",
+    "answer": "The list of supported browsers can be found in the Help Center."
+  },
+  {
+    "question": "What happens if privacy related extensions are active?",
+    "answer": "Some privacy related extensions may cause issues on x.com."
+  },
+  {
+    "question": "What should be done when privacy related extensions are causing issues?",
+    "answer": "Disable them and try again."
+  },
+  {
+    "question": "Who owns x.com?",
+    "answer": "X Corp."
+  },
+  {
+    "question": "What is the purpose of 'Something went wrong' message?",
+    "answer": "It is a troubleshooting message to help users when an error occurs."
+  },
+  {
+    "question": "How can I try again after an error?",
+    "answer": "Click on the 'Try again' button."
+  }
+]

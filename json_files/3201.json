@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, you can sign up for Cloudflare if you have a website and are interested in protecting it."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a website protected by Cloudflare?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the email address."
+  },
+  {
+    "question": "Why are email addresses hidden on websites protected by Cloudflare?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does the 'Cloudflare Ray ID' represent in the context provided?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a request that Cloudflare processes."
+  },
+  {
+    "question": "What IP address is shown when accessing an email address on a website protected by Cloudflare?",
+    "answer": "The IP address shown is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website from which you got to this page?",
+    "answer": "Performance & security is provided by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do if you have a website and are interested in protecting it?",
+    "answer": "Cloudflare offers the option to sign up for its service to protect your website."
+  },
+  {
+    "question": "What is the purpose of the 'Performance & security by Cloudflare' message on the website?",
+    "answer": "The message indicates that the website's performance and security are provided by Cloudflare."
+  },
+  {
+    "question": "Why might a user be unable to access an email address on a website protected by Cloudflare?",
+    "answer": "A user may be unable to access an email address if they do not have JavaScript enabled in their browser."
+  }
+]

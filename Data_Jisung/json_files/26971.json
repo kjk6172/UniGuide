@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What was the dataset used in Example 15-1?",
+    "answer": "The dataset used in Example 15-1 was from a survey of students in STAT 200 at Penn State, asking if they have ever driven after drinking and how many days per month they drink at least two beers."
+  },
+  {
+    "question": "What is the probability σ estimated to be in Example 15-1?",
+    "answer": "σ is estimated as σ = exp(-1.5514 + 0.19031X) / (1 + exp(-1.5514 + 0.19031X)). This is the probability of ever having driven after drinking, where X represents days per month of drinking at least two beers."
+  },
+  {
+    "question": "What is the significance of the variable DaysBeer in Example 15-1?",
+    "answer": "In Example 15-1, DaysBeer is a statistically significant predictor (Z = 6.46, P = 0.000) for the probability σ of ever having driven after drinking."
+  },
+  {
+    "question": "What is the odds ratio for DaysBeer in Example 15-1?",
+    "answer": "The odds ratio for DaysBeer in Example 15-1 is estimated to be 1.21 (calculated as exp(0.19031)). This means that for each increase of one day of drinking beer per month, the predicted odds of having ever driven after drinking are multiplied by 1.21."
+  },
+  {
+    "question": "What is the significance of gender in Example 15-1?",
+    "answer": "In Example 15-1, gender is also a statistically significant predictor (p-value < 0.05) for the probability σ of ever having driven after drinking."
+  },
+  {
+    "question": "What is the odds ratio for gender in Example 15-1?",
+    "answer": "The odds ratio for gender in Example 15-1 is estimated to be 1.85 (calculated as exp(0.6172)). This means that for males, the odds of ever having driven after drinking are 1.85 times the odds for females, assuming DaysBeer is held constant."
+  },
+  {
+    "question": "What is the log-likelihood value in Example 15-2?",
+    "answer": "The log-likelihood value in Example 15-2 is -139.981."
+  },
+  {
+    "question": "What is the odds ratio for Dose in Example 15-2?",
+    "answer": "The odds ratio for Dose in Example 15-2 is estimated to be 1.9621 (calculated as exp(0.674)). This means that for every increase of one unit in dose level, the estimated odds of insect death are multiplied by 1.9621."
+  },
+  {
+    "question": "What is a property of the binary logistic regression model?",
+    "answer": "A property of the binary logistic regression model is that the odds ratio is the same for any increase of one unit in X, regardless of the specific values of X."
+  }
+]

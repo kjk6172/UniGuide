@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is misinformation?",
+    "answer": "Misinformation is the unintentional sharing of false, inaccurate, or incomplete information."
+  },
+  {
+    "question": "What is an example of misinformation?",
+    "answer": "Sharing a picture with a quote that does not belong to the person being quoted is an example of misinformation."
+  },
+  {
+    "question": "What is disinformation?",
+    "answer": "Disinformation is the intentional spread of false information, usually for political or commercial motives."
+  },
+  {
+    "question": "Can you provide an example of disinformation?",
+    "answer": "Disinformation may come in the form of videos that use high-end technology to make it look and sound like a prominent figure is doing or saying something they did not say."
+  },
+  {
+    "question": "How can I find credible information on the internet?",
+    "answer": "Consider using fact-checking websites, researching the topic further using search engines, and applying tests like the SMELL test or CRAAP test to evaluate sources."
+  },
+  {
+    "question": "What are some examples of fact-checking websites?",
+    "answer": "Examples include www.factcheck.org, www.snopes.com, and www.fullfact.org."
+  },
+  {
+    "question": "Which websites should be avoided due to misinformation or disinformation?",
+    "answer": "Wikipedia and satire websites like Buzzfeed and The Onion should be used with caution as they may contain inaccurate information."
+  },
+  {
+    "question": "What is the SMELL test for fact-checking?",
+    "answer": "The SMELL test stands for Source, Motive, Evidence, Logic, Left Out, and looks at various factors to determine the accuracy of information."
+  },
+  {
+    "question": "What is the CRAAP test for evaluating sources?",
+    "answer": "The CRAAP test stands for Currency, Relevance, Authority, Accuracy, and Purpose, and helps determine if a source is credible."
+  },
+  {
+    "question": "What are the different types of URLs and their levels of trustworthiness?",
+    "answer": ".edu websites are considered educational resources and are largely considered trustworthy. .gov websites are government-affiliated websites and are often considered credible. .org websites are used by advocacy or non-profit organizations, and you may need to determine if the information from these sources is unbiased and cited. .com websites contain some commercial aspect and can be credible but should be checked for potential bias."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are some low-level sulfur analyzers used for sulfur analysis?",
+    "answer": "Low-level sulfur analyzers used for sulfur analysis include CIR FT-IR systems."
+  },
+  {
+    "question": "What is the Tapered element oscillating microscope (TEOM) used for?",
+    "answer": "The Tapered element oscillating microscope (TEOM) is used for dynamic characterizing catalysts under flow reaction conditions."
+  },
+  {
+    "question": "What apparatus is used for pulse chemisorption and TPD/TPR for catalyst characterization?",
+    "answer": "Pulse chemisorption and TPD/TPR apparatus are used for catalyst characterization."
+  },
+  {
+    "question": "What is a Thermogravimetric analyzer (TGA) coupled with differential scanning calorimeter (DSC) used for?",
+    "answer": "A Thermogravimetric analyzer (TGA) coupled with differential scanning calorimeter (DSC) is used for various thermal analysis applications."
+  },
+  {
+    "question": "What are some types of Capillary GCs available?",
+    "answer": "Capillary GCs include those with FID and TCD detectors."
+  },
+  {
+    "question": "What is a capillary GC with sulfur-specific PFPD used for?",
+    "answer": "A capillary GC with sulfur-specific PFPD is used for the analysis of sulfur compounds."
+  },
+  {
+    "question": "What is 2-D high-performance liquid chromatography (HPLC) with PDD used for?",
+    "answer": "2-D HPLC with PDD is used for complex mixture separations and analysis."
+  },
+  {
+    "question": "What type of GC is a high-temperature simulated distillation GC?",
+    "answer": "A high-temperature simulated distillation GC is a type of gas chromatography used for the separation and analysis of volatile compounds."
+  },
+  {
+    "question": "What software is available for molecular simulations in catalyst research?",
+    "answer": "Molecular Simulations Inc. software is used for molecular simulations in catalyst research."
+  },
+  {
+    "question": "What is CAChe software used for in computational analysis of catalysis?",
+    "answer": "CAChe software is used for computational analysis of catalysis, including reaction kinetics and mechanism studies."
+  }
+]

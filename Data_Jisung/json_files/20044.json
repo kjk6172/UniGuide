@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from malicious bots. This is done to prevent the emails from being accessed by spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses on their protected websites."
+  },
+  {
+    "question": "What is Cloudflare Ray ID and what does it represent?",
+    "answer": "Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network. It helps in troubleshooting and identifying the specific request."
+  },
+  {
+    "question": "What is my IP address as shown by the website?",
+    "answer": "Your IP address, as shown by the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance and security for the website are provided by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare protects websites from malicious bots by hiding email addresses, which helps prevent spamming and other malicious activities."
+  },
+  {
+    "question": "How can I get my website protected by Cloudflare?",
+    "answer": "To get your website protected by Cloudflare, you need to sign up for their service."
+  },
+  {
+    "question": "What is the significance of the 'Email Protection' message on the website?",
+    "answer": "The 'Email Protection' message indicates that the email addresses on the website are hidden and protected by Cloudflare to prevent them from being accessed by malicious bots."
+  }
+]

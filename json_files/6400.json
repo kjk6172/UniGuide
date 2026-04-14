@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the author of the research paper listed?",
+    "answer": "Christopher Rahn"
+  },
+  {
+    "question": "What is the title of the paper 'Dynamic data-driven and model-based recursive analysis for estimation of battery state-of-charge'?",
+    "answer": "Not specified in the provided data"
+  },
+  {
+    "question": "In which journal was the paper 'Modeling and design of a tailboom vibration absorber using fluidic flexible matrix composite tubes' published?",
+    "answer": "Journal of the American Helicopter Society"
+  },
+  {
+    "question": "What is the focus of the research paper 'Multifunctional structural lithium ion battery for electric vehicles'?",
+    "answer": "Not specified in the provided data"
+  },
+  {
+    "question": "Which authors collaborated on the paper 'Efficient energy harvesting using piezoelectric compliant mechanisms: Theory and experiment'?",
+    "answer": "Xiaokun Ma, Andrew Wilson, Christopher Rahn, and Susan E Trolier-McKinstry"
+  },
+  {
+    "question": "What is the topic of the paper 'Piezoelectric MEMS Energy Harvesters for Powering Sensor Systems'?",
+    "answer": "Not specified in the provided data"
+  },
+  {
+    "question": "In which journal was the paper 'Efficient piezoelectric energy harvesters utilizing (001) textured bimorph PZT films on flexible metal foils' published?",
+    "answer": "Advanced Functional Materials"
+  },
+  {
+    "question": "What is the focus of the paper 'Strongly (001) Oriented Bimorph PZT Film on Metal Foils Grown by rf-Sputtering for Wrist-Worn Piezoelectric Energy Harvesters'?",
+    "answer": "Not specified in the provided data"
+  },
+  {
+    "question": "Who are the authors of the paper 'Piezoelectric MEMS Energy Harvesters for Powering Sensor Systems'?",
+    "answer": "Hong Goo Yeo, Tiancheng Xue, Shad Roundy, Xiaokun Ma, Christopher Rahn, and Susan E Trolier-McKinstry"
+  },
+  {
+    "question": "What is the topic of the paper 'Elevated temperature for life extension of lithium ion power cells'?",
+    "answer": "Not specified in the provided data"
+  }
+]

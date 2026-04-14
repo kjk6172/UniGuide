@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the approach used in most statistical methods learned so far in this course?",
+    "answer": "The approach used in most statistical methods learned so far in this course is a 'frequentist' approach."
+  },
+  {
+    "question": "Who is Bayesian statistics named after?",
+    "answer": "Bayesian statistics is aptly named after the Reverend Thomas Bayes."
+  },
+  {
+    "question": "What will be learned in this section regarding Bayesian methods?",
+    "answer": "In this section, we will learn how a Bayesian would assign probabilities to certain events, learn how a Bayesian would tackle the estimation of a parameter, and learn how a Bayesian would update the prior information she/he has about the value of a parameter."
+  },
+  {
+    "question": "What is the difference between frequentist and Bayesian approaches in statistics?",
+    "answer": "The main difference between frequentist and Bayesian approaches in statistics lies in how they assign probabilities to events and parameters. Frequentist methods use long-run frequencies, while Bayesian methods use subjective prior beliefs about the parameter."
+  },
+  {
+    "question": "How does a Bayesian assign probabilities to certain events?",
+    "answer": "A Bayesian assigns probabilities to certain events based on their prior knowledge or beliefs about the event, combined with any new evidence or data that becomes available."
+  },
+  {
+    "question": "How does a Bayesian tackle the estimation of a parameter?",
+    "answer": "A Bayesian tackles the estimation of a parameter by using Bayes' theorem to update their prior beliefs about the parameter with new data, resulting in a posterior distribution that reflects their updated belief."
+  },
+  {
+    "question": "How does a Bayesian update the prior information they have about the value of a parameter?",
+    "answer": "A Bayesian updates the prior information they have about the value of a parameter by using Bayes' theorem to combine their prior distribution with the likelihood function, resulting in a posterior distribution that reflects their updated belief."
+  },
+  {
+    "question": "What is Bayes' theorem used for in Bayesian statistics?",
+    "answer": "Bayes' theorem is used in Bayesian statistics to update the prior beliefs about a parameter with new data, resulting in a posterior distribution that reflects the updated belief."
+  },
+  {
+    "question": "What is the significance of the Reverend Thomas Bayes in Bayesian statistics?",
+    "answer": "The Reverend Thomas Bayes is significant in Bayesian statistics as his work laid the foundation for the development of Bayesian methods, which are now widely used in various fields."
+  }
+]

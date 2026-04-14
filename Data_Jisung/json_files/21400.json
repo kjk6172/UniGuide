@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the department that the website is about?",
+    "answer": "The department is named 'Department of Geosciences'."
+  },
+  {
+    "question": "Where can I find information about the department head?",
+    "answer": "You can find information about the department head under 'Meet the Department Head'."
+  },
+  {
+    "question": "What is the mission and strategic plan of the department?",
+    "answer": "The mission and strategic plan can be found under 'Mission and Strategic Plan'."
+  },
+  {
+    "question": "Where can I find information about faculty honors and awards?",
+    "answer": "You can find information about faculty honors and awards under 'Faculty Honors and Awards'."
+  },
+  {
+    "question": "How can I apply for an undergraduate program in Geosciences?",
+    "answer": "You can find information on how to apply for an undergraduate program under 'Undergraduate Main Menu - Col 3 > How to Apply'."
+  },
+  {
+    "question": "What are the research focus areas of the department?",
+    "answer": "The research focus areas include Critical Minerals Science, Crustal Evolution Research, Earth History and Paleoenvironments, Geobiology, Astrobiology, and Biogeochemistry, among others. You can find more details under 'Research Main Menu - Col 2 > Research Focus Areas'."
+  },
+  {
+    "question": "What are the graduate degree programs offered by the department?",
+    "answer": "The department offers various graduate degree programs. You can find more information under 'Graduate Main Menu - Col 1 > Graduate Degree Programs'."
+  },
+  {
+    "question": "Where can I find a directory of faculty, staff, and graduate students?",
+    "answer": "You can find directories of faculty, staff, and graduate students under 'Faculty Directory', 'Staff Directory', and 'Graduate Student Directory' respectively."
+  },
+  {
+    "question": "What are the research centers associated with the department?",
+    "answer": "The department is associated with several research centers such as Africa Array Initiative, Astrobiology Research Center (ARC), Center for Geomechanics, Geofluids, and Geohazards (G3), Earth and Environmental Systems Institute (EESI) among others. You can find more details under 'Research Main Menu - Col 4 > Research Centers'."
+  },
+  {
+    "question": "Where can I find news and events related to the department?",
+    "answer": "You can find news and events under 'News / Events Main Menu - Col 1 > Calendar of Events, Geosciences Colloquium, Graduate Colloquium, Geochemistry Forum'."
+  }
+]

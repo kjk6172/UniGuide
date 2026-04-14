@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a High-Temperature Zetameter and what are its capabilities?",
+    "answer": "A High-Temperature Zetameter is an instrument used for measurements of electrophoretic mobility and zeta potential of particulate materials in high-temperature solutions. It can work at temperatures up to 250 °C and pressures up to 20 MPa, and samples with the particle size 0.1-1 micron can be studied."
+  },
+  {
+    "question": "What are the available electrochemical cells for conductivity measurements?",
+    "answer": "Several electrochemical cells are available for conductivity measurements, including a BekkTech cell for in-plane measurements in gas phase with variable relative humidity, a cell designed for testing inorganic conductors (pellets) in gas phase with variable relative humidity, and a Clip cell for through-plane measurements in solution phase."
+  },
+  {
+    "question": "What is the BekkTech cell used for?",
+    "answer": "The BekkTech cell is used for in-plane measurements of ionic conductivity of membrane materials in gas phase with variable relative humidity."
+  },
+  {
+    "question": "What is the purpose of the cell designed for testing inorganic conductors?",
+    "answer": "The cell designed for testing inorganic conductors is used for measuring the ionic conductivity of inorganic pellets in gas phase with variable relative humidity."
+  },
+  {
+    "question": "What is the Clip cell used for?",
+    "answer": "The Clip cell is used for through-plane measurements of ionic conductivity of membrane materials in solution phase."
+  },
+  {
+    "question": "What is the CuCl Electrolyzer and what are its capabilities?",
+    "answer": "The CuCl Electrolyzer is a system designed to study the performance of various membrane materials and MEAs for hydrogen gas production from electrolysis of CuCl+HCl solutions. It can work with highly concentrated solutions up to 80 °C, and measured characteristics include current-potential polarization curves, open circuit potentials, EIS, and H2 production rates."
+  },
+  {
+    "question": "What is the purpose of the CuCl Electrolyzer?",
+    "answer": "The purpose of the CuCl Electrolyzer is to study the performance of various membrane materials and MEAs for hydrogen gas production from electrolysis of CuCl+HCl solutions."
+  },
+  {
+    "question": "What are the measured characteristics of the CuCl Electrolyzer?",
+    "answer": "The measured characteristics of the CuCl Electrolyzer include current-potential polarization curves, open circuit potentials, EIS, and H2 production rates."
+  },
+  {
+    "question": "What types of solutions can the CuCl Electrolyzer work with?",
+    "answer": "The CuCl Electrolyzer can work with highly concentrated solutions up to 80 °C."
+  },
+  {
+    "question": "What is MEA in the context of the CuCl Electrolyzer?",
+    "answer": "In the context of the CuCl Electrolyzer, MEA stands for Membrane Electrode Assembly, which refers to a component used in fuel cells."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should I do if I am experiencing a technical issue with one of the websites?",
+    "answer": "Contact our Website Administrator for assistance using this form."
+  },
+  {
+    "question": "Who should I contact for program or research support?",
+    "answer": "Contact our Technical Assistance team."
+  },
+  {
+    "question": "What information is required to contact the Website Administrator?",
+    "answer": "Name, Email, Website Issue, Website Name, and Website Address are required. An optional field for describing the issue is also available."
+  },
+  {
+    "question": "Where can I find the form to contact the Website Administrator?",
+    "answer": "Use this form provided on the website to contact our Website Administrator."
+  },
+  {
+    "question": "What happens if I don't provide a description of the issue?",
+    "answer": "Although it is optional, providing a detailed description of the issue can help the administrator better understand and resolve your problem."
+  },
+  {
+    "question": "Is there a specific email address for contacting the Technical Assistance team?",
+    "answer": "No specific email address was provided in the context. Use the form on the website to contact them."
+  },
+  {
+    "question": "What should I do if I need help with a website that is not listed or mentioned anywhere?",
+    "answer": "Contact our Technical Assistance team through the provided form for assistance with any website issues."
+  },
+  {
+    "question": "Can I contact the Website Administrator or Technical Assistance team via phone call or in-person meeting?",
+    "answer": "The context does not provide information about alternative methods of contacting the teams. Use the provided form on the website for assistance."
+  },
+  {
+    "question": "Is there a time limit for responding to my request after submitting the form?",
+    "answer": "No specific time limit was mentioned in the context. However, it is recommended to allow some time for them to review and respond to your request."
+  },
+  {
+    "question": "What should I do if I am unable to access the form to contact the Website Administrator or Technical Assistance team?",
+    "answer": "If you are unable to access the form, try refreshing the page or contacting our support team for assistance."
+  }
+]

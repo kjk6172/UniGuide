@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that provides an introduction to mathematical economics?",
+    "answer": "ECON 500: Introduction to Mathematical Economics"
+  },
+  {
+    "question": "How many credits does ECON 500 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the topic of ECON 501?",
+    "answer": "Econometrics: Applications of Statistical Techniques to Economics"
+  },
+  {
+    "question": "How many credits does ECON 501 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of ECON 502?",
+    "answer": "Economic behavior under pure and imperfect competition; price and output determination in product markets; prices and employment in factor markets."
+  },
+  {
+    "question": "How many credits does ECON 502 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the subject of ECON 507?",
+    "answer": "Theory of international trade and investment; effect of commercial policy on trade and income distribution; multinational corporations and international trade."
+  },
+  {
+    "question": "How many credits can ECON 507 have?",
+    "answer": "3-6 Credits/Maximum of 6"
+  },
+  {
+    "question": "What is the purpose of ECON 512A?",
+    "answer": "The course will provide a foundation for students in the computational methods used to numerically solve and simulate economic models and program econometric estimators."
+  },
+  {
+    "question": "How many credits does ECON 512A have?",
+    "answer": "1 Credits"
+  }
+]

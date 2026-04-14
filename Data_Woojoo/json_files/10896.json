@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is Celeste Belknap and what did she graduate with in the year 2019?",
+    "answer": "Celeste Belknap graduated with a BA in Russian and BM in Music in the year 2019."
+  },
+  {
+    "question": "Who is Ryan Zalewski and when did he graduate with a BA in Russian?",
+    "answer": "Ryan Zalewski graduated with a BA in Russian in the year 2023."
+  },
+  {
+    "question": "Who is Erika Pugh and what did she graduate with in the year 2019?",
+    "answer": "Erika Pugh graduated with a BA in Russian and BS in Finance in the year 2019."
+  },
+  {
+    "question": "Who is Will Baumgardner and what did he graduate with in the year 2022?",
+    "answer": "Will Baumgardner graduated with a BA in Russian, BA in International Politics, and MIA in International Affairs in the year 2022."
+  },
+  {
+    "question": "Who is Elijah Kelsey and what did he graduate with in the year 2020?",
+    "answer": "Elijah Kelsey graduated with a BA in Russian and BS in Community Development in the year 2020."
+  },
+  {
+    "question": "What is the name of the alumnus who graduated with a BA in Russian but the year is not provided?",
+    "answer": "The name of the alumnus who graduated with a BA in Russian but the year is not provided is Ryan Zalewski."
+  },
+  {
+    "question": "What are the fields of study of Erika Pugh and Will Baumgardner?",
+    "answer": "Erika Pugh studied Russian (BA) and Finance (BS). Will Baumgardner studied Russian (BA), International Politics (BA), and International Affairs (MIA)."
+  },
+  {
+    "question": "What is the common field of study among Celeste Belknap, Erika Pugh, and Elijah Kelsey?",
+    "answer": "The common field of study among Celeste Belknap, Erika Pugh, and Elijah Kelsey is Russian (BA)."
+  },
+  {
+    "question": "What is the difference in the year of graduation between Ryan Zalewski and Will Baumgardner?",
+    "answer": "The difference in the year of graduation between Ryan Zalewski and Will Baumgardner is one year, with Ryan Zalewski graduating in 2023 and Will Baumgardner graduating in 2022."
+  },
+  {
+    "question": "What are the fields of study of the alumni listed except for those who's field is only mentioned as Russian (BA)?",
+    "answer": "Erika Pugh studied Finance (BS) and Will Baumgardner studied International Politics (BA) and International Affairs (MIA)."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What departments were involved in the mixed-reality case discussion?",
+    "answer": "The Department of Neurosurgery at Penn State College of Medicine and the Penn State Health Milton S. Hershey Medical Center."
+  },
+  {
+    "question": "Who collaborated with Imperial College Healthcare NHS Trust in London for the case discussion?",
+    "answer": "A team from Penn State College of Medicine and the Penn State Health Milton S. Hershey Medical Center."
+  },
+  {
+    "question": "What technology was used for the mixed-reality case discussion?",
+    "answer": "XARlabs' simXAR tool."
+  },
+  {
+    "question": "How many teams of neurosurgeons participated in the case discussion?",
+    "answer": "Two teams, each based in a separate continent."
+  },
+  {
+    "question": "What was the purpose of the mixed-reality case discussion?",
+    "answer": "To review surgical strategies for complex patient cases and demonstrate how immersive tools are transforming healthcare professional connections and learning."
+  },
+  {
+    "question": "Which hospitals provided cases for the mixed-reality case discussion?",
+    "answer": "St Mary's Hospital in London and the Milton S. Hershey Medical Center."
+  },
+  {
+    "question": "What type of patient cases were reviewed during the discussion?",
+    "answer": "A challenging blood vessel malformation at the base of the skull and a complex tumor extending from the eye socket to the brain."
+  },
+  {
+    "question": "How did XARlabs' technology convert traditional 2D patient scans for the discussion?",
+    "answer": "By converting them into 3D augmented reality models."
+  },
+  {
+    "question": "What benefits does Dr. Ephraim Church see in using augmented reality for surgery?",
+    "answer": "It offers a powerful tool for education, the opportunity to rehearse procedures beforehand, and serves as a navigation tool during surgery with precision."
+  },
+  {
+    "question": "What is Dr. Ephraim Church's role at Penn State College of Medicine?",
+    "answer": "Cerebrovascular neurosurgeon and assistant professor of neurosurgery, neurology, and radiology."
+  }
+]

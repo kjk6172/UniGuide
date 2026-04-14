@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is SPSS?",
+    "answer": "The IBM SPSS® software platform offers advanced statistical analysis, a vast library of machine-learning algorithms, text analysis, open-source extensibility, integration with big data and seamless deployment into applications. Its ease of use, flexibility, and scalability make IBM SPSS accessible to users with all skill levels and outfits projects of all sizes and complexity to help you and your organization find new opportunities, improve efficiency, and minimize risk."
+  },
+  {
+    "question": "Who develops SPSS?",
+    "answer": "IBM develops the SPSS software."
+  },
+  {
+    "question": "What features does SPSS offer?",
+    "answer": "SPSS offers advanced statistical analysis, a vast library of machine-learning algorithms, text analysis, open-source extensibility, integration with big data, and seamless deployment into applications."
+  },
+  {
+    "question": "Who can use IBM SPSS?",
+    "answer": "IBM SPSS is accessible to users with all skill levels due to its ease of use, flexibility, and scalability."
+  },
+  {
+    "question": "What projects can be handled by SPSS?",
+    "answer": "SPSS outfits projects of all sizes and complexity to help you and your organization find new opportunities, improve efficiency, and minimize risk."
+  },
+  {
+    "question": "How can I obtain a copy of the SPSS applications?",
+    "answer": "For information regarding obtaining a copy of SPSS, please see the Statistical Software page."
+  },
+  {
+    "question": "Is there an annual expiration for the SPSS Student License and Media?",
+    "answer": "Yes, the SPSS Student License and Media expires annually in August."
+  },
+  {
+    "question": "What other software is available on the same website as SPSS?",
+    "answer": "The website also offers tutorials and information about SAS and Working with Digital Content."
+  },
+  {
+    "question": "Is there open-source extensibility in IBM SPSS?",
+    "answer": "Yes, SPSS offers open-source extensibility."
+  },
+  {
+    "question": "Can I integrate big data into my projects using SPSS?",
+    "answer": "Yes, SPSS offers integration with big data."
+  }
+]

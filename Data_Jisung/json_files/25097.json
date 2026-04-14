@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the online spatial data science certificate program?",
+    "answer": "Graduate Certificate in Spatial Data Science"
+  },
+  {
+    "question": "Where can this program be completed?",
+    "answer": "100% Online"
+  },
+  {
+    "question": "What is the application deadline for this program?",
+    "answer": "Apply by December 15 to start January 7"
+  },
+  {
+    "question": "How many credits are required for this program?",
+    "answer": "15 Credits"
+  },
+  {
+    "question": "What is the cost per credit for this program?",
+    "answer": "$1,037 per credit"
+  },
+  {
+    "question": "How long are the terms in this program?",
+    "answer": "10-Week Terms"
+  },
+  {
+    "question": "What skills will students gain in this program?",
+    "answer": "Students will learn to design and implement new methods for analyzing and visualizing spatial data, use Python programming language, automate repetitive GIS tasks, create new products to solve real-world problems by developing skills in programming, spatial analysis, and cartography, demonstrate effective scientific writing, presentation, and cartographic communication skills."
+  },
+  {
+    "question": "What are the prescribed courses for this program?",
+    "answer": "GEOG 485 - GIS Programming and Software Development (3 credits), GEOG 486 - Cartography and Visualization (3 credits), GEOG 586 - Geographical Information Analysis (3 credits)"
+  },
+  {
+    "question": "What elective courses are available in this program?",
+    "answer": "GEOG 580 - Geovisual Analytics (3 credits), GEOG 581 - Spatial Data Science Ethics (3 credits), GEOG 583 - Geospatial System Analysis and Design (3 credits), GEOG 585 - Open Web Mapping (3 credits), GEOG 588 - Analytical Approaches in Spatial Data Science (3 credits), GEOG 589 - Emerging Trends in Remote Sensing (3 credits)"
+  },
+  {
+    "question": "What career opportunities are available for graduates of this program?",
+    "answer": "Spatial data scientists, GIS analysts, geospatial programmers often leverage the power of location-based insights to address challenges in areas like urban planning, business and product development, transportation and logistics, public health, public safety and national defense intelligence, conservation and environmental resource management, emergency response, energy utilities."
+  }
+]

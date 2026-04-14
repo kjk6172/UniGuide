@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the definition of the likelihood ratio test?",
+    "answer": "The likelihood ratio test is a statistical hypothesis test that compares the maximum value of the likelihood function when the parameters are in the null parameter space to the maximum value of the likelihood function when the parameters are in the entire parameter space. The critical region for the likelihood ratio test is the set of sample points for which the likelihood ratio is less than or equal to a constant k, selected so that the test has a desired significance level."
+  },
+  {
+    "question": "What does the symbol Ω represent in this context?",
+    "answer": "Ω (greek letter 'omega') represents the total possible parameter space of the unknown parameters."
+  },
+  {
+    "question": "What is the null hypothesis denoted as?",
+    "answer": "The null hypothesis is denoted as H0 : θ ∈ ω, where ω is a subset of the parameter space Ω."
+  },
+  {
+    "question": "What is the alternative hypothesis denoted as?",
+    "answer": "The alternative hypothesis is denoted as HA : θ ∈ ω', where ω' is the complement of ω with respect to the parameter space Ω."
+  },
+  {
+    "question": "If the null parameter space is Ω = {\\mu: μ = 3}, what is the alternative parameter space?",
+    "answer": "The alternative parameter space is Ω' = {\\mu: μ ≠ 3}."
+  },
+  {
+    "question": "If the alternative hypothesis is HA: \\mu > 3, how should we specify the null hypothesis so that the null parameter space is the complement of the alternative parameter space?",
+    "answer": "The null parameter space is {\\mu: μ ≤ 3}, and the null hypothesis is H0 : \\mu ≤ 3."
+  },
+  {
+    "question": "What is the likelihood ratio in the context of a likelihood ratio test?",
+    "answer": "The likelihood ratio is the quotient: \\lambda = \\frac{L(\\hat{\\omega})}{L(\\hat{\\Omega})}, where L(\\hat{\\omega}) is the maximum of the likelihood function with respect to θ when θ is in the null parameter space ω, and L(\\hat{\\Omega}) is the maximum of the likelihood function with respect to θ when θ is in the entire parameter space Ω."
+  },
+  {
+    "question": "What is the critical region for a likelihood ratio test?",
+    "answer": "The critical region for the likelihood ratio test is the set of sample points for which: \\lambda = \\frac{L(\\hat{\\omega})}{L(\\hat{\\Omega})} ≤ k, where 0 < k < 1, and k is selected so that the test has a desired significance level."
+  },
+  {
+    "question": "What does the symbol z0.025 represent in the context of a likelihood ratio test?",
+    "answer": "z0.025 represents the value from the standard normal distribution for which the probability to the right is 0.025."
+  }
+]

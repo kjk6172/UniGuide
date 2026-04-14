@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the website where LISTSERV web interface can be accessed?",
+    "answer": "The LISTSERV web interface can be accessed at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What services may not be available during 5:00 a.m. and 7:00 a.m.?",
+    "answer": "One or more services may not be available during 5:00 a.m. and 7:00 a.m., as Penn State IT tests systems during this time."
+  },
+  {
+    "question": "How can users access the LISTSERV Archives?",
+    "answer": "Users can access the LISTSERV Archives by visiting the LISTSERV web interface at LISTS.PSU.EDU and navigating to the 'LISTSERV Archives' section."
+  },
+  {
+    "question": "What is required to log in to the LISTSERV web interface?",
+    "answer": "Users need to log in to access the LISTSERV web interface. The login process requires an Email Address and Password."
+  },
+  {
+    "question": "Where can users find the 'Register' option on the LISTSERV website?",
+    "answer": "The 'Register' option can be found under the 'Login Required' section on the LISTSERV home page at LISTS.PSU.EDU."
+  },
+  {
+    "question": "What is the purpose of the 'Forgot Password?' link on the LISTSERV registration page?",
+    "answer": "The 'Forgot Password?' link allows users to reset their password if they have forgotten it."
+  },
+  {
+    "question": "Who maintains and provides the LISTSERV service?",
+    "answer": "The LISTSERV service is provided and maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "What should users do if they encounter any issues or have questions about the LISTSERV service?",
+    "answer": "Users can direct comments and questions to lsvmaint@psu.edu."
+  },
+  {
+    "question": "What is the copyright owner of the LISTSERV website?",
+    "answer": "The copyright owner of the LISTSERV website is The Pennsylvania State University."
+  },
+  {
+    "question": "Is there any specific accessibility information available for the LISTSERV website?",
+    "answer": "Yes, there is PSU Accessibility information available on the LISTSERV website."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided by Penn State IT?",
+    "answer": "The service provided by Penn State IT is called LISTSERV."
+  },
+  {
+    "question": "Where can users find the archives for LISTSERV?",
+    "answer": "Users can find the archives for LISTSERV at LISTS.PSU.EDU."
+  },
+  {
+    "question": "How can users access the latest messages in the LISTSERV archives?",
+    "answer": "Users can view the latest messages in the LISTSERV archives by selecting 'Show Latest Messages' option."
+  },
+  {
+    "question": "What are the available RSS formats for the LISTSERV archives?",
+    "answer": "The available RSS formats for the LISTSERV archives are ATOM, RSS1, and RSS2."
+  },
+  {
+    "question": "When does Penn State IT perform system tests?",
+    "answer": "Penn State IT performs system tests every day between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "What happens during the system test period?",
+    "answer": "During the system test period, one or more services may not be available."
+  },
+  {
+    "question": "Where should users direct comments and questions about LISTSERV?",
+    "answer": "Users should direct comments and questions about LISTSERV to lsvmaint@psu.edu."
+  },
+  {
+    "question": "Who owns the copyright for the service provided by Penn State IT?",
+    "answer": "The Pennsylvania State University owns the copyright for the service provided by Penn State IT."
+  },
+  {
+    "question": "What is the purpose of the 'PSU Accessibility' link on the LISTSERV page?",
+    "answer": "The 'PSU Accessibility' link provides information about accessibility at Penn State."
+  },
+  {
+    "question": "Where can users find more information about the privacy and legal statements for the service provided by Penn State IT?",
+    "answer": "Users can find more information about the privacy and legal statements for the service provided by Penn State IT by clicking on the 'Privacy and Legal Statements' link."
+  }
+]

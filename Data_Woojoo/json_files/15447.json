@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What happens when the Penn State Wilkes-Barre campus announces a delayed opening due to inclement weather?",
+    "answer": "Classes and activities that begin before the announced delay time are canceled; classes or activities beginning at or after the announced delay time will be held as originally scheduled. For example, when it is announced that the campus will open at 10 a.m., classes that begin before 10 a.m. are canceled and will not be held, and classes beginning at 10 a.m. or later will continue on their regular schedule."
+  },
+  {
+    "question": "What happens when the Penn State Wilkes-Barre campus announces that all day classes and activities are cancelled due to poor conditions?",
+    "answer": "This means that neither day nor evening classes will meet, all activities are cancelled, and offices will not be staffed. Only essential personnel are on duty at this time."
+  },
+  {
+    "question": "What happens when the Penn State Wilkes-Barre campus announces that only evening classes, activities, and special events are cancelled due to worsening conditions?",
+    "answer": "All evening classes, activities, and special events (those scheduled for 5 p.m. or later) are cancelled. Only essential personnel are on duty at this time, but daytime classes are not cancelled."
+  },
+  {
+    "question": "What happens when the Penn State Wilkes-Barre campus announces that there are no daytime classes or activities and only essential personnel are on duty during the day?",
+    "answer": "Evening classes, activities, and special events (those scheduled for 5 p.m. or later) are not cancelled."
+  },
+  {
+    "question": "What happens when the Penn State Wilkes-Barre campus announces an early dismissal due to worsening conditions?",
+    "answer": "As of the time of dismissal, all classes, activities, and special events (day and evening) are cancelled, and offices will not be staffed. Only essential personnel are on duty at this time."
+  },
+  {
+    "question": "What happens when an individual faculty member needs to cancel a class due to illness or other unanticipated life event?",
+    "answer": "Individual class cancellations are posted on the campus message board, which can be viewed online or on blue television screens around campus. Class cancellations will scroll across the bottom of the screen."
+  },
+  {
+    "question": "What happens when final exams are cancelled during final exam week at Penn State Wilkes-Barre due to inclement weather?",
+    "answer": "If campus classes and activities are cancelled during final exam week any day Monday–Thursday, Friday will be the exam make-up day. Your finals will be at the same time in the same rooms but held on Friday instead of the original day."
+  },
+  {
+    "question": "What happens when there is a delayed start for final exams at Penn State Wilkes-Barre due to inclement weather?",
+    "answer": "The 8:00 a.m. exams that day are rescheduled; the finals scheduled for the rest of the day will remain unchanged."
+  },
+  {
+    "question": "Where can members of the public follow alerts about inclement weather at Penn State Wilkes-Barre?",
+    "answer": "Although signup for the PSUAlert system is reserved for students, faculty and staff, members of the public are encouraged to follow alerts via Facebook. Specific links for those who wish to follow PSUAlert messages on Facebook can be found at psualert.psu.edu."
+  }
+]

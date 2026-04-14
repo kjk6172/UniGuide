@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the course?",
+    "answer": "MATSE 201 - Introduction to Materials Science"
+  },
+  {
+    "question": "What are the concepts covered in this course?",
+    "answer": "The course covers relationships between structure and thermal, optical, magnetic, electrical, and mechanical properties of inorganic materials."
+  },
+  {
+    "question": "Why is the study of materials science important?",
+    "answer": "Modern science and technology are highly dependent on materials whose properties can be controlled to accommodate a wide range of applications. The course aims to present students with the basic principles necessary to understand structure-property relations in engineering materials."
+  },
+  {
+    "question": "What are the objectives of the course?",
+    "answer": "The objectives include comprehending why design of structure impacts observed properties, identifying different types of structures, defining crystal structures, describing impacts of defects, interpreting phase diagrams, explaining basic diffusion, describing material processing, and understanding mechanical, thermal, electrical, optical, magnetic, and chemical properties."
+  },
+  {
+    "question": "What are the required materials for this course?",
+    "answer": "Typically, there are no required materials for this course. However, students should check the official course syllabus or Canvas for any updates."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "CHEM 112 or MATSE 112"
+  },
+  {
+    "question": "What is expected from students in terms of effort and communication?",
+    "answer": "Students are expected to keep up with the class schedule, communicate with instructors and fellow students, and spend an average of 8 - 10 hours per week on course work."
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "Major assignments include weekly homework (30% of total grade), participation (5% of total grade), two mid-term exams (45% of total grade), a final exam (20% of total grade), and a final exam."
+  },
+  {
+    "question": "What topics are covered in the first week of the course?",
+    "answer": "The first week covers Introduction to Materials Sciences and Atomic Bonding."
+  },
+  {
+    "question": "What is the purpose of X-ray Diffraction in this course?",
+    "answer": "X-ray Diffraction is used to define crystal structures, identify phases, and study 0-D, 1-D, and 2-D defects."
+  }
+]

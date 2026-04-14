@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main focus of the research discussed in the article?",
+    "answer": "The research focuses on improving the laser welding process used in the production of fuel cells to increase production rate without causing surface irregularities."
+  },
+  {
+    "question": "Why was increasing the laser welding speed important for fuel cell production?",
+    "answer": "Increasing the laser welding speed is important for fuel cell production because it increases the production rate of bipolar plates, which are a crucial component in fuel cells."
+  },
+  {
+    "question": "What were the maximum and new limits for welding speed after the research?",
+    "answer": "The previous maximum welding speed was 20 meters of stainless steel per minute before humping would occur. Through their work, the researchers increased that limit to 75 meters per minute."
+  },
+  {
+    "question": "What is the significance of the new limit in terms of fuel cell production?",
+    "answer": "A production rate of 75 meters per minute translates to approximately 80,000 fuel cells per year, with each fuel cell consisting of two welded bipolar plates."
+  },
+  {
+    "question": "What did the researchers observe during the laser welding process using high-speed synchrotron X-ray imaging?",
+    "answer": "Using high-speed synchrotron X-ray imaging, the team observed the process in real time with unprecedented detail."
+  },
+  {
+    "question": "What was the main cause of humping during laser welding identified by the researchers?",
+    "answer": "When the welding speed is too high, the materials being welded will have large molten liquid metal pools that contribute to the hump."
+  },
+  {
+    "question": "What measures did the researchers take to stabilize the molten pools and reduce humping?",
+    "answer": "The researchers applied a shielding gas or adjusted the shape of the beam that the welding laser uses to stabilize the molten pools."
+  },
+  {
+    "question": "What is the impact of the research on industrial and manufacturing engineering, according to Jingjing Li?",
+    "answer": "According to Jingjing Li, the work challenges common notions of what industrial and manufacturing engineering is and can be."
+  },
+  {
+    "question": "Who were the co-authors on the paper published by the researchers?",
+    "answer": "Siguang Xu of General Motors, Samuel J. Clark, and Kamel Fezzaa, both with Argonne National Laboratory, were co-authors on the paper."
+  },
+  {
+    "question": "Which department does Jingjing Li have an affiliation with in addition to Penn State Department of Industrial and Manufacturing Engineering?",
+    "answer": "Jingjing Li also has an affiliation with the Penn State Department of Engineering Science and Mechanics in the College of Engineering and the Department of Materials Science and Engineering in the College of Earth and Mineral Sciences."
+  }
+]

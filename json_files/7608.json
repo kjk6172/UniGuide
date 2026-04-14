@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the new skin-like sensor developed by Penn State researchers used for?",
+    "answer": "The sensor can help doctors monitor vital signs more accurately, track healing after surgery, and even aid patients with bladder control issues."
+  },
+  {
+    "question": "How does the skin-like sensor work?",
+    "answer": "The sensor measures both physical movement and electrical signals. It is made from soft, stretchable materials that mimic human skin and can be worn on the skin or implanted inside the body."
+  },
+  {
+    "question": "What makes this dual-modal sensor unique?",
+    "answer": "This sensor combines two different types of conductivity: electrical and ionic conduction, which helps it interface more naturally with the body, especially for internal use where the environment is wet and ion-rich."
+  },
+  {
+    "question": "What materials are used to build the sensor?",
+    "answer": "The sensor is built using a combination of flower-shaped metal-organic frameworks, carbon nanotubes, and a soft rubber-like material filled with ionic liquid."
+  },
+  {
+    "question": "What benefits does the design of the sensor offer?",
+    "answer": "The design allows the sensor to detect both large movements and very small ones, record electrical activity like heart signals or brain waves, and perform well in both dry and wet environments."
+  },
+  {
+    "question": "In what area is the sensor especially promising for medical applications?",
+    "answer": "The sensor shows particular promise in bladder function monitoring, where it could help patients with bladder control issues."
+  },
+  {
+    "question": "What future work do the researchers plan to undertake with the sensor?",
+    "answer": "The researchers aim to create a system that not only senses a problem but also delivers treatment automatically, potentially including nerve stimulation or pacing the heart."
+  },
+  {
+    "question": "Who are the lead authors of the study in Advanced Functional Materials?",
+    "answer": "Huanyu ‘Larry' Cheng and Jennifer M. McCann from Penn State are the lead co-authors of the study."
+  },
+  {
+    "question": "Which universities and companies collaborated on this research?",
+    "answer": "The University of Jinan, Shandong University, and Shandong Advanced Technology Co. Ltd. collaborated on this research."
+  },
+  {
+    "question": "Who can be contacted for more information about the study?",
+    "answer": "Jamie Oberdick at jco11@psu.edu or 814-865-0285"
+  }
+]

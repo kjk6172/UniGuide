@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why are heatwaves a growing concern for residential housing?",
+    "answer": "Heatwaves are happening more often, lasting longer and getting hotter. For many old or poorly insulated homes, indoor temperatures can rise dangerously high."
+  },
+  {
+    "question": "What is the aim of the project led by Julian Wang at Penn State?",
+    "answer": "The aim of the project is to develop and improve heatwave resistance in residential housing."
+  },
+  {
+    "question": "How does the project combine real-time environmental data, digital surveying and machine learning techniques?",
+    "answer": "The project combines real-time environmental data, digital surveying, and machine learning techniques to pinpoint vulnerabilities in residential housing during extreme weather events like heatwaves."
+  },
+  {
+    "question": "What are some examples of existing thermal resilience systems in homes?",
+    "answer": "Examples of existing thermal resilience systems in homes include insulation upgrades, storm windows, air sealing or cool roofing."
+  },
+  {
+    "question": "What new ideas is Wang's team trying out for thermal resilience?",
+    "answer": "Wang's team is developing a more precise and cost-effective method that generates home-specific insights using wearable sensors, advanced computational models, and machine learning techniques."
+  },
+  {
+    "question": "What can homeowners do today to improve the thermal resilience of their house?",
+    "answer": "Homeowners can take simple steps like sealing air leaks around windows and doors, adding shading or reflective films, improving insulation or using light-colored roof coatings."
+  },
+  {
+    "question": "What is an ‘envelope deficiency'?",
+    "answer": "An ‘envelope deficiency' refers to parts of a home's outer shell — walls, windows, roof or air sealing — that perform worse than what we typically see in comparable homes of similar size and location."
+  },
+  {
+    "question": "Why is it important for optimizations for thermal resilience to be carbon efficient?",
+    "answer": "It's not enough to make homes more resistant to heatwaves if the fixes themselves add to the carbon problem. Addressing this tradeoff is also a central goal of the project."
+  },
+  {
+    "question": "What are some benefits of improving thermal resilience in housing?",
+    "answer": "Improving thermal resilience in housing can improve sustainability, climate adaptation, and overall community health."
+  },
+  {
+    "question": "Who are the collaborators on the project led by Julian Wang at Penn State?",
+    "answer": "The collaborators on the project include Diane Berish, associate research professor in the Penn State College of Nursing; Emily Lucas, director of residential programs at Philadelphia Energy Authority; Andrew Niemynski, Built To Last program manager at Philadelphia Energy Authority; Markeyce Cogdell, housing and urban development project lead at Energy Coordinating Agency of Philadelphia; and Juliet Taliaferro, program manager at Energy Coordinating Agency of Philadelphia."
+  }
+]

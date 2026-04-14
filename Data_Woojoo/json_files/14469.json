@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and what are its credits?",
+    "answer": "The course is CYBER 451: Network Security, and it has 3 credits."
+  },
+  {
+    "question": "What does this course focus on?",
+    "answer": "This course focuses on the fundamental issues and concepts of network security, mainstream network security technologies and protocols, and emerging technologies in network security."
+  },
+  {
+    "question": "Why is network security a major concern for organizations today?",
+    "answer": "Increasing network complexity, greater access, and a growing emphasis on the Internet have made information/network security a major concern for organizations."
+  },
+  {
+    "question": "What are the team-based hands-on attack-defense projects in this course about?",
+    "answer": "The team-based hands-on attack-defense projects involve defending against attacks enforced by another group, incorporating collaborative and action-learning experiences."
+  },
+  {
+    "question": "What skills will be emphasized in this course?",
+    "answer": "Emphasis will be placed on developing and practicing writing and speaking skills through application of the concepts, theories, and technologies that define the course."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in this course?",
+    "answer": "The enforced prerequisites for enrolling in this course are a C or better in IST 220 and either SRA 221 or CYBER 221."
+  },
+  {
+    "question": "How does the course address emerging technologies in network security?",
+    "answer": "The course will address emerging technologies in network security as part of its focus on mainstream network security technologies and protocols."
+  },
+  {
+    "question": "Why is information technology important for critical infrastructure services?",
+    "answer": "Information technology has become a key component to support critical infrastructure services in various sectors of our society, in an effort to share information and streamline operations."
+  },
+  {
+    "question": "What is the purpose of opening networks to customers, suppliers, and other business partners?",
+    "answer": "Organizations are creating complex networked systems and opening their networks to customers, suppliers, and other business partners in an effort to share information and streamline operations."
+  },
+  {
+    "question": "What role does the Internet play in increasing network security concerns?",
+    "answer": "A growing emphasis on the Internet has made information/network security a major concern for organizations."
+  }
+]

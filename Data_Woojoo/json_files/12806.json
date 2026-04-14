@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course BAN 830 about?",
+    "answer": "BAN 830 explores the use of descriptive analytics concepts, tools, and techniques throughout a wide range of business scenarios and problems. It provides opportunities for students to perform data acquisition, cleaning, manipulation, and visualization using data derived from various business contexts to inform business leaders' decisions."
+  },
+  {
+    "question": "What is the focus of BAN 831?",
+    "answer": "BAN 831 expands upon the data visualization concepts covered in BAN 830 by exploring a variety of advanced data visualization techniques focused on 'big data' sets derived from marketing, finance, accounting, supply chain management, and other business-related scenarios."
+  },
+  {
+    "question": "Who is BAN 832 designed for?",
+    "answer": "BAN 832 is designed specifically for recent graduates with 0-5 years of practical experience. It gives business students the foundational programming skills they need to leverage the power of leading edge general purpose programming languages to acquire, clean, manipulate, query, visualize, and analyze large data sets typical of a variety of business environments."
+  },
+  {
+    "question": "What is the aim of BAN 840?",
+    "answer": "BAN 840 is not mentioned in the provided context. It could be assumed that it is another course related to Business Analytics, but without more information, its focus cannot be determined."
+  },
+  {
+    "question": "What software packages are used in BAN courses?",
+    "answer": "The software packages used in BAN courses vary and evolve to keep pace with technology, theory, and instructor interest."
+  },
+  {
+    "question": "What kind of business problems does BAN 832 address?",
+    "answer": "BAN 832 addresses a variety of data-rich business scenarios including financial, marketing, supply chain management, and others."
+  },
+  {
+    "question": "What is the objective of BAN 831's emphasis on decision making in various business areas?",
+    "answer": "The objective of BAN 831's emphasis on decision making in various business areas is to prepare business analysts by exploring techniques for visualizing data from multiple sources in support of fact-based decision making tailored to specific business areas."
+  },
+  {
+    "question": "What kind of data does BAN 830 focus on initially?",
+    "answer": "Initially, BAN 830 focuses on the application of traditional descriptive analytics techniques to answer the question, 'What happened?' using data derived from various business contexts."
+  },
+  {
+    "question": "What is the conclusion of BAN 830?",
+    "answer": "The course concludes with a bridge to predictive analytics as students apply linear and multiple linear regression to business-related data in search of relationships among input and output variables."
+  },
+  {
+    "question": "What is the prerequisite for BAN 832?",
+    "answer": "Previous programming experience is helpful but not required, and students will have the opportunity to augment their learning with additional online tutorials."
+  }
+]

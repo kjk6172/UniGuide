@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can you plot the time series data for Google stock prices using Minitab?",
+    "answer": "Select Stat > Time Series > Time Series Plot, select 'price' for the Series, click the Time/Scale button, click 'Stamp' under 'Time Scale' and select 'date' to be a Stamp column."
+  },
+  {
+    "question": "How can you calculate partial autocorrelations of price in Minitab?",
+    "answer": "Select Stat > Time Series > Partial Autocorrelation."
+  },
+  {
+    "question": "How can you create a first-order autoregression model for Google stock prices in Minitab?",
+    "answer": "Perform a linear regression analysis of price vs lag1price."
+  },
+  {
+    "question": "How can you plot the time series data for earthquakes using Minitab?",
+    "answer": "Select Stat > Time Series > Time Series Plot, select 'Quakes' for the Series, click the Time/Scale button, click 'Stamp' under 'Time Scale' and select 'Year' to be a Stamp column."
+  },
+  {
+    "question": "How can you create a third-order autoregression model for earthquakes in Minitab?",
+    "answer": "Perform a linear regression analysis of Quakes vs the three lag variables (lag-1, lag-2, and lag-3)."
+  },
+  {
+    "question": "How can you perform a linear regression analysis for Blaisdell company's comsales vs indsales in Minitab?",
+    "answer": "Perform a linear regression analysis of comsales vs indsales (click 'Results' to select the Durbin-Watson statistic and click 'Storage' to store the residuals)."
+  },
+  {
+    "question": "How can you perform the Cochrane-Orcutt procedure for Blaisdell company's data in Minitab?",
+    "answer": "Perform the following steps: Calculate a lag-1 residual variable, Perform a linear regression analysis with no intercept of residuals vs lag-1 residuals (select 'Storage' to store the estimated coefficients), Transform the resulting intercept parameter and its standard error by dividing by 1 – 0.631164."
+  },
+  {
+    "question": "How can you forecast comsales for period 21 when indsales are projected to be $175.3 million using the Cochrane-Orcutt procedure?",
+    "answer": "Transform the resulting intercept parameter and its standard error by dividing by 1 – 0.631164, then perform a linear regression analysis of Y_co vs X_co (where Y_co = comsales-0.631164*LAG(comsales,1) and X_co = indsales-0.631164*LAG(indsales,1))."
+  },
+  {
+    "question": "How can you perform the Hildreth-Lu procedure for Blaisdell company's data in Minitab?",
+    "answer": "Perform the following steps: Calculate a transformed response variable (Y_h1.1 = comsales-0.1*LAG(comsales,1)), Calculate a transformed predictor variable (X_h1.1 = indsales-0.1*LAG(indsales,1)), Perform a linear regression analysis of Y_h1.1 vs X_h1.1 and record the SSE."
+  },
+  {
+    "question": "How can you perform the first differences procedure for Blaisdell company's data in Minitab?",
+    "answer": "Perform the following steps: Calculate a transformed response variable (Y_fd = comsales-LAG(comsales,1)), Calculate a transformed predictor variable (X_fd = indsales-LAG(indsales,1)), Perform a linear regression analysis with no intercept of Y_fd vs X_fd."
+  }
+]

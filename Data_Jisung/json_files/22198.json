@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is hidden and encrypted by Cloudflare's protection."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security enhancements for websites, including protecting them from malicious bots, optimizing content delivery, and improving load times."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the website's functionality?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps with debugging and troubleshooting issues related to performance and security."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 8.46.37.141, which represents the user's IP address at the time of accessing the protected email address."
+  },
+  {
+    "question": "What does Cloudflare do to protect websites from malicious bots?",
+    "answer": "Cloudflare provides various security measures to protect websites from malicious bots, such as rate limiting, blocking known malicious IP addresses, and analyzing traffic patterns for suspicious activity."
+  },
+  {
+    "question": "What is the significance of 'performance & security by Cloudflare' on the website?",
+    "answer": "The statement 'performance & security by Cloudflare' indicates that the website is protected and optimized by Cloudflare, providing enhanced performance and security features."
+  },
+  {
+    "question": "What happens if I try to access an email address without enabling JavaScript?",
+    "answer": "If you try to access an email address on a website protected by Cloudflare without enabling JavaScript, the email address will remain hidden and unreadable."
+  }
+]

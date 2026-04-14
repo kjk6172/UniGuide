@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is the principal investigator for the DARPA-funded project on optimizing the qualification process for 3D-printed parts?",
+    "answer": "Guha Manogharan, associate professor of mechanical engineering and co-director of the Center for Innovative Materials Processing through Direct Digital Deposition (CIMP-3D)"
+  },
+  {
+    "question": "What is the name of the project funded by DARPA that Guha Manogharan is working on?",
+    "answer": "One Part And Life (OPAL)"
+  },
+  {
+    "question": "Which organization will Guha Manogharan conduct his research through a subcontract with?",
+    "answer": "Southwest Research Institute"
+  },
+  {
+    "question": "What is the total funding awarded by DARPA for the project?",
+    "answer": "$6.2 million (up to)"
+  },
+  {
+    "question": "Which program of DARPA funds the project titled One Part And Life (OPAL)?",
+    "answer": "Structures Uniquely Resolved to Guarantee Endurance (SURGE)"
+  },
+  {
+    "question": "What is additive manufacturing, also known as?",
+    "answer": "3D printing"
+  },
+  {
+    "question": "Which industries can benefit from recent innovations in additive manufacturing?",
+    "answer": "aerospace, defense, biomedical, among others"
+  },
+  {
+    "question": "What is the current challenge with qualifying and certifying printed parts' stability in metal additive manufacturing?",
+    "answer": "Traditional approaches are expensive and inefficient, requiring researchers to qualify printed parts on a machine-by-machine basis which significantly slows broader adoption of metal AM for large-scale production."
+  },
+  {
+    "question": "What is the goal of DARPA's SURGE program?",
+    "answer": "To improve the process of assessing individual 3D-printed parts' fatigue performance during printing, accelerating broader adoption of metal AM for functional applications."
+  },
+  {
+    "question": "What is one of the potential benefits of advancing the technology in metal additive manufacturing?",
+    "answer": "The production process for metal parts in defense, aerospace, and various other engineering applications could become faster and more efficient than ever before."
+  }
+]

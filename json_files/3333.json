@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the new function discovered for immune cells known for making antibodies in response to flu infection?",
+    "answer": "They produce a key signaling molecule called interleukin-1 beta that the immune system needs to develop a robust, long-term response to fight off infections."
+  },
+  {
+    "question": "Where was this new function discovered in the body's immune system?",
+    "answer": "In a specialized area of the lymph node called the germinal center, which is part of the body's adaptive immune response."
+  },
+  {
+    "question": "What is the significance of this finding for immunizations and future therapies?",
+    "answer": "It highlights a potential target for improving immunizations, particularly the flu vaccine, and future therapies for conditions like cancer and autoimmune disease."
+  },
+  {
+    "question": "What journal was the study published in?",
+    "answer": "PLOS Pathogens"
+  },
+  {
+    "question": "Who is the senior author on the paper?",
+    "answer": "S. Rameeza Allie, assistant professor of microbiology and immunology at the Penn State College of Medicine."
+  },
+  {
+    "question": "What does the body's front-line defense do when a pathogen like the flu virus enters the body?",
+    "answer": "It jumps into action to battle the pathogen and broadly suppress the infection."
+  },
+  {
+    "question": "What is the role of germinal centers in developing good adaptive immunity?",
+    "answer": "Germinal centers are key to developing good adaptive immunity. These are areas that form in the lymph nodes in response to an infection or immunization and act as a training ground for B cells."
+  },
+  {
+    "question": "What is required for a high-quality germinal center?",
+    "answer": "The interleukin-1 beta is necessary for a high-quality germinal center. Germinal centers need T follicular helper (TFH) cells in order to persist, and these TFH cells, in turn, need interleukin-1 beta to function."
+  },
+  {
+    "question": "What protein complex triggers the release of cytokines like interleukin-1 beta?",
+    "answer": "The multi-protein complex called the NLRP3 inflammasome."
+  },
+  {
+    "question": "What could this finding point to for future flu vaccine strategies?",
+    "answer": "It could inform future flu vaccine strategies to provide better protection against viruses that constantly evolve."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the program offered by Penn State's College of Information Sciences and Technology?",
+    "answer": "The Bachelor of Science in Security and Risk Analysis (SRA)"
+  },
+  {
+    "question": "In which campus can students study the SRA program?",
+    "answer": "Students can study the SRA program at any Penn State Campus, with University Park and World Campus being the end campuses."
+  },
+  {
+    "question": "What is the purpose of the SRA program?",
+    "answer": "The SRA program prepares students to address security and risk challenges in various domains such as national/homeland security, emergency management, law enforcement, and enterprise risk management."
+  },
+  {
+    "question": "What are the four knowledge areas that students will gain competence in through the SRA program?",
+    "answer": "1) Understanding the fundamentals of security, risk, analytic methods, and decision support; 2) Understanding the roles of data and analytics in various security domains; 3) Applying data analytics, methods, and tools to derive insights and actionable knowledge; 4) Legal, ethical, and professional issues within which analytics of security and risk are conducted."
+  },
+  {
+    "question": "What are the two concentration areas of SRA?",
+    "answer": "1) Security, which seeks to identify, understand, and analyze critical local, national, and international security issues; 2) Risk, which includes risk assessment, risk characterization, risk communication, risk management, and the formulation of risk policy."
+  },
+  {
+    "question": "What are the two options available for SRA majors?",
+    "answer": "1) Intelligence Analysis and Modeling Option; 2) Information and Cyber Security Option"
+  },
+  {
+    "question": "Which campuses offer the Intelligence Analysis and Modeling Option?",
+    "answer": "The Intelligence Analysis and Modeling Option is available at University Park and World Campus."
+  },
+  {
+    "question": "What does the Information and Cyber Security Option include?",
+    "answer": "This option includes a set of courses that provide an understanding of network security, cyber threat defense, information warfare, and critical infrastructure protection across multiple venues."
+  },
+  {
+    "question": "Why should students choose to study SRA at Penn State?",
+    "answer": "Students might choose to study SRA if they want to protect people, information, and assets from manmade and natural threats, understand the role of data in protecting individuals, organizations, and our nation, or make informed strategic decisions that help defend critical infrastructures."
+  },
+  {
+    "question": "What are the requirements for first-year students to enter the SRA major at University Park?",
+    "answer": "First-year students must be enrolled in the College of Information Sciences and Technology or the Division of Undergraduate Studies, have 40-70 graded Penn State credits (excluding transfer and AP credits), complete certain prerequisite courses with a grade of C or better, and maintain a minimum cumulative GPA of 2.70."
+  }
+]

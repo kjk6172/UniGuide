@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the process for signing in to LinkedIn?",
+    "answer": "To sign in to LinkedIn, you can use your email or phone number and password. If you have trouble remembering your password, there's an option to reset it."
+  },
+  {
+    "question": "What is 'Sign in with Apple' on LinkedIn?",
+    "answer": "Sign in with Apple is a feature that allows users to sign in to LinkedIn using their Apple account instead of their email and password."
+  },
+  {
+    "question": "What is 'Sign in with a passkey' on LinkedIn?",
+    "answer": "Sign in with a passkey is a secure authentication method that uses a unique, randomly generated code to sign in to LinkedIn instead of a traditional password."
+  },
+  {
+    "question": "What happens when I click 'Show' on the LinkedIn sign-in page?",
+    "answer": "Clicking 'Show' reveals your password so you can see it, which may be useful if you have trouble remembering it."
+  },
+  {
+    "question": "What should I do if I forget my LinkedIn password?",
+    "answer": "If you forget your LinkedIn password, you can click 'Forgot password?' to reset it. LinkedIn will send a one-time link to your primary email address to help you regain access to your account."
+  },
+  {
+    "question": "What does 'Keep me logged in' do on the LinkedIn sign-in page?",
+    "answer": "Checking 'Keep me logged in' allows LinkedIn to remember your login information, so you don't have to enter it every time you visit the site."
+  },
+  {
+    "question": "What happens when I click 'Resend email' on the LinkedIn sign-in page?",
+    "answer": "Clicking 'Resend email' will cause LinkedIn to send another one-time link to your primary email address if you didn't receive or can't find the initial email."
+  },
+  {
+    "question": "What is the purpose of the 'Back' button on the LinkedIn sign-in page?",
+    "answer": "The 'Back' button allows users to navigate back to a previous page if they decide not to continue signing in or encounter any issues during the process."
+  },
+  {
+    "question": "What is the difference between signing up and signing in on LinkedIn?",
+    "answer": "Signing up creates a new account on LinkedIn, while signing in allows you to access an existing account by entering your login credentials."
+  },
+  {
+    "question": "What are the agreements I agree to when joining LinkedIn?",
+    "answer": "By clicking 'Agree & Join LinkedIn', you agree to LinkedIn's User Agreement, Privacy Policy, and Cookie Policy. These agreements outline the terms of using LinkedIn's services."
+  }
+]

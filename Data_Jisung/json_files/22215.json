@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in debugging and troubleshooting issues related to the performance and security of websites protected by Cloudflare."
+  },
+  {
+    "question": "What IP address was used to access this page?",
+    "answer": "The IP address used to access this page is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser when accessing this page?",
+    "answer": "If you don't enable JavaScript in your browser, you won't be able to decode the email address on the page because it is protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for websites?",
+    "answer": "Cloudflare protects websites from various threats such as DDoS attacks, malicious bots, and other cyber threats while also improving their performance."
+  },
+  {
+    "question": "How can I access the email address on this page without JavaScript?",
+    "answer": "You cannot access the email address on this page without enabling JavaScript in your browser because it is protected by Cloudflare and hidden to prevent access by malicious bots."
+  },
+  {
+    "question": "What does Cloudflare do to hide email addresses on websites?",
+    "answer": "Cloudflare hides email addresses on websites by encoding them in a way that they are not easily accessible to malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Why is it important to protect email addresses on websites?",
+    "answer": "Protecting email addresses on websites is important because if they are exposed, they can be targeted by spammers and cybercriminals who may use them for phishing, spamming, or other malicious activities."
+  }
+]

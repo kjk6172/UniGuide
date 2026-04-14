@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of Lesson 6 in this section?",
+    "answer": "The focus of Lesson 6 is to determine the sample size necessary for obtaining a narrow enough interval estimate for various population parameters, such as mean (\\mu), proportion (p), and standard deviation (\\sigma)."
+  },
+  {
+    "question": "How can we derive the formula for the sample size needed to estimate the population mean (\\mu)?",
+    "answer": "The formula for deriving the sample size, n, necessary for estimating the population mean \\mu can be derived in this lesson."
+  },
+  {
+    "question": "How can we derive the formula for the sample size needed to estimate a proportion (p) for a large population?",
+    "answer": "The formula for deriving the sample size, n, necessary for estimating a proportion p for a large population can be derived in this lesson."
+  },
+  {
+    "question": "How can we derive the formula for the sample size needed to estimate a proportion (p) for a small, finite population?",
+    "answer": "The formula for deriving the sample size, n, necessary for estimating a proportion p for a small, finite population can be derived in this lesson."
+  },
+  {
+    "question": "What methods are used to derive the formulas for sample sizes in this lesson?",
+    "answer": "The methods used to derive the formulas for sample sizes in this lesson could be easily applied to the estimation of other population parameters as well."
+  },
+  {
+    "question": "What is discussed about the sample size in the previous lessons?",
+    "answer": "In the previous lessons, the discussions did not include how large a sample should be in order to ensure that the interval estimate obtained is narrow enough to be worthwhile."
+  },
+  {
+    "question": "What population parameters are discussed as examples for finding an interval estimate using a random sample of size n?",
+    "answer": "The examples for finding an interval estimate using a random sample of size n include a mean (\\mu), a proportion (p), and a standard deviation (\\sigma)."
+  },
+  {
+    "question": "What is the objective of completing Lesson 6?",
+    "answer": "The objective of completing Lesson 6 is to be able to derive formulas for the sample size, n, necessary for estimating the population mean \\mu, a proportion p for both large and small populations."
+  },
+  {
+    "question": "What is the next lesson after Lesson 6?",
+    "answer": "The next lesson after Lesson 6 is '6.1 - Estimating a Mean'."
+  },
+  {
+    "question": "What was the previous lesson before Lesson 6?",
+    "answer": "The previous lesson before Lesson 6 is '5.2 - Two Proportions'."
+  }
+]

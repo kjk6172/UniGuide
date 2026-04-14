@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course GEOG 863 about?",
+    "answer": "GEOG 863 is a course focused on teaching geospatial professionals how to create their own web applications using industry-relevant geospatial APIs. The course covers topics such as implementing 2D maps and 3D scenes, understanding API documentation, layer discovery and visualization, user interface development, data querying, and geoprocessing."
+  },
+  {
+    "question": "What technologies will students use to build applications in GEOG 863?",
+    "answer": "Students will primarily use HTML, CSS, and JavaScript to build their own web applications in GEOG 863. They may also use non-programming tools such as app templates and application builders."
+  },
+  {
+    "question": "What are some objectives of the course GEOG 863?",
+    "answer": "The objectives of GEOG 863 include providing students with an understanding of web mapping technology, teaching them how to build their own online/mobile maps, helping them understand various map development frameworks, and enabling them to choose an appropriate map framework for a particular task."
+  },
+  {
+    "question": "What books may be useful as references for GEOG 863?",
+    "answer": "Three books that may be useful as references for GEOG 863 are 'Learning Web Design: A Beginner's Guide to HTML, CSS, JavaScript and Web Graphics' by Jennifer Niederst Robbins, 'Head First JavaScript Programming' by Eric T. Freeman & Elisabeth Robson, and 'A Smarter Way to Learn JavaScript' by Mark Myers."
+  },
+  {
+    "question": "What are the prerequisites for GEOG 863?",
+    "answer": "The prerequisite for GEOG 863 is either GEOG 485 or other experience in computer programming."
+  },
+  {
+    "question": "How will students be graded in GEOG 863?",
+    "answer": "Students in GEOG 863 will be graded based on their performance in eight individual projects, eight lesson quizzes, a final project, and a review quiz. The course schedule outlines the due dates for the individual projects."
+  },
+  {
+    "question": "What topics are covered in Lesson 1 of GEOG 863?",
+    "answer": "Lesson 1 of GEOG 863 covers creating mapping apps without programming, using ArcGIS Online and Esri configurable apps."
+  },
+  {
+    "question": "What will students learn in Lesson 2 of GEOG 863?",
+    "answer": "In Lesson 2 of GEOG 863, students will learn how to create a field data collection app using ArcGIS Field Maps."
+  },
+  {
+    "question": "What topics are covered in Lesson 3 of GEOG 863?",
+    "answer": "Lesson 3 of GEOG 863 covers web publishing technologies, specifically HTML/XHTML/CSS."
+  },
+  {
+    "question": "What will students learn about in Lesson 4 of GEOG 863?",
+    "answer": "In Lesson 4 of GEOG 863, students will learn about the ArcGIS API for JavaScript, including 2D maps, 3D scenes, JavaScript fundamentals, HTML/CSS/JS separation, Asynchronous Module Definition, the Document Object Model, and Esri's JS Software Developer's Kit."
+  }
+]

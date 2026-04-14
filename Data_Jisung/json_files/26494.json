@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the graduate level course?",
+    "answer": "STAT 501: Regression Methods"
+  },
+  {
+    "question": "What does STAT 501 offer an introduction into?",
+    "answer": "STAT 501 offers an introduction into regression analysis."
+  },
+  {
+    "question": "What is the ultimate goal of a researcher using sample data in regression analysis?",
+    "answer": "The ultimate goal of a researcher using sample data in regression analysis is to create a model to predict a future value for some dependent variable."
+  },
+  {
+    "question": "What collection of methods does statistical regression involve?",
+    "answer": "Statistical regression is a collection of methods for determining and using models that explain how a response variable (dependent variable) relates to one or more explanatory variables (predictor variables)."
+  },
+  {
+    "question": "Who were the primary authors of the materials for this course?",
+    "answer": "Dr. Laura Simon and Dr. Robert Heckard were the primary authors of the materials for this course. Dr. Andrew Wiesner and Dr. Derek Young have also authored course materials for STAT 501. Most recently, Dr. Iain Pardoe has been instrumental in updating the course materials."
+  },
+  {
+    "question": "What software is used in this course?",
+    "answer": "This course uses Minitab statistical software. Students can use any software they wish for assignments, but most will find it easiest to use Minitab. Plus, examples for the course units will be demonstrated using Minitab."
+  },
+  {
+    "question": "What is used for proctored exams in this course?",
+    "answer": "This course uses Honorlock for proctored exams."
+  },
+  {
+    "question": "What are the two options for the required textbook for this course?",
+    "answer": "The two options for the required textbook for this course are 'Applied Linear Statistical Models' by Kutner, Nachtsheim, and Neter (5th edition) or 'Applied Linear Regression Models' by the same authors, Kutner, Nachtsheim, and Neter (4th edition)."
+  },
+  {
+    "question": "What topics are covered in the first half of the larger 'Applied Linear Statistical Models' textbook?",
+    "answer": "The first half of the larger 'Applied Linear Statistical Models' textbook contains sections on regression models."
+  }
+]

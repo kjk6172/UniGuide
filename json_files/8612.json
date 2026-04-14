@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are multi-principal element alloys (MPEAs) and how do they differ from traditional alloys?",
+    "answer": "MPEAs consist of multiple principal elements in nearly equal atomic ratios, unlike traditional alloys that typically have one or two principal elements. This design strategy was first reported in 2004 and has shown promise in creating a new class of materials with properties desirable for aerospace, automotive, or similar industries."
+  },
+  {
+    "question": "What is the major gap in understanding MPEAs that the researchers' findings address?",
+    "answer": "The major gap in understanding MPEAs has been the formation and control of short-range order (SRO), which refers to a non-random arrangement of atoms over short distances."
+  },
+  {
+    "question": "What is SRO and how does it affect MPEA properties?",
+    "answer": "SRO features atoms clustering in a specific order, which can affect MPEA properties such as strength or conductivity."
+  },
+  {
+    "question": "What was the previous notion about the formation of SRO in MPEAs that the researchers' findings challenge?",
+    "answer": "The previous notion was that if the cooling rate during solidification is rapid, elements in MPEAs randomly arrange themselves in the crystal lattice. It also challenged the idea that SRO primarily develops during annealing."
+  },
+  {
+    "question": "What advanced additive manufacturing techniques and electron microscopy method did the researchers use to study SRO in cobalt/chromium/nickel-based MPEAs?",
+    "answer": "The researchers used advanced additive manufacturing techniques and an improved semi-quantitative electron microscopy method."
+  },
+  {
+    "question": "What was the surprising finding about SRO formation during the solidification process?",
+    "answer": "The researchers found that SRO forms during the solidification process, regardless of cooling rates or thermal treatments applied."
+  },
+  {
+    "question": "What implications does this discovery have for material science and engineering?",
+    "answer": "This discovery has profound implications for material science and engineering, as understanding that SRO is inherent and forms during solidification means that traditional methods of thermal processing may not effectively control it."
+  },
+  {
+    "question": "What new dimension does the research provide to engineer the material's properties via tuning SRO-controlled mechanisms?",
+    "answer": "Controlling the degree of SRO in MPEAs can be possibly achieved by mechanical deformation or radiation damage, providing a new dimension to engineer the material's properties."
+  },
+  {
+    "question": "Who are some of the additional study authors from Penn State and other institutions?",
+    "answer": "Additional study authors from Penn State include Ying Han, postdoctoral researcher in engineering science and mechanics; Yongwen Su, graduate student in engineering science and mechanics; Zhiyu Zhang, graduate student in engineering science and mechanics; and Yingxin Zhu, graduate student in engineering science and mechanics. Other institutions include the University of California Irvine, University of Massachusetts, Massachusetts Institute of Technology, the University of Pittsburgh, and Brookhaven National Laboratory."
+  },
+  {
+    "question": "Which organizations provided funding for this research?",
+    "answer": "The U.S. National Science Foundation and the U.S. Department of Energy supported this research."
+  }
+]

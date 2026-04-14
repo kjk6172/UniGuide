@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the conference where the research on AI for coding was awarded?",
+    "answer": "The International Conference on Mining Software Repositories"
+  },
+  {
+    "question": "Who received the Distinguished Paper Award for their work on AI for data science coding problems?",
+    "answer": "Penn State Great Valley assistant software engineering professors Nathalia Nascimento and Everton Guimarães, with assistance from two student researchers"
+  },
+  {
+    "question": "What were the four large language models evaluated in the study for their effectiveness in solving data science coding problems?",
+    "answer": "Microsoft Copilot, ChatGPT, Claude, and Perplexity Labs"
+  },
+  {
+    "question": "Which two LLMs achieved success rates significantly above a 60% baseline in the study?",
+    "answer": "ChatGPT and Claude"
+  },
+  {
+    "question": "What is the name of the dataset created by the research team for assessing LLM performance in data science coding tasks?",
+    "answer": "A novel dataset for assessing LLM performance in data science coding tasks"
+  },
+  {
+    "question": "Which conference was co-located with the International Conference on Software Engineering, where the Great Valley research team's paper was presented?",
+    "answer": "The International Conference on Mining Software Repositories"
+  },
+  {
+    "question": "What is the name of the paper submitted by the Great Valley research team to the conference?",
+    "answer": "'How Effective are LLMs for Data Science Coding? A Controlled Experiment'"
+  },
+  {
+    "question": "Who presented the research work at the conference and received the Distinguished Paper Award?",
+    "answer": "The Great Valley research team, including Nathalia Nascimento, Everton Guimarães, Sai Sanjna Chintakunta, and Santhosh Anitha Boominathan"
+  },
+  {
+    "question": "What was the significance of the Distinguished Paper Award for the Great Valley research team?",
+    "answer": "The award recognized their exemplary research on AI tools for data science coding problems"
+  }
+]

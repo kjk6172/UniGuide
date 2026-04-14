@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities of the website."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some parts of x.com may not function properly or at all, prompting a message to enable JavaScript or switch to a supported browser."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The list of supported browsers can be found in the Help Center on x.com."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may cause issues on x.com, potentially preventing some features from working correctly."
+  },
+  {
+    "question": "How can I resolve the issue caused by privacy-related extensions on x.com?",
+    "answer": "To resolve the issue, disable the privacy-related extensions and try accessing x.com again."
+  },
+  {
+    "question": "Who owns x.com?",
+    "answer": "X Corp owns x.com as per the copyright notice on the website."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message is a prompt to encourage users to try again if they encounter an issue while using x.com."
+  },
+  {
+    "question": "Can I still use x.com if I don't have JavaScript enabled or switch browsers?",
+    "answer": "While it is recommended to enable JavaScript or switch to a supported browser for the best experience, some parts of x.com may still be accessible without these changes."
+  },
+  {
+    "question": "What information can I find in the Help Center on x.com?",
+    "answer": "The Help Center on x.com provides various resources and information to assist users with navigating and using the website effectively."
+  },
+  {
+    "question": "Where can I find the Terms of Service, Privacy Policy, Cookie Policy, Imprint, Ads info, and other policies on x.com?",
+    "answer": "These policies can be found in the Help Center on x.com."
+  }
+]

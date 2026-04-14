@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was the source of the Computer-Assisted Learning dataset used in Example 13-1?",
+    "answer": "The Computer-Assisted Learning dataset was collected from a study of computer-assisted learning by 12 students."
+  },
+  {
+    "question": "What is the relationship between the response (cost) and predictor (total number of responses) in Example 13-1?",
+    "answer": "A scatterplot suggests that a simple linear regression seems appropriate for explaining this relationship. The response is the cost of the computer time (Y), and the predictor is the total number of responses in completing a lesson (X)."
+  },
+  {
+    "question": "What is the ordinary least squares line fit for the Computer-Assisted Learning data?",
+    "answer": "The summary of the simple linear regression fit for this data shows that the regression equation is cost = 19.47 + 3.269 num.responses."
+  },
+  {
+    "question": "Why was weighted least squares used in analyzing the Computer-Assisted Learning data?",
+    "answer": "A plot of the residuals versus the predictor values indicates possible nonconstant variance, so weighted least squares is used to address this possibility. The weights are based on regressing the absolute residuals versus the predictor."
+  },
+  {
+    "question": "What are the coefficients for the weighted least squares fit of the Computer-Assisted Learning data?",
+    "answer": "The summary of this weighted least squares fit shows that the regression equation is cost = 17.30 + 3.421 num.responses."
+  },
+  {
+    "question": "What does the market share data in Example 13-2 represent?",
+    "answer": "The market share data represents 36 consecutive months, with Y as the market share of the product, and X1, X2, and X3 as price, discount promotion, and package promotion variables respectively."
+  },
+  {
+    "question": "Why was weighted least squares used in analyzing the market share data?",
+    "answer": "A residual plot suggests nonconstant variance related to the value of X2 (discount pricing variable), so a weighted least squares analysis is performed with weights defined as 1 / stdev^2 for each group."
+  },
+  {
+    "question": "What are the coefficients for the weighted least squares fit of the market share data?",
+    "answer": "The summary of the weighted least squares fit shows that the regression equation is market share = 3.175 - 0.325 price + 0.3083 discount + 0.1759 discountPromotion."
+  },
+  {
+    "question": "What is the Home Price dataset used in Example 13-3?",
+    "answer": "The Home Price dataset has the variables sale price of a home, square footage of the home, and square footage of the lot. All the variables are highly skewed, so they are transformed to their natural logarithm before analysis."
+  },
+  {
+    "question": "Why was weighted least squares used in analyzing the Home Price data?",
+    "answer": "A plot of the residuals versus the fitted values shows a mild pattern of nonconstant variance, so weights are determined by regressing the absolute values of the OLS residuals versus the OLS fitted values and using 1/fits^2 as weights in a weighted least squares (WLS) regression."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What does socially responsible AI mean?",
+    "answer": "Being socially responsible with AI means developing, deploying and using AI technologies in ethical, transparent and beneficial ways. This ensures that AI systems respect human rights, uphold fairness and do not perpetuate biases or discrimination."
+  },
+  {
+    "question": "Why is socially responsible AI important?",
+    "answer": "AI has a significant impact on individuals and communities. By prioritizing social responsibility, we can mitigate risks such as discrimination, biases and privacy invasions, build public trust and ensure that AI technologies can contribute positively to the world."
+  },
+  {
+    "question": "How would you explain the ‘equity by design' approach to AI governance?",
+    "answer": "Equity by design means we should embed equity principles throughout the AI lifecycle in the context of justice and how AI affects marginalized communities."
+  },
+  {
+    "question": "What is the goal of this approach to AI governance?",
+    "answer": "The overarching goal of this work is to shift the focus from reactive to proactive governance by proposing an equity-centered approach that includes transparency and tailored regulation."
+  },
+  {
+    "question": "What are some solutions to suggest to further reach an equitable approach to AI?",
+    "answer": "The solution, in part, lies in equity audits. How do we, by design, make sure that before an algorithm is released there are checks and balances with the people who are creating the system?"
+  },
+  {
+    "question": "What observations further demonstrate the importance of an equity-centered approach to AI governance?",
+    "answer": "In September, the ‘Framework Convention on Artificial Intelligence' was signed by the United States and European Union (EU). This AI treaty emphasizes the importance of global collaboration to address challenges across AI governance approaches."
+  },
+  {
+    "question": "What is the role of equity audits in achieving an equitable approach to AI?",
+    "answer": "Equity audits can help ensure that before an algorithm is released, there are checks and balances with the people who are creating the system. This can help mitigate biases and entrench inequalities."
+  },
+  {
+    "question": "How does the ‘Framework Convention on Artificial Intelligence' impact AI governance?",
+    "answer": "The treaty emphasizes the importance of global collaboration to address challenges across AI governance approaches. It also details how different areas have different approaches to AI governance."
+  },
+  {
+    "question": "How does the ‘equity by design' framework align with the goals of the AI treaty?",
+    "answer": "The proposed equity-centered approach embeds the principles of justice, equity and inclusivity throughout AI's lifecycle, which aligns with the overarching goals of the treaty."
+  },
+  {
+    "question": "What are some potential challenges in implementing an equity-centered approach to AI governance?",
+    "answer": "One challenge is ensuring that existing legal frameworks adequately address these challenges or if reforms are necessary to uphold the rule of law in the age of AI."
+  }
+]

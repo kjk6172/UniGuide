@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the research question being addressed in this example?",
+    "answer": "The research question is whether there is a significant difference in the average birth weights of babies born to smoking and non-smoking mothers, after taking into account the length of gestation."
+  },
+  {
+    "question": "What are the potential predictor variables in this example?",
+    "answer": "The potential predictor variables are the smoking status of the mother (yes or no) and the length of gestation in weeks."
+  },
+  {
+    "question": "What is the distinguishing feature of the data set used in this example?",
+    "answer": "One of the predictor variables — smoking status — is a binary variable with only two possible values (yes or no)."
+  },
+  {
+    "question": "How does the scatter plot matrix suggest a relationship between the variables?",
+    "answer": "The scatter plot matrix suggests a positive linear relationship between the length of gestation and birth weight, but it is hard to see if any kind of relationship exists between birth weight and smoking status or between the length of gestation and smoking status."
+  },
+  {
+    "question": "What is the first-order model used in this example?",
+    "answer": "The first-order model used is one with one binary predictor (smoking status) and one quantitative predictor (length of gestation)."
+  },
+  {
+    "question": "How does the estimated regression function look like in this sample data?",
+    "answer": "The plot of the estimated regression function shows two distinct lines, one for non-smoking mothers and another for smoking mothers, with a difference between the two lines representing the difference in average birth weights for a fixed gestation length."
+  },
+  {
+    "question": "What procedures would be appropriate to answer the research questions?",
+    "answer": "To answer the research questions, a hypothesis test for testing whether the slope parameter for smoking is 0 and calculating and interpreting a confidence interval for the slope parameter for gestation would be appropriate."
+  },
+  {
+    "question": "What percentage of the variation in birth weights is explained by the length of gestation and smoking status?",
+    "answer": "89.64% of the variation in the birth weights of babies is explained by the length of gestation and the smoking status of the mother."
+  },
+  {
+    "question": "What do the P-values for the t-tests suggest about the slope parameters?",
+    "answer": "The P-values for the t-tests suggest that the slope parameters for Gest (P < 0.001) and Smoking (P < 0.001) are significantly different from 0."
+  },
+  {
+    "question": "What does the P-value for the analysis of variance F-test suggest?",
+    "answer": "The P-value for the analysis of variance F-test suggests that the model containing the length of gestation and smoking status is more useful in predicting birth weight than not taking into account the two predictors."
+  }
+]

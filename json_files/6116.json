@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who is leading the $4.5M Multidisciplinary University Research Initiative grant for creating high-performance ceramic materials?",
+    "answer": "Robert Hickey, associate professor of materials science and engineering at Penn State, and Michael Hickner, a professor at Michigan State University"
+  },
+  {
+    "question": "What is the title of the project funded by the grant?",
+    "answer": "Photochemical and Photothermal Additive Manufacturing of Preceramic Polymers"
+  },
+  {
+    "question": "Which department at Penn State is Robert Hickey associated with?",
+    "answer": "Department of Materials Science and Engineering"
+  },
+  {
+    "question": "What is the goal of the project in terms of ceramic production?",
+    "answer": "The team is focusing on the potential of using light to convert polymer precursor molecules into final ceramic products, with a one-step process to produce ultra-high-temperature ceramic materials without bulk heating"
+  },
+  {
+    "question": "What problem does the current method of converting polymer precursors to ceramics face?",
+    "answer": "The current method involves heating the materials in bulk to high temperatures, which can lose as much as 50% of the precursor material and change the geometry of the finished ceramic parts"
+  },
+  {
+    "question": "How does using high-intensity lasers help in the project?",
+    "answer": "Using high-intensity lasers, the scientists estimate that they can produce chemical reactions in the precursor materials that will allow them to rapidly densify into hardened ceramic materials without bulk heating"
+  },
+  {
+    "question": "What are some potential future impacts of the project's findings?",
+    "answer": "The ability to additively form ceramic materials that can perform at ultra-high temperatures into new shapes significantly opens the design window for advanced re-entry vehicles"
+  },
+  {
+    "question": "Which universities, apart from Penn State and Michigan State, are involved in the project?",
+    "answer": "The Massachusetts Institute of Technology (MIT) and the University of Southern California (USC)"
+  },
+  {
+    "question": "What is the purpose of the Multidisciplinary University Research Initiative grant?",
+    "answer": "The MURI program involves teams of researchers investigating high-priority topics and opportunities that intersect more than one traditional technical discipline"
+  },
+  {
+    "question": "Who is a co-principal investigator (PI) on the project from Penn State's Department of Chemistry?",
+    "answer": "Benjamin Lear, professor of chemistry at Penn State"
+  }
+]

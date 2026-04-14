@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the program offered at Penn State Harrisburg, The Capital College?",
+    "answer": "Security and Risk Analysis, B.S."
+  },
+  {
+    "question": "In which college does the Security and Risk Analysis program belong?",
+    "answer": "The program belongs to the College of Information Sciences and Technology."
+  },
+  {
+    "question": "What are the four knowledge areas that students studying Security and Risk Analysis will gain competence in?",
+    "answer": "Understanding the fundamentals of security, risk, analytic methods and decision support; understanding the roles of data and analytics in various security domains and organizational contexts; applying data analytics, methods, and tools to derive and communicate insights and actionable knowledge; legal, ethical, and professional issues within which analytics of security and risk are conducted."
+  },
+  {
+    "question": "What are the two concentration areas of Security and Risk Analysis?",
+    "answer": "Security, which seeks to identify, understand, and analyze critical local, national and international security issues; and risk, which includes risk assessment, risk characterization, risk communication, risk management, and the formulation of risk policy."
+  },
+  {
+    "question": "What are the two options available for Security and Risk Analysis majors?",
+    "answer": "Intelligence Analysis and Modeling Option and Information and Cyber Security Option."
+  },
+  {
+    "question": "Which campuses offer the Intelligence Analysis and Modeling Option for Security and Risk Analysis?",
+    "answer": "The option is available at University Park and World Campus."
+  },
+  {
+    "question": "Which campuses offer the Information and Cyber Security Option for Security and Risk Analysis?",
+    "answer": "The option is available at Altoona, Berks, Harrisburg, University Park, and World Campus."
+  },
+  {
+    "question": "What are some examples of courses included in the Intelligence Analysis and Modeling Option for Security and Risk Analysis?",
+    "answer": "SRA 268 (Visual Analytics), SRA 421 (The Intelligence Environment), SRA 433 (Deception and Counterdeception), SRA 440W (Security and Risk Analysis Capstone Course), and SRA 468 (Spatial Analysis of Risks)."
+  },
+  {
+    "question": "What are some examples of courses included in the Information and Cyber Security Option for Security and Risk Analysis?",
+    "answer": "CYBER 451 (Network Security), CYBER 454 (Computer and Cyber Forensics), CYBER 456 (Information Security Management), IST 220 (Networking and Telecommunications), and SRA 311 (Risk Analysis in a Security Context)."
+  },
+  {
+    "question": "What is the minimum number of credits required for the Bachelor of Science degree in Security and Risk Analysis?",
+    "answer": "A minimum of 120 credits is required."
+  }
+]

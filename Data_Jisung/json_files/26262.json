@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it's encrypted by Cloudflare for security purposes."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "A Ray ID is a unique identifier assigned to each request that goes through Cloudflare's network. It can be used for troubleshooting and debugging purposes."
+  },
+  {
+    "question": "What does the IP address 8.46.37.141 represent?",
+    "answer": "The IP address 8.46.37.141 represents the user's IP address as seen by Cloudflare."
+  },
+  {
+    "question": "What is the significance of the website being protected by Cloudflare?",
+    "answer": "Being protected by Cloudflare means that the website benefits from improved security, performance, and email protection features."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites?",
+    "answer": "Email addresses are hidden on some websites to prevent them from being accessed by malicious bots and spammers, as well as to protect users' privacy."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites from malicious activities?",
+    "answer": "Cloudflare provides security for websites by hiding email addresses, filtering out malicious traffic, and offering various other security features to protect websites from threats."
+  }
+]

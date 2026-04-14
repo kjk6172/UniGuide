@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of the provided webpage?",
+    "answer": "The main topic of the provided webpage is 'Working with Digital Content'."
+  },
+  {
+    "question": "What kind of introductions can be found on this webpage?",
+    "answer": "This webpage contains a number of quick introductions that can help create and manage digital content."
+  },
+  {
+    "question": "What is the purpose of these introductions?",
+    "answer": "The purpose of these introductions is to assist in creating and managing digital content."
+  },
+  {
+    "question": "What other topics are listed as part of the breadcrumb navigation on this webpage?",
+    "answer": "The other topics listed in the breadcrumb navigation are 'Home', 'tutorials', 'digital content' and 'SPSS', 'Cloud Storage'."
+  },
+  {
+    "question": "What is the title of the section that contains the quick introductions?",
+    "answer": "The title of the section that contains the quick introductions is not explicitly mentioned on the provided webpage."
+  },
+  {
+    "question": "Which tutorial category does 'Working with Digital Content' belong to?",
+    "answer": "'Working with Digital Content' belongs to the 'tutorials' category."
+  },
+  {
+    "question": "What is the next topic listed in the breadcrumb navigation after 'Working with Digital Content'?",
+    "answer": "The next topic listed in the breadcrumb navigation after 'Working with Digital Content' is 'Cloud Storage'."
+  },
+  {
+    "question": "Is there any information about SPSS on this webpage?",
+    "answer": "There is no explicit information about SPSS on this webpage, but it is listed in the breadcrumb navigation."
+  },
+  {
+    "question": "What can be inferred about the content of 'Cloud Storage' from the provided webpage?",
+    "answer": "From the provided webpage, it can be inferred that 'Cloud Storage' might be a topic related to digital content management or storage."
+  },
+  {
+    "question": "What is the title of the webpage based on the breadcrumb navigation?",
+    "answer": "The title of the webpage cannot be definitively determined from the provided breadcrumb navigation alone, but it could be something like 'Digital Content Tutorials'."
+  }
+]

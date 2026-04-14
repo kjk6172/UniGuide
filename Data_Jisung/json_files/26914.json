@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the section on the website?",
+    "answer": "Software Help 8"
+  },
+  {
+    "question": "What procedures are covered in Software Help 8?",
+    "answer": "The procedures covered in this lesson are not explicitly stated, but they likely involve Minitab commands as it is mentioned specifically."
+  },
+  {
+    "question": "Is there a zip file containing all the data sets used in this lesson available?",
+    "answer": "Yes, STAT501_Lesson08.zip"
+  },
+  {
+    "question": "What are some of the text files included in the provided zip file?",
+    "answer": "The text files included are birthsmokers.txt, birthsmokers_02.txt, depression.txt, leadmoss.txt, and shipment"
+  },
+  {
+    "question": "What is the title of the next page after 8.10 - Summary?",
+    "answer": "Minitab Help 8: Categorical Predictors"
+  },
+  {
+    "question": "Is there a previous page before Software Help 8?",
+    "answer": "Yes, there is a 'Previous' link suggesting that there are other pages leading up to Software Help 8."
+  },
+  {
+    "question": "What is the title of the lesson preceding Software Help 8?",
+    "answer": "The title of the previous page is not explicitly stated, but it could be inferred as 'Software Help 7' or similar based on the context."
+  },
+  {
+    "question": "What does the 'shipment' text file likely contain?",
+    "answer": "Without additional context, it cannot be definitively determined what the 'shipment' text file contains. However, given the context of the website, it may contain data related to a shipment or analysis of a shipment."
+  },
+  {
+    "question": "What is the purpose of the provided zip file?",
+    "answer": "The provided zip file (STAT501_Lesson08.zip) contains all the data sets used in this lesson, presumably for analysis or study purposes."
+  }
+]

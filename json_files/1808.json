@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where is the IT Helpdesk located?",
+    "answer": "IT Helpdesk is in Dawson 117."
+  },
+  {
+    "question": "What is the phone number for IT Support Services?",
+    "answer": "570-963-2551"
+  },
+  {
+    "question": "How can I contact IT Support Services via email?",
+    "answer": "You can email them at snitsupport@psu.edu."
+  },
+  {
+    "question": "What services does IT Support Services offer?",
+    "answer": "They assist faculty, staff, and students with tech needs, troubleshoot issues, and navigate campus systems."
+  },
+  {
+    "question": "Is there an option to book an appointment for instructional design help?",
+    "answer": "Yes, you can book an appointment to get help with Canvas."
+  },
+  {
+    "question": "How can I book an appointment for my student ID?",
+    "answer": "You can do so by visiting the provided link or contacting IT Support Services."
+  },
+  {
+    "question": "Is there a studio available for video work?",
+    "answer": "Yes, you can book time in the One Button Studio if you're working on a video."
+  },
+  {
+    "question": "What should I do if I need help with tech issues or campus systems?",
+    "answer": "You can contact IT Support Services for assistance."
+  },
+  {
+    "question": "Who can benefit from the services provided by IT Support Services?",
+    "answer": "Faculty, staff, and students can all benefit from their services."
+  },
+  {
+    "question": "What is the purpose of the IT Support team at Penn State University?",
+    "answer": "Their purpose is to make your digital experience smooth and stress-free by assisting with tech needs and navigating campus systems."
+  }
+]

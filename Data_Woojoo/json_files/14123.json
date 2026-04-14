@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are be alerts?",
+    "answer": "be alerts help you keep track of newly published content, tailored to your interests. To receive email notifications based on your criteria, enter a keyword or author name and click Search."
+  },
+  {
+    "question": "How can I subscribe to the Insight @ Dickinson Law RSS feed?",
+    "answer": "To subscribe to the Insight @ Dickinson Law RSS feed, simply drag this link into your feed reader or news aggregator."
+  },
+  {
+    "question": "What is RSS?",
+    "answer": "RSS (Really Simple Syndication) is a standardized XML-based format for sharing and distributing frequently updated web content such as news headlines."
+  },
+  {
+    "question": "How do I search within this repository?",
+    "answer": "Enter search terms and select the context to search (in this repository or across all repositories) before clicking Search."
+  },
+  {
+    "question": "Can I receive email notifications for content in other repositories as well?",
+    "answer": "Yes, by selecting 'across all repositories' during your search, you can receive email notifications for content published across various repositories."
+  },
+  {
+    "question": "What is the purpose of the Advanced Search option?",
+    "answer": "The Advanced Search option allows for more specific searches with additional filters and options."
+  },
+  {
+    "question": "Where can I find information about Dickinson Law Authors?",
+    "answer": "You can access information about Dickinson Law Authors by navigating to the 'Author Corner' section."
+  },
+  {
+    "question": "What is the purpose of the 'Submit Content' option?",
+    "answer": "The 'Submit Content' option allows users to submit their own work to be published on the platform."
+  },
+  {
+    "question": "Where can I find links related to Dickinson Law?",
+    "answer": "You can access links related to Dickinson Law by navigating to the 'Dickinson Law Links' section."
+  }
+]

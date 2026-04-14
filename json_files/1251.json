@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is required to start the process for loan cancellation at Penn State?",
+    "answer": "A Request for Cancellation application is necessary."
+  },
+  {
+    "question": "Where can you find the Request for Cancellation Application?",
+    "answer": "It can be printed from the Penn State website."
+  },
+  {
+    "question": "What information should be provided in Part I of the application?",
+    "answer": "Necessary personal information to process the deferment request."
+  },
+  {
+    "question": "In Part II of the application, what action should you take to request cancellation?",
+    "answer": "Check the appropriate box for your desired cancellation."
+  },
+  {
+    "question": "What employment information is needed in Part III of the application?",
+    "answer": "A detailed description of your duties."
+  },
+  {
+    "question": "Where should the completed documentation be sent?",
+    "answer": "To Penn State Student Financial Services, University Park, PA 16802 or faxed to 814-865-6535."
+  },
+  {
+    "question": "What happens after your documentation is received?",
+    "answer": "You will receive a notification of eligibility and, if eligible, a cancellation form(s) will be enclosed."
+  },
+  {
+    "question": "When should you submit your certified cancellation form(s)?",
+    "answer": "Approximately one month prior to the expiration of your deferment."
+  },
+  {
+    "question": "What happens after your completed and certified cancellation form(s) is reviewed for final approval?",
+    "answer": "You will receive a notification letter and a new cancellation form(s) from Penn State's office, and your loan(s) will be automatically deferred for the following year."
+  },
+  {
+    "question": "What happens if your employment is terminated?",
+    "answer": "You will receive a grace period of six months from the date of termination, during which payments are not required and interest will not accrue."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What process can clean wastewater and generate electricity while removing 90% of salt from brackish or seawater?",
+    "answer": "A modified microbial fuel cell that uses naturally occurring bacteria to convert wastewater into clean water, producing electricity and desalinating salty water."
+  },
+  {
+    "question": "How does the microbial desalination cell work?",
+    "answer": "The cell consists of two chambers, one filled with wastewater or other nutrients and the other with water, each containing an electrode. Bacteria in the wastewater consume organic material and produce electricity. A third chamber was added between the two existing chambers with ion-specific membranes to allow for desalination."
+  },
+  {
+    "question": "What happens during the desalination process in the microbial desalination cell?",
+    "answer": "When bacteria consume wastewater, they release charged ions (protons) into the water. These protons cannot pass the anion membrane, so negative ions move from the salty water into the wastewater chamber. At the other electrode, protons are consumed, and positively charged ions move from the salty water to the other electrode chamber, desalinating the water in the middle chamber."
+  },
+  {
+    "question": "What is the main intent of modifying the microbial fuel cell for desalination?",
+    "answer": "The main intent was to show that using bacteria, it is possible to produce sufficient current to desalinate water. However, the system is not yet optimized and is not practical."
+  },
+  {
+    "question": "What are the benefits of using the microbial desalination cell?",
+    "answer": "The big selling point is that it could potentially desalinate water and produce electricity while removing organic material from wastewater, reducing the need for large amounts of energy in traditional desalination methods."
+  },
+  {
+    "question": "What are some challenges faced by the current microbial desalination cell?",
+    "answer": "As the central chamber becomes less salty, the conductivity decreases and the desalination and electrical production decrease. Another problem is that the bacteria might have a problem living in highly acidic environments."
+  },
+  {
+    "question": "What are some potential solutions to the challenges faced by the microbial desalination cell?",
+    "answer": "Periodically adding a pH buffer can avoid the acid problem, but this will need to be considered if the system is to produce reasonable amounts of desalinized water."
+  },
+  {
+    "question": "Who supported the research on the microbial desalination cell?",
+    "answer": "King Abdullah University of Science and Technology, Saudi Arabia, and Ministry of Science and Technology, China, supported this work."
+  },
+  {
+    "question": "Where can more information about the microbial desalination cell be found?",
+    "answer": "More information can be found on the Penn State Live website at http://live.psu.edu."
+  }
+]

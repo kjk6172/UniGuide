@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "MIS 336: Database Management Systems"
+  },
+  {
+    "question": "How many credits does MIS 336 have?",
+    "answer": "The course has 3 credits."
+  },
+  {
+    "question": "What is the subject of MIS 336?",
+    "answer": "The course is about theory and utilization of database management systems in organizations, including data modeling and applications development."
+  },
+  {
+    "question": "What are the enforced prerequisites for enrolling in MIS 336?",
+    "answer": "The prerequisites include MIS 204, MIS 110, CMPSC 121, or CMPSC 102."
+  },
+  {
+    "question": "What is the purpose of MIS 204 as a prerequisite for MIS 336?",
+    "answer": "MIS 204 serves as a prerequisite for MIS 336."
+  },
+  {
+    "question": "Can MIS 110 be used as a prerequisite for MIS 336?",
+    "answer": "Yes, MIS 110 can be used as a prerequisite for MIS 336."
+  },
+  {
+    "question": "What is the role of CMPSC 121 as a prerequisite for MIS 336?",
+    "answer": "CMPSC 121 serves as a prerequisite for MIS 336."
+  },
+  {
+    "question": "Is it possible to use CMPSC 102 as a prerequisite for MIS 336?",
+    "answer": "Yes, CMPSC 102 can be used as a prerequisite for MIS 336."
+  },
+  {
+    "question": "What is the focus of MIS 336 in terms of applications development?",
+    "answer": "The course focuses on applications development within database management systems."
+  },
+  {
+    "question": "What does data modeling involve in the context of MIS 336?",
+    "answer": "Data modeling in MIS 336 involves creating models to represent and organize data within a database management system."
+  }
+]

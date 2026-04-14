@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the definition of sufficiency in statistics?",
+    "answer": "In statistics, a statistic Y is said to be sufficient for an unknown parameter θ if the conditional distribution of X1, X2, ..., Xn given the statistic Y does not depend on θ."
+  },
+  {
+    "question": "What are X1, X2, ..., Xn in the context of sufficiency?",
+    "answer": "X1, X2, ..., Xn are a random sample from a probability distribution with unknown parameter θ."
+  },
+  {
+    "question": "What is Y in the context of sufficiency?",
+    "answer": "Y is a statistic that is sufficient for θ if it is a function of X1, X2, ..., Xn such that the conditional distribution of X1, X2, ..., Xn given Y does not depend on θ."
+  },
+  {
+    "question": "What is an example of a sufficient statistic for p in Bernoulli trials?",
+    "answer": "In a random sample of n Bernoulli trials, the sum of the data values (Y = Σxi) is a sufficient statistic for p if knowing its value provides no additional information about p."
+  },
+  {
+    "question": "How can we determine if Y is a sufficient statistic for p in Bernoulli trials?",
+    "answer": "To determine if Y is a sufficient statistic for p, we need to show that the conditional distribution of X1, X2, ..., Xn given Y does not depend on p. This can be done by showing that the probability of any combination of Xi values given Y is only dependent on the value of Y and not on p."
+  },
+  {
+    "question": "What is the formula for the conditional probability of X1, X2, ..., Xn given Y in Bernoulli trials?",
+    "answer": "The conditional probability of X1, X2, ..., Xn given Y in Bernoulli trials is P(X1 = x1, ... , Xn = xn |Y = y) = 1/binom(n,y) if Σxi = y and 0 otherwise."
+  },
+  {
+    "question": "What does it mean for a statistic to be sufficient in statistics?",
+    "answer": "A statistic is sufficient if knowing its value provides all the information about the unknown parameter that can be obtained from the sample data."
+  },
+  {
+    "question": "Why is Y a sufficient statistic for p in Bernoulli trials?",
+    "answer": "Y is a sufficient statistic for p in Bernoulli trials because knowing its value (the number of successes in n trials) provides no additional information about p beyond what can be deduced from the value of Y alone."
+  },
+  {
+    "question": "What does it mean if a statistic is not sufficient?",
+    "answer": "If a statistic is not sufficient, then knowing its value does not provide all the information about the unknown parameter that can be obtained from the sample data. In other words, there are still some aspects of the parameter that cannot be determined solely based on the value of the statistic."
+  }
+]

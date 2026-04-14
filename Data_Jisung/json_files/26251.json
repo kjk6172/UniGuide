@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What is a Ray ID in the context of Cloudflare?",
+    "answer": "A Ray ID is a unique identifier assigned to each request that goes through Cloudflare's network, which can help with troubleshooting and debugging."
+  },
+  {
+    "question": "What does my IP address (8.46.37.141) represent in this context?",
+    "answer": "Your IP address represents the unique identifier assigned to your device on the internet, which is being used by Cloudflare for various purposes such as security and performance optimization."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance?",
+    "answer": "Cloudflare improves website performance by caching static content, optimizing image delivery, minimizing latency, and reducing the number of requests made to the origin server."
+  },
+  {
+    "question": "What is the significance of 'worldcampus.psu.edu' in this context?",
+    "answer": "Worldcampus.psu.edu is the website from which you were redirected and where the email address was hidden due to Cloudflare protection."
+  },
+  {
+    "question": "What happens if I don't enable cookies on the worldcampus.psu.edu website?",
+    "answer": "Enabling cookies is necessary to access the decoded email address on the worldcampus.psu.edu website, as it is protected by Cloudflare."
+  }
+]

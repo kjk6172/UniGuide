@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses on websites from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare offer for website protection?",
+    "answer": "Cloudflare offers performance and security services for websites, including protecting them from malicious bots and spammers."
+  },
+  {
+    "question": "What is the role of Cloudflare in hiding email addresses on a website?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "How does Cloudflare identify malicious bots and spammers?",
+    "answer": "The specific methods used by Cloudflare to identify malicious bots and spammers are not explicitly stated on the provided context, but it is known that they protect websites from such threats."
+  },
+  {
+    "question": "What is the significance of the 'Ray ID' displayed on the website?",
+    "answer": "The Ray ID (98395fbf9e1038ac) is a unique identifier for a specific request that Cloudflare processes. It can be used for troubleshooting and debugging purposes."
+  },
+  {
+    "question": "What does the 'IP' displayed on the website represent?",
+    "answer": "The IP address (8.46.37.141) represents the user's Internet Protocol address, which is a unique identifier for devices connected to a computer network."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "This phrase indicates that the website you are visiting benefits from both performance and security enhancements provided by Cloudflare."
+  }
+]

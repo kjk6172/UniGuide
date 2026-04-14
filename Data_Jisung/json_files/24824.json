@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is IBM Watson Studio?",
+    "answer": "IBM Watson Studio is an all-in-one platform for data science, popular with academia due to its powerful, open source and code-free data analysis tools."
+  },
+  {
+    "question": "Who can access IBM Watson Studio Desktop for free?",
+    "answer": "IBM Watson Studio Desktop is available for free to students and faculty for teaching and learning purposes via a 1-year subscription."
+  },
+  {
+    "question": "What are the three forms of Watson Studio Desktop?",
+    "answer": "Watson Studio Desktop comes in three forms: Watson Studio Cloud, Watson Studio Local, and Watson Studio Desktop (with unlimited compute)."
+  },
+  {
+    "question": "What features does Watson Studio Desktop offer for data mining students?",
+    "answer": "Data mining students can leverage the integrated SPSS Modeler functionality to drag-and-drop their way to machine-learning, model building, and data exploration."
+  },
+  {
+    "question": "What features does Watson Studio Desktop offer for data science students comfortable with coding?",
+    "answer": "Data science students comfortable with coding can use Watson Studio Desktop to exercise their open-source R and Python skills with Jupyter Notebooks."
+  },
+  {
+    "question": "What features does Watson Studio Desktop offer for all students?",
+    "answer": "All students can use the integrated SPSS Modeler and Data Shaper to explore, prepare, and chart data in just a few clicks."
+  },
+  {
+    "question": "How can one sign up for IBM Watson Studio Desktop?",
+    "answer": "One can sign up by visiting ibm.biz/academic, searching for Watson Studio Desktop, downloading, installing, and logging in to the product."
+  },
+  {
+    "question": "What is Watson Studio Cloud?",
+    "answer": "Watson Studio Cloud is a freemium all-cloud offering of IBM Watson Studio."
+  },
+  {
+    "question": "What is Watson Studio Local?",
+    "answer": "Watson Studio Local is the enterprise behind-the-firewall use of IBM Watson Studio."
+  },
+  {
+    "question": "What does Watson Studio Desktop offer with unlimited compute?",
+    "answer": "Watson Studio Desktop with unlimited compute offers powerful features for data mining, data science students comfortable with coding, and all students to explore, prepare, and chart data."
+  }
+]

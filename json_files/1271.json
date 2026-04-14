@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the search bar on the Penn State website?",
+    "answer": "The search bar on the Penn State website allows users to search for content across all Penn State sites, departments, or people."
+  },
+  {
+    "question": "How can I view the results from a Google search on the Penn State website?",
+    "answer": "You can view the results from a Google search by clicking on the 'View the results at Google' link next to the search bar."
+  },
+  {
+    "question": "What happens if I didn't find what I was looking for on the Penn State website?",
+    "answer": "If you didn't find what you were looking for, you can try using the 'Penn State Search' to search all Penn State sites, departments, or people."
+  },
+  {
+    "question": "What is the 'Penn State Search' and how does it differ from the regular search bar?",
+    "answer": "The 'Penn State Search' allows you to search all Penn State sites, departments, or people. It differs from the regular search bar in that it searches a broader range of content."
+  },
+  {
+    "question": "How can I use the 'Penn State Search'?",
+    "answer": "To use the 'Penn State Search', enter your keywords into the search bar and click the search button."
+  },
+  {
+    "question": "What happens if my search yielded no results on the Penn State website?",
+    "answer": "If your search yielded no results, it means that no content matching your keywords was found on the Penn State website."
+  },
+  {
+    "question": "Is there a way to enable JavaScript on the Penn State website to view search results?",
+    "answer": "Yes, enabling JavaScript on your browser may allow you to view certain search results that are not visible when JavaScript is disabled."
+  },
+  {
+    "question": "What is the purpose of the 'About searching' link on the Penn State website?",
+    "answer": "The 'About searching' link provides information about how to use the search bar and the 'Penn State Search' on the Penn State website."
+  },
+  {
+    "question": "Can I view the results from a Google search without clicking on the 'View the results at Google' link?",
+    "answer": "No, you cannot view the results from a Google search without clicking on the 'View the results at Google' link. The Penn State website only provides a link to the Google search results."
+  },
+  {
+    "question": "What should I do if I encounter issues while using the search bar or the 'Penn State Search'?",
+    "answer": "If you encounter issues while using the search bar or the 'Penn State Search', you can try clearing your browser cache and cookies, or contacting Penn State's technical support for assistance."
+  }
+]

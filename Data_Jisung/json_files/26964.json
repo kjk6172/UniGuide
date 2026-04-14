@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the software help lesson covered in this context?",
+    "answer": "Software Help 12"
+  },
+  {
+    "question": "What procedures does Software Help 12 cover?",
+    "answer": "The procedures covered are not explicitly stated, but they likely relate to the Minitab and R commands."
+  },
+  {
+    "question": "What is the name of the zip file containing all the data sets used in this lesson?",
+    "answer": "STAT501_Lesson12.zip"
+  },
+  {
+    "question": "Which text files are included in the STAT501_Lesson12.zip?",
+    "answer": "allentest.txt, allentestn23.txt, bloodpress.txt, cement.txt, exerimmun.txt, poverty.txt, uncorrelated.txt, uncorrpreds.txt"
+  },
+  {
+    "question": "What is the title of the next page after 12.9 - Other Regression Pitfalls?",
+    "answer": "Minitab Help 12: Multicollinearity"
+  },
+  {
+    "question": "Is there any information about the content of Minitab Help 12 in this context?",
+    "answer": "No, the content of Minitab Help 12 is not explicitly stated."
+  },
+  {
+    "question": "What is the title of the page before Software Help 12?",
+    "answer": "Not provided in the given context"
+  },
+  {
+    "question": "Is there a link to download the data sets used in this lesson?",
+    "answer": "Yes, a zip file named STAT501_Lesson12.zip is available for download."
+  },
+  {
+    "question": "What is the purpose of the data sets included in STAT501_Lesson12.zip?",
+    "answer": "The purpose of the data sets is not explicitly stated, but they are likely used to demonstrate or practice the procedures covered in Software Help 12."
+  },
+  {
+    "question": "What is the title of the page following Minitab Help 12: Multicollinearity?",
+    "answer": "Not provided in the given context"
+  }
+]

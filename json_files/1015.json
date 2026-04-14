@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the scheduled maintenance window for network device firmware patching?",
+    "answer": "The maintenance window is currently scheduled between Saturday, November 19th starting at 8am and end on Sunday, November 20th at 8:00PM."
+  },
+  {
+    "question": "Which devices need to be powered down or temporarily migrated during the maintenance?",
+    "answer": "Devices located in the datacenter need to be powered down or temporarily migrated."
+  },
+  {
+    "question": "What services will be impacted by this maintenance?",
+    "answer": "Any service hosted on a virtual server (VM) will be impacted."
+  },
+  {
+    "question": "Which high-priority servers are being migrated during the outage?",
+    "answer": "The servers hosting the College of the Liberal Arts website (la.psu.edu) and web applications will be migrated."
+  },
+  {
+    "question": "How can I confirm if my server needs to be shut down during the weekend of the 19th?",
+    "answer": "ITLA will reach out to confirm that the server can be shut down the weekend of the 19th."
+  },
+  {
+    "question": "What should you do if you haven't heard from ITLA regarding a server or service that needs to be available the weekend of the 19th?",
+    "answer": "Contact lahelpdesk@psu.edu"
+  },
+  {
+    "question": "Who will make the College of the Liberal Arts website and web applications available during the maintenance?",
+    "answer": "The IT team has requested that several high-priority servers be migrated to alternative hosting during this outage."
+  },
+  {
+    "question": "What is the purpose of this maintenance?",
+    "answer": "This maintenance is for patching network device firmware."
+  },
+  {
+    "question": "When will the maintenance end?",
+    "answer": "The maintenance will end on Sunday, November 20th at 8:00PM."
+  },
+  {
+    "question": "What is the starting time of the maintenance window?",
+    "answer": "The maintenance window starts at 8am on Saturday, November 19th."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "IST 240: Introduction to Computer Languages"
+  },
+  {
+    "question": "How many credits does IST 240 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the primary goal of IST 240?",
+    "answer": "The primary goal of this course is to study the foundations underlying the design, specification and use of a wide variety of language paradigms used to interact with computers."
+  },
+  {
+    "question": "What are the topics covered in IST 240?",
+    "answer": "The course covers the nature of languages, elements of languages, classification of languages, formal descriptions of languages, data and types, names and bindings, control structures, language processors, and study experiences."
+  },
+  {
+    "question": "What is the objective of IST 240 and its program?",
+    "answer": "IST 240 is one of two courses added to the three core courses for the associate degree program to form the core courses for the baccalaureate degree program in Information Sciences and Technology. The objective of this course and this program is not fulfilled by any other existing courses."
+  },
+  {
+    "question": "What is the enforced prerequisite at enrollment for IST 240?",
+    "answer": "C or better in IST 140 or CMPSC 101 or CMPSC 121 or CMPSC 131"
+  },
+  {
+    "question": "What kind of student evaluation is used for IST 240?",
+    "answer": "Student evaluation may be accomplished by means of assignments, examinations, and possibly a project."
+  },
+  {
+    "question": "What materials will IST 240 likely involve?",
+    "answer": "This course will most likely involve Web-based course material and will therefore require student access to computers and the Web."
+  },
+  {
+    "question": "Is IST 240 similar to other existing courses in content?",
+    "answer": "Although other existing courses are similar to IST 240 in content, none of those courses fit the objective of this course and of this program."
+  },
+  {
+    "question": "What degree programs does IST 240 form part of?",
+    "answer": "IST 240 is one of two courses added to the three core courses for the associate degree program to form the core courses for the baccalaureate degree program in Information Sciences and Technology."
+  }
+]

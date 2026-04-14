@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What undergraduate level courses in statistics are offered online through World Campus?",
+    "answer": "STAT 100 - Statistical Concepts and Reasoning, STAT 200 - Elementary Statistics, STAT 414 - Introduction to Probability Theory, STAT 415 - Introduction to Mathematical Statistics, STAT 461 - Analysis of Variance, STAT 480 - Introduction to SAS, STAT 481 - Intermediate SAS, STAT 482 - Advanced Topics in SAS, STAT 483 - Introduction, Intermediate and Advanced topics in SAS, STAT 484 - Topics in R Statistical Language, STAT 485 - Intermediate Topics in R Statistical Language, STAT 487 - Introduction to Statistical Analysis with Python."
+  },
+  {
+    "question": "Can I receive an official syllabus for the course when it opens at the beginning of the semester?",
+    "answer": "Yes, you will receive an official syllabus for the course when it opens at the beginning of the semester."
+  },
+  {
+    "question": "Where can I find the course catalog of offerings by semester and other information related to this program?",
+    "answer": "You can visit the University Bulletin or LionPATH for the course catalog of offerings by semester and other information related to this program."
+  },
+  {
+    "question": "Are some undergraduate level statistics courses recommended as part of the Graduate Certificate and Master of Applied Statistics programs?",
+    "answer": "Yes, some are recommended as part of the Graduate Certificate and Master of Applied Statistics programs."
+  },
+  {
+    "question": "What is STAT 100 - Statistical Concepts and Reasoning about?",
+    "answer": "STAT 100 - Statistical Concepts and Reasoning is an undergraduate level course that introduces students to the fundamental concepts of statistics, including data collection, organization, analysis, and interpretation."
+  },
+  {
+    "question": "What is covered in STAT 415 - Introduction to Mathematical Statistics?",
+    "answer": "STAT 415 - Introduction to Mathematical Statistics covers topics such as probability distributions, sampling distributions, hypothesis testing, and confidence intervals."
+  },
+  {
+    "question": "Is there a course that focuses on the SAS statistical software package?",
+    "answer": "Yes, STAT 480 - Introduction to SAS is an undergraduate level course that introduces students to the SAS statistical software package and its applications in data analysis."
+  },
+  {
+    "question": "What is covered in STAT 485 - Intermediate Topics in R Statistical Language?",
+    "answer": "STAT 485 - Intermediate Topics in R Statistical Language covers advanced topics in the R statistical language, including linear models, generalized linear models, and time series analysis."
+  },
+  {
+    "question": "Is there a course that focuses on statistical analysis with Python?",
+    "answer": "Yes, STAT 487 - Introduction to Statistical Analysis with Python is an undergraduate level course that introduces students to the use of Python for statistical analysis and data visualization."
+  }
+]

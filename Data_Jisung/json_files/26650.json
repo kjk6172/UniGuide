@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the graduate level course?",
+    "answer": "The title of the graduate level course is 'Summary Statistics'."
+  },
+  {
+    "question": "Who is this course intended for?",
+    "answer": "This course is intended for graduate students who have one undergraduate statistics course and wish to review the fundamentals before taking additional 500 level statistics courses."
+  },
+  {
+    "question": "Is this course cohort-based?",
+    "answer": "Yes, this course is cohort-based, which means that there is an established start and end date, and that you will interact with other students throughout the course."
+  },
+  {
+    "question": "What are some topics covered in the course?",
+    "answer": "Some topics covered in the course include probability, common distributions, statistical methods, data analysis, introductory statistics, applied statistics, data description, summary statistics, probability, confidence intervals, hypothesis testing, p-values, and statistical inference."
+  },
+  {
+    "question": "What skills will students acquire upon completion of this course?",
+    "answer": "Upon completion of this course, students will appreciate and understand the role of statistics in their own field of study. They will also develop an ability to apply appropriate statistical methods to summarize and analyze data for some of the more routine experimental settings."
+  },
+  {
+    "question": "What will students be able to do after completing this course?",
+    "answer": "After completing this course, students will be able to make sense of data and report the results in appropriate table or statistical terms for inclusion in their thesis or paper. They will also perform appropriate statistical techniques using Minitab and interpret the results/outputs."
+  },
+  {
+    "question": "What is the purpose of this course?",
+    "answer": "The purpose of this course is to provide an introduction to the basic concepts of probability, common distributions, statistical methods, and data analysis for graduate students who have one undergraduate statistics course."
+  },
+  {
+    "question": "What are some specific topics covered in the course?",
+    "answer": "Some specific topics covered in the course include data description, summary statistics, probability, confidence intervals, hypothesis testing, p-values, and statistical inference."
+  },
+  {
+    "question": "What software will students use to perform statistical techniques in this course?",
+    "answer": "Students will use Minitab to perform appropriate statistical techniques in this course."
+  },
+  {
+    "question": "What is the expected outcome of this course for students?",
+    "answer": "The expected outcome of this course for students is that they will be able to make informed decisions based on data analysis and statistical methods, and effectively communicate their findings in appropriate table or statistical terms."
+  }
+]

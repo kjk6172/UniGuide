@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is a prediction interval for a new observation Yn+1 when the predictor x=xn+1?",
+    "answer": "The prediction interval for a new observation Yn+1 at xn+1 is: \n\n\t\that(y)_{n+1} \\\\pm t_{\\alpha/2,n-2}\\sqrt{MSE} \\sqrt{1+\\dfrac{1}{n}+\\dfrac{(x_{n+1}-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}}"
+  },
+  {
+    "question": "What is the theorem that states the prediction interval for a new observation Yn+1?",
+    "answer": "The theorem is: A (1-\\alpha)100% prediction interval for a new observation Yn+1 when the predictor x=xn+1 is:\n\n\t\that(y)_{n+1} \\\\pm t_{\\alpha/2,n-2}\\sqrt{MSE} \\sqrt{1+\\dfrac{1}{n}+\\dfrac{(x_{n+1}-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}}"
+  },
+  {
+    "question": "What is the proof for the prediction interval theorem?",
+    "answer": "The proof involves several steps, including recalling that Yn+1 ~ N(\\alpha+\beta(x_{n+1}-\\bar{x}),\\sigma^2), \\hat{\\alpha} ~ N\\left(\\alpha,\\dfrac{\\sigma^2}{n}\\right) and \\hat{\\beta}~ N\\left(\\beta,\\dfrac{\\sigma^2}{\\sum_{i=1}^n (x_i-\\bar{x})^2}\\right) are independent, and using these distributions to derive the mean and variance of W = Yn+1 - \\hat{Y}_{n+1} = Yn+1 - \\hat{\\alpha} - \\hat{\\beta}(x_{n+1}-\\bar{x}). The final result is that W ~ N\\left(0,\\sigma^2\\left[1+\\dfrac{1}{n}+\\dfrac{(x_{n+1}-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}\\right]\\right)."
+  },
+  {
+    "question": "What is the distribution of T in the proof for the prediction interval theorem?",
+    "answer": "T = \\dfrac{(Y_{n+1}-\\hat{Y}_{n+1})-0}{\\sqrt{\\sigma^2\\left(1+\\dfrac{1}{n}+\\dfrac{(x_{n+1}-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}\\right)}} \\sqrt{\\dfrac{n\\hat{\\sigma}^2}{\\sigma^2}/(n-2)} = \\dfrac{(Y_{n+1}-\\hat{Y}_{n+1})}{\\sqrt{MSE}\\sqrt{1+\\dfrac{1}{n}+\\dfrac{(x_{n+1}-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}}} \\sim t_{n-2}"
+  },
+  {
+    "question": "What is the formula for finding a (1-\\alpha)100% prediction interval for Yn+1?",
+    "answer": "The formula for a (1-\\alpha)100% prediction interval for Yn+1 is: \n\n\t\that(y)_{n+1} \\\\pm t_{\\alpha/2,n-2}\\sqrt{MSE} \\sqrt{1+\\dfrac{1}{n}+\\dfrac{(x_{n+1}-\\bar{x})^2}{\\sum(x_i-\\bar{x})^2}}"
+  },
+  {
+    "question": "What is the relationship between the prediction interval and the confidence interval for the mean of Y?",
+    "answer": "For a given value x of the predictor variable, and confidence level (1-\\alpha), the prediction interval for a new observation Yn+1 is always longer than the corresponding confidence interval for the mean \\mu_Y. That's because the prediction interval has an extra term (MSE, the estimate of the population variance) in its standard error."
+  },
+  {
+    "question": "How can we make a prediction interval for Yn+1 narrower?",
+    "answer": "We can make a prediction interval for Yn+1 narrower by decreasing the confidence level, increasing the sample size, choosing predictor values xi so that they are quite spread out, or predicting Yn+1 at the mean of the predictor values."
+  },
+  {
+    "question": "Can we make the standard error of the prediction for Yn+1 approach 0?",
+    "answer": "No, we cannot make the standard error of the prediction for Yn+1 approach 0. That's again because the prediction interval has an extra term (MSE, the estimate of the population variance) in its standard error."
+  },
+  {
+    "question": "What is the Minitab output showing the prediction interval for Yn+1 when the previous eruption lasted 4.8 minutes?",
+    "answer": "The Minitab output shows that we can be 95% confident that, if the previous eruption lasted 4.8 minutes, then the time until the next eruption is between 71.969 and 98.801 minutes."
+  }
+]

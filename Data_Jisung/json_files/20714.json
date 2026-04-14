@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Who is required to take the Aerial/Scissor Lifts training at Penn State?",
+    "answer": "Employees who operate aerial lifts during their work are required to take this training. The training consists of two parts – an online module and a document that contains supplemental material specific to Penn State. In addition, the supervisor must provide hands-on training and a hands-on evaluation (driving test). Every three years, you must have your driving skills re-evaluated."
+  },
+  {
+    "question": "What are the important notes for operating Aerial Lift or Scissor Lift at Penn State?",
+    "answer": "If the equipment has a boom (extends the platform outward horizontally from the base of the machine), then you must complete the Aerial Lift / Boom Types of Lifts course. If the equipment only lifts the platform vertically (straight up and down), then you must complete the Scissor Lift / Single Person Types of Lifts course. If you operate both types of equipment, then you must complete both courses."
+  },
+  {
+    "question": "What is the Aerial/Scissor Lift Train the Trainer course at Penn State?",
+    "answer": "This course is a one-time required training for supervisors or other employees who are responsible for conducting hands-on training and evaluations of aerial/scissor lift operators. This instructor-led training involves a review of the PSU Aerial/Scissor Lift program, an overview of the evaluation process, and instructions on how to conduct hands-on training and perform evaluations."
+  },
+  {
+    "question": "Who should take the Asbestos Awareness course at Penn State?",
+    "answer": "Employees who may encounter Asbestos-Containing Materials (ACM) during their work, such as those that perform custodial, construction, and renovation related activities, are required to complete this training. Contact EHS if you are unsure if this course applies to you."
+  },
+  {
+    "question": "What is the format of the Autoclave Safety training at Penn State?",
+    "answer": "The Autoclave Safety training is an online presentation. Additional hands-on training must also be provided by the supervisor or a knowledgeable person."
+  },
+  {
+    "question": "Who should take the Bloodborne Pathogens - Research Personnel course at Penn State?",
+    "answer": "Anyone working in a research or clinical laboratory that handles human blood, blood products, body fluids, tissues, and/or cell lines must complete this training. It must be taken at the beginning of employment and annually thereafter."
+  },
+  {
+    "question": "What is the Building Emergency Evacuation Program (BEEP) training at Penn State?",
+    "answer": "This is a one-time required training for those individuals who want to lead BEEP exercises for their assigned buildings independently of EHS. The training consists of an instructor-led session which covers how to schedule exercises, equipment needs, communication, coordination, and completion of documentation."
+  },
+  {
+    "question": "What is the Chemical Waste Management Plan training at Penn State?",
+    "answer": "This training is required for employees who work with chemicals and generate wastes from daily operations and projects. The training reviews the University's environmental policies and regulatory requirements that govern management practices of handling and storage of chemical wastes."
+  },
+  {
+    "question": "What is the Compressed Gas Safety course at Penn State?",
+    "answer": "This course is recommended for employees who work with compressed gas cylinders. The format is an online module."
+  }
+]

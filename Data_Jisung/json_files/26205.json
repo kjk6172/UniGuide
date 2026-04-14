@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is power analysis in the context of statistical testing?",
+    "answer": "Power analysis is a procedure used by researchers to determine if a test contains enough power to make a reasonable conclusion. It can also be used to calculate the number of samples required to achieve a specified level of power."
+  },
+  {
+    "question": "Why is it important to perform power analysis?",
+    "answer": "Power analysis helps researchers determine if their test has enough power to make a reasonable conclusion, and can also be used to calculate the minimum sample size required to detect a difference that meets the needs of their research."
+  },
+  {
+    "question": "What is an example of how power analysis is used in practice?",
+    "answer": "In the given example, power analysis was used to determine the power of a hypothesis test about the mean height of Penn State students when the true population mean was 175. The power was found to be 0.8713."
+  },
+  {
+    "question": "What is the formula for calculating the power of a one-tailed test?",
+    "answer": "The formula for calculating the power of a one-tailed test is: n = d^2(Z_\\{alpha}\\+Z_\\{beta})^2/(\\mu_0-\\mu_a)^2, where n is the sample size, d is the standard deviation, Z_\\{alpha} and Z_\\{beta} are the z-scores corresponding to the desired levels of Type I and Type II errors, \\mu_0 is the null hypothesis value, and \\mu_a is the alternative hypothesis value."
+  },
+  {
+    "question": "What is the formula for calculating the power of a two-tailed test?",
+    "answer": "The formula for calculating the power of a two-tailed test is similar to that of a one-tailed test, but with Z_\\{alpha/2} instead of Z_\\{alpha}: n = d^2(Z_\\{alpha/2}\\+Z_\\{beta})^2/(\\mu_0-\\mu_a)^2."
+  },
+  {
+    "question": "What happens to the Type II error when the sample size is increased in a fixed test?",
+    "answer": "When the sample size is increased in a fixed test, the Type II error decreases."
+  },
+  {
+    "question": "What is the formula for calculating the minimum sample size needed to achieve a specified power and Type I error level?",
+    "answer": "The formula for calculating the minimum sample size needed to achieve a specified power and Type I error level is: n = d^2(Z_\\{alpha}\\+Z_\\{beta})^2/(\\mu_0-\\mu_a)^2."
+  },
+  {
+    "question": "What is the difference between a one-tailed test and a two-tailed test?",
+    "answer": "A one-tailed test tests whether a parameter is greater than or less than a specified value, while a two-tailed test tests whether it is significantly different from that value in either direction."
+  },
+  {
+    "question": "What is the role of the standard deviation in power analysis?",
+    "answer": "The standard deviation is used to calculate the sample size needed to achieve a specified level of power and Type I error level, as well as to calculate the power of a hypothesis test."
+  }
+]

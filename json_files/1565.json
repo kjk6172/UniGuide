@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of this form?",
+    "answer": "This form is for general inquiries for Student Disability Services."
+  },
+  {
+    "question": "Who should complete the Student Disability Services Registration Form?",
+    "answer": "If you are a current student, please complete the Student Disability Services Registration Form."
+  },
+  {
+    "question": "What information is required for the general inquiry form?",
+    "answer": "The form requires First Name, Last Name, Penn State email (if available), and a brief explanation of why you are requesting to be contacted by our disability services team."
+  },
+  {
+    "question": "Is there a specific email preference for the general inquiry form?",
+    "answer": "Penn State email is preferred, if you have one."
+  },
+  {
+    "question": "Are there different options for military or veteran status on the form?",
+    "answer": "Yes, the form includes options for 'Yes' and 'No' regarding membership in the United States military or being a veteran."
+  },
+  {
+    "question": "What happens after submitting the general inquiry form?",
+    "answer": "After submission, you will be contacted by our disability services team based on your request."
+  },
+  {
+    "question": "Is there a specific deadline for submitting the general inquiry form?",
+    "answer": "The context does not provide information about any deadlines for submitting the general inquiry form."
+  },
+  {
+    "question": "Can I still submit the general inquiry form if I am not a current student?",
+    "answer": "The context does not specify whether non-current students can submit the general inquiry form."
+  },
+  {
+    "question": "What is the process for current students to register with Student Disability Services?",
+    "answer": "If you are a current student, please complete the Student Disability Services Registration Form."
+  },
+  {
+    "question": "Is there a specific format for the brief explanation in the general inquiry form?",
+    "answer": "The context does not provide information about any specific format for the brief explanation."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the college from which the context is taken?",
+    "answer": "Penn State College of Engineering"
+  },
+  {
+    "question": "Where is the Penn State College of Engineering located?",
+    "answer": "University Park, PA 16802"
+  },
+  {
+    "question": "What is the contact number for the Penn State College of Engineering?",
+    "answer": "814-865-7537"
+  },
+  {
+    "question": "What is the email address for communications at the Penn State College of Engineering?",
+    "answer": "communications@engr.psu.edu"
+  },
+  {
+    "question": "What is the purpose of the 'Give Now' option on the Penn State College of Engineering website?",
+    "answer": "It allows for donations to be made to the college."
+  },
+  {
+    "question": "What can be found under the 'Research' section on the Penn State College of Engineering website?",
+    "answer": "Information about research at the college, institutes, facilities, and partnerships."
+  },
+  {
+    "question": "What is the name of one of the institutes listed under 'Institutes' on the Penn State College of Engineering website?",
+    "answer": "Penn State Facilities Engineering Institute"
+  },
+  {
+    "question": "What can be found under the 'Academics' section on the Penn State College of Engineering website?",
+    "answer": "Information about academic departments, programs, scholarships, student resources, and more."
+  },
+  {
+    "question": "What is the purpose of the 'Contact Industry Relations' option on the Penn State College of Engineering website?",
+    "answer": "It allows for partnership opportunities with industries."
+  }
+]

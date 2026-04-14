@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is lithium and why is it important?",
+    "answer": "Lithium is a lightweight, critical mineral that serves as the key ingredient in rechargeable batteries for phones, laptops, electric vehicles, and more. Its extraction is complex and expensive."
+  },
+  {
+    "question": "What is the conventional method of lithium extraction?",
+    "answer": "Conventional lithium extraction involves either coaxing rock ores into giving up the metal or evaporating ponds of lithium-rich brine. Evaporation requires significant amounts of water and takes too long to match industry demands. Directly extracting lithium from mined rocks is quicker but involves heating the minerals to incredibly high temperatures."
+  },
+  {
+    "question": "What countries lead in lithium supplies?",
+    "answer": "Australia, Chile, and China lead the world in lithium supplies."
+  },
+  {
+    "question": "Which country exports most of its lithium to the United States?",
+    "answer": "Chile and Argentina are responsible for 97% of lithium exports to the United States."
+  },
+  {
+    "question": "What is the issue with extracting lithium from domestic resources in the US?",
+    "answer": "The issue is the time, financial cost, and environmental impact of extracting lithium from the rocks where it naturally occurs."
+  },
+  {
+    "question": "Who developed the new method for high-efficiency lithium extraction?",
+    "answer": "Researchers at Penn State led by Mohammad Rezaee developed the new method for high-efficiency lithium extraction."
+  },
+  {
+    "question": "What are the advantages of the new method over conventional methods?",
+    "answer": "The new method uses less energy consumption, fewer harsh chemicals, extracts more than 99% of a rock's available lithium in minutes, and operates at much lower temperatures than traditional techniques."
+  },
+  {
+    "question": "What materials are used in the new process for lithium extraction?",
+    "answer": "The new process uses common materials like sodium hydroxide and water."
+  },
+  {
+    "question": "Which minerals can be extracted using the new method besides lithium?",
+    "answer": "The new method can also extract rubidium, cesium, and lithium from lepidolite and clay sources."
+  },
+  {
+    "question": "What is the next step for the researchers working on this new method?",
+    "answer": "The team is now working toward scaling up their approach and refining the process for industrial application."
+  }
+]

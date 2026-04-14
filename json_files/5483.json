@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are compatible file formats for submitting confidential information?",
+    "answer": ".pdf, .doc, .docx, and .jpg"
+  },
+  {
+    "question": "Should I use a mobile device to submit confidential files?",
+    "answer": "No, use a computer instead."
+  },
+  {
+    "question": "What should be done after downloading the file onto a computer?",
+    "answer": "Complete the process on the computer."
+  },
+  {
+    "question": "How can I ensure my file is accurately received and processed?",
+    "answer": "Follow the tips provided for submitting files."
+  },
+  {
+    "question": "Where should confidential information be uploaded if instructed by CAPS staff?",
+    "answer": "Through the provided file submission link."
+  },
+  {
+    "question": "Can I complete and submit files using a mobile device?",
+    "answer": "No, use a computer instead."
+  },
+  {
+    "question": "What file formats are not compatible for submitting confidential information?",
+    "answer": "Any format other than .pdf, .doc, .docx, and .jpg."
+  },
+  {
+    "question": "Is it necessary to download the file onto a computer before completing the process?",
+    "answer": "Yes, download the file onto a computer and then complete the process on the computer."
+  },
+  {
+    "question": "What happens if I don't follow the tips for submitting confidential information?",
+    "answer": "Your file may not be accurately received or processed."
+  },
+  {
+    "question": "Why is it important to use a computer when submitting confidential files?",
+    "answer": "Using a computer ensures your file can be accurately received and processed."
+  }
+]

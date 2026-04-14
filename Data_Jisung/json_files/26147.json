@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the indefinite integral of a function f(x) according to the provided content?",
+    "answer": "The indefinite integral of a function f(x) is given by ∫f(x) dx = F(x) + C, where F'(x) = f(x)"
+  },
+  {
+    "question": "What is the rule for integrating a function from a to a according to the provided content?",
+    "answer": "The integral of a function from a to a is equal to 0"
+  },
+  {
+    "question": "How does the sign change when integrating a function from a to b and then from b to a according to the provided content?",
+    "answer": "The integral from a to b and then from b to a will have opposite signs, i.e., ∫a^b f(x) dx = - ∫b^a f(x) dx"
+  },
+  {
+    "question": "What is the general formula for integrating x^rdx according to the provided content?",
+    "answer": "The integral of x^rdx is given by ∫x^rdx = (x^(r+1))/(r+1) + C, where r ≠ -1"
+  },
+  {
+    "question": "What is the formula for integrating 1/xdx according to the provided content?",
+    "answer": "The integral of 1/xdx is given by ∫1/xdx = ln |x| + C"
+  },
+  {
+    "question": "What is the formula for integrating e^xdx according to the provided content?",
+    "answer": "The integral of e^xdx is given by ∫e^xdx = e^x + C"
+  },
+  {
+    "question": "How does integration using substitution work according to the provided content?",
+    "answer": "Integration using substitution involves letting g have a continuous derivative on [a,b] and letting f be continuous on the range of g. Then, ∫a^b f(g(x))g'(x)dx = ∫g(a)^g(b)f(u)du, where u = g(x)"
+  },
+  {
+    "question": "What is the formula for integration by parts according to the provided content?",
+    "answer": "The formula for integration by parts is ∫ab u dv = [uv]ab - ∫ab v du"
+  },
+  {
+    "question": "How can we integrate the function f(x) = (2/1000^2)xe^(-(x/1000)^2) from 0 to t according to the provided example?",
+    "answer": "To integrate the function f(x) = (2/1000^2)xe^(-(x/1000)^2) from 0 to t, let u = (x/1000)^2. Then du = (2/1000^2)xdx. The equation becomes ∫_0^t e^(-u)du = -e^(-(t/1000)^2)-(-1)=1-e^(-(t/1000)^2)"
+  },
+  {
+    "question": "How can we integrate the function f(x) = x^2e^-x from 0 to 5 according to the provided example?",
+    "answer": "To integrate the function f(x) = x^2e^-x from 0 to 5, set up integration by parts with u = x^2 and dv = e^-xdx. Then v = -e^-x and du = 2xdx. The equation becomes -x^2e^-x|_0^5 + 2∫_0^5xe^-x dx ≈ 1.75"
+  }
+]

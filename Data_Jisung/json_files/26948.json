@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the dataset 'Height Foot data set' about?",
+    "answer": "The 'Height Foot data set' contains foot length (y) and height (x) measurements for 33 male students in a statistics class."
+  },
+  {
+    "question": "Why is there an outlier in the 'Height Foot data set'?",
+    "answer": "There is a clear outlier with values (\\{xi, yi\\}) = (84, 27) due to a student having unusually high height and low foot length."
+  },
+  {
+    "question": "What is the estimated equation for the 'Height Foot data set' without the outlier?",
+    "answer": "\\hat{y}_i = 0.253 + 0.384x_i"
+  },
+  {
+    "question": "What is the unstandardized deleted residual for the outlier in the 'Height Foot data set'?",
+    "answer": "\\(d_i=y_i-\\hat{y}_{i(i)}= 27 − 32.5093 = -5.5093\""
+  },
+  {
+    "question": "What is the difference between the two predicted values computed for the outlier in the 'Height Foot data set'?",
+    "answer": "unstandardized DFFITS = \\hat{y}_i -\\hat{y}_{i(i)}= 30.5447 − 32.5093 = -1.9646"
+  },
+  {
+    "question": "What can be inferred from the Cook's D_i values for the 'Hospital Infection data'?",
+    "answer": "The large value of Cook's D_i indicates that the inclusion (or deletion) of the outlier hospital will have a significant impact on the overall results."
+  },
+  {
+    "question": "Why are two observations in the 'Hospital Infection data' marked with an 'X'?",
+    "answer": "These hospitals have unusually long average length of stay and do not have particularly large studentized residuals or deleted residuals, suggesting they might be outliers."
+  },
+  {
+    "question": "What is the justification for deleting the two outlier hospitals in the 'Hospital Infection data'?",
+    "answer": "One possible justification could be to limit the analysis to hospitals with a length of stay less than 14 days."
+  },
+  {
+    "question": "What is the difference between a linear model and a curved model in the context of 'Hospital Infection data'?",
+    "answer": "A linear model assumes a straight line relationship between infection risk and average length of stay, while a curved model allows for a more complex relationship."
+  }
+]

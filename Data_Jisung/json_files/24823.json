@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the initial credit offered by Google Cloud Free Tier?",
+    "answer": "The Google Cloud Free Tier offers $300 in initial credits."
+  },
+  {
+    "question": "What services are included in Always Free limits for App Engine?",
+    "answer": "Always Free limits for App Engine include 28 frontend instance hours per day, 9 backend instance hours per day, 5 GB Cloud Storage, 1 GB of egress per day, 1000 search operations per day, and 10 MB search indexing."
+  },
+  {
+    "question": "What is the limit for memcache in Always Free limits?",
+    "answer": "In Always Free limits, there are no specific mentions of memcache."
+  },
+  {
+    "question": "How many emails can be sent per day in Google Cloud Free Tier?",
+    "answer": "100 emails can be sent per day in Google Cloud Free Tier."
+  },
+  {
+    "question": "What is the storage limit for Cloud Datastore in App Engine Free Quota?",
+    "answer": "Cloud Datastore offers 1 GB of storage in App Engine Free Quota."
+  },
+  {
+    "question": "What are the read, write, and delete limits for Cloud Datastore in App Engine Free Quota?",
+    "answer": "The read limit is 50,000 reads, the write limit is 20,000 writes, and the delete limit is 20,000 deletes in App Engine Free Quota."
+  },
+  {
+    "question": "What is the free monthly instance limit for Compute Engine?",
+    "answer": "The free monthly instance limit for Compute Engine is 1 non-preemptible f1-micro VM instance per month in us-east1, us-west1, or us-central1 regions."
+  },
+  {
+    "question": "What are the network egress limits for Compute Engine?",
+    "answer": "Compute Engine offers 1 GB network egress from North America to all region destinations per month (excluding China and Australia)."
+  },
+  {
+    "question": "Are GPUs and TPUs included in the Always Free offer for Compute Engine?",
+    "answer": "No, GPUs and TPUs are not included in the Always Free offer for Compute Engine."
+  }
+]

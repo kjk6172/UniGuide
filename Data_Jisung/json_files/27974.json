@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the undergraduate bulletin being viewed?",
+    "answer": "2025-2026 edition of the Undergraduate Bulletin"
+  },
+  {
+    "question": "Which campus offers the Data Sciences, B.S. program at Penn State Abington?",
+    "answer": "Abington"
+  },
+  {
+    "question": "What is the purpose of the Data Sciences major at Penn State Abington?",
+    "answer": "The curriculum for the major is designed to equip students with the knowledge and skills needed to elicit, formulate, and solve data sciences problems using modern data science methods, tools, and best practices for data management, data exploration, data integration, predictive modeling (using machine learning), and effectively communicate their findings to, and collaborate with a broad range of stakeholders."
+  },
+  {
+    "question": "What are the three options available in the Data Sciences major at Penn State Abington?",
+    "answer": "Applied Data Sciences, Computational Data Sciences, Statistical Modeling Data Sciences"
+  },
+  {
+    "question": "Which campus offers the Applied Data Sciences option for the Data Sciences major?",
+    "answer": "Only available through the College of Information Sciences and Technology and Penn State Abington"
+  },
+  {
+    "question": "What is the focus of the Computational Data Sciences option for the Data Sciences major?",
+    "answer": "The students in the Computational DS option will receive additional training in Computer Science to be able to design, analyze, implement, and deploy advanced algorithms, hardware and software architectures, and systems for data management and analyses."
+  },
+  {
+    "question": "What is the focus of the Statistical Modeling Data Sciences option for the Data Sciences major?",
+    "answer": "The students in the Statistical modeling DS option will receive additional training in Statistics to be able to formulate, develop, and apply the proper statistical models and methods for data analyses."
+  },
+  {
+    "question": "What are some examples of application domains for the Applied Data Sciences option?",
+    "answer": "life and health sciences, business, behavioral and cognitive sciences, physical sciences, agricultural sciences"
+  },
+  {
+    "question": "What is the minimum number of credits required for a Bachelor of Science degree in Data Sciences at Penn State Abington?",
+    "answer": "123 credits"
+  }
+]

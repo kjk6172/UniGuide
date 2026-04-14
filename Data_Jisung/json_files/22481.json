@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What discovery was made by researchers at Penn State regarding geothermal energy extraction efficiency?",
+    "answer": "Researchers found a link between low-magnitude microearthquakes and the permeability of subsurface rocks, which could improve geothermal energy transfer."
+  },
+  {
+    "question": "What is the significance of increasing rock permeability for energy extraction methods?",
+    "answer": "Increasing rock permeability is critical as it impacts traditional fossil fuel recovery and renewable energies like hydrogen production. It allows energies such as heat and hydrocarbons to more easily reach the surface."
+  },
+  {
+    "question": "How did researchers identify the link between seismic activity and rock permeability?",
+    "answer": "Using machine learning, researchers extracted the 'noise' found in the data that obscured the link, then created a model from one site and successfully applied it to another using transfer learning."
+  },
+  {
+    "question": "What is the potential impact of this discovery on geothermal energy production?",
+    "answer": "The discovery could provide a potential boost for geothermal energy production by improving the ability to extract energy while ensuring microquakes stay below the threshold that could cause damage or be observed by the public."
+  },
+  {
+    "question": "What role did machine learning play in this research?",
+    "answer": "Machine learning played a key role in uncovering the relationship between seismic activity and rock permeability, helping identify important attributes of the seismic data for predicting rock permeability evolution."
+  },
+  {
+    "question": "What are some potential applications of linking rock permeability to microquakes?",
+    "answer": "Linking rock permeability to microquakes can be useful in monitoring gas movement for carbon sequestration and the production and storage of subsurface hydrogen."
+  },
+  {
+    "question": "What is the significance of this research for decreasing dependence on fossil fuels?",
+    "answer": "Increasing the availability of geothermal energy would lessen dependence on fossil fuels, making it a more sustainable energy source."
+  },
+  {
+    "question": "Which departments and individuals contributed to this research at Penn State?",
+    "answer": "The research was conducted by Pengliang Yu (lead author), Parisa Shokouhi, Chris Marone, Ankur Mali, Thejasvi Velaga, Alex Bi, Jiayi Yu, and Derek Elsworth."
+  },
+  {
+    "question": "What funding supported this research?",
+    "answer": "The research was funded by the U.S. Department of Energy (DOE)."
+  },
+  {
+    "question": "Which datasets were used in this research?",
+    "answer": "Researchers used two datasets from the EGS Collab and Utah FORGE demonstration projects."
+  }
+]

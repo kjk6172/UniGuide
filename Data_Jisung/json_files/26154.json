@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the range of an m x n matrix A?",
+    "answer": "The range of an m x n matrix A is the span of its n columns. In other words, for A = [a_1 a_2 a_3 ... a_n], where a_1, a_2, a_3, ..., a_n are m-dimensional vectors, range(A) = R(A) = span({a_1, a_2, ..., a_n}) = {v| v= ∑\\_i=1^n c_i a_i, c_i ∈ R}."
+  },
+  {
+    "question": "What is the rank of a matrix?",
+    "answer": "The dimension (number of linearly independent columns) of the range of a matrix A is called its rank. So if a 6 x 3 dimensional matrix B has a 2-dimensional range, then rank(A) = 2."
+  },
+  {
+    "question": "What is the nullspace of a matrix?",
+    "answer": "The nullspace of a m x n matrix A is the set of all n-dimensional vectors that equal the n-dimensional zero vector when multiplied by A. This is often denoted as N(A) = {v | Av = 0}."
+  },
+  {
+    "question": "What is the nullity of a matrix?",
+    "answer": "The dimension of the nullspace of a matrix A is called its nullity. So if a 6 x 3 dimensional matrix B has a 1-dimensional range, then nullity(A) = 1."
+  },
+  {
+    "question": "What is the relationship between the range and nullspace of a matrix?",
+    "answer": "{w | w = u + v, u ∈ R(A^T), v ∈ N(A)} = R^n and R(A^T) ∩ N(A) = ∅. This leads to the rank-nullity theorem, which says that the rank and the nullity of a matrix sum together to the number of columns of the matrix."
+  },
+  {
+    "question": "What is the rank-nullity theorem?",
+    "answer": "The rank-nullity theorem states that for an m x n matrix A, rank(A) + nullity(A) = n."
+  },
+  {
+    "question": "What is a projection of a vector onto a vector space J?",
+    "answer": "The projection of a vector x onto the vector space J, denoted by Proj(X,J), is the vector v ∈ J that minimizes |x - v|. Often, the vector space J one is interested in is the range of the matrix A, and the norm used is the Euclidean norm."
+  },
+  {
+    "question": "What is the projection of a vector x onto R(A)?",
+    "answer": "Proj(x,R(A)) = {v ∈ R(A) | |x - v|_2 ≤ |x - w|_2 ∀w ∈ R(A)} or Proj(x,R(A)) = argmin\\_v ∈ R(A) |x - v|_2."
+  },
+  {
+    "question": "What happens if the rank of a matrix B is 2 and it's a 4 x 3 matrix?",
+    "answer": "From the rank-nullity theorem, one can deduce that nullity(B) = 1."
+  }
+]

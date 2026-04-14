@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that provides an overview of key concepts in object design and their application in business software development?",
+    "answer": "INFSY 535: Object-Oriented Design and Programming in Business"
+  },
+  {
+    "question": "How many credits does INFSY 535 have?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the goal of INFSY 535?",
+    "answer": "The goals of INFSY 535 are to expose students to principles and concepts within the object-oriented programming environment, teach students how to apply an object-oriented language in a business environment, and develop team skills when programming complex systems."
+  },
+  {
+    "question": "What is a prerequisite for enrolling in INFSY 535?",
+    "answer": "admission to MBA or MSIS Program or Program approval"
+  },
+  {
+    "question": "What is the name of the required course for MBA and MSIS students that provides an understanding of enterprise resource planning and its impact on modern organizations?",
+    "answer": "INFSY 540: Information Technology and Knowledge Management"
+  },
+  {
+    "question": "What topics are covered in INFSY 540?",
+    "answer": "Information systems management, enterprise models of information technology, information technology and knowledge management."
+  },
+  {
+    "question": "What is the focus of INFSY 543?",
+    "answer": "INFSY 543 focuses on key aspects of E-Commerce within an organizational context including coverage of managerial issues and supporting technology."
+  },
+  {
+    "question": "Is INFSY 543 a prerequisite for any other course?",
+    "answer": "INFSY 543 is a prerequisite for INFSY 540."
+  },
+  {
+    "question": "What is the name of the course that provides a survey of E-Commerce topics and serves as a foundation for further courses on E-commerce?",
+    "answer": "INFSY 543: Electronic Commerce"
+  },
+  {
+    "question": "Is there a prerequisite for enrolling in INFSY 547?",
+    "answer": "Prerequisite: INFSY540 or permission of the Program"
+  }
+]

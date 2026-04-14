@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the course 'Univariate Linear Modeling' about?",
+    "answer": "The course 'Univariate Linear Modeling' offers an introduction to regression analysis, where a researcher uses sample data to investigate relationships and create models for predicting future values of dependent variables."
+  },
+  {
+    "question": "What is the ultimate goal of using regression analysis in the course 'Univariate Linear Modeling'?",
+    "answer": "The ultimate goal of using regression analysis in the course 'Univariate Linear Modeling' is to create a model that best fits the data, which can be used for predicting future values of dependent variables."
+  },
+  {
+    "question": "What does statistical regression involve in the context of 'Univariate Linear Modeling'?",
+    "answer": "Statistical regression in the context of 'Univariate Linear Modeling' involves methods for determining and using models that explain how a response variable relates to one or more explanatory variables."
+  },
+  {
+    "question": "What is the focus of 'Univariate Linear Modeling' course?",
+    "answer": "The focus of the 'Univariate Linear Modeling' course is on analysis of variance (ANOVA), including various designs, and understanding the methodology, motivation, assumptions, strengths, and weaknesses of widely applicable methods in this field."
+  },
+  {
+    "question": "What kind of interactions can be expected in the 'Univariate Linear Modeling' course?",
+    "answer": "The 'Univariate Linear Modeling' course is cohort-based, which means that there will be established start and end dates, and students will interact with each other throughout the course."
+  },
+  {
+    "question": "What are some computational tools used in data mining and statistical learning methods?",
+    "answer": "Some computational tools used in data mining and statistical learning methods include SAS, R, and various tools for understanding large, complex datasets."
+  },
+  {
+    "question": "What is the goal of some data mining and statistical learning methods?",
+    "answer": "The goal of some data mining and statistical learning methods is to build models to predict a quantitative or qualitative output based on a collection of inputs. In other cases, the goal is simply to find relationships and structure from data with no specific output variable."
+  },
+  {
+    "question": "What does the course 'Modeling with R' focus on?",
+    "answer": "The course 'Modeling with R' focuses on understanding the methodology, motivation, assumptions, strengths, and weaknesses of the most widely applicable methods in data mining and statistical learning fields, using the programming language R."
+  },
+  {
+    "question": "What is the focus of the 'Multivariate Methods' course?",
+    "answer": "The focus of the 'Multivariate Methods' course is on understanding and applying advanced statistical techniques for analyzing multiple variables simultaneously, such as factor analysis, cluster analysis, and multivariate regression."
+  },
+  {
+    "question": "What is the field of 'Machine Learning' about?",
+    "answer": "The field of 'Machine Learning' involves developing algorithms and statistical models that computers use to perform tasks without being explicitly programmed. It encompasses a wide range of techniques, including supervised learning, unsupervised learning, reinforcement learning, and deep learning."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I perform a basic regression analysis in Minitab for Skin cancer data with y as Mort and x as Lat?",
+    "answer": "Perform a basic regression analysis with y = Mort and x = Lat. Create a fitted line plot. To display confidence intervals for the model parameters (regression coefficients), click 'Results' in the Regression Dialog and select 'Expanded tables' for 'Display of results.'"
+  },
+  {
+    "question": "How can I perform a basic regression analysis in Minitab for Cord blood lead concentration data with y as Cord and x as Sold?",
+    "answer": "Perform a basic regression analysis with y = Cord and x = Sold. Create a fitted line plot. To display confidence intervals for the model parameters (regression coefficients), click 'Results' in the Regression Dialog and select 'Expanded tables' for 'Display of results.'"
+  },
+  {
+    "question": "How can I perform a basic regression analysis in Minitab for Height and grade point average data with y as gpa and x as height?",
+    "answer": "Perform a basic regression analysis with y = gpa and x = height. Create a fitted line plot."
+  },
+  {
+    "question": "How can I perform a basic regression analysis in Minitab for Sprinters data with y as Men200m and x as Year?",
+    "answer": "Perform a basic regression analysis with y = Men200m and x = Year. Create a fitted line plot."
+  },
+  {
+    "question": "How can I perform a basic regression analysis in Minitab for Highway sign reading distance and driver age data with y as Distance and x as Age?",
+    "answer": "Perform a basic regression analysis with y = Distance and x = Age. Create a fitted line plot. To display confidence intervals for the model parameters (regression coefficients), click 'Results' in the Regression Dialog and select 'Expanded tables' for 'Display of results.'"
+  },
+  {
+    "question": "How can I change the confidence level for the intervals in Minitab regression analysis?",
+    "answer": "Click 'Options' in the Regression Dialog to change the confidence level for the intervals."
+  },
+  {
+    "question": "How can I perform a basic regression analysis in Minitab for Handspan and height data with y as Height and x as Handspan?",
+    "answer": "Perform a basic regression analysis with y = Height and x = Handspan. Create a fitted line plot."
+  },
+  {
+    "question": "How can I perform a basic regression analysis in Minitab for Checking account deposits data with y as New and x as Size?",
+    "answer": "Perform a basic regression analysis with y = New and x = Size. Create a fitted line plot."
+  },
+  {
+    "question": "How can I conduct a lack of fit test in Minitab for regression analysis?",
+    "answer": "Conduct a lack of fit test. (Note Minitab v17 automatically recognizes replicates of data and produces a Lack of Fit test with Pure error by default.)"
+  }
+]

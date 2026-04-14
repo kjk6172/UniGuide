@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the prerequisites for graduate courses in the Master of Applied Statistics program?",
+    "answer": "A foundation of basic statistical concepts is required as a prerequisite for all graduate courses in the Master of Applied Statistics program."
+  },
+  {
+    "question": "What are the key statistical concepts and procedures reviewed in the provided materials?",
+    "answer": "The review materials cover populations and parameters, confidence intervals, hypothesis testing (including critical value and P-value approaches), chi-square analysis, tests of proportion, power analysis, and tests of independence."
+  },
+  {
+    "question": "What is the importance of understanding both the critical value approach and the P-value approach in hypothesis testing?",
+    "answer": "It is important to understand both approaches as some students may have learned only one approach while others may have learned the other. The lesson emphasizes the need to understand both for successful participation in graduate-level courses."
+  },
+  {
+    "question": "What are the learning objectives and outcomes of the provided review materials?",
+    "answer": "Upon completion of this review, students should be able to distinguish between populations and samples, parameters and statistics, understand confidence intervals, calculate a confidence interval for a population mean, conduct hypothesis tests using both critical value and P-value approaches, perform Chi-square tests of independence, determine if a test has enough power, use power analysis to calculate the number of samples required, and assess whether a sample represents the true proportion of the entire population."
+  },
+  {
+    "question": "What is the purpose of the self-assessment procedure provided in the materials?",
+    "answer": "The self-assessment procedure is designed to help students review the concepts and methods covered in the materials, determine their understanding level, and identify areas requiring improvement."
+  },
+  {
+    "question": "What does a score below 70% on the self-assessment exam suggest?",
+    "answer": "A score below 70% suggests that the concepts and procedures covered in STAT 500 have not been mastered adequately. Students are strongly encouraged to take additional coursework focusing on these foundations."
+  },
+  {
+    "question": "What is the significance of understanding the basic procedures for testing the independence of two categorical variables using a Chi-square test of independence?",
+    "answer": "Understanding this procedure is crucial as it allows students to determine if there is a significant association between two categorical variables."
+  },
+  {
+    "question": "What is power analysis and why is it important in statistical testing?",
+    "answer": "Power analysis is used to calculate the number of samples required to achieve a specified level of power. It helps determine if a test contains enough power to make a reasonable conclusion."
+  },
+  {
+    "question": "What is the purpose of the provided materials and self-assessment?",
+    "answer": "The materials are intended as an 'early warning signal' for students, providing a review of key statistical concepts and procedures. The accompanying self-assessment is designed to help students assess their understanding level and identify areas requiring improvement."
+  },
+  {
+    "question": "What is the relationship between the critical value approach and the P-value approach in hypothesis testing?",
+    "answer": "Both approaches are used in hypothesis testing, with the critical value approach determining whether the test statistic falls within a predefined critical region, while the P-value approach provides a probability that the null hypothesis is true given the observed data."
+  }
+]

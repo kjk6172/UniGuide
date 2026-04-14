@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the null hypothesis in a test for error normality?",
+    "answer": "The null hypothesis in a test for error normality states that the errors have a normal distribution."
+  },
+  {
+    "question": "What does a large p-value indicate in a test for error normality?",
+    "answer": "A large p-value indicates that it is reasonable to assume that the errors have a normal distribution."
+  },
+  {
+    "question": "How is the Anderson-Darling Test statistic calculated?",
+    "answer": "The Anderson-Darling Test statistic is given by: A^2 = -n - Σ[i=1 to n] [(2i-1)/n * (log F(e_i) + log (1-F(e_{n+1-i}))]], where F(·) is the cumulative distribution of the normal distribution."
+  },
+  {
+    "question": "What does a smaller Anderson-Darling value indicate?",
+    "answer": "A smaller Anderson-Darling value indicates that the distribution fits the data better, meaning it's more likely to have a normal distribution."
+  },
+  {
+    "question": "How is the Shapiro-Wilk Test statistic calculated?",
+    "answer": "The Shapiro-Wilk Test statistic is given by: W = [(Σ[i=1 to n] a_i * e_(i))^2] / Σ[i=1 to n] (e_i - bar(e))^2, where e_i pertains to the i'th largest value of the error terms and the a_i values are calculated using the means, variances, and covariances of the e_i."
+  },
+  {
+    "question": "What do small values of W in the Shapiro-Wilk Test indicate?",
+    "answer": "Small values of W in the Shapiro-Wilk Test will lead to the rejection of the null hypothesis, suggesting that the errors are not normally distributed."
+  },
+  {
+    "question": "How is the Ryan-Joiner Test statistic calculated?",
+    "answer": "The Ryan-Joiner Test statistic is given by: R_p = [Σ[i=1 to n] e_(i) * z_(i)] / sqrt(s^2 * (n-1) * Σ[i=1 to n] z_(i)^2), where the z_(i) values are the z-score values of the corresponding e_(i) and s^2 is the sample variance."
+  },
+  {
+    "question": "What do values of R_p closer to 1 indicate in the Ryan-Joiner Test?",
+    "answer": "Values of R_p closer to 1 indicate that the errors are normally distributed."
+  },
+  {
+    "question": "How is the Kolmogorov-Smirnov Test statistic calculated?",
+    "answer": "The Kolmogorov-Smirnov Test statistic is given by: D = max(D^+, D^-), where D^+ = max[i] [i/n - F(e_(i))], D^- = max[i] [F(e_(i)) - (i-1)/n]."
+  },
+  {
+    "question": "What does a large value of the Kolmogorov-Smirnov Test statistic indicate?",
+    "answer": "A large value of the Kolmogorov-Smirnov Test statistic indicates that there is a significant difference between the empirical cumulative distribution function of sample data and the distribution expected if the data were normal, suggesting that the errors are not normally distributed."
+  }
+]

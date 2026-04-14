@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named HCDD 411: Distributed-Object Computing"
+  },
+  {
+    "question": "How many credits does this course offer?",
+    "answer": "This course offers 3 credits."
+  },
+  {
+    "question": "What is the maximum number of credits for this course?",
+    "answer": "The maximum number of credits for this course is also 3."
+  },
+  {
+    "question": "What degree program is IST 411 an elective for?",
+    "answer": "IST 411 is an elective course for the Baccalaureate degree program in Information Sciences and Technology."
+  },
+  {
+    "question": "What topics does this course cover?",
+    "answer": "This course covers the fundamental concepts of distributed-object computing, client/server computing, design, development, deployment of distributed systems, management of distributed systems, and relationships between organizational processes and information-system architectures."
+  },
+  {
+    "question": "What is the purpose of IST 411?",
+    "answer": "The purpose of IST 411 is to provide students with a broad understanding of the fundamental concepts of distributed objects and distributed-computing architectures, the ability to apply these concepts to real-world applications, and the ability to design, develop, deploy, and maintain distributed applications."
+  },
+  {
+    "question": "What prerequisite is enforced for this course at enrollment?",
+    "answer": "The enforced prerequisite at enrollment for this course is a grade of C or better in IST 311 or HCDD 311."
+  },
+  {
+    "question": "Who may take IST 411 to fulfill option requirements?",
+    "answer": "Students completing the Systems Development Option may take this course to fulfill option requirements."
+  },
+  {
+    "question": "What is the importance of IST 411 for students in the Systems Development Option?",
+    "answer": "For students in the Systems Development Option, IST 411 is important as it allows them to fulfill option requirements."
+  },
+  {
+    "question": "What real-world applications are covered in this course?",
+    "answer": "This course covers real-world computing applications that utilize distributed-object computing and client/server computing."
+  }
+]

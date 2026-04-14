@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is one serving of fruits and vegetables according to the Dietary Guidelines for Americans 2010?",
+    "answer": "One serving of fruits and vegetables is: 1 medium fruit, ½ cup of chopped, canned or cooked fruit, ¼ cup of dried fruit, 1 cup of raw leafy greens, ½ cup of raw or cooked vegetables, or ½ cup of 100% fruit or vegetable juice."
+  },
+  {
+    "question": "What are the recommendations for consuming fruit juice by the American Academy of Pediatrics?",
+    "answer": "The American Academy of Pediatrics recommends not giving juice to infants younger than 12 months, limiting juice to 4 oz per day in children under 4 years old, limiting juice to 4-6 oz per day in children 4-6 years old, and limiting juice to 8 oz per day in children and adolescents 7 years and older. They also state that fruit juice offers no nutritional benefits over whole fruits."
+  },
+  {
+    "question": "What percentage of a person's plate should be fruits and vegetables according to the United States Department of Agriculture?",
+    "answer": "The United States Department of Agriculture recommends that half of a person's plate should be fruits and vegetables."
+  },
+  {
+    "question": "What is considered recreational screen time according to the American Academy of Pediatrics?",
+    "answer": "Recreational screen time refers to free time spent sitting or reclining in front of televisions, computers, tablets, and similar screens."
+  },
+  {
+    "question": "What are the recommendations for screen time by the American Academy of Pediatrics?",
+    "answer": "The American Academy of Pediatrics provides the following recommendations: No screen time for children under 2 years of age, less than 2 hours per day of screen time for children and adolescents 2 years of age and older."
+  },
+  {
+    "question": "What is physical activity according to the context provided?",
+    "answer": "Physical activity is any movement of the body that raises one's heart rate above resting. Structured physical activities are planned, and unstructured physical activities are free-play."
+  },
+  {
+    "question": "What are the recommendations for structured and unstructured physical activities for children 5 years and younger according to the National Association for Sport and Physical Education?",
+    "answer": "For infants under 12 months of age, they should engage in structured and unstructured physical activities each day that are devoted to exploring movement and developing motor skills. Toddlers ages 12 to 36 months should engage in structured physical activities for at least 30 minutes per day plus unstructured physical activities for at least 60 minutes (and up to several hours) per day."
+  },
+  {
+    "question": "What is the conclusion of researchers from the Robert Wood Johnson Foundation Healthy Eating Research program regarding sweetened beverages?",
+    "answer": "Researchers from the Robert Wood Johnson Foundation Healthy Eating Research program made the following conclusion: Reducing sweetened beverage intake ‘would have no negative effect on children's health and would reduce the risk of childhood obesity and many other health problems, including type 2 diabetes, poor nutrition, excess caffeine consumption and dental decay.'"
+  },
+  {
+    "question": "What are moderate- or vigorous-intensity aerobic physical activities?",
+    "answer": "Moderate and vigorous aerobic activities make a person's heart, lungs, and muscles work noticeably harder. Examples include bicycling, swimming, and playing chasing games like tag."
+  },
+  {
+    "question": "What are the recommendations for physical activity by children and adolescents ages 6 to 17 years?",
+    "answer": "Children and adolescents ages 6 to 17 years should engage in 1 hour of physical activity per day. Most of the 1 hour should be moderate- or vigorous-intensity aerobic physical activities, muscle-strengthening physical activities should be included at least 3 days per week, and bone-strengthening physical activities should be included at least 3 days per week."
+  }
+]

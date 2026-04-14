@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I access a core facility at Millennium Science Complex?",
+    "answer": "First, contact the Core Facility. A technical expert will determine if your needs can be met by the facility and guide you through the process."
+  },
+  {
+    "question": "Which facilities are available at Millennium Science Complex?",
+    "answer": "The facilities include Materials Characterization Lab (MCL), Nanofabrication Lab, and 2D Crystal Consortium (2DCC)."
+  },
+  {
+    "question": "How do I register for LEO (Laboratory Equipment Operations) system?",
+    "answer": "Go to leocores.psu.edu, sign in using the PSU Microsoft Login, complete the brief registration form, and submit it."
+  },
+  {
+    "question": "What information do I need for LEO Registration?",
+    "answer": "You'll need your access ID, cost collector number to be charged, faculty advisor or supervisor's access ID, billing contact access ID, and optionally a general ledger code if the cost collector is an ARL fabrication cost collector."
+  },
+  {
+    "question": "Where can I find safety training for working in labs at Penn State?",
+    "answer": "Go to Penn State's Environmental Health and Safety website, scroll down to the LABORATORY AND RESEARCH SAFETY section, and choose 'Initial Laboratory and Research Safety Training - University Park.'"
+  },
+  {
+    "question": "What should I do after completing initial safety training?",
+    "answer": "Complete any additional EHS training as needed, and complete core specific training requirements as directed by your technical point of contact."
+  },
+  {
+    "question": "Where can users of Nanofab find training materials and resources?",
+    "answer": "Visit the Nanofab Knowledgebase (requires PSU login)."
+  },
+  {
+    "question": "How can users of MCL request training?",
+    "answer": "Discuss the need for training with their technical point of contact. New training requests can be submitted via the MCL Intake Form."
+  },
+  {
+    "question": "How do I request access to the Millennium Science Complex (MSC)?",
+    "answer": "Submit a Building Access Request."
+  },
+  {
+    "question": "Where can I find assistance for LEO-related issues or questions?",
+    "answer": "Contact LEOHelp@psu.edu."
+  }
+]

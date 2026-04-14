@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where is the Penn State Undergraduate Admissions office located?",
+    "answer": "Penn State Undergraduate Admissions is located at Shields Building Lobby, 664 Curtin Road, University Park, PA 16802"
+  },
+  {
+    "question": "What are the contact details for Penn State Undergraduate Admissions?",
+    "answer": "Phone: 1-814-863-0000, Email: admissions@psu.edu"
+  },
+  {
+    "question": "Who is the recruiter for Alabama, Arkansas, Georgia, Florida, Louisiana, and Mississippi?",
+    "answer": "Katie Immel (southeast@psu.edu)"
+  },
+  {
+    "question": "Who is the recruiter for Alaska, Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Utah, Washington, and Wyoming?",
+    "answer": "Katie Immel (western@psu.edu)"
+  },
+  {
+    "question": "Who is the recruiter for California, Hawaii, and Nevada?",
+    "answer": "Ysabel Sarte (capsu@psu.edu)"
+  },
+  {
+    "question": "Who is the recruiter for Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont?",
+    "answer": "Sloane Feldman (newengland@psu.edu)"
+  },
+  {
+    "question": "Who is the recruiter for District of Columbia, Delaware, Maryland, Virginia, and West Virginia?",
+    "answer": "Brett Hoffman (midatlantic@psu.edu)"
+  },
+  {
+    "question": "Who is the recruiter for Illinois, Indiana, Iowa, Michigan, Minnesota, North Dakota, South Dakota, and Wisconsin?",
+    "answer": "Emily Hauch (midwest@psu.edu)"
+  },
+  {
+    "question": "Who is the recruiter for Kansas, Missouri, Nebraska, Oklahoma, Puerto Rico, and Texas?",
+    "answer": "Henry Matute (txpsu@psu.edu)"
+  },
+  {
+    "question": "Who is the recruiter for Kentucky, North Carolina, Ohio, South Carolina, Tennessee, and Upstate New York?",
+    "answer": "Katie Immel (ohpsu@psu.edu)"
+  }
+]

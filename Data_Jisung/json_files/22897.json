@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I sign in to my LinkedIn account?",
+    "answer": "You can sign in by entering your email or phone number, password, and clicking 'Sign in'."
+  },
+  {
+    "question": "What is the process for signing in with Apple on LinkedIn?",
+    "answer": "To sign in with Apple, you need to click on the 'Sign in with Apple' option during the sign-in process. This will allow you to use your Apple ID to log into LinkedIn."
+  },
+  {
+    "question": "What is a passkey and how can I use it for signing in?",
+    "answer": "Passkey is a new authentication method that allows you to sign in using a device-specific code instead of a password. To use this, you need to have the LinkedIn app installed on your device and follow the prompts during the sign-in process."
+  },
+  {
+    "question": "What happens if I forget my LinkedIn password?",
+    "answer": "If you forget your password, you can click on 'Forgot password?' to reset it. LinkedIn will send a one-time link to your primary email address, which you need to click to reset your password."
+  },
+  {
+    "question": "What is the 'Keep me logged in' option during sign-in?",
+    "answer": "The 'Keep me logged in' option allows LinkedIn to remember your login details so that you don't have to enter them every time you visit the site."
+  },
+  {
+    "question": "What happens when I click on 'Show' during sign-in?",
+    "answer": "Clicking on 'Show' will reveal any hidden characters in your password field, making it easier for you to see if you've entered your password correctly."
+  },
+  {
+    "question": "What is the purpose of the 'Resend email' option during password recovery?",
+    "answer": "The 'Resend email' option allows you to request another one-time link to be sent to your primary email address if you didn't receive the initial email during password recovery."
+  },
+  {
+    "question": "What are the agreements I need to agree to before joining LinkedIn?",
+    "answer": "Before joining LinkedIn, you need to agree to their User Agreement, Privacy Policy, and Cookie Policy. These agreements outline the terms of use, privacy guidelines, and cookie usage on LinkedIn."
+  },
+  {
+    "question": "What happens when I click 'Join now' on LinkedIn?",
+    "answer": "Clicking 'Join now' will start the registration process for a new LinkedIn account. You'll be asked to provide some personal information and agree to LinkedIn's terms and policies."
+  },
+  {
+    "question": "What does it mean when LinkedIn says they've emailed a one-time link to my primary email address?",
+    "answer": "When LinkedIn says they've emailed a one-time link to your primary email address, it means that they have sent you an email with a special link. By clicking this link, you can instantly sign in to your LinkedIn account."
+  }
+]

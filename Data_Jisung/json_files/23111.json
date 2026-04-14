@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides interactive features and functionalities that are not available without it."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some parts of the website may not function properly or at all, preventing the user from continuing to use x.com."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The Help Center on x.com lists the supported browsers, but specific details were not provided in the context."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may cause issues on x.com by interfering with its functionality or features."
+  },
+  {
+    "question": "How can one resolve issues caused by privacy-related extensions on x.com?",
+    "answer": "To resolve issues caused by privacy-related extensions, users should disable them and try accessing x.com again."
+  },
+  {
+    "question": "Who owns the rights to x.com?",
+    "answer": "X Corp. holds the copyright for x.com as stated in their Terms of Service, Privacy Policy, Cookie Policy, Imprint, Ads info, and Copyright notice."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message on x.com is a generic error message that appears when there are issues with the website, encouraging users to try again."
+  },
+  {
+    "question": "What should users do if they encounter an error while using x.com?",
+    "answer": "Users should try again if they encounter an error while using x.com, as suggested by the 'Try again' button."
+  },
+  {
+    "question": "Is it possible to use x.com without JavaScript?",
+    "answer": "It is not possible to use x.com effectively without enabling JavaScript due to its reliance on interactive features and functionalities."
+  },
+  {
+    "question": "What information can users find in the Help Center on x.com?",
+    "answer": "Users can find various types of information in the Help Center on x.com, including details about supported browsers, troubleshooting tips, and policies related to privacy, cookies, imprint, ads, and copyright."
+  }
+]

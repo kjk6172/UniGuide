@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities of the website."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some parts of x.com may not function properly or at all, prompting a message to enable JavaScript or switch to a supported browser."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The Help Center on x.com lists the supported browsers, but the specific details were not provided in the context."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may cause issues on x.com, potentially preventing some features from working correctly."
+  },
+  {
+    "question": "How can I resolve the issue of privacy-related extensions causing problems on x.com?",
+    "answer": "To resolve this issue, you should disable the problematic privacy-related extensions and try accessing x.com again."
+  },
+  {
+    "question": "What is the policy regarding cookies on x.com?",
+    "answer": "The specific details about cookie policy on x.com were not provided in the context, but you can find more information in the Cookie Policy section of their Help Center."
+  },
+  {
+    "question": "Who owns x.com?",
+    "answer": "X Corp is the owner of x.com, as stated on their Terms of Service and Privacy Policy pages."
+  },
+  {
+    "question": "What should I do if I encounter an error while using x.com?",
+    "answer": "If you encounter an error while using x.com, you can try again to see if the issue resolves itself. If not, you may want to seek assistance from their Help Center or contact their support team."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message on x.com is a generic error message that appears when there are issues with the website, prompting users to try again."
+  },
+  {
+    "question": "What does the 'Try again' button do on x.com?",
+    "answer": "The 'Try again' button on x.com allows you to refresh the page and attempt to access the website again after encountering an error."
+  }
+]

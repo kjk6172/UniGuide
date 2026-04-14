@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where is the Neuromorphic Computing Lab located?",
+    "answer": "The Neuromorphic Computing Lab is located in the School of Electrical Engineering and Computer Science at The Pennsylvania State University."
+  },
+  {
+    "question": "Who directs the Neuromorphic Computing Lab?",
+    "answer": "Prof. Abhronil Sengupta directs the Neuromorphic Computing Lab."
+  },
+  {
+    "question": "What are the lab's affiliations?",
+    "answer": "The lab is also affiliated with the Materials Research Institute (MRI) and Center for Artificial Intelligence Foundations and Engineered Systems (CAFE) at Penn State."
+  },
+  {
+    "question": "What is the mission of the Neuromorphic Computing Lab?",
+    "answer": "The mission of the lab is to create a new type of computer that can proactively interpret and learn from data, solve unfamiliar problems using what it has learned, and operate with the energy efficiency of the human brain."
+  },
+  {
+    "question": "What inter-disciplinary perspectives does the lab employ?",
+    "answer": "The lab acknowledges current and past support from various divisions of the National Science Foundation, including CCF, ECCS, and BCS. It also employs a highly inter-disciplinary perspective across the computing stack that combines knowledge from devices and circuits to machine learning and computational neuroscience."
+  },
+  {
+    "question": "What are some of the lab's current and past supporters?",
+    "answer": "The lab acknowledges current and past support from the National Science Foundation, NSF CAREER program, NSF EFRI Program on Brain-Inspired Dynamics for Engineering Energy-Efficient Circuits and Artificial Intelligence (BRAID), NSF IUCRC Center for Advanced Electronics Through Machine Learning, Army Research Office Early Career Program, Department of Energy, Sandia National Labs, Intel Neuromorphic Research Community, Meta Reality Labs, BrainChip, Oracle for Research, and Quantum Ventura."
+  },
+  {
+    "question": "Who are the corporate sponsors and collaborators of the lab?",
+    "answer": "The lab's corporate sponsors (including in-kind support) and collaborators include Sandia National Labs, Intel Neuromorphic Research Community, Meta Reality Labs, BrainChip, Oracle for Research, and Quantum Ventura."
+  },
+  {
+    "question": "What is the goal of achieving machine intelligence with brain-scale efficiency?",
+    "answer": "Achieving machine intelligence with brain-scale efficiency will be enabled by an end-to-end research effort ranging from sensory processing to neuromimetic hardware and associated learning methodologies."
+  },
+  {
+    "question": "What is the US Nanotechnology-Inspired Grand Challenge for Future Computing?",
+    "answer": "The US Nanotechnology-Inspired Grand Challenge for Future Computing is a challenge to create a new type of computer that can proactively interpret and learn from data, solve unfamiliar problems using what it has learned, and operate with the energy efficiency of the human brain."
+  },
+  {
+    "question": "What does the lab believe will enable machine intelligence with brain-scale efficiency?",
+    "answer": "The lab believes achieving machine intelligence with brain-scale efficiency will be enabled by an end-to-end research effort ranging from sensory processing to neuromimetic hardware and associated learning methodologies."
+  }
+]

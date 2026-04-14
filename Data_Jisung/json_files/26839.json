@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What does the scatterplot suggest about the relationship between height and grade point average?",
+    "answer": "The plot suggests that there is almost no relationship whatsoever. The estimated slope is almost 0."
+  },
+  {
+    "question": "How can we answer the research question using a t-test?",
+    "answer": "We can answer the research question using the P-value of the t-test for testing the null hypothesis (\\(H_{0} \\colon \\beta_{1} = 0\\)) against the alternative hypothesis (\\(H_{A} \\colon \\beta_{1} ≠ 0\\))."
+  },
+  {
+    "question": "What is the P-value of the t-test for 'height' in this case?",
+    "answer": "The P-value of the t-test for 'height' is 0.761."
+  },
+  {
+    "question": "What conclusion can be drawn from the P-value of the t-test for 'height'?",
+    "answer": "There is not enough statistical evidence to conclude that the slope is not 0. We conclude that there is no linear relationship between height and grade point average."
+  },
+  {
+    "question": "What does the F-test tell us about the relationship between height and grade point average?",
+    "answer": "The F-test similarly tells us that there is insufficient statistical evidence to conclude that there is a linear relationship between height and grade point average."
+  },
+  {
+    "question": "What is the total sum of squares in this case?",
+    "answer": "The total sum of squares, which quantifies how much the observed grade point averages vary if you don't take into account height, is \\\\sum_{i=1}^{n}(y_i-\\bar{y})^2 =9.7331\\."
+  },
+  {
+    "question": "What is the regression sum of squares in this case?",
+    "answer": "The regression sum of squares, which quantifies how far the estimated regression line is from the no relationship line, is \\\\sum_{i=1}^{n}(\\hat{y}_i-\\bar{y})^2 =0.0276\\."
+  },
+  {
+    "question": "What is the error sum of squares in this case?",
+    "answer": "The error sum of squares, which quantifies how much the data points vary around the estimated regression line, is \\\\sum_{i=1}^{n}(y_i-\\hat{y}_i)^2 =9.7055\\."
+  },
+  {
+    "question": "What does the sums of squares illustrate in this case?",
+    "answer": "We have illustrated that the total variation in the observed grade point averages (9.7331) is the sum of two parts — variation 'due to' height (0.0276) and variation due to random error (9.7055). Unlike the last example, most of the variation in the observed grade point averages is just due to random error."
+  }
+]

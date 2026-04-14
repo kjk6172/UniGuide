@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the title of the lesson covered in Software Help 11?",
+    "answer": "The title of the lesson covered in Software Help 11 is not explicitly stated, but it seems to be related to Influential Points based on the subsequent page title."
+  },
+  {
+    "question": "What is the name of the zip file containing all the data sets used in this lesson?",
+    "answer": "The name of the zip file containing all the data sets used in this lesson is STAT501_Lesson11.zip."
+  },
+  {
+    "question": "What are the names of the text files included in the lesson?",
+    "answer": "The text files included in the lesson are hospital_infct_03.txt, influence1.txt, influence2.txt, influence3.txt, influence4.txt."
+  },
+  {
+    "question": "What procedures does this lesson cover for Minitab and R?",
+    "answer": "The content does not provide specific details about the procedures covered in this lesson for Minitab and R. However, it is mentioned that the next two pages will cover these commands."
+  },
+  {
+    "question": "Is there a link to download the data sets used in this lesson?",
+    "answer": "Yes, a zip file named STAT501_Lesson11.zip containing all the data sets used in this lesson can be found on the website."
+  },
+  {
+    "question": "What is the title of the subsequent page after Software Help 11?",
+    "answer": "The title of the subsequent page after Software Help 11 is Minitab Help 11: Influential Points."
+  },
+  {
+    "question": "Is there any information about the summary of the lesson in Software Help 11?",
+    "answer": "Yes, there is a link to a page titled '11.8 - Summary' which presumably provides a summary of the lesson."
+  },
+  {
+    "question": "What is the purpose of the text files influence1.txt through influence4.txt?",
+    "answer": "The purpose of the text files influence1.txt through influence4.txt is not explicitly stated, but they are likely data sets used in the procedures covered in this lesson."
+  },
+  {
+    "question": "What is the name of the hospital infection data set used in this lesson?",
+    "answer": "The name of the hospital infection data set used in this lesson is hospital_infct_03.txt."
+  }
+]

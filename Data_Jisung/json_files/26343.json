@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Who was C. R. Rao and what was his significance in the field of statistics?",
+    "answer": "C. R. Rao was one of the most influential statisticians of the 20th and 21st centuries. He held the Eberly Chair in Statistics at Penn State University from 1988 to 2001 and later served as Holder Emeritus of the Eberly Chair. His pioneering contributions include the Cramér-Rao inequality and Rao-Blackwell theorem, for which he was awarded the International Prize in Statistics—often described as the ‘Nobel Prize of Statistics' in 2023."
+  },
+  {
+    "question": "What is the C. R. and Bhargavi Rao Prize?",
+    "answer": "The C. R. and Bhargavi Rao Prize honors outstanding and influential innovations in the theory and practice of mathematical statistics, international leadership in directing statistical research, and pioneering contributions by a recognized leader in the field. It is awarded every odd-numbered year by the Department of Statistics at Penn State University."
+  },
+  {
+    "question": "Who won the C. R. and Bhargavi Rao Prize in 2025?",
+    "answer": "The winner of the C. R. and Bhargavi Rao Prize in 2025 has not been announced yet."
+  },
+  {
+    "question": "Who is Trevor Hastie, and what are his contributions to statistics?",
+    "answer": "Trevor Hastie is the John A. Overdeck Professor of Statistics at Stanford University. He is known for his research in applied statistics, particularly in the fields of statistical modeling, bioinformatics, and machine learning. His main research contributions have been in applied statistics; he has published over 200 articles and written six books in this area."
+  },
+  {
+    "question": "What is UniLasso, and what are its advantages?",
+    "answer": "UniLasso is a novel statistical method for sparse regression. It preserves the signs of the univariate coefficients and leverages their magnitude, making it attractive for stability and interpretation of the model. Through comprehensive simulations and applications to real-world datasets, UniLasso outperforms Lasso in various settings, particularly in terms of sparsity and model interpretability."
+  },
+  {
+    "question": "Who is Martin Wainwright, and what was his Krishnaiah Lecture about?",
+    "answer": "Martin Wainwright is a researcher in statistics. His Krishnaiah Lecture at Penn State University was titled ‘New Frontiers in Statistical Prediction: Surrogate Training and Risk Prediction', discussing recent progress at the frontier of statistical prediction, including a surrogate training method that can address bias and mis-calibration."
+  },
+  {
+    "question": "Who is Hui Zou, and what was his Khatri Lecture about?",
+    "answer": "Hui Zou is a researcher at the University of Minnesota. His Khatri Lecture at Penn State University was titled ‘High-Dimensional Clustering via a Latent Transformation Mixture Model', discussing a novel CESME model for more robust off-the-shelf clustering for high-dimensional data."
+  },
+  {
+    "question": "Who is Will Fithian, and what was his talk about?",
+    "answer": "Will Fithian gave a talk titled ‘Estimating the FDR of Variable Selection' at the 2025 Rao Prize Conference. He introduced a generic estimator for the false discovery rate of any model selection procedure in common statistical modeling settings."
+  },
+  {
+    "question": "Who is Zijun Gao, and what was his talk about?",
+    "answer": "Zijun Gao gave a talk titled ‘Trustworthy Assessment of Heterogeneous Treatment Effect Estimator via Analysis of Relative Error' at the 2025 Rao Prize Conference. He proposed incorporating uncertainty quantification into HTE estimator comparisons and suggested shifting the focus to the estimation and inference of the relative error between methods."
+  },
+  {
+    "question": "Who is Jia Li, and what was his talk about?",
+    "answer": "Jia Li gave a talk titled ‘Canonical Variates in the Wasserstein Metric Space' at the 2025 Rao Prize Conference. He considered the classification of instances characterized by distributions over a vector space rather than single points, leveraging the Wasserstein metric for distance between these distributions."
+  }
+]

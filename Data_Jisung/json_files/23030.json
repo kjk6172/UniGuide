@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is Geography 865?",
+    "answer": "Geography 865 is an elective course in the Penn State Professional Masters in Geographic Information Systems. It teaches students to use cloud and server GIS resources to solve problems for which geospatial data is an integral element."
+  },
+  {
+    "question": "What are the three cloud service models covered in this course?",
+    "answer": "The course covers Infrastructure services, Platform services, and Software services."
+  },
+  {
+    "question": "What will students learn to do with cloud services in this course?",
+    "answer": "Students will learn to set up cloud services for creating maps, managing spatial data, and processing spatial data."
+  },
+  {
+    "question": "What textbook is recommended for this course?",
+    "answer": "The Cloud at Your Service"
+  },
+  {
+    "question": "What are the major assignments in this course?",
+    "answer": "Major assignments include class participation, weekly assignments, a term project, and short quizzes."
+  },
+  {
+    "question": "What is the role of Amazon Web Services (AWS) in this course?",
+    "answer": "Several lessons in this course utilize AWS. Students are required to create regular accounts at AWS and pay any costs directly."
+  },
+  {
+    "question": "What are the prerequisites for this course?",
+    "answer": "There are no prerequisites for this course."
+  },
+  {
+    "question": "What is expected from students in terms of effort and communication?",
+    "answer": "Students are expected to keep up with the class schedule, communicate with the instructors and fellow students, and spend an average of 10 – 12 hours per week on course work."
+  },
+  {
+    "question": "What is the term project for this course?",
+    "answer": "The term project for this course involves making a cloud and server GIS application of your own devising."
+  },
+  {
+    "question": "What are some examples of SaaS providers for GIS and mapping mentioned in the course?",
+    "answer": "Examples of SaaS providers for GIS and mapping include Mapbox and CARTO."
+  }
+]

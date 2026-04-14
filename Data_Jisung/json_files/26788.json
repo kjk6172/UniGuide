@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the lesson about in Lesson 25?",
+    "answer": "Lesson 25 is about the Power of a Statistical Test."
+  },
+  {
+    "question": "What does it mean for a hypothesis test to be powerful?",
+    "answer": "A powerful hypothesis test is one that has a high probability of correctly rejecting a false null hypothesis and correctly accepting a true alternative hypothesis."
+  },
+  {
+    "question": "How can we ensure that the hypothesis test we are conducting has high power?",
+    "answer": "We can determine the sample size necessary to ensure that our hypothesis test has high power."
+  },
+  {
+    "question": "What is discussed in Section of Lesson 25?",
+    "answer": "In Section of Lesson 25, they discuss how to quantify the quality of a hypothesis test and determine the sample size necessary for a powerful hypothesis test."
+  },
+  {
+    "question": "What is covered in 24.4 - Two or More Parameters?",
+    "answer": "24.4 - Two or More Parameters is a previous section that covers statistical tests involving two or more parameters."
+  },
+  {
+    "question": "What is the next topic after Lesson 25: Power of a Statistical Test?",
+    "answer": "The next topic after Lesson 25 is 25.1 - Definition of Power."
+  },
+  {
+    "question": "What is the purpose of conducting a hypothesis test?",
+    "answer": "The purpose of conducting a hypothesis test is to make informed decisions based on data, by testing a specific claim or hypothesis about a population."
+  },
+  {
+    "question": "Why is it important to ensure that a hypothesis test is powerful?",
+    "answer": "It's important to ensure that a hypothesis test is powerful because it increases the chances of correctly identifying significant results and making accurate conclusions based on the data."
+  },
+  {
+    "question": "What information can be found in the Breadcrumb of Lesson 25?",
+    "answer": "The Breadcrumb of Lesson 25 provides contextual information, including the title of the lesson and its position within the course."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the recommended curricular plan for SoDA majors not studying abroad during their first semester?",
+    "answer": "The recommended curricular plan for SoDA majors not studying abroad during their first semester includes MATH 110 or 140, CMPSC 121, PL SC 010, PL SC 001, GEN ED (ENG 015), and a total of 13/16 credits."
+  },
+  {
+    "question": "What is the prerequisite for MATH 111 or 141?",
+    "answer": "The prerequisite for MATH 111 or 141 is MATH 110/140."
+  },
+  {
+    "question": "What courses are required during the second semester of the recommended curricular plan for SoDA majors not studying abroad?",
+    "answer": "The courses required during the second semester include MATH 111 or 141, CMPSC 122, IST 210, PL SC Intro {3, 7. 14, 17}, PL SC 309, and a total of 16/16 credits."
+  },
+  {
+    "question": "What is the prerequisite for MATH 220?",
+    "answer": "The prerequisite for MATH 220 is MATH 140."
+  },
+  {
+    "question": "What courses are required during the third semester of the recommended curricular plan for SoDA majors not studying abroad?",
+    "answer": "The courses required during the third semester include SODA 308, MATH 220, CMPSC 221, PL SC Course W, STAT 184, and a total of 11/15 credits."
+  },
+  {
+    "question": "What is the prerequisite for DS 220?",
+    "answer": "The prerequisite for DS 220 is IST 210 and PL SC 309."
+  },
+  {
+    "question": "What courses are required during the fifth semester of the recommended curricular plan for SoDA majors not studying abroad?",
+    "answer": "The courses required during the fifth semester include DS 310, STAT 380, PL SC 400 Analysis, Ethics (GH), and a total of 12/15 credits."
+  },
+  {
+    "question": "What is the prerequisite for DS 310?",
+    "answer": "The prerequisite for DS 310 is DS 220 and STAT 318."
+  },
+  {
+    "question": "What courses are required during the seventh semester of the recommended curricular plan for SoDA majors not studying abroad?",
+    "answer": "The courses required during the seventh semester include Advanced Analytics, PL SC 400 Analysis, DS 300 Data privacy, and a total of 9/15 credits."
+  },
+  {
+    "question": "What is the prerequisite for SODA 496 Capstone Experience?",
+    "answer": "The prerequisite for SODA 496 Capstone Experience is PL SC 309, SO DA 308, DS 310, 320, 330; STAT 380."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the formula to calculate the sample size necessary for estimating a population mean with a given confidence level and error?",
+    "answer": "The formula is: n = (z^2_{\\alpha/2})s^2/\\epsilon^2"
+  },
+  {
+    "question": "What is the maximum error of the estimate typically called?",
+    "answer": "It is typically called the maximum error of the estimate or \\epsilon"
+  },
+  {
+    "question": "How can you obtain an estimate of the population variance s^2?",
+    "answer": "You can often get s^2 from the scientific literature, by conducting a small pilot study on 5-10 people, or by using what we know about the Empirical Rule"
+  },
+  {
+    "question": "What is the formula to determine s in the Empirical Rule?",
+    "answer": "s = (Range)/4 = (Max - Min)/4, where Range captures 95% of the measurements"
+  },
+  {
+    "question": "How does the confidence level affect the necessary sample size?",
+    "answer": "As the confidence level increases, the necessary sample size also increases because the Z-value in the formula increases"
+  },
+  {
+    "question": "How does the error affect the necessary sample size?",
+    "answer": "As the error decreases, the necessary sample size increases because the error term appears in the denominator of the formula"
+  },
+  {
+    "question": "How does the sample standard deviation affect the necessary sample size?",
+    "answer": "As the sample standard deviation increases, the necessary sample size also increases because it appears in the numerator of the formula"
+  },
+  {
+    "question": "What is the relationship between t-distribution and the standard normal distribution as n increases?",
+    "answer": "As n increases, the t-distribution approaches the standard normal distribution"
+  },
+  {
+    "question": "How many adult Americans should a researcher sample to estimate the mean systolic blood pressure with 95% confidence and error no larger than 3 mm Hg if s^2 = 10^2?",
+    "answer": "43 people"
+  },
+  {
+    "question": "What is the necessary sample size for various errors and confidence levels when s^2 = 8^2?",
+    "answer": "For 90%, 95%, and 99% confidence levels, the necessary sample sizes are 174, 246, and 425 respectively, for an error of 1 mm Hg. For an error of 3 mm Hg, they are 20, 28, and 48 respectively. For an error of 5 mm Hg, they are 7, 10, and 17 respectively."
+  }
+]

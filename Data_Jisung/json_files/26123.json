@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the minimum technical requirement for Penn State World Campus courses?",
+    "answer": "Visit the Penn State World Campus Technical Requirements page to see the minimum technical requirements for their courses."
+  },
+  {
+    "question": "Where can I find the minimum technical requirements for individual statistical software packages?",
+    "answer": "Please visit the technical support pages of the individual vendors."
+  },
+  {
+    "question": "What is encouraged for students before the beginning of classes regarding computer and browser requirements?",
+    "answer": "Students are strongly encouraged to download, install, and test computer and browser requirements prior to the beginning of classes."
+  },
+  {
+    "question": "For courses using Proctored Exams, what devices are not compatible with Honorlock?",
+    "answer": "Tablets, Chromebook, cell phones, iPads, and Walmart Branded Camera (Onn) are not compatible with Honorlock."
+  },
+  {
+    "question": "What are the operating system requirements for a desktop computer or laptop to be compatible with Honorlock?",
+    "answer": "The required operating systems are Windows 10 or 11, MacOSX 10.14 and higher, and ChromeOS 93 and higher."
+  },
+  {
+    "question": "What are the internet speed requirements for a connection to network with Honorlock?",
+    "answer": "The required internet speed is at least 1.5 Mbps download speed and 750 Sbps upload. Hot spots are not recommended."
+  },
+  {
+    "question": "What browser version and extension are required for Honorlock?",
+    "answer": "Chrome Browser version 93 or higher with pop-up blocker disabled and the installed Honorlock Chrome Extension."
+  },
+  {
+    "question": "How can I contact Honorlock support?",
+    "answer": "You can reach Honorlock support via phone at 1 (844) 243-2500, email at support@honorlock.com, or live chat by clicking on the live chat link located at the bottom right corner of your Canvas exam page."
+  },
+  {
+    "question": "What happens after installing the Honorlock Chrome Extension?",
+    "answer": "Once you install the extension, you get the protection and ease of simply logging into your school's learning management system and getting started."
+  },
+  {
+    "question": "Is there a pre-test checklist with Honorlock?",
+    "answer": "Yes, Honorlock will walk you through a quick 60-second pre-test checklist to make sure you're ready to go."
+  }
+]

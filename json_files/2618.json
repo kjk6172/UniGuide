@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in a browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in a browser is necessary to decode the email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "What does 'Email Protection' mean on the given context?",
+    "answer": "Email Protection refers to the feature provided by Cloudflare that hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID in the given context?",
+    "answer": "Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network, which can be used for troubleshooting and debugging."
+  },
+  {
+    "question": "What does 'Your IP' mean in the given context?",
+    "answer": "In this context, 'Your IP' refers to the Internet Protocol address of the device accessing the Cloudflare-protected website."
+  },
+  {
+    "question": "What is the purpose of the link 'Click to reveal' in the given context?",
+    "answer": "The link 'Click to reveal' allows users to view their IP address, which is typically hidden for privacy reasons."
+  },
+  {
+    "question": "Who provides 'Performance & security by Cloudflare' in the given context?",
+    "answer": "Cloudflare provides 'Performance & security' services on the website mentioned in the context."
+  },
+  {
+    "question": "What does it mean to have a website protected by Cloudflare?",
+    "answer": "Having a website protected by Cloudflare means that the website is using Cloudflare's services to improve its performance and security, including hiding email addresses from malicious bots."
+  },
+  {
+    "question": "What does '8.46.37.141' represent in the given context?",
+    "answer": "In this context, '8.46.37.141' represents the IP address of the device accessing the Cloudflare-protected website."
+  }
+]

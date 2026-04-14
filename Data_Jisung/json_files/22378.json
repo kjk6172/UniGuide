@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thus protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to websites by hiding email addresses, decoding e-mail addresses when JavaScript is enabled, and protecting websites from malicious bots."
+  },
+  {
+    "question": "Why was I unable to access the email address psu.edu?",
+    "answer": "The email address psu.edu was hidden on a website protected by Cloudflare to keep it from being accessed by malicious bots."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on websites protected by Cloudflare?",
+    "answer": "JavaScript must be enabled in your browser to decode the e-mail addresses hidden on websites protected by Cloudflare."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It is a statement indicating that the website provides performance and security enhancements through Cloudflare's services."
+  },
+  {
+    "question": "What is the purpose of the 'Your IP:' section on the page?",
+    "answer": "The 'Your IP:' section displays your IP address, which can be clicked to reveal it."
+  },
+  {
+    "question": "What does the 'Cloudflare Ray ID' represent?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a request that Cloudflare processes. It helps in debugging and identifying issues with the service."
+  },
+  {
+    "question": "How can I find out my IP address?",
+    "answer": "You can find out your IP address by visiting a website that displays it, such as the one you encountered while trying to access the email address psu.edu."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How can I find out when I can schedule for next semester?",
+    "answer": "Your scheduling date will be posted in your LionPATH Student Center, where registration timetables are available."
+  },
+  {
+    "question": "How can I schedule more than 19 credits?",
+    "answer": "You can schedule up to 19 credits before the first day of class for the semester. During drop/add week you can add more credits to your schedule and do not need permission to do so, but it is encouraged to consider your likelihood of success with a heavy credit load."
+  },
+  {
+    "question": "Can I take a course that I don't meet the prerequisites for?",
+    "answer": "This decision is up to the course instructor. Ideally, you should talk with the instructor before scheduling the course since students may be dropped from classes if they do not meet the prerequisites."
+  },
+  {
+    "question": "I am trying to register for a course but it says I don't meet the requisites. What should I do?",
+    "answer": "A requisite is different than a prerequisite. If you are not in the specific population that a course is reserved for, you will get a message saying that you do not meet the requisites. Check with your advisor or the department offering the course to see if there are any exceptions to the requisites."
+  },
+  {
+    "question": "How can I add a class after the regular add period has ended?",
+    "answer": "Students need to have instructor permission to late add a class after the regular add period has ended. You will need to print the form from http://www.registrar.psu.edu/student_forms/dropadd_form.cfm and get the signature of the course instructor."
+  },
+  {
+    "question": "How can I tell which semester classes for my major are offered?",
+    "answer": "The best way to know when a course for the major will be offered is to talk with your academic advisor."
+  },
+  {
+    "question": "How can I ensure the scheduled classes will count for my major?",
+    "answer": "You should meet with your assigned adviser each semester before you schedule courses to ensure that your planned classes will keep you on track with your major. After you have scheduled your classes, you can run a degree audit or what-if report if you are officially in your major or in pre-major status."
+  },
+  {
+    "question": "How do I sign up for summer classes?",
+    "answer": "You can register for summer classes at any Penn State campus using LionPATH. In summer, you do not need any special permission to take classes at a campus other than your home campus unless the class section is reserved for a specific group of students."
+  },
+  {
+    "question": "How do I take a class at World Campus while I'm taking other classes at University Park?",
+    "answer": "For the fall or spring semester, you must follow the procedure described at Penn State University Registrar. Be aware that some World Campus classes do not permit any UP students to enroll, and some others only allow enrollment if seats remain at the beginning of the semester."
+  }
+]

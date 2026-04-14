@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the focus of Geospatial Big Data Analytics research at Penn State?",
+    "answer": "The focus is on conducting research and developing tools to address major challenges in GIScience, utilizing Big Data to advance geographic research."
+  },
+  {
+    "question": "What are the central elements of geospatial data in the context of Big Data?",
+    "answer": "Geocomputation, remote sensing, and visualization are the central elements of geospatial data in this context."
+  },
+  {
+    "question": "From what sources do geospatial big data originate?",
+    "answer": "Geospatial big data derive from a variety of sources such as satellites, UAV-mounted cameras, distributed sensors, GPS enabled devices, Citizen Science efforts, address-linked public health records, and geoparsing of place references in text and speech."
+  },
+  {
+    "question": "What challenges do these diverse data sources present to existing GIScience approaches and technologies?",
+    "answer": "These data sources present major challenges to existing GIScience approaches and technologies that new scientific advances must overcome."
+  },
+  {
+    "question": "Which devices are equipped with GPS in the context of geospatial big data?",
+    "answer": "GPS enabled devices include vehicles, smart phones, wildlife collars, and even small ones mounted on migrating songbirds."
+  },
+  {
+    "question": "What role do satellites play in geospatial big data collection?",
+    "answer": "Satellites are a source of geospatial big data, contributing to the rapidly expanding array of sources."
+  },
+  {
+    "question": "What is the significance of Citizen Science efforts in geospatial big data production?",
+    "answer": "Citizen Science efforts produce volunteered geospatial data, which is a significant source of geospatial big data."
+  },
+  {
+    "question": "How are place references in text and speech geoparsed for geospatial big data?",
+    "answer": "Place references in text and speech are geoparsed to extract geographic information and contribute to the geospatial big data."
+  },
+  {
+    "question": "What is the significance of address-linked public health records for geospatial big data?",
+    "answer": "Address-linked public health records are a source of geospatial big data, providing valuable information for scientific research and societal advancement."
+  },
+  {
+    "question": "What opportunities does Big Data provide in terms of geographic research and society?",
+    "answer": "Big Data provides opportunities for science and society by offering challenges and opportunities for geographic research, particularly with regards to geospatial data, including geocomputation, remote sensing, and visualization."
+  }
+]

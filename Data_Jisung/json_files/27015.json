@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What command creates a simple scatter plot in Minitab?",
+    "answer": "The 'scatterplot' command creates a simple scatter plot in Minitab. To use it, select Graph >> Scatterplot and choose the 'Simple' graph type."
+  },
+  {
+    "question": "How do you specify variables for a scatter plot in Minitab?",
+    "answer": "In Minitab, you specify your Y variable and X variable in the boxes provided when creating a scatter plot. These variables should be selected from the dataset you are working with."
+  },
+  {
+    "question": "What does a new window containing the scatter plot show in Minitab?",
+    "answer": "A new window containing the scatter plot in Minitab shows the visual representation of the relationship between your specified Y and X variables."
+  },
+  {
+    "question": "What data set was used in the example provided for a scatter plot in golf putting?",
+    "answer": "The data set 'puttgolf.txt' was used in the example provided for a scatter plot in golf putting, which contains data on the lengths of putts and the percentage of successful putts made by professional golfers during 15 tournaments."
+  },
+  {
+    "question": "What range of putt lengths are included in the 'puttgolf.txt' dataset?",
+    "answer": "The 'puttgolf.txt' dataset includes only putts that were between 2 to 20 feet from the hole."
+  },
+  {
+    "question": "What does the scatter plot of y=success and x=length suggest about the relationship between the two variables in golf putting?",
+    "answer": "The specific interpretation of the scatter plot of y=success and x=length in golf putting would depend on the actual data points plotted, but it provides a visual representation of the relationship between the length of putts and the percentage of successful putts made by professional golfers."
+  },
+  {
+    "question": "What other types of plots can be created using Minitab's 'scatterplot' command?",
+    "answer": "Minitab provides additional options for scatter plots, such as creating residual plots and fitted line plots. These options can be accessed by selecting the appropriate commands after creating a basic scatter plot."
+  },
+  {
+    "question": "What is the purpose of the 'Video Review' option in Minitab's scatterplot command?",
+    "answer": "The 'Video Review' option in Minitab's scatterplot command provides additional resources, such as tutorial videos, to help users better understand and interpret their scatter plots."
+  },
+  {
+    "question": "What is the purpose of the 'Create Residual Plots' option in Minitab's scatterplot command?",
+    "answer": "The 'Create Residual Plots' option in Minitab's scatterplot command allows users to create residual plots, which can help assess the fit of a regression model and identify potential outliers or issues with the data."
+  },
+  {
+    "question": "What is the purpose of the 'Create a Fitted Line Plot' option in Minitab's scatterplot command?",
+    "answer": "The 'Create a Fitted Line Plot' option in Minitab's scatterplot command allows users to create a fitted line plot, which shows the best-fit line for the data points plotted and can help visualize trends and relationships between variables."
+  }
+]

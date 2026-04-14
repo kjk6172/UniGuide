@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of enabling JavaScript in the browser when trying to access an email address on a Cloudflare-protected website?",
+    "answer": "Enabling JavaScript in the browser is necessary to decode the email address."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden to keep them from being accessed by malicious bots."
+  },
+  {
+    "question": "What does the 'Cloudflare Ray ID' represent in the given context?",
+    "answer": "The 'Cloudflare Ray ID' is a unique identifier for a request that has passed through Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown in the given context?",
+    "answer": "8.46.37.141 is the IP address shown in the given context."
+  },
+  {
+    "question": "Who provides performance and security services on the website mentioned in the context?",
+    "answer": "Performance & security services are provided by Cloudflare."
+  },
+  {
+    "question": "What does the 'Your IP' section reveal in the given context?",
+    "answer": "The 'Your IP' section reveals the user's IP address, which is 8.46.37.141 in this case."
+  },
+  {
+    "question": "What service does Cloudflare offer to website owners for email protection?",
+    "answer": "Cloudflare offers a service that hides email addresses on websites to protect them from spammers."
+  },
+  {
+    "question": "Why is it important to protect email addresses on websites?",
+    "answer": "Protecting email addresses on websites helps prevent them from being accessed by malicious bots and spammers."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is one of the most significant factors contributing to the increased frequency and intensity of wildfires in California recently?",
+    "answer": "Climate change, including warmer temperatures, reduced precipitation, longer fire seasons, and extended periods of drought."
+  },
+  {
+    "question": "What percentage of annual average burned area in 2020-23 is three times higher than in the 2010s?",
+    "answer": "Annual average burned area in 2020-23 is three times higher compared to the 2010s."
+  },
+  {
+    "question": "What are some fires in California fuel-dominated due to?",
+    "answer": "Fires in California can be fuel-dominated due to century-long fire suppression and changes in land management."
+  },
+  {
+    "question": "Where is the growth of population particularly concentrated in California, increasing the chances of fire ignitions from human activities?",
+    "answer": "California's growing population has expanded into the wildland-urban interface, with 12.7% of the state's population now residing in high-growth census tracts along the wildland-urban interface."
+  },
+  {
+    "question": "What are the different phases of a wildfire?",
+    "answer": "Wildfire spreads include phases of ignition, active spread, fully developed, and decay."
+  },
+  {
+    "question": "Approximately what percentage of wildfires in the United States are caused by human activities?",
+    "answer": "Approximately 84% of wildfires in the United States are caused by human activities."
+  },
+  {
+    "question": "What factors determine how quickly and in which direction a wildfire spreads?",
+    "answer": "Wind, topography, fuel availability, dryness, connectivity, weather elements, location of ignition point, and fire-atmosphere interactions."
+  },
+  {
+    "question": "What are some long-term environmental consequences for California's landscapes and natural resources due to increased wildfire frequency?",
+    "answer": "Increased wildfires can lead to the transformation of ecosystems, impairing shrub regeneration, reducing native plant diversity, leading to a dominance by non-native species, threatening biodiversity and ecological balance, and contributing significantly to greenhouse gas emissions."
+  },
+  {
+    "question": "What are some modern technologies and strategies being used to predict and control wildfire spread?",
+    "answer": "Remote sensing and satellite monitoring, artificial intelligence (AI)-powered wildfire detection systems, controlled or prescribed burns, autonomous helicopters, computational models like ELMFIRE with wildland-urban interface extensions, and constellations of satellites like FireSat."
+  },
+  {
+    "question": "What is the expected trend for wildfire frequency through the end of the century?",
+    "answer": "Wildfire frequency is projected to escalate through the end of the century."
+  }
+]

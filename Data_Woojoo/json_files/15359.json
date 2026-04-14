@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and how many credits does it offer?",
+    "answer": "The course is SRA 472 Integration of Privacy and Security, offering 3 credits."
+  },
+  {
+    "question": "What are the main topics covered in this course?",
+    "answer": "Topics include conceptualizations and theories of privacy and security, privacy laws and compliance, building a privacy organizational infrastructure, integrating privacy in the software development process, performing a privacy analysis, privacy issues in outsourcing and cross-border data transfers, integrating privacy into customer relationship management and vendor management, information systems audit and intentional standards on privacy and security."
+  },
+  {
+    "question": "What is the objective of SRA 472?",
+    "answer": "The course aims to introduce students to major organizational, technical, operational, and regulatory issues in information privacy and security, and give them experience in performing a privacy analysis, designing privacy-aware applications, and developing privacy policy in organizations."
+  },
+  {
+    "question": "What methods are used to teach SRA 472?",
+    "answer": "The course uses case studies, real-life problems, hands-on exercises, and team projects to mix technical details, applied value, and organizational insights of assuring privacy and security."
+  },
+  {
+    "question": "What are the enforced prerequisites for SRA 472?",
+    "answer": "The enforced prerequisite for SRA 472 is either SRA 211, SRA 221, or CYBER 221."
+  },
+  {
+    "question": "What are the key areas of focus in terms of privacy and security within organizations?",
+    "answer": "The course covers technological, operational, organizational, and regulatory issues related to maintaining individual privacy, confidentiality of organizations, and information protection."
+  },
+  {
+    "question": "How does SRA 472 help students in designing privacy-aware applications?",
+    "answer": "Students gain experience in designing privacy-aware applications by learning how to integrate privacy into the software development process."
+  },
+  {
+    "question": "What is the significance of performing a privacy analysis in SRA 472?",
+    "answer": "Performing a privacy analysis helps students understand and address potential privacy issues in various contexts, such as outsourcing and cross-border data transfers."
+  },
+  {
+    "question": "What role does vendor management play in the course SRA 472?",
+    "answer": "Students learn how to integrate privacy into vendor management, which involves managing relationships with third parties that handle sensitive information."
+  },
+  {
+    "question": "How does SRA 472 approach auditing and standards on privacy and security?",
+    "answer": "The course covers information systems audit and intentional standards on privacy and security to help students understand best practices for maintaining privacy and security in organizations."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the method used to find the best fitting line between height and weight in the example?",
+    "answer": "The method used to find the best fitting line between height and weight in the example is the least squares criterion."
+  },
+  {
+    "question": "How does one define the observed response, predictor value, and predicted response for a data point?",
+    "answer": "In this context, let y_i denote the observed response for the ith experimental unit, let x_i denote the predictor value for the ith experimental unit, and let ʹy_i denote the predicted response (or fitted value) for the ith experimental unit."
+  },
+  {
+    "question": "What is the prediction error or residual error in this context?",
+    "answer": "In this context, the prediction error (or residual error) e_i is defined as the difference between the observed response y_i and the predicted response ʹy_i."
+  },
+  {
+    "question": "What does the least squares criterion tell us about finding the equation of the best fitting line?",
+    "answer": "The least squares criterion tells us that in order to find the equation of the best fitting line, we need to choose the values a_1 and b that minimize the sum of the squared prediction errors."
+  },
+  {
+    "question": "What is Q in this context?",
+    "answer": "In this context, Q represents the sum of the squared prediction errors for a given line."
+  },
+  {
+    "question": "Which line, out of two proposed lines, has the smallest value of Q and can be considered the best fitting line in the example?",
+    "answer": "In the example, the solid line, that is, weight = -266.5 + 6.1 σ, has a smaller value of Q and can be considered the best fitting line."
+  },
+  {
+    "question": "What is the major problem with concluding that the solid line is the best fitting line in the example?",
+    "answer": "In the example, there's one major problem with concluding that the solid line is the best fitting line: we've only considered two possible candidates. In practice, there are an infinite number of possible candidates for best fitting lines."
+  },
+  {
+    "question": "What will be discussed in the next page regarding least squares regression line?",
+    "answer": "On the next page, they will derive some formulas for the slope and the intercept for least squares regression line."
+  },
+  {
+    "question": "In the example, what is the predicted weight of a 75-inch tall student using the dashed line?",
+    "answer": "The predicted weight of a 75-inch tall student using the dashed line (weight = -331.2 + 7.1 σ) is approximately 193.8 pounds."
+  },
+  {
+    "question": "In the example, what is the prediction error for a 75-inch tall student using the solid line?",
+    "answer": "The prediction error (or residual error) for a 75-inch tall student using the solid line (weight = -266.5 + 6.1 σ) is approximately 6.7 pounds."
+  }
+]

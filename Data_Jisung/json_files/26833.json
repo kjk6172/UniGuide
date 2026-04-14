@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can one create a fitted line plot in Minitab for Skin cancer mortality data?",
+    "answer": "To create a fitted line plot in Minitab for Skin cancer mortality data, follow these steps: Home > Stat > Regression > Fitted Line Plot. Then select the variable representing Skin cancer mortality as the response and any other relevant variables as predictors."
+  },
+  {
+    "question": "What is the process of performing a basic regression analysis in Minitab for Student height and weight data?",
+    "answer": "To perform a basic regression analysis in Minitab for Student height and weight data, follow these steps: Home > Stat > Regression > Regression. Then select the variables representing height and weight as predictors and the variable representing weight as the response."
+  },
+  {
+    "question": "How can one find a confidence interval and a prediction interval for the response to predict weight for height=66 and height=67 using Minitab?",
+    "answer": "To find a confidence interval and a prediction interval for the response to predict weight for height=66 and height=67 using Minitab, follow these steps: Home > Stat > Regression > Predict. Then input the desired heights (66 and 67) as new observations and select the appropriate options."
+  },
+  {
+    "question": "What is the procedure for performing a basic regression analysis on Skin cancer mortality data (revisited) in Minitab?",
+    "answer": "To perform a basic regression analysis on Skin cancer mortality data (revisited) in Minitab, follow these steps: Home > Stat > Regression > Regression. Then select the variable representing Skin cancer mortality as the response and any other relevant variables as predictors."
+  },
+  {
+    "question": "How can one obtain a sample correlation in Minitab for Student's height and GPA data?",
+    "answer": "To obtain a sample correlation in Minitab for Student's height and GPA data, follow these steps: Home > Stat > Basic Statistics > Correlation. Then select the variables representing height and GPA."
+  },
+  {
+    "question": "What is the process of performing a basic regression analysis on Building stories data in Minitab?",
+    "answer": "To perform a basic regression analysis on Building stories data in Minitab, follow these steps: Home > Stat > Regression > Regression. Then select the variables representing the building stories as predictors and any relevant response variable."
+  },
+  {
+    "question": "How can one obtain a sample correlation in Minitab for Driver's age and distance data?",
+    "answer": "To obtain a sample correlation in Minitab for Driver's age and distance data, follow these steps: Home > Stat > Basic Statistics > Correlation. Then select the variables representing age and distance."
+  },
+  {
+    "question": "What is the procedure for performing a basic regression analysis on Student's height and GPA data in Minitab?",
+    "answer": "To perform a basic regression analysis on Student's height and GPA data in Minitab, follow these steps: Home > Stat > Regression > Regression. Then select the variables representing height and GPA as predictors and the variable representing GPA as the response."
+  },
+  {
+    "question": "How can one perform a basic regression analysis on Teen birth rate and poverty data in Minitab?",
+    "answer": "To perform a basic regression analysis on Teen birth rate and poverty data in Minitab, follow these steps: Home > Stat > Regression > Regression. Then select the variables representing teen birth rate and poverty as predictors and any relevant response variable."
+  },
+  {
+    "question": "What is the process of creating a fitted line plot for Lung function data in Minitab with age between 6 and 10?",
+    "answer": "To create a fitted line plot for Lung function data in Minitab with age between 6 and 10, follow these steps: Home > Data > Subset Worksheet. Then select only observations with age between 6 and 10. After that, follow the process to create a fitted line plot as described earlier."
+  }
+]

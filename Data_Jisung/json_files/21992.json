@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots, thereby shielding them from potential spamming."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare services."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses on protected websites hidden from malicious bots, thus preventing spamming and enhancing privacy."
+  },
+  {
+    "question": "What is the role of JavaScript in decoding email addresses on Cloudflare-protected websites?",
+    "answer": "JavaScript is required to decode email addresses on Cloudflare-protected websites as it helps in revealing the hidden email addresses."
+  },
+  {
+    "question": "Why are email addresses hidden on Cloudflare-protected websites?",
+    "answer": "Email addresses are hidden on Cloudflare-protected websites to keep them from being accessed by malicious bots, thereby preventing spamming and enhancing privacy."
+  },
+  {
+    "question": "What does the 'Performance & security by Cloudflare' message indicate?",
+    "answer": "The message 'Performance & security by Cloudflare' indicates that the website is protected and optimized for performance by Cloudflare services."
+  },
+  {
+    "question": "What does the 'Click to reveal' IP address represent?",
+    "answer": "The 'Click to reveal' IP address represents the Internet Protocol (IP) address of the user accessing the Cloudflare-protected website."
+  },
+  {
+    "question": "What is the purpose of Cloudflare Ray ID: 9837f139ad7c8d9b?",
+    "answer": "Cloudflare Ray ID (Request Identifier) is a unique identifier assigned to each request that passes through Cloudflare's network. It helps in troubleshooting and identifying specific requests."
+  },
+  {
+    "question": "What does it mean if I am unable to access an email address on psu.edu?",
+    "answer": "If you are unable to access an email address on psu.edu, it means that the website is protected by Cloudflare and the email address has been hidden to prevent spamming."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course and what are its credits?",
+    "answer": "The course is called 'Human Body: Form and Function' and it has 3 credits."
+  },
+  {
+    "question": "Which department offers this course?",
+    "answer": "This course is offered by the BISC department."
+  },
+  {
+    "question": "What is the purpose of the 'Human Body: Form and Function' course?",
+    "answer": "The course introduces students to the biological principles fundamental to understanding human life, focusing on cell structure, biochemistry and metabolism, and the structure and function of major organ systems. It also emphasizes the relationship of the functioning of the human body to human disease."
+  },
+  {
+    "question": "What are some topics students will learn about in this course?",
+    "answer": "Students will learn about the basic biochemical, structural and functional characteristics of cells, the roles of carbohydrates, lipids, proteins, and nucleic acids, and how these molecules are used in building cell and body structures, in energy-releasing metabolism, and in the copying and use of genetic information."
+  },
+  {
+    "question": "What will students be expected to explain about different organ systems?",
+    "answer": "Students will be expected to explain how different organ systems enable the body to meet the needs for support structures, oxygen, nutrients, waste elimination, internal communication, defense against infectious disease and cancer, coordination of internal activity, and reproduction."
+  },
+  {
+    "question": "What is the context provided for the normal workings of the human body in this course?",
+    "answer": "Students will analyze human diseases and the current understanding of the underlying pathophysiology to provide context for the normal workings of the human body."
+  },
+  {
+    "question": "What are the general education (GN) requirements that this course meets?",
+    "answer": "This course meets the general education (GN) requirements, increasing students' scientific literacy, critical and analytical thinking, and ethical reasoning skills."
+  },
+  {
+    "question": "Who should not schedule this course if they have passed certain other courses?",
+    "answer": "Students who have passed BIOL 129, 141, 161, and 163 may not schedule this course."
+  },
+  {
+    "question": "What will students be able to do upon completion of the course?",
+    "answer": "Upon completion of the course, students will be able to describe the basic biochemical, structural, and functional characteristics of cells. They will also be able to use the knowledge gained in this course to better understand disease processes and make better informed decisions regarding their health and well-being."
+  },
+  {
+    "question": "What degree program is this course a part of?",
+    "answer": "This course is a part of the Bachelor of Arts: Natural Sciences program."
+  }
+]

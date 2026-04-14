@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why is JavaScript required to use x.com?",
+    "answer": "JavaScript is necessary for using x.com as it provides the interactive features and functionalities of the website."
+  },
+  {
+    "question": "What happens when JavaScript is disabled in a browser while accessing x.com?",
+    "answer": "When JavaScript is disabled, some parts of x.com may not function properly or may not be accessible at all."
+  },
+  {
+    "question": "Which browsers are supported by x.com?",
+    "answer": "The Help Center on x.com lists the supported browsers, but specific details were not provided in the context."
+  },
+  {
+    "question": "What issues might privacy-related extensions cause on x.com?",
+    "answer": "Privacy-related extensions may cause issues on x.com by interfering with its intended functionality."
+  },
+  {
+    "question": "How can one resolve issues caused by privacy-related extensions on x.com?",
+    "answer": "To resolve issues caused by privacy-related extensions, users should disable them and then try accessing x.com again."
+  },
+  {
+    "question": "What is the copyright information for x.com?",
+    "answer": "The copyright for x.com belongs to X Corp., as stated in the footer of their website."
+  },
+  {
+    "question": "Where can one find the terms of service for x.com?",
+    "answer": "The Terms of Service for x.com can be found on their Help Center."
+  },
+  {
+    "question": "What is the privacy policy for x.com?",
+    "answer": "The Privacy Policy for x.com can also be found on their Help Center."
+  },
+  {
+    "question": "Where can one find information about cookies used by x.com?",
+    "answer": "Information about the cookies used by x.com can be found in their Cookie Policy, which is available on their Help Center."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message on x.com is a generic error message that appears when there are issues with the website, and it encourages users to try again."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the public hours for the Carlisle Library on Monday?",
+    "answer": "9 am - 4 pm"
+  },
+  {
+    "question": "What are the circulation desk hours for the Carlisle Library on Tuesday?",
+    "answer": "9 am - 6 pm"
+  },
+  {
+    "question": "What are the public hours for the Carlisle Library on Wednesday?",
+    "answer": "9 am - 4 pm"
+  },
+  {
+    "question": "What are the circulation desk hours for the Carlisle Library on Thursday?",
+    "answer": "9 am - 6 pm"
+  },
+  {
+    "question": "What are the public hours for the Carlisle Library on Friday?",
+    "answer": "9 am - 4 pm"
+  },
+  {
+    "question": "What are the public hours for the Carlisle Library on Saturday?",
+    "answer": "No Public Access"
+  },
+  {
+    "question": "Are there any circulation hours available at the Carlisle Library on Sunday?",
+    "answer": "1 pm - 6 pm (LAW/SIA Community Access 24/7 with PSU ID)"
+  },
+  {
+    "question": "What are the public hours for the University Park Library on Monday?",
+    "answer": "7 am - 5 pm"
+  },
+  {
+    "question": "What are the circulation desk hours for the University Park Library on Tuesday?",
+    "answer": "8 am - 5 pm"
+  },
+  {
+    "question": "What are the public hours for the University Park Library on Wednesday?",
+    "answer": "7 am - 5 pm"
+  }
+]

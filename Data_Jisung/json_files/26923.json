@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are interaction terms between quantitative predictors in a regression model?",
+    "answer": "Interaction terms in a regression model represent the combined effect of two or more independent variables on the dependent variable, which cannot be explained by their individual effects."
+  },
+  {
+    "question": "What is the purpose of adding interaction terms to a regression model?",
+    "answer": "Adding interaction terms helps to capture complex relationships between variables and improve the accuracy of the model by allowing for non-linear associations between predictors."
+  },
+  {
+    "question": "How do you create interaction terms in Minitab?",
+    "answer": "In Minitab, you can create interaction terms by selecting the two predictor variables and clicking 'Add' for 'Interaction through order 2' in the Regression Dialog."
+  },
+  {
+    "question": "What is a partial F-test in regression analysis?",
+    "answer": "A partial F-test is used to test whether multiple coefficients in a regression model are simultaneously equal to zero, allowing for simultaneous testing of multiple interaction terms."
+  },
+  {
+    "question": "Why perform a partial F-test instead of individual tests?",
+    "answer": "Performing a partial F-test reduces the chance of committing a Type I error by controlling the familywise error rate, which is the probability of making at least one type I error in multiple hypothesis tests."
+  },
+  {
+    "question": "What does the Minitab output tell us about the interaction terms in this study?",
+    "answer": "The Minitab output indicates that there is insufficient evidence to conclude that any of the interaction parameters are not zero, suggesting that there may be no significant interactions between type of bird, oxygen level, and carbon dioxide level."
+  },
+  {
+    "question": "What is the primary research question in this study?",
+    "answer": "The primary research question in this study is: 'is there any evidence that adult swallows differ from nestling swallows concerning their minute ventilation as a function of oxygen and carbon dioxide?'"
+  },
+  {
+    "question": "What does the Minitab output tell us about the primary research question?",
+    "answer": "The Minitab output indicates that there is insufficient evidence to conclude that adult swallows differ from nestling swallows concerning their minute ventilation."
+  },
+  {
+    "question": "What are some potential limitations of this study?",
+    "answer": "Some potential limitations of this study include the assumption of normality and homoscedasticity of the error terms, as well as the possibility that important variables may have been omitted from the model."
+  },
+  {
+    "question": "What steps could be taken to improve the accuracy of the model in future studies?",
+    "answer": "To improve the accuracy of the model in future studies, researchers could consider collecting data on additional variables that may influence minute ventilation, such as temperature and humidity, and incorporating those variables into the regression model."
+  }
+]

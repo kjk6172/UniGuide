@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of eDDS?",
+    "answer": "eDDS is a tool that enables users to access and view reports through the Web."
+  },
+  {
+    "question": "What is the Database related to alumni biographical information, memberships, pledge data, and provides services to manage the stewardship of alumni gifts?",
+    "answer": "The database in question is eSteward."
+  },
+  {
+    "question": "What is Oracle iTwo business intelligence dashboard tool?",
+    "answer": "Oracle iTwo is a business intelligence dashboard tool."
+  },
+  {
+    "question": "What training is available for Mendix in the Open University Financial Officers configuration options?",
+    "answer": "There are three types of Mendix training available: Approve a Labor Distribution Plan, Certify Efforts, and Distribute Labor."
+  },
+  {
+    "question": "What is LionPath?",
+    "answer": "LionPath is a centralized student system that manages the records for all Penn State students at all Penn State locations."
+  },
+  {
+    "question": "Where can I find information about the acceptance of electronic payments and related PSU policies, operational details, and training?",
+    "answer": "Information regarding the Merchant Management/eCommerce can be found in the Merchant Management/eCommerce section."
+  },
+  {
+    "question": "What is Sailpoint Identity IQ (IIQ)?",
+    "answer": "Sailpoint IIQ is an identity management solution which lessens the complexity of both complying with regulations and delivering access to users."
+  },
+  {
+    "question": "Where can I find a link to the instructions on how to complete a Spending Authorization Request?",
+    "answer": "The instructions for completing a Spending Authorization Request can be found in the Spending Authorization-Request Template."
+  },
+  {
+    "question": "What is DocFinity 10?",
+    "answer": "DocFinity 10 is a web-based enterprise content management (ECM) system used by the Office of Finance that enables users to capture, store, index, retrieve, and manage information digitally."
+  },
+  {
+    "question": "Where can I find all University policies and procedures and forms?",
+    "answer": "All University policies and procedures and forms can be found on policy.psu.edu"
+  }
+]

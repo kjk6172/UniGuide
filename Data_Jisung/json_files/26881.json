@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the first hypothesis test for slopes in multiple linear regression?",
+    "answer": "The first hypothesis test for slopes in multiple linear regression is to test that one slope parameter is 0."
+  },
+  {
+    "question": "What is the second hypothesis test for slopes in multiple linear regression?",
+    "answer": "The second hypothesis test for slopes in multiple linear regression is to test that all of the slope parameters are 0."
+  },
+  {
+    "question": "What is the third hypothesis test for slopes in multiple linear regression?",
+    "answer": "The third hypothesis test for slopes in multiple linear regression is to test that a subset (more than one, but not all) of the slope parameters are 0."
+  },
+  {
+    "question": "What is the general linear F-test used for in multiple linear regression?",
+    "answer": "The general linear F-test is used to perform the three hypothesis tests for slopes in multiple linear regression."
+  },
+  {
+    "question": "What are sequential sums of squares in multiple linear regression?",
+    "answer": "Sequential sums of squares are calculated to perform the three hypothesis tests for slopes in multiple linear regression."
+  },
+  {
+    "question": "How can a two (or more)-degree-of-freedom sequential sum of squares be obtained?",
+    "answer": "A two (or more)-degree-of-freedom sequential sum of squares can be obtained by performing the appropriate calculations during the hypothesis tests."
+  },
+  {
+    "question": "How is a partial F-statistic calculated from sequential sums of squares?",
+    "answer": "A partial F-statistic can be calculated from sequential sums of squares by comparing the mean squares associated with the null and alternative hypotheses."
+  },
+  {
+    "question": "What does the t-test for a slope parameter test in multiple linear regression?",
+    "answer": "The t-test for a slope parameter tests the marginal significance of the predictor after adjusting for the other predictors in the model."
+  },
+  {
+    "question": "What is partial R2 in multiple linear regression?",
+    "answer": "Partial R2 measures the proportion of the total sum of squares that can be attributed to a specific subset of predictors in the model."
+  }
+]

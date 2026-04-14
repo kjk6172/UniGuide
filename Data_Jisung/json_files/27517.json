@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title and description of PHYS 510?",
+    "answer": "PHYS 510 is titled 'General Relativity I'. The course covers foundations of general relativity, elements of differential geometry, Einstein's equation, Newtonian limit, gravity waves, Friedmann cosmologies, and Schwarzschild solution."
+  },
+  {
+    "question": "What are the prerequisites for PHYS 510?",
+    "answer": "The prerequisites for PHYS 510 are PHYS 557 and PHYS 511."
+  },
+  {
+    "question": "What is the title and description of PHYS 511?",
+    "answer": "PHYS 511's title is not explicitly mentioned in the provided context, but it is a prerequisite for PHYS 510."
+  },
+  {
+    "question": "What is the title and description of PHYS 512?",
+    "answer": "PHYS 512 is titled 'Quantum Theory of Solids I'. The course covers electrons in periodic potentials, single electron approximations, lattice dynamics, electrical, optical, and magnetic properties of solids, and transport theory."
+  },
+  {
+    "question": "What are the prerequisites for PHYS 512?",
+    "answer": "The prerequisite for PHYS 512 is PHYS 412."
+  },
+  {
+    "question": "What is the title and description of PHYS 517?",
+    "answer": "PHYS 517's title is not explicitly mentioned in the provided context, but it is a prerequisite for other courses such as PHYS 525, PHYS 530, and PHYS 541."
+  },
+  {
+    "question": "What is the title and description of PHYS 524?",
+    "answer": "PHYS 524 is titled 'Physics of Semiconductors and Devices'. The course covers electronic structure, optical and transport properties of crystalline and amorphous semiconductors, quantum wells, superlattices, and quantum devices."
+  },
+  {
+    "question": "What are the prerequisites for PHYS 524?",
+    "answer": "The prerequisite for PHYS 524 is PHYS 412."
+  },
+  {
+    "question": "What is the title and description of PHYS 530?",
+    "answer": "PHYS 530 is titled 'Theoretical Mechanics'. The course covers Newtonian mechanics, noninertial coordinate system, Lagrangian mechanics, small oscillations, Hamiltonian formulation, canonical transformations, Hamilton-Jacobi theory, and dynamical systems."
+  },
+  {
+    "question": "What are the prerequisites for PHYS 530?",
+    "answer": "The prerequisite for PHYS 530 is PHYS 419."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare protects email addresses on websites by hiding them from being accessed by malicious bots."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript for this purpose."
+  },
+  {
+    "question": "What is the role of Cloudflare in protecting websites from malicious bots?",
+    "answer": "Cloudflare protects websites by hiding email addresses and other sensitive information from malicious bots."
+  },
+  {
+    "question": "How can I find out my IP address while using a website protected by Cloudflare?",
+    "answer": "While using a website protected by Cloudflare, you can click on the 'Your IP' link to reveal your IP address."
+  },
+  {
+    "question": "What is the significance of the Ray ID provided by Cloudflare?",
+    "answer": "The Ray ID provided by Cloudflare is a unique identifier for a request that helps in debugging and identifying issues with the service."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean?",
+    "answer": "It means that the website you are visiting benefits from both improved performance and enhanced security provided by Cloudflare."
+  },
+  {
+    "question": "What services does Cloudflare offer for website owners?",
+    "answer": "Cloudflare offers services such as email protection, website performance optimization, and security features like DDoS protection and bot management."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of the search function on the academic website?",
+    "answer": "The search function on the academic website allows users to find specific content within the site."
+  },
+  {
+    "question": "Why did my search yield no results?",
+    "answer": "Your search may have yielded no results due to the lack of matching content on the website at that time."
+  },
+  {
+    "question": "How can I view the search results at Google?",
+    "answer": "You can view the search results at Google by clicking on the 'View the results at Google' link provided."
+  },
+  {
+    "question": "Why is JavaScript required to view the search results on the website?",
+    "answer": "JavaScript is required to view the search results on the website because it enhances the functionality and presentation of the search results."
+  },
+  {
+    "question": "What happens if I don't find what I was looking for using the search function?",
+    "answer": "If you don't find what you were looking for, you can try the Penn State Search to search all Penn State Sites, Departments or People."
+  },
+  {
+    "question": "What is the Penn State Search used for?",
+    "answer": "The Penn State Search is used to search all Penn State Sites, Departments, or People."
+  },
+  {
+    "question": "Can I still use the search function if JavaScript is disabled on my browser?",
+    "answer": "If JavaScript is disabled on your browser, you may not be able to use the search function effectively as it requires JavaScript for enhanced functionality and presentation of the search results."
+  },
+  {
+    "question": "What happens when I click on the 'Search' button without entering any keywords?",
+    "answer": "When you click on the 'Search' button without entering any keywords, no results will be displayed as there is no content to match your search query."
+  },
+  {
+    "question": "Is it possible to customize the search results in any way on this academic website?",
+    "answer": "It is not explicitly stated whether it is possible to customize the search results on this academic website. However, enabling JavaScript may enhance the functionality and presentation of the search results."
+  },
+  {
+    "question": "What are some common issues that users might encounter while using the search function on this academic website?",
+    "answer": "Common issues that users might encounter while using the search function on this academic website include no results being displayed, JavaScript-related issues, and a lack of customization options."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course MATH 41?",
+    "answer": "The course MATH 41 is named Trigonometry and Analytic Geometry."
+  },
+  {
+    "question": "How many credits does MATH 41 have?",
+    "answer": "MATH 41 has 4 credits."
+  },
+  {
+    "question": "What topics are covered in MATH 41?",
+    "answer": "Topics covered include functions and their representations, types of functions, evaluating the average rate of change, graphs and rate of change, end behavior of graphs, modeling with polynomial and rational functions, extrema, inverse functions, exponential and logarithmic equations, modeling with exponential and logarithmic functions, angles and their measures, right triangle trigonometry, all six trigonometric functions, modeling with sine and cosine, applications of trigonometric functions, simple harmonic motion, inverse trigonometric functions, solving trigonometric equations, verifying identities, law of sines and law of cosines, and further topics such as elementary limits."
+  },
+  {
+    "question": "What is the enforced prerequisite for MATH 41 at enrollment?",
+    "answer": "The enforced prerequisite for MATH 41 at enrollment is MATH 21 or satisfactory performance on the mathematics placement examination."
+  },
+  {
+    "question": "What degree program does MATH 41 belong to?",
+    "answer": "MATH 41 belongs to the Bachelor of Arts: Quantification."
+  },
+  {
+    "question": "Which General Education objective does MATH 41 fulfill?",
+    "answer": "MATH 41 fulfills the General Education: Quantification (GQ) objective."
+  },
+  {
+    "question": "What are the specific GenEd Learning Objectives that MATH 41 addresses?",
+    "answer": "MATH 41 addresses the GenEd Learning Objectives of Effective Communication, Critical and Analytical Thinking, Integrative Thinking, and Key Literacies."
+  },
+  {
+    "question": "What is the purpose of MATH 21 as a prerequisite for MATH 41?",
+    "answer": "MATH 21 serves as a prerequisite for MATH 41, meaning that students must complete it before enrolling in MATH 41."
+  },
+  {
+    "question": "What is the purpose of the mathematics placement examination as a prerequisite for MATH 41?",
+    "answer": "The mathematics placement examination serves as a prerequisite for MATH 41, meaning that students who demonstrate satisfactory performance on it can enroll in MATH 41 without completing MATH 21."
+  },
+  {
+    "question": "What is the significance of the number '4' in MATH 41?",
+    "answer": "The number '4' in MATH 41 represents the number of credits the course offers."
+  }
+]

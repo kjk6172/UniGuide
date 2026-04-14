@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What does the future of EEG monitoring look like according to the research?",
+    "answer": "The future of EEG monitoring may soon look like a strand of hair, with a new device created by Penn State researchers."
+  },
+  {
+    "question": "What is the new electrode made of and how does it attach to the scalp?",
+    "answer": "The new electrode is made from 3D-printed hydrogel material. It attaches directly to the scalp using a 3D-printable bioadhesive ink, eliminating the need for gels or other skin preparation."
+  },
+  {
+    "question": "What are some advantages of the new hairlike electrode over traditional EEG electrodes?",
+    "answer": "The new electrode is lightweight, flexible, and stretchable, allowing it to stay put even during activities like combing hair or wearing a baseball cap. It also maintains better contact between the electrode and skin, improving signal quality."
+  },
+  {
+    "question": "How long can the new electrode be worn for continuous wear?",
+    "answer": "The researchers found that the new device performed reliably for over 24 hours of continuous wear without any degradation in signal quality."
+  },
+  {
+    "question": "What is the current standard for EEG electrodes and how does the new device compare?",
+    "answer": "The gold electrodes are the current standard electrodes used for EEG. The new hairlike electrode maintained better contact between the electrode and skin and performed comparably to gold electrodes."
+  },
+  {
+    "question": "What conditions can long-term, non-invasive monitoring of the brain's electrical activity be useful for diagnosing or assessing?",
+    "answer": "Long-term, non-invasive monitoring of the brain's electrical activity is critical for diagnosing and assessing neurological conditions like epilepsy and brain injuries. It can also be used to evaluate seizures, sleep disorders, and conditions that affect the blood vessels and blood flow in the brain."
+  },
+  {
+    "question": "What are some potential applications of this technology beyond clinical health care?",
+    "answer": "The researchers believe that this technology holds promise for use in consumer health and wellness products."
+  },
+  {
+    "question": "Who are the key authors on the paper describing the new electrodes?",
+    "answer": "The key authors on the paper include Tao Zhou, Salahuddin Ahmed, Marzia Momin, Jiashu Ren, Hyunjin Lee, Li-Pang Huang, Basma AlMahmood, Chi-Ching Kuo, Archana Pandiyan, and Loganathan Veeramuthu."
+  },
+  {
+    "question": "What funding supported this work?",
+    "answer": "Funding for this work came from the National Institutes of Health; Oak Ridge Associated Universities; the National Taipei University of Technology-Penn State Collaborative Seed Grant Program; and the Department of Engineering Science and Mechanics, the Materials Research Institute, and the Huck Institutes of Life Sciences at Penn State."
+  },
+  {
+    "question": "What is the ultimate goal for the EEG system in the future?",
+    "answer": "The researchers hope to make the EEG system wireless so that people can move around more freely during recording sessions."
+  }
+]

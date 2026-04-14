@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on protected websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a protected website?",
+    "answer": "Cloudflare provides performance and security enhancements to the website, including hiding email addresses to prevent spamming."
+  },
+  {
+    "question": "Why can't I access an email address on a certain website?",
+    "answer": "The email address may be hidden by Cloudflare to protect it from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "What should I do to decode the email address on a protected website?",
+    "answer": "Enable JavaScript in your browser to decode the email address on a protected Cloudflare website."
+  },
+  {
+    "question": "How does Cloudflare work with JavaScript?",
+    "answer": "Cloudflare uses JavaScript to decode hidden email addresses on protected websites."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the website protection process?",
+    "answer": "The Cloudflare Ray ID is a unique identifier for each request that passes through Cloudflare's network, helping to trace and troubleshoot issues."
+  },
+  {
+    "question": "What does 'Performance & security by Cloudflare' mean on the website?",
+    "answer": "It indicates that the website is protected and optimized for performance by Cloudflare."
+  },
+  {
+    "question": "What is the IP address shown when I click to reveal it?",
+    "answer": "The IP address 8.46.37.141 is an example of an IP address that may be used to access a Cloudflare-protected website."
+  },
+  {
+    "question": "What does Cloudflare do for website security?",
+    "answer": "Cloudflare provides various security features such as DDoS protection, threat prevention, and email address obfuscation to protect websites from malicious attacks."
+  }
+]

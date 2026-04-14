@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a proctored exam?",
+    "answer": "A proctored exam is an online examination that is monitored by a proctor to ensure the academic integrity of the exam process."
+  },
+  {
+    "question": "Who provides the online proctoring service for some Penn State STAT courses?",
+    "answer": "Honorlock is the online proctoring service used for some Penn State STAT courses."
+  },
+  {
+    "question": "Is it necessary to create an account or schedule an appointment in advance with Honorlock?",
+    "answer": "No, Honorlock does not require you to create an account or schedule an appointment in advance. It is available 24/7."
+  },
+  {
+    "question": "What are the minimum system requirements for using Honorlock?",
+    "answer": "The minimum system requirements include a laptop or desktop, Windows 10, MacOS 10.13 or higher, Chrome OS93 or higher, Google Chrome latest version, internet speed of 1.5 Mbps download and 750 Kbps upload, and a stable internet connection."
+  },
+  {
+    "question": "What items are required for taking an exam with Honorlock?",
+    "answer": "Items required include a computer, a working webcam/microphone, your ID, and a stable internet connection."
+  },
+  {
+    "question": "Which types of IDs are accepted for taking an exam with Honorlock?",
+    "answer": "Accepted IDs include PSU ID, Drivers License or other government issued photo or passport. Military IDs or credit cards are not accepted."
+  },
+  {
+    "question": "How does the Honorlock authentication process work?",
+    "answer": "During the authentication process, you will take a picture of yourself, show your ID, and complete a scan of your room. Honorlock will record your exam session through your webcam, microphone, and screen."
+  },
+  {
+    "question": "What should be avoided during an Honorlock exam?",
+    "answer": "During an Honorlock exam, you should avoid search-engine use as Honorlock has an integrity algorithm that can detect it. Attempting to search for answers, even on a secondary device, is not allowed."
+  },
+  {
+    "question": "Where can I find guides to review for using Honorlock?",
+    "answer": "Guides can be found in the PSU IT Knowledge Base, including Honorlock: Access and General Information for Students, Honorlock MSRs, Student FAQ, and Honorlock Knowledge Base."
+  },
+  {
+    "question": "What support is available if I encounter issues with Honorlock?",
+    "answer": "Honorlock support is available 24/7/365. You can contact them through live chat on the support page or within the exam itself."
+  }
+]

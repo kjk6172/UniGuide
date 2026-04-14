@@ -1,0 +1,38 @@
+[
+  {
+    "question": "If my family's financial situation has changed since the FAFSA was submitted, can I apply for additional financial aid?",
+    "answer": "Yes, you may be eligible for additional financial aid through a special circumstance evaluation."
+  },
+  {
+    "question": "What are some examples of special circumstances that might qualify me for additional financial aid?",
+    "answer": "Examples include loss of a parent's job, death to a parent or spouse, decreased family income, high out-of-pocket medical expenses."
+  },
+  {
+    "question": "Will completing a special circumstance evaluation increase my Federal Pell Grant amount?",
+    "answer": "No, if you are already receiving the maximum amount of the Federal Pell Grant, this review would not increase your financial aid eligibility."
+  },
+  {
+    "question": "Can my cost of attendance be adjusted for a special circumstance?",
+    "answer": "Yes, on a case-by-case basis, your cost of attendance may be adjusted to account for a special circumstance."
+  },
+  {
+    "question": "What circumstances might lead to an adjustment of my cost of attendance budget?",
+    "answer": "Circumstances considered include tuition expenses at an elementary or secondary school, medical expenses not covered by insurance, child or dependent care expenses, severe disability of the student or other member of the student's household."
+  },
+  {
+    "question": "What is an unusual circumstance for dependency override purposes?",
+    "answer": "An unusual circumstance can include parental abandonment or estrangement, parental incarceration, human trafficking, legally granted refugee or asylum status."
+  },
+  {
+    "question": "What should I do if my parents refuse to support me and I need a dependency override?",
+    "answer": "You may be eligible to receive dependent level Direct Unsubsidized loans. To determine if this is an option, please call the Office of Student Aid to discuss your situation with an adviser."
+  },
+  {
+    "question": "Where can I find resources for food or housing insecurity at Penn State?",
+    "answer": "Penn State provides resources such as Case Manager, Basic Needs Assistance, Lion's Pantry, FDRL Free Food Map, and Fostering Lions."
+  },
+  {
+    "question": "What should I do if I need counseling support at Penn State?",
+    "answer": "Penn State provides resources for counseling support."
+  }
+]

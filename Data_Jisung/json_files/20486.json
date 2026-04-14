@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the program for employees and students who will be using radioactive materials?",
+    "answer": "Radioactive Materials Program"
+  },
+  {
+    "question": "How many times does an employee or student need to take the initial Radionuclide Safety Education training for using radioactive materials?",
+    "answer": "The initial Radionuclide Safety Education training is a one-time requirement."
+  },
+  {
+    "question": "What are the components of Part 1 of the initial Radionuclide Safety Education training?",
+    "answer": "Part 1 of the initial Radionuclide Safety Education training consists of reading material and a quiz."
+  },
+  {
+    "question": "What is the format for Part 2 of the initial Radionuclide Safety Education training?",
+    "answer": "Part 2 training consists of a hands-on, instructor-led training session."
+  },
+  {
+    "question": "Is there any prerequisite for taking Part 2 of the initial Radionuclide Safety Education training?",
+    "answer": "Yes, Part 1 is a prerequisite for Part 2."
+  },
+  {
+    "question": "What additional training is required after completing the initial Radionuclide Safety Education training?",
+    "answer": "All radiation workers at Penn State are required to take Radionuclide Safety Education (Refresher) training annually."
+  },
+  {
+    "question": "Where can employees and students register for the Radionuclide Safety Education training?",
+    "answer": "Employees and students can register for the Radionuclide Safety Education training through LRN Course Registration."
+  },
+  {
+    "question": "What determines the format of the annual Radionuclide Safety Education (Refresher) training?",
+    "answer": "The format for this refresher training may vary from year to year and will be determined by the Radiation Safety Officer (RSO), in consultation with EHS leadership and the University Isotopes Committee."
+  },
+  {
+    "question": "Who is required to take the Radionuclide Safety Education (Refresher) training?",
+    "answer": "The Radionuclide Safety Education (Refresher) training is required for employees and students who will be using radioactive materials."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What software is available for Windows through Workspace One?",
+    "answer": "7-Zip, Adobe Acrobat Pro, Adobe Acrobat Reader DC, Adobe Creative Cloud, Adobe Digital Editions, Amazon Corretto JRE, ArcGIS Pro, Audacity, Bitvise SSH Client, Camtasia, Cisco Jabber, CLAN, CyberLink YouCam, Datavyu, DmDX, Docker Desktop, Dropbox, E-Prime 3.0, E-Prime 3.0 Subject Station, ELAN, EndNote, Evernote, FFDShow, FileZilla, Firefox, G-Power, Gauss, Ghostscript, GIMP, Git, GitHub Desktop, GlobalProtect, GoldVarb, Google Chrome, Google Drive, Google Earth Pro, HandBrake, IBM SPSS Amos, IBM SPSS Statistics, Inkscape, iTunes, Kaltura Capture, Matlab, Mendeley Reference Manager, Mersive Solstice Client, Microsoft Azure Data Studio, Microsoft Azure Information Protection, Microsoft Edge, Microsoft Teams, MiKTeX, Mplus, MyE911, js, NotePad++, Nvivo, Office 365, OpenSesame, Paw Prints – WEPA, PowerBI Desktop, Praat, Process for SPSS, Project for Office 365, PsychoPy, Putty, Python, R, RStudio, SAS, Skype, Slack, Slik Subversion, StataSE, TeXstudio, UCINET, VIM, Visio for Office 365, Visual Studio Code, VLC, VMware Horizon Client, Webex, WinRAR, WinSCP, Zoom, Zotero"
+  },
+  {
+    "question": "What software is available for Mac through Jamf Self Service?",
+    "answer": "7-Zip, Adobe Acrobat Pro, Adobe Acrobat Reader DC, Adobe Creative Cloud, Adobe Digital Editions, Amazon Corretto JRE, ArcGIS Pro, Audacity, BBEdit, Ditto Connect, Dropbox, Evernote, FileZilla, Firefox, G*Power, GIMP, GitHub Desktop, GlobalProtect, Google Chrome, Google Drive, Google Earth Pro, HandBrake, IBM SPSS Statistics, Inkscape, Kaltura Capture, MacTeX, Matlab, Mendeley Reference Manager, Microsoft Defender, Microsoft Edge, Microsoft Excel, Microsoft OneNote, Microsoft Outlook, Microsoft PowerPoint, Microsoft Word, Microsoft PowerShell, Microsoft Skype, Microsoft Windows App, js, OneDrive, Paw Prints – WEPA, Praat, Python, R, RStudio, Slack, Stata SE, TeXstudio, Visual Studio Code, VLC, XQuartz, Zoom"
+  },
+  {
+    "question": "What is the software for video editing available on both platforms?",
+    "answer": "Camtasia"
+  },
+  {
+    "question": "What is the software available for statistical analysis on both platforms?",
+    "answer": "IBM SPSS Statistics, R, Stata SE"
+  },
+  {
+    "question": "What is the software available for text editing on both platforms?",
+    "answer": "Notepad++, Visual Studio Code, TeXstudio, VIM"
+  },
+  {
+    "question": "What is the software available for graphic design on both platforms?",
+    "answer": "Adobe Creative Cloud, GIMP"
+  },
+  {
+    "question": "What is the software available for office productivity on both platforms?",
+    "answer": "Microsoft Office 365, Google Drive"
+  },
+  {
+    "question": "What is the software available for video conferencing on both platforms?",
+    "answer": "Cisco Jabber, Microsoft Teams, Skype, Webex, Zoom"
+  },
+  {
+    "question": "What is the software available for version control on both platforms?",
+    "answer": "Git, Slik Subversion"
+  }
+]

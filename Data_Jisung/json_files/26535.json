@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the crossroads where researchers at the intersection of statistics, astronomy, data science, space science, and observational physics collaborate?",
+    "answer": "The Center for Astrostatistics"
+  },
+  {
+    "question": "Who leads the Center for Astrostatistics?",
+    "answer": "Professor Jogesh Babu"
+  },
+  {
+    "question": "What is the focus of Bayesian Statistics research at Penn State's Department of Statistics?",
+    "answer": "Bayesian methods have become extremely valuable in scientific research over the past three decades as new computer algorithms and vast technological improvements in computing have allowed hierarchical Bayesian models to be fit to complex data."
+  },
+  {
+    "question": "What are some examples of problems that statistical methods have always been instrumental to in the life sciences, public health, and biomedical research?",
+    "answer": "Examples include bioinformatics, molecular biology, epidemiology, global health, and precision medicine."
+  },
+  {
+    "question": "What is the focus of Business Analytics research at Penn State's Department of Statistics?",
+    "answer": "Business analytics research explores the best techniques to model, analyze, and use the large quantity of readily available data effectively. Research areas include data mining, forecasting, information system strategy, and optimization."
+  },
+  {
+    "question": "What is Computational Statistics at Penn State's Department of Statistics?",
+    "answer": "It is virtually impossible to separate modern statistics from computing. This has led to computational statistics – the study of algorithms designed to solve computational problems that arise in statistics – being a discipline of its own within statistics."
+  },
+  {
+    "question": "What is Functional Data Analysis at Penn State's Department of Statistics?",
+    "answer": "Functional Data Analysis is a branch of statistics that emerged out of nonparametric statistics to study data where one or more variables can be viewed as a curve, surface, or other type of function. Research includes clustering and dimension reduction."
+  },
+  {
+    "question": "What kind of data is considered high-dimensional data at Penn State's Department of Statistics?",
+    "answer": "High-dimensional data, including, but not limited to, genetic data, image data such as Magnetic resonance imaging (MRI), surveillance video data and network data, are valuable in statistical analysis."
+  },
+  {
+    "question": "What is the focus of Social Science research at Penn State's Department of Statistics?",
+    "answer": "Many of the most exciting recent developments in social science research have been driven by the availability of new data sets where the size and complexity of the data require the development of new statistical methods."
+  },
+  {
+    "question": "What is Statistical Network Science at Penn State's Department of Statistics?",
+    "answer": "Penn State Statistics has one of the world's leading research groups in statistical network science, with research topics including latent structure models and computational methods."
+  }
+]

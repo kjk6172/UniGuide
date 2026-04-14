@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What allows visual sensor data to measure 3D scene structure?",
+    "answer": "Visual sensor data measures 3D scene structure."
+  },
+  {
+    "question": "What can be inferred from visual sensor data about objects?",
+    "answer": "The identity and location of objects can be inferred from visual sensor data."
+  },
+  {
+    "question": "What can visual sensor data help recognize dynamically occurring activities and events?",
+    "answer": "Dynamically occurring activities and events can be recognized with the help of visual sensor data."
+  },
+  {
+    "question": "What is the combination of computer vision and robotic actuators called?",
+    "answer": "Active vision systems and smart spaces couple computer vision with robotic actuators."
+  },
+  {
+    "question": "What kind of systems can learn from training examples and their own exploration?",
+    "answer": "Component intelligence systems can learn from training examples and their own exploration."
+  },
+  {
+    "question": "What mathematical representations allow us to model and take advantage of fundamental constraints in the physical world?",
+    "answer": "Mathematical representations allow us to model and take advantage of fundamental constraints in the physical world."
+  },
+  {
+    "question": "Who maintains the LPAC website?",
+    "answer": "The LPAC website is maintained by LPAC webmaster."
+  },
+  {
+    "question": "What sections are available on the LPAC website's home page?",
+    "answer": "The sections available on the LPAC website's home page include News, People, Research, Publications, Courses, Seminars, Data & Code, Contact Us, Calendar, and Other Links."
+  },
+  {
+    "question": "What is the focus of research at LPAC?",
+    "answer": "The focus of research at LPAC is perception, action, and cognition."
+  },
+  {
+    "question": "What can be found on the LPAC website's 'Publications' section?",
+    "answer": "The LPAC website's 'Publications' section contains academic papers and articles related to the research conducted at LPAC."
+  }
+]

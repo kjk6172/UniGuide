@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots and spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection feature?",
+    "answer": "Cloudflare's email protection feature helps keep email addresses on websites hidden from malicious bots and spammers."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "JavaScript is required to decode the email address because it is encrypted by Cloudflare's security measures."
+  },
+  {
+    "question": "What does Cloudflare do to improve website performance and security?",
+    "answer": "Cloudflare improves website performance and security by caching static content, optimizing images, blocking malicious traffic, and providing DDoS protection."
+  },
+  {
+    "question": "What is the role of Cloudflare's Ray ID in website traffic analysis?",
+    "answer": "Cloudflare's Ray ID is a unique identifier assigned to each request that helps analyze and troubleshoot issues with website traffic."
+  },
+  {
+    "question": "How can I find out my IP address while accessing a Cloudflare-protected website?",
+    "answer": "You can click on the 'Your IP' link provided by Cloudflare to reveal your IP address."
+  },
+  {
+    "question": "What is the significance of the 'Performance & security by Cloudflare' statement on a website?",
+    "answer": "The statement indicates that the website is protected and optimized for performance by Cloudflare's services."
+  },
+  {
+    "question": "Why are email addresses hidden on some websites but not others?",
+    "answer": "Email addresses may be hidden on certain websites to protect them from spammers, depending on the website owner's preferences and security measures in place."
+  },
+  {
+    "question": "What happens if I try to access an email address that is protected by Cloudflare?",
+    "answer": "If you try to access an email address protected by Cloudflare, you will see a hidden or encrypted version of the email address instead."
+  }
+]

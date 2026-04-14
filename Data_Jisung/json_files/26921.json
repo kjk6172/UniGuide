@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What are some transformations available to correct problems with a model other than the natural log transformation?",
+    "answer": "If the primary problem with your model is non-linearity, you could try fitting regression functions such as μ_0 + μ_1e^{-x}, μ_0 + μ_1/(x), μ_{lnY} = μ_0 + μ_1x, or μ_Y = μ_0 + μ_1ln(y) to your data. If the variances are unequal and/or error terms are not normal, try a power transformation on y or stabilize the variance by transforming y using methods such as square root transformation, arcsine transformation, natural log transformation, or reciprocal transformation."
+  },
+  {
+    "question": "What is a power transformation on y and what values of μ are commonly used?",
+    "answer": "A power transformation on y involves transforming the response by taking it to some power μ. Most commonly, for interpretation reasons, μ is a 'meaningful' number between -1 and 2, such as -1, -0.5, 0, 0.5, (1), 1.5, and 2. When μ = 0, the transformation is taken to be the natural log transformation."
+  },
+  {
+    "question": "What is the Box-Cox Transformation and how can it be used to estimate an appropriate value for μ?",
+    "answer": "The Box-Cox Transformation is a procedure for estimating an appropriate value for μ. It will be explored further in the next section."
+  },
+  {
+    "question": "What should be done if the response y is a Poisson count?",
+    "answer": "If the response y is a Poisson count, the variances of the error terms are not constant but rather depend on the value of the predictor. A common recommendation is to transform the response using the square root transformation, y^∗ = ȡy, and stay within the linear regression framework. Perhaps, now, the advice should be to use 'Poisson regression'."
+  },
+  {
+    "question": "What should be done if the response y is a binomial proportion?",
+    "answer": "If the response y is a binomial proportion, the variances of the error terms are not constant but rather depend on the value of the predictor. Another common recommendation is to transform the response using the 'arcsine transformation', σ^-1(ȡσ(σ(p)))^*, and stay within the linear regression framework. Perhaps, now, the advice should be to use a form of 'logistic regression'."
+  },
+  {
+    "question": "What should be done if the response y isn't anything special but the error variances are unequal?",
+    "answer": "If the response y isn't anything special but the error variances are unequal, a common recommendation is to try the natural log transformation y^∗ = ln(y) or the 'reciprocal transformation' y^∗ = 1/y."
+  },
+  {
+    "question": "Is it acceptable to remove some data points to make the transformation work better?",
+    "answer": "It's not really okay to remove some data points just to make the transformation work better, but if you do make sure you report the scope of the model."
+  },
+  {
+    "question": "What should be done if giving up some model fit to maintain clear interpretations?",
+    "answer": "It's better to give up some model fit than to lose clear interpretations. Just make sure you report that this is what you did."
+  },
+  {
+    "question": "What happens when μ = 0 in a power transformation on y?",
+    "answer": "When μ = 0, the transformation is taken to be the natural log transformation."
+  }
+]

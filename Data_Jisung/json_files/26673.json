@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main topic of Lesson 2?",
+    "answer": "Lesson 2 is about calculating a confidence interval for a population mean."
+  },
+  {
+    "question": "What does a confidence interval represent in this context?",
+    "answer": "A confidence interval represents an interval (or range) of values that we can be really confident contains the true unknown population mean."
+  },
+  {
+    "question": "How does the lesson start by calculating a confidence interval for a population mean?",
+    "answer": "The lesson starts by first learning how to calculate a confidence interval for a population mean (called a Z-interval) by making the unrealistic assumption that we know the population variance."
+  },
+  {
+    "question": "What is learned in the lesson when it's derived a formula for a confidence interval for a population mean for the more realistic situation?",
+    "answer": "The lesson derives a formula for a confidence interval for a population mean (called a t-interval) for the more realistic situation that we don't know the population variance."
+  },
+  {
+    "question": "What is the goal of understanding the 'confidence part' of an interval in this lesson?",
+    "answer": "The goal of understanding the 'confidence part' of an interval is to learn about the statistical interpretation of confidence."
+  },
+  {
+    "question": "What factors affect the length of a confidence interval in this lesson?",
+    "answer": "Factors that affect the length of a confidence interval include the sample size, the level of confidence, and the population standard deviation (if known)."
+  },
+  {
+    "question": "What are the objectives upon completion of this lesson?",
+    "answer": "The objectives upon completion of this lesson are to learn how to calculate a confidence interval for a population mean, understand the statistical interpretation of confidence, learn what factors affect the length of an interval, understand the steps involved in each of the proofs in the lesson, and be able to apply the methods learned in the lesson to new problems."
+  },
+  {
+    "question": "What is the method used at the beginning of the lesson to calculate a confidence interval for a population mean?",
+    "answer": "At the beginning of the lesson, the method used to calculate a confidence interval for a population mean is the Method of Moments."
+  },
+  {
+    "question": "What is the next section after 1.4 - Method of Moments in Lesson 2?",
+    "answer": "The next section after 1.4 - Method of Moments in Lesson 2 is 2.1 - The Situation."
+  },
+  {
+    "question": "What is the title of Lesson 2?",
+    "answer": "Lesson 2: Confidence Intervals for One Mean"
+  }
+]

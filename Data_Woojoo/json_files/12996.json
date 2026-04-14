@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the name of the course that covers descriptive statistics, hypothesis testing, power, estimation, confidence intervals, regression, one- and 2-way ANOVA, Chi-square tests, diagnostics, and requires one undergraduate course in statistics as a prerequisite?",
+    "answer": "STAT 500: Applied Statistics"
+  },
+  {
+    "question": "What is the name of the course that covers analysis of research data through simple and multiple regression and correlation, polynomial models, indicator variables, step-wise, piece-wise, and logistic regression, and requires STAT 500 or an equivalent as a prerequisite along with matrix algebra?",
+    "answer": "STAT 501: Regression Methods"
+  },
+  {
+    "question": "What is the name of the course that covers analysis of variance and design concepts, factorial, nested, and unbalanced data, ANCOVA, blocked, Latin square, split-plot, repeated measures designs, and requires STAT 462 or STAT 501 as a prerequisite?",
+    "answer": "STAT 502: Analysis of Variance and Design of Experiments"
+  },
+  {
+    "question": "What is the name of the course that covers design principles, optimality, confounding in split-plot, repeated measures, fractional factorial, response surface, and balanced/partially balanced incomplete block designs, and requires STAT 462 or STAT 501 as a prerequisite along with STAT 502?",
+    "answer": "STAT 503: Design of Experiments"
+  },
+  {
+    "question": "What is the name of the course that covers models for frequency arrays, goodness-of-fit tests, two-, three-, and higher-way tables, latent and logistic models, and requires STAT 460 or STAT 502 or STAT 516 as a prerequisite along with matrix algebra?",
+    "answer": "STAT 504: Analysis of Discrete Data"
+  },
+  {
+    "question": "What is the name of the course that covers analysis of multivariate data, T2-tests, particle correlation, discrimination, MANOVA, cluster analysis, regression, growth curves, factor analysis, principal components, canonical correlations, and requires MATH 441, STAT 501, and STAT 502 as prerequisites?",
+    "answer": "STAT 505: Applied Multivariate Statistical Analysis"
+  },
+  {
+    "question": "What is the name of the course that covers the theory and application of sampling from finite populations, and requires calculus and 3 credits in statistics as prerequisites?",
+    "answer": "STAT 506: Sampling Theory and Methods"
+  },
+  {
+    "question": "What is the name of the course that develops research and quantitative methods related to the design and analysis of epidemiological (mostly observational) studies, assessing the health and disease status of one or more human populations or identifying factors associated with health and disease status?",
+    "answer": "STAT 507: Epidemiologic Research Methods"
+  },
+  {
+    "question": "What is the name of the course that addresses techniques and new software that automate the analysis and exploration of large complex data sets, covering Data Mining methods?",
+    "answer": "STAT 508: Applied Data Mining & Statistical Learning"
+  }
+]

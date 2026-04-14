@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as described, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare on a website?",
+    "answer": "Cloudflare provides performance and security enhancements to a website, including hiding email addresses to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "Why was I unable to access the email address psu.edu?",
+    "answer": "The email address was hidden on the website protected by Cloudflare to keep it from being accessed by malicious bots."
+  },
+  {
+    "question": "What do I need to enable in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the hidden email address on a Cloudflare-protected website."
+  },
+  {
+    "question": "Why does the website from which I got to this page require JavaScript?",
+    "answer": "The website requires JavaScript to decode the hidden email addresses, as it is protected by Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID and what does it represent?",
+    "answer": "Cloudflare Ray ID is a unique identifier for a request that passed through Cloudflare's network. It helps with debugging and troubleshooting issues."
+  },
+  {
+    "question": "What is my IP address as shown on the website?",
+    "answer": "Your IP address, as shown on the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website I visited?",
+    "answer": "Performance and security for the website you visited are provided by Cloudflare."
+  }
+]

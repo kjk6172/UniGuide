@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What department hosts events related to Biochemistry and Molecular Biology?",
+    "answer": "The Department of Biochemistry and Molecular Biology"
+  },
+  {
+    "question": "Where can one find information about College Events?",
+    "answer": "Under the 'Switch Calendar' section, there are events categorized as 'College Events'"
+  },
+  {
+    "question": "What type of events are focused on promoting diversity and inclusion?",
+    "answer": "Events under the category 'Diversity and Inclusion Events'"
+  },
+  {
+    "question": "Where can graduate students find events specifically for them?",
+    "answer": "Undergraduate Student Events are not applicable here. Graduate students should look for events under 'Graduate Student Events'"
+  },
+  {
+    "question": "What kind of events are available for undergraduate students?",
+    "answer": "Events for undergraduate students can be found under 'Undergraduate Student Events'"
+  },
+  {
+    "question": "Where can one find events related to the Grove Center?",
+    "answer": "Events related to the Grove Center can be found under 'Grove Center Events'"
+  },
+  {
+    "question": "What department hosts Astronomy and Astrophysics Events?",
+    "answer": "Astronomy and Astrophysics Events are not specifically mentioned in the provided context. It might be best to check with the relevant department."
+  },
+  {
+    "question": "Which academic departments host Biology Events?",
+    "answer": "Biology Events are not specifically mentioned in the provided context. It might be best to check with the relevant department."
+  },
+  {
+    "question": "Where can one find events related to Chemistry, Math, Physics, or Statistics?",
+    "answer": "Events related to Chemistry, Math, Physics, or Statistics can be found under their respective categories: 'Chemistry Events', 'Math Events', 'Physics Events', and 'Statistics Events'"
+  },
+  {
+    "question": "What kind of events are available for the public?",
+    "answer": "Public Events can be found on the website"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it in a similar way as the one mentioned, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is Cloudflare Ray ID?",
+    "answer": "Cloudflare Ray ID (98380a548be78d9b in this case) is a unique identifier assigned to each request that passes through Cloudflare's network."
+  },
+  {
+    "question": "What is my IP as shown by the website?",
+    "answer": "Your IP, as shown by the website, is 8.46.37.141."
+  },
+  {
+    "question": "Who provides performance and security for the website?",
+    "answer": "Performance & security for the website is provided by Cloudflare."
+  },
+  {
+    "question": "Why was I unable to access the email address psu.edu?",
+    "answer": "You were unable to access the email address psu.edu because it is protected by Cloudflare and hidden to prevent malicious bots from accessing it."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "You need to enable JavaScript in your browser to decode the email address because Cloudflare uses JavaScript to reveal the hidden email addresses on protected websites."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser on a Cloudflare-protected website?",
+    "answer": "If you don't enable JavaScript in your browser on a Cloudflare-protected website, you won't be able to see the email addresses that are hidden for protection."
+  },
+  {
+    "question": "What is the purpose of hiding email addresses on websites?",
+    "answer": "The purpose of hiding email addresses on websites is to prevent them from being accessed by malicious bots, thereby protecting them from spammers and other unwanted activities."
+  }
+]

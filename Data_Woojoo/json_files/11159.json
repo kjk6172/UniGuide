@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the system used by the website?",
+    "answer": "The system used by the website is Starfish, which operates on JavaScript."
+  },
+  {
+    "question": "Why can't you access the content fully?",
+    "answer": "You cannot access the content fully because your browser either doesn't support JavaScript or it has been turned off."
+  },
+  {
+    "question": "What should be done to access the website's content?",
+    "answer": "To access the website's content, you need to enable JavaScript in your browser or switch to a browser that supports JavaScript."
+  },
+  {
+    "question": "What programming language does the Starfish system use?",
+    "answer": "The Starfish system uses JavaScript as its programming language."
+  },
+  {
+    "question": "Why is JavaScript important for the Starfish system?",
+    "answer": "JavaScript is essential for the Starfish system because it allows the website to function and display content correctly."
+  },
+  {
+    "question": "What happens if your browser doesn't support JavaScript or it's turned off?",
+    "answer": "If your browser doesn't support JavaScript or it's turned off, you will encounter issues accessing the website's content."
+  },
+  {
+    "question": "Can you still use the website without JavaScript?",
+    "answer": "You can still navigate to some parts of the website without JavaScript, but full functionality may not be available."
+  },
+  {
+    "question": "What are the minimum requirements for using the Starfish system?",
+    "answer": "The minimum requirement for using the Starfish system is a browser that supports JavaScript."
+  },
+  {
+    "question": "Why is it recommended to use a browser that supports JavaScript?",
+    "answer": "It's recommended to use a browser that supports JavaScript because it ensures you can access and interact with the website's content effectively."
+  },
+  {
+    "question": "What are some examples of browsers that support JavaScript?",
+    "answer": "Examples of browsers that support JavaScript include Google Chrome, Mozilla Firefox, Microsoft Edge, Safari, and Opera."
+  }
+]

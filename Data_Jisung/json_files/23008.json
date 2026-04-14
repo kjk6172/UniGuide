@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "GEOG 580 - Geovisual Analytics"
+  },
+  {
+    "question": "Who is this course required for?",
+    "answer": "This course is required for the Master of Science in Spatial Data Science."
+  },
+  {
+    "question": "What does GEOG 580 focus on?",
+    "answer": "GEOG 580 focuses on the science of analytical reasoning mediated through human-centered interactive geographic visualization and computational methods."
+  },
+  {
+    "question": "What are the objectives of GEOG 580?",
+    "answer": "Students who excel in this course are able to characterize and critique the state-of-art in geovisual analytics science, recommend and design geovisual analytics tools and techniques for context-specific applications, and compare, critique, and design methodologies for evaluating geovisual analytics tools that address real-world problems."
+  },
+  {
+    "question": "What are the required materials for GEOG 580?",
+    "answer": "Typically, there are no required materials for this course. If this changes, students will find a definitive list in the course syllabus, in Canvas, when the course begins."
+  },
+  {
+    "question": "What are the major assignments in GEOG 580?",
+    "answer": "The major assignments include Discussion Forums (40.5% of final grade), Labs (20% of final grade), a Final Project (39.5% of final grade), and various project deliverables."
+  },
+  {
+    "question": "What is the final project in GEOG 580 about?",
+    "answer": "The final project involves identifying a problem that could be solved by the use of geovisual analytics, prototyping a geovisual analytics application to solve that problem, and presenting a proposal for how to systematically evaluate the design solution."
+  },
+  {
+    "question": "What is the expected time commitment for GEOG 580?",
+    "answer": "Students can expect to spend an average of 12 – 15 hours per week on class work."
+  },
+  {
+    "question": "What is the course schedule for GEOG 580?",
+    "answer": "The course schedule includes topics such as Introduction to (Geo)Visual Analytics, Trust and Uncertainty in GVA, User-Centered Design & System Evaluation, Visual Text Analytics, and Geovisual Analytics to Explore Social Media Data."
+  },
+  {
+    "question": "What are the expectations for students in GEOG 580?",
+    "answer": "Students are expected to keep up with the class schedule, participate in discussions, contribute substantively to online discussions, and ask for clarifications or help when needed."
+  }
+]

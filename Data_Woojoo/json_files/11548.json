@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the service provided and maintained by Penn State IT?",
+    "answer": "The service provided and maintained by Penn State IT is LISTSERV."
+  },
+  {
+    "question": "How can users access the archives of L-FAYETTE-WIRE, Penn State Fayette Newswire?",
+    "answer": "Users can access the archives of L-FAYETTE-WIRE by visiting <LISTS.PSU.EDU> and searching for the desired date range (e.g., September 2025, August 2025, July 2025)."
+  },
+  {
+    "question": "How can users log in to access LISTSERV services?",
+    "answer": "Users can log in to access LISTSERV services by visiting <LISTS.PSU.EDU> and clicking on the 'Log In' button."
+  },
+  {
+    "question": "What are the available options for viewing archives on LISTSERV?",
+    "answer": "Users can view archives on LISTSERV using ATOM, RSS1, or RSS2 formats."
+  },
+  {
+    "question": "Where can users find the email address to register for LISTSERV services?",
+    "answer": "The email address for registering for LISTSERV services is <L-FAYETTE-WIRE@LISTS.PSU.EDU>."
+  },
+  {
+    "question": "What should users do if they encounter any issues or have questions about LISTSERV?",
+    "answer": "Users should direct comments and questions to <lsvmaint@psu.edu>."
+  },
+  {
+    "question": "When does Penn State IT perform system tests, which may affect the availability of some services?",
+    "answer": "Penn State IT performs system tests every day between 5:00 a.m. and 7:00 a.m., during which one or more services may not be available."
+  },
+  {
+    "question": "Where can users find the copyright information for LISTSERV?",
+    "answer": "The copyright information for LISTSERV can be found at the bottom of the page, stating ©Copyright 2020, The Pennsylvania State University."
+  },
+  {
+    "question": "What is PSU Accessibility and where can users find more information about it?",
+    "answer": "PSU Accessibility is a service provided by Penn State to ensure accessibility for all users. Users can find more information about it on the same page, under the 'PSU Accessibility' link."
+  },
+  {
+    "question": "How can users subscribe or unsubscribe from L-FAYETTE-WIRE?",
+    "answer": "Users can subscribe or unsubscribe from L-FAYETTE-WIRE by visiting <LISTS.PSU.EDU> and clicking on the 'Subscribe or Unsubscribe' option."
+  }
+]

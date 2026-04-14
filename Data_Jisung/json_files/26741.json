@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the distribution of the error sum of squares (SSE) if certain conditions are met?",
+    "answer": "If the conditions are met, that is, if the jth measurement of the ith group, Xij, is an independently and normally distributed random variable with mean μi and variance σ2, and W2i is the sample variance of the ith sample, then SSE/σ2 follows a chi-square distribution with (n-m) degrees of freedom."
+  },
+  {
+    "question": "What does the theorem tell us about the mean square error (MSE)?",
+    "answer": "The theorem states that the MSE is an unbiased estimator of σ2. This means that E(MSE) = σ2."
+  },
+  {
+    "question": "What quantifies the distance of the treatment means from the grand mean?",
+    "answer": "The treatment sum of squares (SST) quantifies the distance of the treatment means from the grand mean. If the null hypothesis: all μi are equal, is true, then SST/σ2 follows a chi-square distribution with m degrees of freedom."
+  },
+  {
+    "question": "Is MST an unbiased estimator of σ2 only if the null hypothesis is true?",
+    "answer": "Yes, the mean square due to treatment (MST) is an unbiased estimator of σ2 only if the null hypothesis is true, that is, only if the m population means are equal."
+  },
+  {
+    "question": "What is the expected value of SST?",
+    "answer": "The expected value of SST is E(SST) = σ^2(m-1) + [∑limitsi=1m nim(\\mui - \\bar{μ})^2]."
+  },
+  {
+    "question": "What is the F-statistic and what does it follow?",
+    "answer": "The F-statistic is defined as F = MST/MSE. It follows an F distribution with (m-1) numerator degrees of freedom and (n-m) denominator degrees of freedom."
+  },
+  {
+    "question": "What are the assumptions for the F-test for the equality of means?",
+    "answer": "The F-test for the equality of means depends on three assumptions about the data: independence, normality, and equal group variances."
+  },
+  {
+    "question": "What options do we have if the data are highly skewed or if there is evidence that the variances differ greatly?",
+    "answer": "If the data are highly skewed or if there is evidence that the variances differ greatly, we have two analysis options at our disposal. We could attempt to transform the observations (take the natural log of each value, for example) to make the data more symmetric with more similar variances. Alternatively, we could use nonparametric methods."
+  },
+  {
+    "question": "Why do you suppose we call MST/MSE an F-statistic?",
+    "answer": "It can be shown (we won't) that SST and SSE are independent. Then, it's just a matter of recalling that an F random variable is defined to be the ratio of two independent chi-square random variables."
+  },
+  {
+    "question": "How do we reject the null hypothesis of equal population means?",
+    "answer": "We should reject the null hypothesis of equal population means if F ≥ Fα(m-1,n-m) or if P = P(F(m-1,n-m) ≥ F) ≤ α."
+  }
+]

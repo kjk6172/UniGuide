@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the event?",
+    "answer": "The title can be entered in the 'Event Details' section."
+  },
+  {
+    "question": "When does the event start?",
+    "answer": "The start date and time for the event can be specified in the 'Event Details' section."
+  },
+  {
+    "question": "When does the event end?",
+    "answer": "The end date and time for the event can be specified in the 'Event Details' section."
+  },
+  {
+    "question": "Where will the event take place?",
+    "answer": "The event location can be entered in the 'Event Details' section."
+  },
+  {
+    "question": "Which parking area is requested for the event?",
+    "answer": "The requested parking area can be specified in the 'Event Details' section."
+  },
+  {
+    "question": "How many people are expected to attend the event?",
+    "answer": "The estimated attendance can be entered in the 'Event Details' section."
+  },
+  {
+    "question": "Who is responsible for covering the cost of parking for the event?",
+    "answer": "Whether you wish to cover the cost of parking or have the guest pay can be specified in the 'Event Details' section."
+  },
+  {
+    "question": "Who is the guest for the event?",
+    "answer": "The guest's details (full name, phone number, email address) can be entered in the 'Guest' section."
+  },
+  {
+    "question": "Which department is hosting the event?",
+    "answer": "The department hosting the event can be specified in the 'Department' field."
+  },
+  {
+    "question": "Can you provide more details about the parking request for the event?",
+    "answer": "Additional information about the parking request can be entered in the 'Tell Us About Your Parking Request' section."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What was the focus of the new study led by Penn State researchers?",
+    "answer": "The study focused on revealing the molecular messengers that control how and when plants ‘breathe' and ‘eat', which could have implications for agriculture."
+  },
+  {
+    "question": "Which plant species were used in the research conducted by the team?",
+    "answer": "Mouse-ear cress (Arabidopsis thaliana) and fava beans (Vicia faba) were used in the research."
+  },
+  {
+    "question": "What was discovered about the messengers that control plant ‘breathing' and ‘eating'?",
+    "answer": "Sugars, along with maleic acid, a chemical involved in energy production, were found to act as crucial messengers."
+  },
+  {
+    "question": "Who is Sarah Assmann and what is her role in the study?",
+    "answer": "Sarah Assmann is the Waller Professor of Plant Biology at Penn State and was the corresponding author on the study."
+  },
+  {
+    "question": "What does the discovery of these messengers advance in terms of understanding plants' internal metabolism?",
+    "answer": "The discovery significantly advances our understanding of how plants coordinate their internal metabolism with their external environment, a fundamental process for plant growth and survival."
+  },
+  {
+    "question": "What is the role of guard cells in plants?",
+    "answer": "Guard cells are specialized cells in the outermost cell layer of the leaf that control the width of stomata, which impact vital processes like energy production and water loss."
+  },
+  {
+    "question": "Why is it important for terrestrial plants to regulate CO2 intake and water vapor release?",
+    "answer": "There is always a tradeoff for terrestrial plants between maximizing CO2 intake, which is needed for photosynthesis, and letting out water vapor, which can dry out the plant and ultimately kill it if it loses too much water."
+  },
+  {
+    "question": "What was the process followed by the researchers to identify the messengers?",
+    "answer": "The researchers carefully extracted apoplastic fluid from leaves exposed to either red light or darkness, isolated and characterized chemical compounds in the fluid, and conducted a series of painstaking experiments."
+  },
+  {
+    "question": "What was one of the significant findings of the research?",
+    "answer": "The researchers identified hundreds of metabolites in apoplastic fluid, which no one had analyzed to this extent before, giving leads on other potential signaling molecules for processes throughout the plant."
+  },
+  {
+    "question": "What is the ultimate goal of the research being conducted by Penn State researchers?",
+    "answer": "The researchers aim to understand how plants sense and respond to environmental conditions, with the goal of improving crop productivity."
+  }
+]

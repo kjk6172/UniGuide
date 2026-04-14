@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is STAT 500: Applied Statistics"
+  },
+  {
+    "question": "How many credits does this course have?",
+    "answer": "This course has 3 credits."
+  },
+  {
+    "question": "What topics are covered in the course?",
+    "answer": "The course covers descriptive statistics, hypothesis testing, power, estimation, confidence intervals, regression, one- and two-way ANOVA, Chi-square tests, and diagnostics."
+  },
+  {
+    "question": "What is a prerequisite for this course?",
+    "answer": "A prerequisite for this course is one undergraduate course in statistics."
+  },
+  {
+    "question": "Is there any specific statistics course required as a prerequisite?",
+    "answer": "Yes, a prerequisite for STAT 500: Applied Statistics is one undergraduate course in statistics."
+  },
+  {
+    "question": "What level of statistics course is this?",
+    "answer": "STAT 500: Applied Statistics is a graduate-level (or post-undergraduate) statistics course."
+  },
+  {
+    "question": "What kind of statistical techniques are taught in the course?",
+    "answer": "The course teaches descriptive statistics, hypothesis testing, power, estimation, confidence intervals, regression, one- and two-way ANOVA, Chi-square tests, and diagnostics."
+  },
+  {
+    "question": "What are some specific statistical techniques covered in the course?",
+    "answer": "Some specific statistical techniques covered in the course include descriptive statistics, hypothesis testing, power, estimation, confidence intervals, regression, one-way ANOVA, two-way ANOVA, Chi-square tests, and diagnostics."
+  },
+  {
+    "question": "What are the objectives of STAT 500: Applied Statistics?",
+    "answer": "The objectives of STAT 500: Applied Statistics include learning descriptive statistics, hypothesis testing, power, estimation, confidence intervals, regression, one- and two-way ANOVA, Chi-square tests, and diagnostics."
+  },
+  {
+    "question": "What is the purpose of STAT 500: Applied Statistics?",
+    "answer": "The purpose of STAT 500: Applied Statistics is to teach students various statistical techniques and their applications in real-world scenarios."
+  }
+]

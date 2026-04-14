@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the method to find a confidence interval for any percentile ξpχ in a continuous distribution?",
+    "answer": "The method involves changing the probability of success, which is defined as the probability that Xi is less than ξpχ: p = P(Xi < ξpχ). The exact confidence coefficient is calculated using the binomial distribution with parameters n and p: 1 - δ = P(Yi < ξpχ < Yj) = ∑k=i^j-1 C(n, k)p^k(1 - p)^(n - k). For large samples of size n ≥ 20, an approximate confidence coefficient is calculated using the normal approximation to the binomial."
+  },
+  {
+    "question": "What serves as a point estimate for the unknown population percentile ξpχ in a sample of size n?",
+    "answer": "ξpχ is estimated by the weighted average of the ith and (i+1)th order statistic: δξpχ = yi + (δ - 1)(y_(i+1) - yi)/n."
+  },
+  {
+    "question": "What is the confidence interval for the 75th percentile in a sample of 26 offshore oil workers' escape times?",
+    "answer": "The confidence interval for ξpχ = 0.75 is (y16, y24) = (373, 402), with an exact confidence coefficient of 0.9341 and an approximate confidence coefficient of 0.929 using the normal approximation."
+  },
+  {
+    "question": "How is the mean calculated for the normal approximation to the binomial distribution?",
+    "answer": "μ = np, where n is the sample size and p is the probability of success."
+  },
+  {
+    "question": "What is the variance calculated for the normal approximation to the binomial distribution?",
+    "answer": "σ^2 = np(1 - p)."
+  },
+  {
+    "question": "What is the approximate confidence coefficient for the interval (y16, y24) using the normal approximation in the example of 26 offshore oil workers' escape times?",
+    "answer": "The approximate confidence coefficient for the interval (y16, y24) is P(Y16 < m < Y24) = P(-1.81 <= Z <= 1.81) = 0.929."
+  },
+  {
+    "question": "How does the normal approximation to the binomial distribution compare to the exact probability in the example of 26 offshore oil workers' escape times?",
+    "answer": "The normal approximation does quite well, as the approximate probability is 0.929 compared to the exact probability of 0.934."
+  },
+  {
+    "question": "What journal article provided the data for the example of 26 offshore oil workers' escape times?",
+    "answer": "The data are from the journal article 'Oxygen Consumption and Ventilation During Escape from an Offshore Platform,' Ergonomics 1997: 281-292."
+  },
+  {
+    "question": "What is the probability of a success, p, in finding a confidence interval for any percentile ξpχ?",
+    "answer": "The probability of a success, p, is defined as the probability that Xi is less than ξpχ: p = P(Xi < ξpχ)."
+  }
+]

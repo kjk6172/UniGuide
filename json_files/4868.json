@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the purpose of the University Policy on Confidentiality of Student Records?",
+    "answer": "The purpose of this Policy is to describe the University's policy on the confidentiality of student education records; to inform students of their rights under FERPA; and to inform anyone who may maintain, access, or use education records on behalf of the University (including employees, students, volunteers, and other third parties) of their responsibilities as it relates to student education records."
+  },
+  {
+    "question": "What are the definitions of University officials and legitimate educational interest according to this policy?",
+    "answer": "University officials are employees in an administrative, supervisory, academic, research, or support staff position (including Police and Public Safety and University Health Services); members of the Board of Trustees; students and alumni who serve on official University committees or assisting other University officials in performing their tasks; and volunteers or third parties who perform an institutional service or function for which the University would otherwise use its own employees and who is/are under the direct control of the University with respect to the use and maintenance of the education records. Legitimate educational interest is the need to review an education record in order for a University official to carry out their responsibilities on behalf of the University."
+  },
+  {
+    "question": "What are education records according to this policy?",
+    "answer": "Education records are records, files, documents, data and other materials that contain information directly related to a student and are maintained by the University or by a person acting on behalf of the University. Education records do not include: records that are in the sole possession of the maker, used only as a personal memory aid, and that are not accessible or revealed to any other person except a temporary substitute of the maker; records created and maintained by University Police and Public Safety for law enforcement purposes; records relating to an individual who is employed by the University that are made and maintained in normal course of business, related exclusively to the individual in that individual's capacity as an employee and not available for use for any other purpose; records made, maintained, and used by professionals (e.g., physician, psychiatrist, psychologist, counselor, other similar paraprofessionals) in connection with providing treatment to a student; and alumni records (i.e., records created or received by the University after a person is no longer a student and that does not directly relate to the student's attendance at the University)."
+  },
+  {
+    "question": "Who are the designated officials responsible for student education records within their respective areas?",
+    "answer": "The following University officials are designated as responsible for student education records within their respective areas: Provost, Chancellors, Office of Budget and Finance, Deans, Vice Provosts, Vice Presidents. Each of these officials is responsible for making available a listing of student records within his/her area of responsibility indicating the purpose, storage, security, and disposition of each student record."
+  },
+  {
+    "question": "What is Directory Information according to this policy?",
+    "answer": "Directory Information is certain information about a student that may be released without their written consent. While the University is not required to release directory information, it has designated the following information as directory information that may be released: Name, Address (local, permanent, and electronic mail), Telephone number, Class level (semester classification or level: freshman, sophomore, junior, senior, etc), Major, Student activities including athletics, Weight and height (members of athletic teams only), Dates of attendance, Enrollment status (full-time, part-time, or not enrolled), Date of graduation, Degrees, honors, and awards received, Most recent educational institution attended."
+  },
+  {
+    "question": "What is the process for a student to request that directory information not be made publicly available?",
+    "answer": "A student can request that this information not be made publicly available by following the procedures established by the University Registrar. The directory hold will remain in effect until it is rescinded by the student in written instructions filed with the University Registrar."
+  },
+  {
+    "question": "Who has access to personally identifiable information from a student's education record without the student's consent?",
+    "answer": "The University may disclose or permit access to personally identifiable information from a student's education record without the student's consent if the disclosure is to a University official with a legitimate educational interest."
+  },
+  {
+    "question": "What are the exceptions for disclosing information from a student's education record to a third party without the student's written consent?",
+    "answer": "In certain circumstances, FERPA permits the University to disclose information from a student's education record to a third party without the student's written consent. These exceptions include but are not limited to: third-party contractors, other educational institutions, certain federal, state, and accrediting authorities, relating to financial aid, research studies, disclosure to parent of a dependent student, pursuant to judicial order or legal action."
+  },
+  {
+    "question": "What are the requirements for third-party contractors according to this policy?",
+    "answer": "Disclosure of information to third parties without prior written consent of the student is permitted in cases where the third party is under contract with the University to provide institutional services or functions on behalf of the University and is under direct control of the University with respect to the use and maintenance of the records. The contractual arrangement between the third party and the University must require the third party to: protect the information at the same level as required of the University by law, existing contract, and institutional policy; use the information only the purposes for which University grants access to the information; not share the information with any other entity or person without the student's written consent; destroy the information within sixty (60) days of the conclusion of any contractual arrangement with the University and retain no copies of the information; and provide adequate administrative, electronic, and physical safeguards to assure the confidentiality, integrity, and accessibility of the information at a level specified in the contract between the University and the third party."
+  }
+]

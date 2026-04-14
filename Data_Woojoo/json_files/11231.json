@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on websites to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection aims to keep email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode the email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does the Ray ID represent in the context of Cloudflare?",
+    "answer": "The Ray ID (9837cd928820424c) is a unique identifier for a request that Cloudflare uses to correlate requests across their network."
+  },
+  {
+    "question": "What is the IP address shown on the website?",
+    "answer": "The IP address shown on the website is 2604:fa00:123:82:4d7c:147e:2082:b21e."
+  },
+  {
+    "question": "What does Cloudflare offer in terms of performance and security?",
+    "answer": "Cloudflare offers performance and security solutions for websites, including email protection."
+  },
+  {
+    "question": "Why are email addresses hidden on the website I visited?",
+    "answer": "Email addresses are hidden on the website you visited to prevent them from being accessed by malicious bots."
+  },
+  {
+    "question": "What happens if I don't enable JavaScript in my browser when visiting a Cloudflare-protected website?",
+    "answer": "If you don't enable JavaScript in your browser, you won't be able to decode the hidden email addresses on a Cloudflare-protected website."
+  },
+  {
+    "question": "What is the significance of the 'Click to reveal' statement regarding my IP address?",
+    "answer": "The 'Click to reveal' statement allows you to view your IP address, which is hidden by default for privacy reasons."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "How does Cloudflare protect email addresses on websites from spammers?",
+    "answer": "Cloudflare hides email addresses on a website to prevent them from being accessed by malicious bots, thereby protecting them from spammers."
+  },
+  {
+    "question": "Can I sign up for Cloudflare?",
+    "answer": "Yes, if you have a website and are interested in protecting it, you can sign up for Cloudflare."
+  },
+  {
+    "question": "What is the purpose of Cloudflare's email protection?",
+    "answer": "Cloudflare's email protection keeps email addresses from being accessed by malicious bots."
+  },
+  {
+    "question": "Why do I need to enable JavaScript in my browser to decode an email address?",
+    "answer": "Enabling JavaScript in your browser is necessary to decode the hidden email address on a website protected by Cloudflare."
+  },
+  {
+    "question": "What does Cloudflare do for website performance and security?",
+    "answer": "Cloudflare provides performance and security services for websites, as stated by 'Performance & security by Cloudflare'."
+  },
+  {
+    "question": "What is the role of Cloudflare Ray ID in the context provided?",
+    "answer": "The Cloudflare Ray ID (9839d2b60ce893b6) appears to be a unique identifier for a specific request or response handled by Cloudflare's network."
+  },
+  {
+    "question": "What is the IP address shown in the context?",
+    "answer": "The IP address shown in the context is 2604:fa00:123:82:4d7c:147e:2082:b21e."
+  },
+  {
+    "question": "What does it mean that an email address is hidden on a website protected by Cloudflare?",
+    "answer": "When an email address is hidden on a website protected by Cloudflare, it is replaced with a series of characters to prevent automated bots from accessing and misusing the email address."
+  },
+  {
+    "question": "What benefits does signing up for Cloudflare offer?",
+    "answer": "Signing up for Cloudflare offers benefits such as website performance optimization, security enhancements, and protection against various online threats."
+  }
+]

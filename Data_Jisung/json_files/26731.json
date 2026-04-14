@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the hypothesis test for the difference in two population means when variances are equal?",
+    "answer": "The hypothesis test for the difference in two population means (\\(\\mu_1 - \\mu_2\\)) when variances are equal (\\(\\sigma^2_X = \\sigma^2_Y = \\sigma^2\\)) is based on a \\\\(t_{n+m-2}\\) distribution. The test statistic is: \\(T = \\frac{(\\bar{X} - \\bar{Y}) - (\\mu_X - \\mu_Y)}{S_p\\sqrt{\\frac{1}{n} + \\frac{1}{m}}}\\), where \\(S^2_p\\) is the pooled sample variance: \\(S^2_p = \\frac{(n-1)S^2_X + (m-1)S^2_Y}{n+m-2}\\). The null hypothesis is: \\(H_0:\\mu_X - \\mu_Y = 0\\) (or equivalently \\(H_0:\\mu_X = \\mu_Y\\)) and the alternative hypotheses are: \\(H_A:\\mu_X - \\mu_Y \\neq 0, \\\\ H_A:\\mu_X - \\mu_Y < 0, \text{ or } H_A:\\mu_X - \\mu_Y > 0\\)."
+  },
+  {
+    "question": "What is the formula for the pooled sample variance in a two-sample t-test with equal variances?",
+    "answer": "The formula for the pooled sample variance (\\(S^2_p\\)) in a two-sample t-test with equal variances is: \\(S^2_p = \\frac{(n-1)S^2_X + (m-1)S^2_Y}{n+m-2}\\), where \\(n\\) and \\(m\\) are the sample sizes, and \\(S^2_X\\) and \\(S^2_Y\\) are the sample variances for the two samples."
+  },
+  {
+    "question": "What is the null hypothesis in a two-sample t-test with equal variances?",
+    "answer": "The null hypothesis in a two-sample t-test with equal variances is: \\(H_0:\\mu_X - \\mu_Y = 0\\) (or equivalently \\(H_0:\\mu_X = \\mu_Y\\)). This hypothesis states that there is no difference between the mean of population X and the mean of population Y."
+  },
+  {
+    "question": "What are the alternative hypotheses in a two-sample t-test with equal variances?",
+    "answer": "The alternative hypotheses in a two-sample t-test with equal variances are: \\(H_A:\\mu_X - \\mu_Y \\neq 0, \\\\ H_A:\\mu_X - \\mu_Y < 0, \text{ or } H_A:\\mu_X - \\mu_Y > 0\\). These hypotheses state that there is a difference between the mean of population X and the mean of population Y, with the alternative hypothesis specifying whether the difference is greater than, less than, or not equal to zero."
+  },
+  {
+    "question": "What is the test statistic in a two-sample t-test with equal variances?",
+    "answer": "The test statistic in a two-sample t-test with equal variances is: \\(T = \\frac{(\\bar{X} - \\bar{Y}) - (\\mu_X - \\mu_Y)}{S_p\\sqrt{\\frac{1}{n} + \\frac{1}{m}}}\\), where \\(\\bar{X}\\) and \\(\\bar{Y}\\) are the sample means, \\(S_p\\) is the pooled sample standard deviation, \\(n\\) and \\(m\\) are the sample sizes, and \\(\\mu_X\\) and \\(\\mu_Y\\) are the population means."
+  },
+  {
+    "question": "What is the critical value approach in a two-sample t-test with equal variances?",
+    "answer": "The critical value approach in a two-sample t-test with equal variances involves comparing the test statistic to the critical value from the \\(t_{n+m-2}\\) distribution. If the absolute value of the test statistic is greater than or equal to the critical value, then the null hypothesis is rejected."
+  },
+  {
+    "question": "What is the p-value approach in a two-sample t-test with equal variances?",
+    "answer": "The p-value approach in a two-sample t-test with equal variances involves finding the probability that a \\(t_{n+m-2}\\) random variable would take on a value greater than or equal to the test statistic. If the p-value is less than or equal to the significance level (\\(\\alpha\\)), then the null hypothesis is rejected."
+  },
+  {
+    "question": "What is the difference between the critical value approach and the p-value approach in a two-sample t-test with equal variances?",
+    "answer": "The critical value approach and the p-value approach are two methods for testing the null hypothesis in a two-sample t-test with equal variances. The critical value approach involves comparing the test statistic to a predetermined critical value from the \\(t_{n+m-2}\\) distribution, while the p-value approach involves finding the probability that a \\(t_{n+m-2}\\) random variable would take on a value greater than or equal to the test statistic."
+  },
+  {
+    "question": "What is an example of a two-sample t-test with equal variances?",
+    "answer": "An example of a two-sample t-test with equal variances is given in the provided context, where a psychologist was interested in exploring whether or not male and female college students have different driving behaviors. The particular statistical question she framed was: 'Is the mean fastest speed driven by male college students different than the mean fastest speed driven by female college students?' She conducted a survey of 34 male college students and 29 female college students, and found that there is sufficient evidence at the \\(\\alpha=0.05\\) level to conclude that the average fastest speed driven by the population of male college students differs from the average fastest speed driven by the population of female college students."
+  }
+]

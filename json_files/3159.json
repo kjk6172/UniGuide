@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Where is the Great Valley IT Department located?",
+    "answer": "Penn State Great Valley, Main Building – ground floor, 30 E. Swedesford Rd., Malvern, PA 19355"
+  },
+  {
+    "question": "What are the help desk hours for the Great Valley IT Department?",
+    "answer": "Monday – Thursday: 9:30 a.m. – 9:30 p.m., Friday: 9:30 a.m. – 5:00 p.m., Saturday: By appointment only"
+  },
+  {
+    "question": "How can I contact the Great Valley IT Department via email?",
+    "answer": "[email protected]"
+  },
+  {
+    "question": "What is the phone number for the Great Valley IT Department?",
+    "answer": "610-648-3230"
+  },
+  {
+    "question": "Where can I find holiday hours for the Great Valley IT Department?",
+    "answer": "Please call ahead to see if we are open."
+  },
+  {
+    "question": "How can I get troubleshooting and help desk support from the Great Valley IT Department?",
+    "answer": "Contact us at [email protected] or 610-648-3230"
+  },
+  {
+    "question": "Where can I find the A/V event request form for the Great Valley IT Department?",
+    "answer": "Please submit this form: A/V event request form"
+  },
+  {
+    "question": "How can I check my existing tickets in ServiceNow for the Great Valley IT Department?",
+    "answer": "Check your existing tickets in ServiceNow."
+  },
+  {
+    "question": "What is the process for Saturday appointments at the Great Valley IT Department?",
+    "answer": "Saturday: By appointment only"
+  },
+  {
+    "question": "Is there a specific email address for audiovisual requests in the Great Valley IT Department?",
+    "answer": "[email protected]"
+  }
+]

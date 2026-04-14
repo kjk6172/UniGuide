@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of logging in on the LISTSERV web interface?",
+    "answer": "Logging in on the LISTSERV web interface allows access to its services."
+  },
+  {
+    "question": "Where can one find the LISTSERV archives?",
+    "answer": "The LISTSERV archives can be found under the 'LISTSERV Archives' section."
+  },
+  {
+    "question": "How can one subscribe or unsubscribe to a listserv?",
+    "answer": "One can subscribe or unsubscribe by clicking on the 'Register' button."
+  },
+  {
+    "question": "What information is required for registration?",
+    "answer": "Registration requires an email address and password."
+  },
+  {
+    "question": "Is a password needed to access the LISTSERV web interface?",
+    "answer": "Yes, a password is required to log in and access the LISTSERV web interface."
+  },
+  {
+    "question": "What happens if one forgets their password?",
+    "answer": "There is an option to retrieve a forgotten password."
+  },
+  {
+    "question": "Where can one find more information about the LISTSERV service?",
+    "answer": "More information can be found at LISTS.PSU.EDU, or by visiting the LISTSERV home page."
+  },
+  {
+    "question": "Who maintains and tests the LISTSERV systems?",
+    "answer": "The LISTSERV systems are maintained by Information Technology at Penn State."
+  },
+  {
+    "question": "When do system tests occur on the LISTSERV service?",
+    "answer": "System tests occur daily between 5:00 a.m. and 7:00 a.m."
+  },
+  {
+    "question": "Who should be contacted for comments or questions regarding the LISTSERV service?",
+    "answer": "Comments and questions can be directed to lsvmaint@psu.edu."
+  }
+]

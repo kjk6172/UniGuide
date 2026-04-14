@@ -1,0 +1,42 @@
+[
+  {
+    "question": "In Scenario 1, which American Statistical Association Ethical Guidelines come into question?",
+    "answer": "The guidelines that come into question are those related to data integrity, transparency, and the responsible use of statistical methods."
+  },
+  {
+    "question": "How do the guidelines help in Scenario 1 considering the action you might take?",
+    "answer": "The guidelines suggest that the researcher should prioritize data integrity, transparency, and the responsible use of statistical methods. In this case, eliminating one college's data without justification could potentially compromise these principles."
+  },
+  {
+    "question": "In Scenario 2, is changing an answer after noticing a mistake an act of academic integrity?",
+    "answer": "No, changing an answer after noticing a mistake is generally considered an act of academic integrity as long as the change is made honestly and without dishonest intent."
+  },
+  {
+    "question": "What did the student do wrong in Scenario 2?",
+    "answer": "The student did not wrong intentionally, but they may have violated academic integrity rules by copying someone else's work without proper citation."
+  },
+  {
+    "question": "How could Scenario 2 have been avoided?",
+    "answer": "Scenario 2 could have been avoided if the student had properly cited their sources and ensured that their notes were clearly distinguishable from the original work."
+  },
+  {
+    "question": "In Scenario 3, is this plagiarism?",
+    "answer": "Yes, this can be considered plagiarism due to the direct copying of paragraphs from a journal article without proper citation or acknowledgment."
+  },
+  {
+    "question": "Is this student responsible for a violation of academic integrity, or is this merely a case of 'bad study habits'?",
+    "answer": "This can be considered a violation of academic integrity as the student failed to properly cite their sources and distinguish between their own notes and the words of the article's author."
+  },
+  {
+    "question": "In Scenario 4, what are the two questions at the heart of the disagreement?",
+    "answer": "The two questions are whether it is legitimate to combine data the way Josefson does and when it is appropriate to communicate, particularly regarding the certainty of findings before going public."
+  },
+  {
+    "question": "What should this statistical consultant do in Scenario 4?",
+    "answer": "The statistical consultant should ensure that data is combined appropriately, using accepted statistical methods. They should also consider the level of certainty before communicating findings to the public."
+  },
+  {
+    "question": "What actions should they take, if any, in Scenario 4?",
+    "answer": "They should review their data combination methods and ensure they are using accepted statistical practices. They should also consider the level of certainty before communicating findings to the public, perhaps seeking peer review or additional data to support their conclusions."
+  }
+]

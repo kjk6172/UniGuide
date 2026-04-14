@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is SAP Concur used for?",
+    "answer": "SAP Concur is used to reimburse employees and non-employees for Travel and G&S expenses, and Request is used for Purchasing Card maintenance."
+  },
+  {
+    "question": "How can I access SAP Concur?",
+    "answer": "You can find instructions to login SAP Concur in the Quick Links section."
+  },
+  {
+    "question": "Where can I find historical Concur data?",
+    "answer": "Historical Concur Data is available under the Quick Links."
+  },
+  {
+    "question": "How can I crosswalk GL Account to Concur Expense Types?",
+    "answer": "You can use the Crosswalk provided in the Quick Links."
+  },
+  {
+    "question": "What are CONUS and OCONUS Per Diem Rates?",
+    "answer": "CONUS stands for Continental United States, while OCONUS stands for Outside Continental United States. These rates can be found in the Quick Links."
+  },
+  {
+    "question": "Where can I find training options for SAP Concur?",
+    "answer": "Training Options are available under the Training Options section."
+  },
+  {
+    "question": "How can I document tasks in SAP Concur?",
+    "answer": "You can find 'How To' documents providing step-by-step instructions for tasks in SAP Concur under the How To Documentation section."
+  },
+  {
+    "question": "Where can I find frequently asked questions about SAP Concur?",
+    "answer": "View our library of frequently asked questions by clicking on the FAQ button."
+  },
+  {
+    "question": "What are Expense Type Guidance in SAP Concur?",
+    "answer": "Expense Type Guidance is a resource that provides guidance on various expense types in SAP Concur. You can access it by clicking the Expense Type Guidance button."
+  },
+  {
+    "question": "How can I update SAP Concur approvers in Sailpoint IIQ?",
+    "answer": "Resources for updating SAP Concur approvers in Sailpoint IIQ are available under the Update SAP Concur Approvers section."
+  }
+]

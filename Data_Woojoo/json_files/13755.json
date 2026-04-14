@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course?",
+    "answer": "The course is named REST 894: Capstone Experience."
+  },
+  {
+    "question": "How many credits does the course have?",
+    "answer": "The course has 1 credit."
+  },
+  {
+    "question": "What is the purpose of the course?",
+    "answer": "The purpose of the course is for students to analyze an existing or proposed development project in development teams, considering factors such as financial viability, market demand, political requirements, social needs, and physical and environmental constraints."
+  },
+  {
+    "question": "Who can enroll in the course?",
+    "answer": "Only students who are concurrently enrolled in REST 880 and matriculated in the Master of Real Estate degree program can enroll in this course."
+  },
+  {
+    "question": "What is a requirement for enrolling in the course?",
+    "answer": "A prerequisite for enrolling in the course is REST 890."
+  },
+  {
+    "question": "Are there any concurrent courses for this course?",
+    "answer": "Yes, students must be concurrently enrolled in REST 880."
+  },
+  {
+    "question": "What activities might students engage in during the course?",
+    "answer": "Students may visit existing real estate projects and meet with principal participants to conduct an analysis and critique of the project."
+  },
+  {
+    "question": "What is the outcome of the course for students?",
+    "answer": "Students will apply their knowledge gained from analyzing and critiquing real estate projects to their final development analysis."
+  },
+  {
+    "question": "Is there a specific degree program required for this course?",
+    "answer": "Yes, matriculation in the Master of Real Estate degree program is required."
+  },
+  {
+    "question": "What is the focus of the final development analysis by students?",
+    "answer": "The focus of the final development analysis by students is on the strengths and weaknesses of the project they have been analyzing throughout the course."
+  }
+]

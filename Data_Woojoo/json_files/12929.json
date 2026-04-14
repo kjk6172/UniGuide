@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the course that covers the core concepts of risk management in the Master of Financial Engineering (MFE) program?",
+    "answer": "MFE 513: Financial Risk Management"
+  },
+  {
+    "question": "How many credits are assigned to MFE 513: Financial Risk Management?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the objective of MFE 527: Derivative Securities?",
+    "answer": "To examine the important financial characteristics of derivative securities such as swaps, forward, futures, and options contracts and their roles in managing individual and corporate financial risk."
+  },
+  {
+    "question": "How many credits are assigned to MFE 527: Derivative Securities?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the purpose of MFE 594: Research Topics?",
+    "answer": "Supervised student activities on research projects identified on an individual or small-group basis."
+  },
+  {
+    "question": "How many credits can be earned in MFE 594: Research Topics, and what is the maximum limit for this course?",
+    "answer": "1-18 Credits/Maximum of 18"
+  },
+  {
+    "question": "What is the aim of MFE 801: Econometric Analysis?",
+    "answer": "To develop basic econometric estimation and hypothesis testing tools necessary to analyze and interpret the empirical relevance of financial and other economic data."
+  },
+  {
+    "question": "How many credits are assigned to MFE 801: Econometric Analysis?",
+    "answer": "3 Credits"
+  },
+  {
+    "question": "What is the focus of the theoretical foundations of econometric analysis and strategies for applying these basic econometric methods in empirical finance research, as taught in MFE 801: Econometric Analysis?",
+    "answer": "On multivariate regression; maximum likelihood estimation; hypothesis testing; omitted variables and misspecification; asymptotic theory; measurement error and instrumental variables; time-series modelling; predictability of asset returns; econometric tests of the Capital Asset Pricing Model (CAPM)."
+  },
+  {
+    "question": "Which empirical finance research topic is emphasized in MFE 801: Econometric Analysis?",
+    "answer": "Econometric tests of the Capital Asset Pricing Model (CAPM)"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the title of the research article?",
+    "answer": "Sustained Clinical Benefits of Spiration Valve System in Patients with Severe Emphysema 24-Month Follow-Up of EMPROVE"
+  },
+  {
+    "question": "Which journal published this article?",
+    "answer": "Annals of the American Thoracic Society"
+  },
+  {
+    "question": "What is the volume and issue number of the journal where the article was published?",
+    "answer": "Volume 21, Issue 2"
+  },
+  {
+    "question": "When was the article published?",
+    "answer": "February 2024"
+  },
+  {
+    "question": "What is the DOI of the article?",
+    "answer": "https://doi.org/10.1513/AnnalsATS.202306-520OC"
+  },
+  {
+    "question": "What is the main objective of the study?",
+    "answer": "To assess the durability of the Spiration Valve System in patients with severe heterogeneous emphysema over a 24-month period."
+  },
+  {
+    "question": "What significant improvement was maintained at 24 months in the SVS treatment group versus the control group?",
+    "answer": "A significant improvement in forced expiratory volume in 1 second"
+  },
+  {
+    "question": "What were the significant improvements maintained in QOL measures for the SVS treatment group?",
+    "answer": "Significant improvements were maintained in several QOL measures, including the St. George's Respiratory Questionnaire and the COPD Assessment Test."
+  },
+  {
+    "question": "What was the difference in acute chronic obstructive pulmonary disease exacerbation rates between the SVS treatment and control groups at 24 months?",
+    "answer": "The acute chronic obstructive pulmonary disease exacerbation rate was 13.7% (14 of 102) in the SVS treatment group and 15.6% (7 of 45) in the control group."
+  },
+  {
+    "question": "What were the pneumothorax rates in the SVS treatment and control groups at 24 months?",
+    "answer": "The pneumothorax rate was 1.0% (1 of 102) in the SVS treatment group and 0.0% (0 of 45) in the control group."
+  }
+]

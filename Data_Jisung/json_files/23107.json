@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the purpose of Google Calendar?",
+    "answer": "Google Calendar brings all your calendars together in one place, allowing you to manage work, personal life, and everything in between."
+  },
+  {
+    "question": "How can I add a task in Google Calendar?",
+    "answer": "You can add a task from right in Google Calendar, Gmail, or the Google Tasks app."
+  },
+  {
+    "question": "How do I set a due date for a task in Google Calendar?",
+    "answer": "Pick the day or time you'll want to complete the task by when adding or editing the task."
+  },
+  {
+    "question": "Can I share my calendar with others?",
+    "answer": "Yes, you can share your calendar with others for collaboration and scheduling purposes."
+  },
+  {
+    "question": "What are some premium features available in Google Calendar?",
+    "answer": "Premium features include Time Insights, Appointment Schedules, RSVP options, Working location, Working hours, and more. These features are available on Google Workspace Business and Enterprise plans."
+  },
+  {
+    "question": "Can I migrate my calendar data from other platforms to Google Calendar?",
+    "answer": "Yes, calendar migration options are available for many types of calendars, including Microsoft and IBM."
+  },
+  {
+    "question": "How does Google Calendar ensure security of user's information?",
+    "answer": "Google Calendar stores your calendar entries in world-class data centers and comes with built-in security designed to detect and block threats like spam, phishing, and malware. You can also control your privacy settings in your Google Account."
+  },
+  {
+    "question": "Can I create a booking page for others to book time with me?",
+    "answer": "Yes, anyone with a personal Google account can create one booking page that allows others to book time with you. Workspace subscribers get access to premium features for this."
+  },
+  {
+    "question": "Can I add meeting rooms and resources like projectors to my event in Google Calendar?",
+    "answer": "Yes, if you have a Google Account through your work, school, or other group, you can add meeting rooms and other resources to your event."
+  },
+  {
+    "question": "Where can I find help and support for Google Calendar?",
+    "answer": "You can browse tips and step-by-step guides in the Help center or get live support from a team of Google experts."
+  }
+]

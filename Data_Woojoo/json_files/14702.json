@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the name of the program offered at Penn State Altoona?",
+    "answer": "The program offered at Penn State Altoona is the Bachelor of Science in Security and Risk Analysis (SRA)."
+  },
+  {
+    "question": "Which colleges offer the Information and Cyber Security Option for the SRA program?",
+    "answer": "The Information and Cyber Security Option for the SRA program is available at Altoona, Berks, Harrisburg, University Park, and World Campus."
+  },
+  {
+    "question": "What are the four knowledge areas covered in the SRA program?",
+    "answer": "The SRA program covers understanding the fundamentals of security, risk, analytic methods and decision support; understanding the roles of data and analytics in various security domains and organizational contexts; applying data analytics, methods, and tools to derive and communicate insights and actionable knowledge; and the legal, ethical, and professional issues within which analytics of security and risk are conducted."
+  },
+  {
+    "question": "What is Security and Risk Analysis?",
+    "answer": "Security and Risk Analysis is a field that explores the integrated processes conducted to provide decision-makers with the information needed to understand factors that can negatively influence operations and outcomes, and make informed judgments concerning the extent of actions needed to reduce vulnerabilities, protect resources, and optimize investments. It has two blended concentration areas: security and risk."
+  },
+  {
+    "question": "What are some reasons why students might choose to study Security and Risk Analysis?",
+    "answer": "Students might choose to study Security and Risk Analysis if they want to protect people, information, and assets from manmade and natural threats, understand the role of data in protecting individuals, organizations, and our nation, are mission-oriented, good critical thinkers, wish to put their problem-solving skills to work to make the world a safer place, or want to make informed strategic decisions that help to defend critical infrastructures that support our daily lives."
+  },
+  {
+    "question": "What are the entrance requirements for the SRA major?",
+    "answer": "In addition to the minimum grade point average (GPA) requirements, all Security and Risk Analysis (SRA) entrance to major course requirements must be completed with a minimum grade of C. These courses include IST 140 (or equivalent), IST 210, SRA 111, and SRA 211."
+  },
+  {
+    "question": "How many credits are required for the Bachelor of Science degree in Security and Risk Analysis?",
+    "answer": "For the Bachelor of Science degree in Security and Risk Analysis, a minimum of 120 credits is required."
+  },
+  {
+    "question": "What is the Intelligence Analysis and Modeling Option for the SRA program?",
+    "answer": "The Intelligence Analysis and Modeling Option focuses on developing a more thorough knowledge of the strategic and tactical levels of intelligence collection, analysis, and decision-making. It includes examining the foundations of decision analysis, economic theory, statistics, data mining, and geographic information systems."
+  },
+  {
+    "question": "What are some courses required for the Information and Cyber Security Option?",
+    "answer": "Some courses required for the Information and Cyber Security Option include CYBER 451 (Network Security), CYBER 454 (Computer and Cyber Forensics), CYBER 456 (Information Security Management), IST 220 (Networking and Telecommunications), and SRA 311 (Risk Analysis in a Security Context)."
+  },
+  {
+    "question": "What is the purpose of the General Education curriculum at Penn State?",
+    "answer": "The General Education curriculum provides students with transferable skills necessary to be successful in the future and to thrive while living in interconnected contexts. It aids students in developing intellectual curiosity, a strengthened ability to think, and a deeper sense of aesthetic appreciation."
+  }
+]

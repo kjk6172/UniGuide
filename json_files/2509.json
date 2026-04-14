@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the main page of the academic website?",
+    "answer": "Home"
+  },
+  {
+    "question": "Where can I find information about dashboards on the academic website?",
+    "answer": "Dashboards"
+  },
+  {
+    "question": "What section of the academic website provides details about undergraduate admissions?",
+    "answer": "Undergraduate Admissions"
+  },
+  {
+    "question": "Where can I find information about student enrollment on the academic website?",
+    "answer": "Student Enrollment"
+  },
+  {
+    "question": "What section of the academic website provides details about graduation and retention rates?",
+    "answer": "Graduation and Retention"
+  },
+  {
+    "question": "Where can I find information about Commonwealth Campus Fall enrollment trends on the academic website?",
+    "answer": "Commonwealth Campus Fall Enrollment Trends"
+  },
+  {
+    "question": "What section of the academic website provides details about student flow?",
+    "answer": "Student Flow"
+  },
+  {
+    "question": "Where can I find information about degrees awarded on the academic website?",
+    "answer": "Degrees Awarded"
+  },
+  {
+    "question": "What section of the academic website provides details about alumni earnings and employment?",
+    "answer": "Alumni Earnings & Employment"
+  },
+  {
+    "question": "Where can I find information about faculty salaries on the academic website?",
+    "answer": "Faculty Salaries"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the nature of the events listed on this page?",
+    "answer": "The events listed on this page are open to the public."
+  },
+  {
+    "question": "Are there any costs associated with attending these events?",
+    "answer": "Many of the events are free, but some may have costs."
+  },
+  {
+    "question": "What is required to view the event content on this page?",
+    "answer": "The browser must support JavaScript to view the event content."
+  },
+  {
+    "question": "How can one access more information about a specific event?",
+    "answer": "By clicking on the event title, more information can be accessed."
+  },
+  {
+    "question": "Is there any restriction on who can attend these events?",
+    "answer": "The events are open to the public, implying no restrictions."
+  },
+  {
+    "question": "What happens if JavaScript is not enabled in the browser?",
+    "answer": "Without JavaScript, the event content cannot be viewed on this page."
+  },
+  {
+    "question": "Can I attend these events without registering or booking in advance?",
+    "answer": "The information provided does not specify any registration or booking requirements."
+  },
+  {
+    "question": "Are there any age restrictions for attending these events?",
+    "answer": "No age restrictions are mentioned, implying the events are open to all ages."
+  },
+  {
+    "question": "What kind of events are typically held on this page?",
+    "answer": "The nature of the events is not specified, but they are open to the public and many are free."
+  },
+  {
+    "question": "How can I ensure JavaScript is enabled in my browser settings?",
+    "answer": "To enable JavaScript in your browser settings, follow the instructions specific to your browser."
+  }
+]

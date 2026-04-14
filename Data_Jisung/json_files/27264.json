@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the issue with accessing x.com?",
+    "answer": "The issue is that JavaScript is disabled in the browser, which is required to use x.com."
+  },
+  {
+    "question": "Which browser does x.com support?",
+    "answer": "x.com supports a list of browsers, but the specific browsers are not mentioned in the provided context."
+  },
+  {
+    "question": "Why is JavaScript necessary for using x.com?",
+    "answer": "JavaScript is necessary for using x.com because it is not functional without it."
+  },
+  {
+    "question": "How can I enable JavaScript in my browser to use x.com?",
+    "answer": "The specific steps to enable JavaScript in a browser vary depending on the browser being used, but general instructions can be found online."
+  },
+  {
+    "question": "What privacy extensions may cause issues on x.com?",
+    "answer": "Privacy-related extensions that may cause issues on x.com are not specified in the provided context."
+  },
+  {
+    "question": "Who owns x.com?",
+    "answer": "x.com is owned by X Corp., as stated in the footer of the website."
+  },
+  {
+    "question": "What is the purpose of the 'Something went wrong' message on x.com?",
+    "answer": "The 'Something went wrong' message is likely an error message displayed when JavaScript is disabled or there are other issues preventing the site from functioning properly."
+  },
+  {
+    "question": "What is the function of the 'Try again' button on x.com?",
+    "answer": "The 'Try again' button allows users to attempt accessing x.com again after encountering an error or issue."
+  },
+  {
+    "question": "Where can I find information about terms of service, privacy policy, cookie policy, imprint, ads info on x.com?",
+    "answer": "Links to the Help Center, Terms of Service, Privacy Policy, Cookie Policy, Imprint, and Ads info can be found at the bottom of the x.com website."
+  },
+  {
+    "question": "What is the copyright year for x.com?",
+    "answer": "The copyright year for x.com is 2025, as stated in the footer of the website."
+  }
+]
